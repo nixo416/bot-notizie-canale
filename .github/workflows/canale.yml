@@ -1,0 +1,78 @@
+name: canale
+
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"   # ogni 10 minuti, mai al minuto 0
+      timezone: "Europe/Rome"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "prova e cinque non pubblicano nulla"
+        type: choice
+        options: [prova, cinque, giro]
+        default: prova
+
+permissions:
+  contents: write   # salvare lo storico nel ramo "stato"
+  actions: write    # tenere attivo il workflow programmato
+
+concurrency:
+  group: canale
+  cancel-in-progress: false
+
+jobs:
+  giro:
+    if: github.event_name == 'workflow_dispatch' || vars.PUBBLICA == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Europe/Rome
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: stato
+          path: stato
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache
+          key: feed-${{ github.run_id }}
+          restore-keys: feed-
+      - name: Giro
+        env:
+          PUBBLICA: ${{ vars.PUBBLICA }}
+          PAUSA_BREAKING: ${{ vars.PAUSA_BREAKING }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MODO: ${{ inputs.modo || 'giro' }}
+        shell: bash
+        run: |
+          # l'esito delle prove (mai dei giri veri) si salva nel ramo "stato" per poterlo leggere
+          if [ "$MODO" = "giro" ]; then python3 giro.py giro; else python3 giro.py "$MODO" 2>&1 | tee stato/ultima_prova.txt; fi
+      - name: Salva lo storico
+        if: always()
+        working-directory: stato
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "stato"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 10
+          done
+          echo "Storico NON salvato"; exit 1
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: cache
+          key: feed-${{ github.run_id }}
+      - name: Tieni attivo il workflow
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # GitHub spegne i giri programmati dopo 60 giorni senza attivita': una volta al giorno si riconferma
+          if [ "$(date +%H%M)" -lt "0015" ]; then gh workflow enable canale.yml -R "$GITHUB_REPOSITORY"; fi

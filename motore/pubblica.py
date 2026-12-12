@@ -98,7 +98,28 @@ def testate_indipendenti(vs):
 
 def _gruppi(cfg, voci):
     cl = cfg["clustering"]
-    return [[voci[i] for i in g] for g in raggruppa(voci, cl["soglia"], cl["peso_riassunto"])] if voci else []
+    gruppi = [[voci[i] for i in g] for g in raggruppa(voci, cl["soglia"], cl["peso_riassunto"])] if voci else []
+    return _unisci(gruppi, cfg["breaking"]["unisci_se_firma_simile"])
+
+
+def _unisci(gruppi, soglia):
+    """Unisce i gruppi che parlano evidentemente dello stesso fatto (titoli scritti in modo diverso)."""
+    firme = [dedup.firma(g) for g in gruppi]
+    padre = list(range(len(gruppi)))
+
+    def radice(x):
+        while padre[x] != x:
+            padre[x] = padre[padre[x]]
+            x = padre[x]
+        return x
+    for i in range(len(gruppi)):
+        for j in range(i + 1, len(gruppi)):
+            if classifica.jacc(firme[i], firme[j]) >= soglia:
+                padre[radice(j)] = radice(i)
+    out = {}
+    for i, g in enumerate(gruppi):
+        out.setdefault(radice(i), []).extend(g)
+    return list(out.values())
 
 
 def _candidata(vs, n, punteggio):
@@ -180,6 +201,21 @@ def gia_pubblicata(links, firma, titolo=""):
     return False
 
 
+def stesso_fatto(titolo, riassunto):
+    """Ultimo controllo contro i doppioni: il modello confronta il post nuovo con quelli delle ultime 48 ore."""
+    lim = (util.ora() - datetime.timedelta(hours=48)).isoformat()
+    vecchi = [p["titolo"] for p in storico() if p.get("tipo") != "prova" and p["quando"] >= lim]
+    if not vecchi:
+        return False
+    try:
+        doppio = R.gia_raccontata(titolo, riassunto, vecchi[-30:])
+    except groq.RispostaNonValida:
+        doppio = True  # nel dubbio non si pubblica
+    if doppio:
+        util.log(f"scartata, stesso fatto di un post gia' uscito: «{titolo[:70]}»")
+    return doppio
+
+
 # ------------------------------------------------------------------ scrittura e invio
 def scrivi(cfg, c, categorie=True):
     """Argomento + scrittura + controlli. Ritorna (esito, risultato|motivo, fonti)."""
@@ -229,7 +265,7 @@ def fai_ultimora(cfg, st, arc, prova):
         ok, r, fonti = scrivi(cfg, c)
         st["provati"].setdefault(util.oggi() + "-breaking", []).append(c["firma"])
         util.log(f"ultim'ora «{c['vs'][0]['titolo'][:70]}» ({c['n']} testate): {'ok' if ok else r}")
-        if ok and not gia_pubblicata(c["links"], c["firma"], r["titolo"]):
+        if ok and not gia_pubblicata(c["links"], c["firma"], r["titolo"]) and not stesso_fatto(r["titolo"], r["riassunto"]):
             pubblica(cfg, "breaking", c, r, fonti, prova, {"testate": c["n"]})
             gia += 1
 
@@ -267,7 +303,7 @@ def fai_normale(cfg, st, arc, prova):
         fatti += 1
         provati.append(c["firma"])
         util.log(f"- {c['vs'][0]['titolo'][:80]} ({c['n']} testate, punteggio {c['punteggio']}): {'ok' if ok else r}")
-        if ok and not gia_pubblicata(c["links"], c["firma"], r["titolo"]):
+        if ok and not gia_pubblicata(c["links"], c["firma"], r["titolo"]) and not stesso_fatto(r["titolo"], r["riassunto"]):
             pubblica(cfg, "normale", c, r, fonti, prova, {"slot": slot, "punteggio": c["punteggio"], "testate": c["n"]})
             st["slot_fatti"][slot] = "pubblicato"
             return

@@ -10,7 +10,7 @@ SCRITTORE = None  # per le prove: forza il modello che scrive
 
 
 def _chiedi(sistema, utente, schema, temperatura=0.1):
-    ruolo = "scrittura" if sistema in (SCRITTURA, CORRETTORE) else "argomento" if sistema == ARGOMENTO else "controllo"
+    ruolo = "scrittura" if sistema in (SCRITTURA, CORRETTORE) else "argomento" if sistema in (ARGOMENTO, DOPPIONE) else "controllo"
     return groq.chiedi(ruolo, sistema, utente, schema, temperatura, SCRITTORE if ruolo == "scrittura" else None)
 
 
@@ -232,6 +232,16 @@ ARGOMENTO = """Classifica questa notizia in UNA categoria:
 - altro"""
 _SCHEMA_ARG = _oggetto(categoria={"type": "string", "enum": ["geopolitica", "politica", "economia", "grande_fatto", "sport", "spettacolo_gossip",
                                                               "cronaca_locale", "offerte_oroscopi", "altro"]})
+
+
+DOPPIONE = """Ricevi una NOTIZIA NUOVA e un elenco di titoli GIA' PUBBLICATI. Rispondi doppione = true se la notizia nuova parla dello stesso fatto
+di uno dei titoli in elenco, anche detto con altre parole o con numeri aggiornati. Due fatti diversi nello stesso Paese o sulla stessa persona non sono doppioni."""
+_SCHEMA_DOPPIONE = _oggetto(doppione={"type": "boolean"})
+
+
+def gia_raccontata(titolo, riassunto, pubblicati):
+    utente = f"NOTIZIA NUOVA\n{titolo}\n{riassunto}\n\nGIA' PUBBLICATI\n- " + "\n- ".join(pubblicati)
+    return _chiedi(DOPPIONE, utente, _SCHEMA_DOPPIONE, 0.0)["doppione"]
 
 
 def argomento(fonti):

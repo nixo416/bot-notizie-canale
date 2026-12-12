@@ -224,7 +224,7 @@ IMPROPRIE = (
      r"|(è stato|è stata) riportat[oa] nel contesto", "frase vuota che non dice nulla: toglila"),
     (r"\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|fonti giornalistiche|i dati provengono|(diverse|varie) fonti|cifre riportate|hanno fornito i dati|agenzie (di stampa )?(ANSA|Sky|TGCom)|secondo (i|quanto riportato dai) media\b|ha gestito l'emergenza",
      "frase riempitiva sulle fonti o sui media: toglila"),
-    (r"(inizialmente|in un primo momento)[^.]{0,60}\d|\d[^.]{0,40}(inizialmente|in un primo momento)|per poi salire",
+    (r"(inizialmente|in un primo momento)[^.]{0,60}\d|\d[^.]{0,40}(inizialmente|in un primo momento)|per poi salire|prime stime",
      "non raccontare il bilancio superato: scrivi solo il dato piu' aggiornato"),
 )
 

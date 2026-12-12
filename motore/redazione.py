@@ -45,10 +45,11 @@ Regole:
 7. Controlla gli accordi di genere e di singolare e plurale.
 8. Niente virgolettati inventati, niente toni da clickbait. Se un testo finisce troncato, non completare la frase.
 9. Ogni frase deve dare un'informazione. Vietate le frasi vuote ("non sono stati forniti dettagli", "le indagini sono in corso" se e' l'unica cosa che dice, "la notizia e' in aggiornamento").
-10. Se i testi danno numeri diversi per la stessa cosa, usa quello piu' recente (guarda la data e l'ora di ogni fonte) e confermato. Se si parla di piu' episodi, mezzi o luoghi, non attribuire a uno solo il totale.
+10. Se i testi danno numeri diversi per la stessa cosa, usa quello piu' recente (guarda da quante ore e' uscita ogni fonte) e confermato. Se si parla di piu' episodi, mezzi o luoghi, non attribuire a uno solo il totale.
 11. Date e giorni: scrivili SOLO se sono scritti nel titolo o nel sommario delle fonti. La data in cui una fonte e' stata pubblicata NON e' la data del fatto. Non usare "oggi" o "ieri": se le fonti dicono "ieri" o "oggi", scrivi il giorno corrispondente (per esempio "venerdi' 11 dicembre").
 12. Un post, un fatto: racconta un solo fatto. Se i testi parlano anche di altri fatti (un altro attacco, un'altra decisione, un altro incontro), lasciali fuori.
-13. Niente consigli (di salute, di spesa o di investimento) e niente previsioni sui prezzi."""
+13. Non citare nel testo i giornali o le agenzie delle FONTI (ANSA, Sky TG24...): sono elencati sotto il post. "Chi lo dice" e' l'autorita' o la persona (polizia, governo, medici).
+14. Niente consigli (di salute, di spesa o di investimento) e niente previsioni sui prezzi."""
 
 _SCHEMA_POST = _oggetto(chi=S, cosa=S, perche=S, titolo=S, riassunto=S, paesi={"type": "array", "items": S})
 
@@ -61,9 +62,28 @@ def giorno(d):
     return f"{GIORNI[d.weekday()]} {d.day} {MESI[d.month - 1]}"
 
 
-def testo_fonti(fonti):
-    return "\n\n".join(f"FONTE {i} ({f['fonte']}" + (f", pubblicata {giorno(f['data'])} alle {f['data']:%H:%M}" if f.get("data") else "")
-                       + f")\nTitolo: {f['titolo']}\nSommario: {f['riassunto'][:700]}" for i, f in enumerate(fonti, 1))
+def testo_fonti(fonti, per_scrivere=False):
+    """per_scrivere: a chi scrive non si da' la data di pubblicazione (la scambierebbe per la data del fatto),
+    ma solo quante ore fa e' uscita e i giorni che la fonte stessa nomina."""
+    adesso = datetime.datetime.now().astimezone()
+    blocchi = []
+    for i, f in enumerate(fonti, 1):
+        d, nota = f.get("data"), ""
+        if d and per_scrivere:
+            ore = max(0, int((adesso - d.astimezone()).total_seconds() // 3600))
+            nota = f", uscita {ore} ore fa"
+        elif d:
+            nota = f", pubblicata {giorno(d)} alle {d:%H:%M}"
+        riga = f"FONTE {i} ({f['fonte']}{nota})\nTitolo: {f['titolo']}\nSommario: {f['riassunto'][:700]}"
+        quando = sorted(giorni_permessi([f])) if per_scrivere else []
+        if quando:
+            riga += "\nGiorni scritti in questa fonte: " + ", ".join(_intero(x) for x in quando)
+        blocchi.append(riga)
+    return "\n\n".join(blocchi)
+
+
+def _intero(x):
+    return x + "ì" if x in _SETTIMANA[:5] else x
 
 
 CORRETTORE = """Sei il correttore di bozze di un giornale italiano. Ricevi titolo e riassunto di una notizia.
@@ -148,12 +168,15 @@ def controlli_automatici(fonti, titolo, riassunto):
     scritto = titolo + " " + riassunto
     senza_date = re.sub(_RE_DATA, " ", scritto, flags=re.I)
     cifre = {n for n in numeri(" ".join(re.findall(r"\d[\d.,  ]*", senza_date)))}
-    nuovi = sorted(cifre - numeri(origine))
+    nuovi = sorted(cifre - numeri(origine + " " + " ".join(f.get("fonte", "") for f in fonti)))
     if nuovi:
         errori.append("numeri che non sono nella fonte: " + ", ".join(nuovi))
     inventati = sorted(giorni_scritti(scritto) - giorni_permessi(fonti))
     if inventati:
         errori.append("giorno o data che le fonti non scrivono (toglilo): " + ", ".join(inventati))
+    bilanci = {a or b for a, b in re.findall(r"(\d+)\s+(?:persone\s+)?(?:morti|vittime|uccis)|(?:morti|vittime)[^.\d]{0,50}?(\d+)(?!\s+(?:anni|mezzi|feriti))", scritto, re.I)}
+    if len(bilanci) > 1:
+        errori.append("due bilanci diversi (" + ", ".join(sorted(bilanci)) + "): scrivi solo il dato piu' aggiornato, nel titolo e nel testo")
     o = _parole(origine)
     pezzi = {tuple(o[i:i + 12]) for i in range(len(o) - 11)}
     r = _parole(riassunto)
@@ -199,8 +222,10 @@ IMPROPRIE = (
     (r"non (sono|è|e') (ancora )?(stat[oaie] )?(forniti|fornite|rilasciati|resi noti|rese note|comunicati|comunicate|disponibili|not[ie])\b"
      r"|non (ci sono|si hanno|si conoscono)[^.]{0,30}(dettagli|informazioni)|(notizia|situazione) (è )?in (continuo )?aggiornamento"
      r"|(è stato|è stata) riportat[oa] nel contesto", "frase vuota che non dice nulla: toglila"),
-    (r"\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|secondo (i|quanto riportato dai) media\b|ha gestito l'emergenza",
+    (r"\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|fonti giornalistiche|i dati provengono|agenzie (di stampa )?(ANSA|Sky|TGCom)|secondo (i|quanto riportato dai) media\b|ha gestito l'emergenza",
      "frase riempitiva sulle fonti o sui media: toglila"),
+    (r"(inizialmente|in un primo momento)[^.]{0,60}\d|\d[^.]{0,40}(inizialmente|in un primo momento)|per poi salire",
+     "non raccontare il bilancio superato: scrivi solo il dato piu' aggiornato"),
 )
 
 
@@ -284,7 +309,7 @@ def manca_quando(giorno_fatto, riassunto, fonti):
 def redigi(fonti, correlate=None, giorno_fatto=None):
     """fonti: lista di {fonte, titolo, riassunto, data}. correlate: tutte le notizie sullo stesso tema, per confrontare i dati.
     giorno_fatto: testo del giorno se il fatto non e' di oggi. Ritorna {titolo, riassunto, pubblicabile, errori, tentativi}."""
-    base = testo_fonti(fonti)
+    base = testo_fonti(fonti, per_scrivere=True)
     if giorno_fatto and giorni_scritti(giorno_fatto) & giorni_permessi(fonti):
         base += f"\n\nATTENZIONE: il fatto non e' di oggi ma di {giorno_fatto}: scrivi nel riassunto quando e' successo."
     richiesta = base

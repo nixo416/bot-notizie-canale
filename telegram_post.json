@@ -144,5 +144,51 @@
   "slot": "2026-12-12-10",
   "punteggio": 71.3,
   "testate": 7
+ },
+ {
+  "id": "tg-1797083578-12",
+  "message_id": 12,
+  "tipo": "normale",
+  "quando": "2026-12-12T14:52:58+01:00",
+  "titolo": "Il Congresso USA approva i finanziamenti per evitare lo shutdown",
+  "riassunto": "Il Senato ha votato 82 a favore e 14 contrari, dopo l'approvazione della Camera con 344 voti a favore e 74 contrari. Il provvedimento è stato trasmesso al presidente Donald Trump, che ha manifestato il suo sostegno alla firma.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/12/congresso-approvati-finanziamenti-contro-shutdown-usa"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/mondo/congresso-usa-approva-finanziamenti-contro-shutdown-governo_120030325-202602k.shtml"
+   ],
+   [
+    "la Repubblica Esteri",
+    "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+   "https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html",
+   "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+   "https://www.tgcom24.mediaset.it/mondo/congresso-usa-approva-finanziamenti-contro-shutdown-governo_120030325-202602k.shtml",
+   "https://tg24.sky.it/mondo/2026/12/12/congresso-approvati-finanziamenti-contro-shutdown-usa"
+  ],
+  "firma": [
+   "approv",
+   "congre",
+   "contro",
+   "evita",
+   "finanz",
+   "govern",
+   "legge",
+   "shutdo",
+   "usa"
+  ],
+  "html": "<b>Il Congresso USA approva i finanziamenti per evitare lo shutdown</b>\n\nIl Senato ha votato 82 a favore e 14 contrari, dopo l'approvazione della Camera con 344 voti a favore e 74 contrari. Il provvedimento è stato trasmesso al presidente Donald Trump, che ha manifestato il suo sostegno alla firma.\n\nFonti: <a href=\"https://tg24.sky.it/mondo/2026/12/12/congresso-approvati-finanziamenti-contro-shutdown-usa\">Sky TG24</a>, <a href=\"https://www.tgcom24.mediaset.it/mondo/congresso-usa-approva-finanziamenti-contro-shutdown-governo_120030325-202602k.shtml\">TGCom24</a>, <a href=\"https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss\">la Repubblica</a>",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "slot": "2026-12-12-14",
+  "punteggio": 43.7,
+  "testate": 4
  }
 ]

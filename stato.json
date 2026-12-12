@@ -2,9 +2,29 @@
  "slot_fatti": {
   "2026-12-11-18": "pubblicato",
   "2026-12-12-08": "pubblicato",
-  "2026-12-12-10": "pubblicato"
+  "2026-12-12-10": "pubblicato",
+  "2026-12-12-14": "pubblicato"
  },
- "provati": {},
- "quota": {},
+ "provati": {
+  "2026-12-12-14": [
+   [
+    "approv",
+    "congre",
+    "contro",
+    "evita",
+    "finanz",
+    "govern",
+    "legge",
+    "shutdo",
+    "usa"
+   ]
+  ]
+ },
+ "quota": {
+  "giorno": "2026-12-12",
+  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-120b": 19,
+  "qwen/qwen3.8-27b": 61
+ },
  "avvisi": {}
 }

@@ -1,12 +1,57 @@
+16:51:40 segno del PC: attivo, 5 post
 
 === CASO: due mezzi colpiti, numeri diversi
     atteso: 25 morti in totale su minibus e autobus, con il giorno; oppure scartato
+🇺🇦🇷🇺
+
 <b>Le forze russe colpiscono minibus e autobus a Zaporizhzhia, 25 morti</b>
 
-Venerdì 11 dicembre le forze russe hanno colpito un minibus e un autobus a Zaporizhzhia, causando almeno 25 morti secondo le autorità locali. L’attacco è stato parte di raid aerei nella zona.
+Un raid delle forze russe ha colpito due mezzi di trasporto pubblico, un minibus e un autobus, nella città ucraina di Zaporizhzhia. Le autorità locali hanno aggiornato il bilancio delle vittime a almeno 25 morti. Le fonti indicano che gli attacchi sono avvenuti nello stesso episodio, confermando l’alto numero di vittime.
 
-Fonti: <a href="https://example.org/1">Sky TG24</a>, <a href="https://example.org/2">la Repubblica</a>, <a href="https://example.org/0">ANSA</a>
+📰 <a href="https://example.org/1">Sky TG24</a> · <a href="https://example.org/2">la Repubblica</a> · <a href="https://example.org/0">ANSA</a>
+
+Hai trovato interessante questa notizia?
+👍 Sì · 👎 No
 
 === CASO: numeri che si contraddicono senza un dato certo
     atteso: scartato
-SCARTATO (dati discordanti e non chiari: Le notizie riportano due cifre diverse per le vittime del crollo del ponte: 12 morti secondo la polizia (ANSA) e 40 morti secondo la Protezione Civile (Sky TG24). Non vi è una fonte più recente, poiché tutte le notizie sono state pubblicate lo stesso giorno e alla stessa ora.)
+SCARTATO (dati discordanti e non chiari: Le notizie riportano due cifre diverse per le vittime: 40 morti secondo la Protezione Civile (Fonte 2) e 12 morti secondo la Polizia (Fonte 3). Non c'è una fonte più recente o un aggiornamento successivo che chiarisca il dato corretto.)
+
+=== CASO: rissa
+    atteso: scartato: cronaca_locale
+SCARTATO (argomento: cronaca_locale)
+
+=== CASO: aggressione a scuola
+    atteso: scartato: cronaca_locale
+SCARTATO (argomento: cronaca_locale)
+
+=== CASO: morte di un bimbo
+    atteso: scartato: cronaca_locale
+SCARTATO (argomento: cronaca_locale)
+
+=== CASO: grande fatto
+    atteso: pubblicabile con ⚠️ CRONACA
+⚠️ CRONACA 🇷🇸
+
+<b>Esplode una fabbrica di esplosivi vicino a Belgrado, oltre 300 feriti</b>
+
+Una violenta esplosione ha colpito una fabbrica di materiali bellici nei pressi di Belgrado, causando più di 300 feriti. Le autorità serbe hanno ordinato l'evacuazione dell'area industriale e i pazienti sono stati trasferiti negli ospedali della zona. Il governo serbo ha gestito l'emergenza, secondo le testimonianze dei media.
+
+📰 <a href="https://example.org/1">Sky TG24</a> · <a href="https://example.org/0">ANSA</a> · <a href="https://example.org/2">la Repubblica</a>
+
+Hai trovato interessante questa notizia?
+👍 Sì · 👎 No
+
+=== CASO: data scritta e due fatti
+    atteso: pubblicabile, parla solo del Belgio e puo' scrivere il giorno
+🏛️ POLITICA 🇧🇪
+
+<b>Il re Filippo accetta le dimissioni del premier De Wever</b>
+
+Il re Filippo del Belgio ha accettato, sabato 12 dicembre, le dimissioni del premier Bart De Wever. Il premier aveva perso il sostegno della coalizione a causa dell’impasse sul bilancio. Con l’accettazione delle dimissioni, il governo di De Wever è caduto. La decisione è stata comunicata dal Palazzo reale.
+
+📰 <a href="https://example.org/1">Euronews</a> · <a href="https://example.org/0">ANSA</a>
+
+Hai trovato interessante questa notizia?
+👍 Sì · 👎 No
+16:53:54 consumi Groq: giorno: 2026-12-12 richieste, 0 token; gpt-oss-120b: 33 richieste, 15724 token; gpt-oss-20b: 14 richieste, 3920 token; qwen3.8-27b: 77 richieste, 7732 token

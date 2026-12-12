@@ -1,0 +1,4 @@
+13:23:23 segno del PC: attivo, 4 post
+13:23:23 collegamento a Telegram: ok
+13:23:26 fonti: 12 su 12 funzionano, 221 notizie in archivio
+13:23:26 candidate ora: 7; nessun testo scritto, nulla pubblicato

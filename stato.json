@@ -1,10 +1,4 @@
 {
- "slot_fatti": {
-  "2026-12-11-18": "pubblicato",
-  "2026-12-12-08": "pubblicato",
-  "2026-12-12-10": "pubblicato",
-  "2026-12-12-14": "pubblicato"
- },
  "provati": {
   "2026-12-12-14": [
    [
@@ -22,9 +16,26 @@
  },
  "quota": {
   "giorno": "2026-12-12",
-  "openai/gpt-oss-20b": 9,
-  "openai/gpt-oss-120b": 19,
-  "qwen/qwen3.8-27b": 61
+  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-120b": 22,
+  "qwen/qwen3.8-27b": 64
  },
- "avvisi": {}
+ "avvisi": {},
+ "scartate": [
+  [
+   "2026-12-12T20:56:27+01:00",
+   [
+    "appogg",
+    "bimbo",
+    "donna",
+    "gaza",
+    "incint",
+    "israel",
+    "raid",
+    "salvo",
+    "sfolla",
+    "uccisa"
+   ]
+  ]
+ ]
 }

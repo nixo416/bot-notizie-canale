@@ -190,5 +190,50 @@
   "slot": "2026-12-12-14",
   "punteggio": 43.7,
   "testate": 4
+ },
+ {
+  "id": "tg-1797105388-16",
+  "message_id": 16,
+  "tipo": "normale",
+  "quando": "2026-12-12T20:56:28+01:00",
+  "titolo": "L'esercito israeliano uccide una donna incinta a Gaza, salva il neonato",
+  "riassunto": "Durante un raid israeliano a Khan Younis, nella Striscia di Gaza, una donna palestinese incinta e il marito sono stati uccisi. I medici hanno effettuato un parto d'urgenza, salvando il bambino, ora in terapia intensiva. Tra le vittime è morto anche l'ex cestista della nazionale palestinese Musa Khaled Musa.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/12/guerra-iran-usa-trump-news-diretta"
+   ],
+   [
+    "la Repubblica Esteri",
+    "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss"
+   ],
+   [
+    "ANSA Mondo",
+    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+   "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
+   "https://tg24.sky.it/mondo/2026/12/12/guerra-iran-usa-trump-news-diretta"
+  ],
+  "firma": [
+   "appogg",
+   "bimbo",
+   "donna",
+   "gaza",
+   "incint",
+   "israel",
+   "raid",
+   "salvo",
+   "sfolla",
+   "uccisa"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇱🇵🇸\n\n<b>L'esercito israeliano uccide una donna incinta a Gaza, salva il neonato</b>\n\nDurante un raid israeliano a Khan Younis, nella Striscia di Gaza, una donna palestinese incinta e il marito sono stati uccisi. I medici hanno effettuato un parto d'urgenza, salvando il bambino, ora in terapia intensiva. Tra le vittime è morto anche l'ex cestista della nazionale palestinese Musa Khaled Musa.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/12/guerra-iran-usa-trump-news-diretta\">Sky TG24</a> · <a href=\"https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss\">la Repubblica</a> · <a href=\"https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 41.0,
+  "testate": 3
  }
 ]

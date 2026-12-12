@@ -3,7 +3,7 @@ Se una notizia non supera i controlli di redazione.py non esce. Se il modello no
 import datetime, re
 from concurrent.futures import ThreadPoolExecutor
 
-from . import util, dedup, groq, classifica, redazione as R, telegram as tg
+from . import util, dedup, groq, classifica, pc, redazione as R, telegram as tg
 from .cluster import raggruppa, token
 from .feed import leggi_feed
 from .punteggio import Valutatore, NON_CONTANO, _re_lista
@@ -207,8 +207,15 @@ def fonti_per_scrivere(c):
     return scelte
 
 
-def storico():
+def storico_cloud():
     return util.leggi_json(STORICO, [])
+
+
+def storico():
+    """Post del cloud piu' quelli del PC: per i doppioni, le fasce orarie e il massimo di ultim'ora."""
+    miei = storico_cloud()
+    visti = {p.get("message_id") for p in miei}
+    return miei + [p for p in pc.post() if p.get("message_id") not in visti]
 
 
 def gia_pubblicata(links, firma, titolo=""):
@@ -265,8 +272,11 @@ def pubblica(cfg, tipo, c, r, fonti, prova, extra=None):
     if prova:
         print("\n" + testo + "\n", flush=True)
         return
+    if pc.attivo(cfg["telegram"]["pc_fermo_minuti"]) or gia_pubblicata(c["links"], c["firma"], r["titolo"]):
+        util.log("il PC e' tornato o ha gia' pubblicato: il cloud si ferma")
+        return
     mid = tg.invia(testo, silenzioso=tipo == "normale" and not cfg["telegram"].get("notifica_normali"))
-    s = storico()
+    s = storico_cloud()
     s.append({"id": f"tg-{int(util.ora().timestamp())}-{mid}", "message_id": mid, "tipo": tipo, "quando": util.ora().isoformat(timespec="seconds"),
               "titolo": r["titolo"], "riassunto": r["riassunto"], "fonti": [(v["nome"], v["link"]) for v in fonti],
               "links": c["links"], "firma": c["firma"], "html": testo, "stato": "pubblicato", "correzioni": [], **(extra or {})})
@@ -306,7 +316,7 @@ def fai_normale(cfg, st, arc, prova):
     slot = slot_corrente(t, adesso)
     if prova:
         slot = slot or "prova"
-    elif not slot or st["slot_fatti"].get(slot) == "pubblicato":
+    elif not slot or st["slot_fatti"].get(slot) == "pubblicato" or any(x.get("slot") == slot for x in storico()):
         return
     else:
         ultimo = max((x["quando"] for x in storico() if x["tipo"] == "normale"), default="")
@@ -408,6 +418,12 @@ def giro(modo="giro", pausa_breaking=False):
     q = util.leggi_json(util.CACHE / "quota.json", {})   # le prove contano solo qui
     groq.carica(q if q.get("giorno") else st["quota"])
     errore = None
+    minuti = cfg["telegram"]["pc_fermo_minuti"]
+    if modo == "giro" and pc.attivo(minuti):
+        util.log("il PC e' attivo: pubblica lui, il cloud non fa nulla")
+        return 0
+    if modo != "giro":
+        util.log(f"segno del PC: {'attivo' if pc.attivo(minuti) else 'assente o vecchio'}, {len(pc.post())} post")
     if modo == "esame":
         try:
             esame(cfg)

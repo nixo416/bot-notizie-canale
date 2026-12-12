@@ -1,78 +1,12 @@
-12:21:05 collegamento a Telegram: ok
-12:21:11 fonti: 12 su 12 funzionano, 201 notizie in archivio
 
-===== Notizia 1: Congresso Usa approva i finanziamenti contro lo shutdown del governo (4 testate indipendenti) =====
+=== CASO: due mezzi colpiti, numeri diversi
+    atteso: 25 morti in totale su minibus e autobus, con il giorno; oppure scartato
+<b>Le forze russe colpiscono minibus e autobus a Zaporizhzhia, 25 morti</b>
 
---- scritto da openai/gpt-oss-120b: SUPERA i controlli
-<b>Il Congresso degli Stati Uniti approva il finanziamento per evitare lo shutdown</b>
+Venerdì 11 dicembre le forze russe hanno colpito un minibus e un autobus a Zaporizhzhia, causando almeno 25 morti secondo le autorità locali. L’attacco è stato parte di raid aerei nella zona.
 
-Il Congresso ha dato il via libera al provvedimento di finanziamento dopo l'approvazione della Camera. La legge, ora inviata al presidente Donald Trump per la firma, serve a prevenire lo shutdown del governo.
+Fonti: <a href="https://example.org/1">Sky TG24</a>, <a href="https://example.org/2">la Repubblica</a>, <a href="https://example.org/0">ANSA</a>
 
-Fonti: <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html">Rai News</a>, <a href="https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss">la Repubblica</a>
-
---- scritto da qwen/qwen3.8-27b: SUPERA i controlli
-<b>Il Congresso Usa approva i finanziamenti per evitare lo shutdown del governo</b>
-
-Il Congresso Usa ha approvato la legge di finanziamento che impedisce lo shutdown del governo. Il provvedimento, già votato dalla Camera, ha ricevuto il via libera del Senato. Ora il testo è in mano al presidente Donald Trump, che ha già dichiarato il suo sostegno, per la firma definitiva.
-
-Fonti: <a href="https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html">ANSA</a>, <a href="https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html">Rai News</a>, <a href="https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss">la Repubblica</a>
-
-===== Notizia 2: Violenta esplosione in una fabbrica di esplosivi vicino a Belgrado: 700 feriti, evacuati i residenti (3 testate indipendenti) =====
-
---- scritto da openai/gpt-oss-120b: SUPERA i controlli
-<b>Esplosione in fabbrica di esplosivi vicino a Belgrado: un morto e 700 feriti</b>
-
-Un'esplosione nella fabbrica di esplosivi Prva Iskra a Baric, nei pressi di Belgrado, ha ucciso un vigile del fuoco e ferito più di 700 persone. I residenti sono stati evacuati per il rischio di ulteriori deflagrazioni. L'UE ha annunciato assistenza.
-
-Fonti: <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/12/almeno-un-morto-e-oltre-700-feriti-in-esplosioni-fabbrica-esplosivi-serbia_c08a89c1-fe6c-4bc7-9dc1-48eeff252814.html">ANSA</a>, <a href="https://tg24.sky.it/mondo/video/2026/12/12/serbia-esplosioni-belgrado-feriti-1146953">Sky TG24</a>, <a href="https://it.euronews.com/2026/12/12/violenta-esplosione-in-una-fabbrica-di-esplosivi-vicino-a-belgrado-300-feriti-evacuati-i-r">Euronews</a>
-
---- scritto da qwen/qwen3.8-27b: SCARTATO (il riassunto copia una frase della fonte: riscrivila con parole tue)
-
-===== Notizia 3: Il leader separatista catalano Puigdemont torna in Spagna dopo 9 anni (3 testate indipendenti) =====
-
---- scritto da openai/gpt-oss-120b: SUPERA i controlli
-<b>Il leader separatista catalano Carles Puigdemont torna in Spagna dopo nove anni</b>
-
-Carles Puigdemont è atterrato a Barcellona con un volo privato proveniente da Bruxelles, ponendo fine al suo esilio di nove anni. Il suo rientro è stato consentito da una decisione della Corte suprema spagnola, che ha concesso l'amnistia. È atteso al Parlamento catalano per una cerimonia di benvenuto.
-
-Fonti: <a href="https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss">la Repubblica</a>, <a href="https://tg24.sky.it/mondo/2026/12/12/puigdemont-spagna-ritorno">Sky TG24</a>, <a href="https://www.tgcom24.mediaset.it/2026/video/il-leader-separatista-catalano-puigdemont-torna-in-spagna-dopo-9-anni_120035109-02k.shtml">TGCom24</a>
-
---- scritto da qwen/qwen3.8-27b: SUPERA i controlli
-<b>L'ex presidente catalano Puigdemont torna in Spagna dopo nove anni</b>
-
-Carles Puigdemont, ex presidente della Generalitat, è tornato in Spagna dopo nove anni di esilio in Belgio. Il rientro a Barcellona è stato reso possibile da una decisione della Corte suprema spagnola di fine novembre. L'ex leader indipendentista sarà accolto al Parlamento catalano.
-
-Fonti: <a href="https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss">la Repubblica</a>, <a href="https://tg24.sky.it/mondo/2026/12/12/puigdemont-spagna-ritorno">Sky TG24</a>, <a href="https://www.tgcom24.mediaset.it/2026/video/il-leader-separatista-catalano-puigdemont-torna-in-spagna-dopo-9-anni_120035109-02k.shtml">TGCom24</a>
-
-===== Notizia 4: Serbia: esplosione in fabbrica, un morto e 700 feriti. Non esclusa ipotesi del sabotaggio. Incendio in un’altra azienda della difesa (4 testate indipendenti) =====
-
---- scritto da openai/gpt-oss-120b: SUPERA i controlli
-<b>Incendio e esplosione in due stabilimenti della difesa serba, con vittime</b>
-
-Il reparto verniciatura di una fabbrica di veicoli speciali è stato avvolto dalle fiamme senza causare feriti. Nello stesso periodo, un'esplosione nello stabilimento chimico della difesa di Prva Iskra ha provocato un morto e centinaia di feriti. Il ministro della Difesa ha ipotizzato un possibile sabotaggio.
-
-Fonti: <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/12/media-incendio-in-unaltra-azienda-di-difesa-serba_d5d08baa-a8fa-4513-9dbb-bf77a6c8f3b2.html">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss">la Repubblica</a>, <a href="https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC">Il Sole 24 Ore</a>
-
---- scritto da qwen/qwen3.8-27b: SUPERA i controlli
-<b>Serbia: esplosioni e incendi in due fabbriche della Difesa, ipotesi sabotaggio</b>
-
-In Serbia, esplosioni e incendi hanno colpito due stabilimenti della Difesa, tra cui la fabbrica Prva Iskra a Baric. L'evento ha causato almeno un morto e centinaia di feriti. Le autorità non escludono l'ipotesi di un sabotaggio.
-
-Fonti: <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/12/media-incendio-in-unaltra-azienda-di-difesa-serba_d5d08baa-a8fa-4513-9dbb-bf77a6c8f3b2.html">ANSA</a>, <a href="https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss">la Repubblica</a>, <a href="https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC">Il Sole 24 Ore</a>
-
-===== Notizia 5: Guerra Ucraina, autobomba a Kiev: morto generale. Raid su Zaporizhizhia: 20 morti (2 testate indipendenti) =====
-
---- scritto da openai/gpt-oss-120b: SUPERA i controlli
-<b>Le forze russe attaccano un minibus a Zaporizhzhia, uccidendo almeno 20 persone</b>
-
-Un raid delle forze russe su un minibus nella città di Zaporizhzhia ha causato almeno venti vittime. L’attacco è stato segnalato dalle autorità locali. Non sono stati forniti dettagli sul motivo dell’attacco.
-
-Fonti: <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html">ANSA</a>, <a href="https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta">Sky TG24</a>
-
---- scritto da qwen/qwen3.8-27b: SUPERA i controlli
-<b>Raid russo su minibus a Zaporizhzhia: almeno 20 morti, riferiscono le autorità</b>
-
-Le autorità locali hanno comunicato che almeno 20 persone sono morte in un raid russo su un minibus a Zaporizhzhia. Il fatto è stato riportato nel contesto di altri eventi bellici, tra cui un'esplosione a Kiev.
-
-Fonti: <a href="https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html">ANSA</a>, <a href="https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta">Sky TG24</a>
-12:26:42 post di prova: 5; richieste usate: {'giorno': '2026-12-12', 'openai/gpt-oss-20b': 7, 'openai/gpt-oss-120b': 10, 'qwen/qwen3.8-27b': 52}
+=== CASO: numeri che si contraddicono senza un dato certo
+    atteso: scartato
+SCARTATO (dati discordanti e non chiari: Le notizie riportano due cifre diverse per le vittime del crollo del ponte: 12 morti secondo la polizia (ANSA) e 40 morti secondo la Protezione Civile (Sky TG24). Non vi è una fonte più recente, poiché tutte le notizie sono state pubblicate lo stesso giorno e alla stessa ora.)

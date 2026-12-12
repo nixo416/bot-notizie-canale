@@ -412,7 +412,7 @@
   },
   "confronto": ["openai/gpt-oss-120b"],
   "richieste_minuto": 10,
-  "richieste_giorno": 95,
+  "richieste_giorno": 900,
   "max_token_risposta": 1500
  }
 }

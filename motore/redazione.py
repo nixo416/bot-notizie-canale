@@ -222,7 +222,7 @@ IMPROPRIE = (
     (r"non (sono|è|e') (ancora )?(stat[oaie] )?(forniti|fornite|rilasciati|resi noti|rese note|comunicati|comunicate|disponibili|not[ie])\b"
      r"|non (ci sono|si hanno|si conoscono)[^.]{0,30}(dettagli|informazioni)|(notizia|situazione) (è )?in (continuo )?aggiornamento"
      r"|(è stato|è stata) riportat[oa] nel contesto", "frase vuota che non dice nulla: toglila"),
-    (r"\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|fonti giornalistiche|i dati provengono|agenzie (di stampa )?(ANSA|Sky|TGCom)|secondo (i|quanto riportato dai) media\b|ha gestito l'emergenza",
+    (r"\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|fonti giornalistiche|i dati provengono|(diverse|varie) fonti|cifre riportate|hanno fornito i dati|agenzie (di stampa )?(ANSA|Sky|TGCom)|secondo (i|quanto riportato dai) media\b|ha gestito l'emergenza",
      "frase riempitiva sulle fonti o sui media: toglila"),
     (r"(inizialmente|in un primo momento)[^.]{0,60}\d|\d[^.]{0,40}(inizialmente|in un primo momento)|per poi salire",
      "non raccontare il bilancio superato: scrivi solo il dato piu' aggiornato"),
@@ -306,10 +306,17 @@ def manca_quando(giorno_fatto, riassunto, fonti):
     return [f"il fatto non e' di oggi: scrivi nel riassunto quando e' successo ({giorno_fatto})"]
 
 
+def misura(fonti):
+    """Quanto scrivere: chiedere 70 parole a fonti di 30 fa inventare riempitivi."""
+    n = sum(len(f["riassunto"].split()) for f in fonti)
+    frasi, parole = ("2 frasi", "25-40") if n < 60 else ("2 o 3 frasi", "35-55") if n < 120 else ("3 o 4 frasi", "60-80")
+    return f"LUNGHEZZA del riassunto per queste fonti: {frasi}, {parole} parole. Se hai finito i fatti, fermati."
+
+
 def redigi(fonti, correlate=None, giorno_fatto=None):
     """fonti: lista di {fonte, titolo, riassunto, data}. correlate: tutte le notizie sullo stesso tema, per confrontare i dati.
     giorno_fatto: testo del giorno se il fatto non e' di oggi. Ritorna {titolo, riassunto, pubblicabile, errori, tentativi}."""
-    base = testo_fonti(fonti, per_scrivere=True)
+    base = testo_fonti(fonti, per_scrivere=True) + "\n\n" + misura(fonti)
     if giorno_fatto and giorni_scritti(giorno_fatto) & giorni_permessi(fonti):
         base += f"\n\nATTENZIONE: il fatto non e' di oggi ma di {giorno_fatto}: scrivi nel riassunto quando e' successo."
     richiesta = base

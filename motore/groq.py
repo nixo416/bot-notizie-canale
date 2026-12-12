@@ -32,7 +32,7 @@ def _giorno():
 
 def consumi():
     """Richieste e token usati in questo giro (le richieste comprendono quelle gia' fatte oggi)."""
-    return "consumi Groq: " + "; ".join(f"{m.split('/')[-1]}: {conteggio.get(m, 0)} richieste, {token_usati.get(m, 0)} token" for m in sorted(set(conteggio) | set(token_usati)))
+    return "consumi Groq: " + "; ".join(f"{m.split('/')[-1]}: {conteggio.get(m, 0)} richieste, {token_usati.get(m, 0)} token" for m in sorted((set(conteggio) | set(token_usati)) - {"giorno"}))
 
 
 def chiedi(ruolo, sistema, utente, schema, temperatura=0.1, modello=None):

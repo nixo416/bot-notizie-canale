@@ -31,7 +31,8 @@ Compila in quest'ordine:
 - titolo: una frase di massimo 90 caratteri, con soggetto e verbo, da cui si capisce chi ha fatto cosa anche senza leggere altro
   Nel titolo non usare cognomi poco noti da soli: scrivi il ruolo ("L'aggressore dello scrittore ...", "Il ministro dell'Agricoltura ...")
 - riassunto: 3 o 4 frasi, circa 60-80 parole. Che cosa e' successo, dove, chi lo dice e il contesto, scritto nei testi, che serve a capire perche' conta.
-  Se i testi danno poco, bastano 45-65 parole: non allungare mai con cose inventate, opinioni, previsioni o frasi di riempimento
+  Se i testi danno poco, bastano 45-65 parole o anche due frasi: meglio corto che gonfiato. Ogni frase deve dire un fatto scritto nei testi:
+  non allungare mai con cose inventate o che sai gia' tu, opinioni, previsioni, commenti sulle fonti o sui media o frasi che ripetono il gia' detto
 - paesi: codici di due lettere (IT, US, RU...) dei Paesi protagonisti del fatto, il principale per primo, massimo 2; lista vuota se non e' chiaro
 
 Regole:
@@ -176,6 +177,7 @@ Per ogni domanda scrivi prima 'nota' (una frase che confronta fonti e post) e po
 - inventato: il post afferma un fatto, una causa o un ruolo che nelle fonti non c'e'?
 - dati: un numero, una data, un nome o un luogo e' diverso da quello delle fonti?
 - certezza: una negazione e' sparita, oppure un'ipotesi o un'accusa e' diventata un fatto certo?
+- riempitivo: c'e' una frase che non aggiunge un fatto (ripete cose gia' dette, commenta le fonti o i media, tira conclusioni) o che non sta in nessuna fonte? Controlla frase per frase.
 - due_fatti: il riassunto racconta anche un secondo fatto, diverso da quello del titolo? (il contesto o le conseguenze dello stesso fatto NON contano)"""
 
 ITALIANO = """Sei il correttore di bozze di un giornale italiano. Leggi il POST e rispondi alle domande.
@@ -185,7 +187,7 @@ Per ogni domanda scrivi prima 'nota' (cita le parole sbagliate, se ci sono) e po
 - comprensione: c'e' una frase incompleta o senza senso?"""
 
 _DOMANDA = _oggetto(nota=S, errore={"type": "boolean"})
-_SCHEMA_FATTI = _oggetto(ruoli=_DOMANDA, inventato=_DOMANDA, dati=_DOMANDA, certezza=_DOMANDA, due_fatti=_DOMANDA)
+_SCHEMA_FATTI = _oggetto(ruoli=_DOMANDA, inventato=_DOMANDA, dati=_DOMANDA, certezza=_DOMANDA, riempitivo=_DOMANDA, due_fatti=_DOMANDA)
 _SCHEMA_ITALIANO = _oggetto(grammatica=_DOMANDA, lessico=_DOMANDA, comprensione=_DOMANDA)
 
 # Sbagli gia' visti: si fermano senza chiedere al modello
@@ -197,6 +199,8 @@ IMPROPRIE = (
     (r"non (sono|è|e') (ancora )?(stat[oaie] )?(forniti|fornite|rilasciati|resi noti|rese note|comunicati|comunicate|disponibili|not[ie])\b"
      r"|non (ci sono|si hanno|si conoscono)[^.]{0,30}(dettagli|informazioni)|(notizia|situazione) (è )?in (continuo )?aggiornamento"
      r"|(è stato|è stata) riportat[oa] nel contesto", "frase vuota che non dice nulla: toglila"),
+    (r"\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|secondo (i|quanto riportato dai) media\b|ha gestito l'emergenza",
+     "frase riempitiva sulle fonti o sui media: toglila"),
 )
 
 

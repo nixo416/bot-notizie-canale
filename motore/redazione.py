@@ -202,10 +202,11 @@ def eufonica(t):
 COERENZA = """Ricevi un POST e un elenco di NOTIZIE con data e ora. Alcune parlano dello stesso fatto del post, altre no: ignora quelle che parlano d'altro.
 Confronta i dati delle notizie sullo stesso fatto e compila:
 - nota: quali numeri o episodi diversi compaiono (vittime, feriti, cifre, mezzi colpiti, luoghi) e quale dato e' il piu' recente
+- due_versioni: true se il POST stesso riporta due cifre diverse per la stessa cosa (per esempio "per la polizia i morti sono 12, per altri 40"): un post cosi' non va pubblicato
 - errore: true se il post usa un numero superato o non confermato, se attribuisce a un solo episodio il totale di piu' episodi (o il contrario), o se tace un episodio che cambia il bilancio
-- chiaro: false se le notizie si contraddicono e non si capisce quale sia il dato piu' aggiornato e confermato
-Se tutte le notizie sullo stesso fatto concordano col post: errore false, chiaro true."""
-_SCHEMA_COERENZA = _oggetto(nota=S, errore={"type": "boolean"}, chiaro={"type": "boolean"})
+- chiaro: false se le notizie si contraddicono e non si capisce quale sia il dato piu' aggiornato e confermato. Esempio: nella stessa ora una fonte dice 12 morti e un'altra 40, senza aggiornamenti successivi: chiaro = false
+Se tutte le notizie sullo stesso fatto concordano col post: due_versioni false, errore false, chiaro true."""
+_SCHEMA_COERENZA = _oggetto(nota=S, due_versioni={"type": "boolean"}, errore={"type": "boolean"}, chiaro={"type": "boolean"})
 
 
 class DatiNonChiari(Exception):
@@ -214,7 +215,7 @@ class DatiNonChiari(Exception):
 
 def coerenza(correlate, titolo, riassunto):
     r = _chiedi(COERENZA, "NOTIZIE\n" + testo_fonti(correlate) + f"\n\nPOST\nTitolo: {titolo}\nRiassunto: {riassunto}", _SCHEMA_COERENZA, 0.0)
-    if not r["chiaro"]:
+    if not r["chiaro"] or r.get("due_versioni"):
         raise DatiNonChiari("dati discordanti e non chiari: " + r["nota"])
     return ["dati da correggere: " + r["nota"]] if r["errore"] else []
 

@@ -1,4 +1,4 @@
-"""Un giro di pubblicazione sul canale: raccolta delle fonti italiane, ultim'ora, notizia dello slot.
+"""Un giro di pubblicazione sul canale: raccolta delle fonti italiane, ultim'ora, notizia normale (2 ore dopo l'ultimo post).
 Se una notizia non supera i controlli di redazione.py non esce. Se il modello non e' disponibile non esce niente."""
 import datetime, re
 from concurrent.futures import ThreadPoolExecutor
@@ -277,7 +277,10 @@ def pubblica(cfg, tipo, c, r, fonti, prova, extra=None):
     if pc.attivo(cfg["telegram"]["pc_fermo_minuti"]) or gia_pubblicata(c["links"], c["firma"], r["titolo"]):
         util.log("il PC e' tornato o ha gia' pubblicato: il cloud si ferma")
         return
-    mid = tg.invia(testo, silenzioso=tipo == "normale" and not cfg["telegram"].get("notifica_normali"))
+    if tipo == "normale" and in_pausa(cfg["telegram"]):
+        util.log("e' appena uscito un altro post: il cloud aspetta")
+        return
+    mid = tg.invia(testo, silenzioso=silenzioso(cfg["telegram"], util.ora()))
     s = storico_cloud()
     s.append({"id": f"tg-{int(util.ora().timestamp())}-{mid}", "message_id": mid, "tipo": tipo, "quando": util.ora().isoformat(timespec="seconds"),
               "titolo": r["titolo"], "riassunto": r["riassunto"], "fonti": [(v["nome"], v["link"]) for v in fonti],
@@ -304,42 +307,43 @@ def fai_ultimora(cfg, st, arc, prova):
             gia += 1
 
 
-def slot_corrente(t, adesso):
-    h = adesso.hour
-    if h < t["ore_inizio"] or h > t["ore_fine"]:
-        return None
-    s = min(t["ore_inizio"] + ((h - t["ore_inizio"]) // t["ogni_ore"]) * t["ogni_ore"], t["ore_fine"])
-    return f"{adesso.strftime('%Y-%m-%d')}-{s:02d}"
+def silenzioso(t, adesso):
+    """Notifica sonora solo dalle suono_dalle alle suono_alle (ora italiana), per tutte le notizie."""
+    return not t["suono_dalle"] <= adesso.hour < t["suono_alle"]
+
+
+def in_pausa(t):
+    """Vero se dall'ultimo post (di chiunque, ultim'ora comprese) sono passati meno di pausa_minuti."""
+    tempi = [datetime.datetime.fromisoformat(x["quando"]) for x in storico() if x.get("tipo") != "prova"]
+    return bool(tempi) and (util.ora() - max(tempi)).total_seconds() < t["pausa_minuti"] * 60
+
+
+def scartate_recenti(t, st):
+    """Le notizie scartate da poco non si riscrivono a ogni controllo: si riprovano dopo riprova_minuti."""
+    lim = util.ora() - datetime.timedelta(minutes=t["riprova_minuti"])
+    st["scartate"] = [x for x in st.get("scartate", []) if datetime.datetime.fromisoformat(x[0]) > lim]
+    return st["scartate"]
 
 
 def fai_normale(cfg, st, arc, prova):
     t = cfg["telegram"]
-    adesso = util.ora()
-    slot = slot_corrente(t, adesso)
-    if prova:
-        slot = slot or "prova"
-    elif not slot or st["slot_fatti"].get(slot) == "pubblicato" or any(x.get("slot") == slot for x in storico()):
+    if not prova and in_pausa(t):
         return
-    else:
-        ultimo = max((x["quando"] for x in storico() if x["tipo"] == "normale"), default="")
-        if ultimo and (adesso - datetime.datetime.fromisoformat(ultimo)).total_seconds() < t["distanza_minima_minuti"] * 60:
-            return
-    provati = st["provati"].setdefault(slot, [])
+    scartate = scartate_recenti(t, st)
     cand = candidati(cfg, arc, datetime.datetime.now(UTC), t["min_testate"])
-    util.log(f"slot {slot}: {len(cand)} candidate con almeno {t['min_testate']} testate")
+    util.log(f"normale: {len(cand)} candidate con almeno {t['min_testate']} testate")
     fatti = 0
     for c in cand:
-        if fatti >= t["max_generazioni_per_giro"] or len(provati) >= t["max_generazioni_per_slot"]:
+        if fatti >= t["max_generazioni_per_giro"]:
             break
-        if any(classifica.jacc(c["firma"], x) >= 0.5 for x in provati) or gia_pubblicata(c["links"], c["firma"]):
+        if any(classifica.jacc(c["firma"], x[1]) >= 0.5 for x in scartate) or gia_pubblicata(c["links"], c["firma"]):
             continue
         ok, r, fonti = scrivi(cfg, c, voci_da(cfg, arc, datetime.datetime.now(UTC), t["finestra_ore"]))
         fatti += 1
-        provati.append(c["firma"])
+        scartate.append([util.ora().isoformat(timespec="seconds"), c["firma"]])
         util.log(f"- {c['vs'][0]['titolo'][:80]} ({c['n']} testate, punteggio {c['punteggio']}): {'ok' if ok else r}")
         if ok and not gia_pubblicata(c["links"], c["firma"], r["titolo"]) and not stesso_fatto(r["titolo"], r["riassunto"]):
-            pubblica(cfg, "normale", c, r, fonti, prova, {"slot": slot, "punteggio": c["punteggio"], "testate": c["n"]})
-            st["slot_fatti"][slot] = "pubblicato"
+            pubblica(cfg, "normale", c, r, fonti, prova, {"punteggio": c["punteggio"], "testate": c["n"]})
             return
     util.log("nessuna notizia valida in questo giro: non pubblico nulla")
 
@@ -387,14 +391,15 @@ def controlla_telegram():
 
 def stato():
     s = util.leggi_json(STATO, {})
-    for k in ("slot_fatti", "provati", "quota", "avvisi"):
+    for k in ("provati", "quota", "avvisi"):
         s.setdefault(k, {})
     return s
 
 
 def salva_stato(s):
     ieri = (util.ora() - datetime.timedelta(days=3)).strftime("%Y-%m-%d")
-    for k in ("slot_fatti", "provati", "avvisi"):
+    s.pop("slot_fatti", None)
+    for k in ("provati", "avvisi"):
         s[k] = {a: b for a, b in s[k].items() if a[:10] >= ieri or a == "prova"}
     s["provati"].pop("prova", None)
     util.scrivi_json(STATO, s)

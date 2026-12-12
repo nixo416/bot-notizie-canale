@@ -345,14 +345,10 @@
   ]
  },
  "telegram": {
-  "ore_inizio": 8,
-  "ore_fine": 22,
-  "ogni_ore": 2,
-  "finestra_ore": 12,
+  "pausa_minuti": 120, "riprova_minuti": 180, "suono_dalle": 8, "suono_alle": 23, "finestra_ore": 12,
   "min_testate": 3,
   "min_testate_breaking": 2,
   "max_breaking_giorno": 4,
-  "distanza_minima_minuti": 75,
   "argomenti_ammessi": ["geopolitica", "politica", "economia", "grande_fatto", "salute", "scienza_tech"],
   "parole_escluse": [
    "calcio",
@@ -400,8 +396,6 @@
    "moda"
   ],
   "max_generazioni_per_giro": 2,
-  "max_generazioni_per_slot": 4,
-  "notifica_normali": false,
   "pc_fermo_minuti": 20
  },
  "groq": {

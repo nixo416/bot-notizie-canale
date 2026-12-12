@@ -16,9 +16,9 @@
  },
  "quota": {
   "giorno": "2026-12-12",
-  "openai/gpt-oss-20b": 11,
-  "openai/gpt-oss-120b": 22,
-  "qwen/qwen3.8-27b": 64
+  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-120b": 25,
+  "qwen/qwen3.8-27b": 67
  },
  "avvisi": {},
  "scartate": [
@@ -35,6 +35,36 @@
     "salvo",
     "sfolla",
     "uccisa"
+   ]
+  ],
+  [
+   "2026-12-12T22:58:31+01:00",
+   [
+    "11",
+    "700",
+    "almeno",
+    "aziend",
+    "esplos",
+    "fabbri",
+    "feriti",
+    "incend",
+    "oltre",
+    "serbia"
+   ]
+  ],
+  [
+   "2026-12-12T22:58:37+01:00",
+   [
+    "aperto",
+    "bimbo",
+    "cranic",
+    "fascic",
+    "mesi",
+    "morto",
+    "omicid",
+    "ospeda",
+    "sei",
+    "trauma"
    ]
   ]
  ]

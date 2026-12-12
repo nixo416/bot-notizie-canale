@@ -53,7 +53,7 @@ jobs:
             MODO="$(head -n1 richiesta_prova.txt | cut -d' ' -f1)"
             case "$MODO" in prova|cinque|esame) ;; *) echo "modo non ammesso"; exit 1 ;; esac
           fi
-          if [ "${{ github.event_name }}" = "schedule" ]; then python3 giro.py giro 2>&1 | tee stato/ultimo_automatico.txt
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q '"controllo"' stato/interruttori.json; then python3 giro.py giro 2>&1 | tee stato/ultimo_automatico.txt
           elif [ "$MODO" = "giro" ]; then python3 giro.py giro
           else python3 giro.py "$MODO" 2>&1 | tee stato/ultima_prova.txt; fi
       - name: Salva lo storico

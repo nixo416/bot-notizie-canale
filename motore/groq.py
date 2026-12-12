@@ -7,6 +7,7 @@ from . import util
 URL = "https://api.groq.com/openai/v1/chat/completions"
 UA = "bot.notizie/1.0"
 conteggio = {}  # {"giorno": "...", "<modello>": n}: salvato nello stato dal giro
+token_usati = {}
 _ultima = {}
 
 
@@ -27,6 +28,11 @@ def carica(salvato):
 
 def _giorno():
     return time.strftime("%Y-%m-%d", time.gmtime())  # la quota giornaliera di Groq si conta a parte dal fuso di Roma
+
+
+def consumi():
+    """Richieste e token usati in questo giro (le richieste comprendono quelle gia' fatte oggi)."""
+    return "consumi Groq: " + "; ".join(f"{m.split('/')[-1]}: {conteggio.get(m, 0)} richieste, {token_usati.get(m, 0)} token" for m in sorted(set(conteggio) | set(token_usati)))
 
 
 def chiedi(ruolo, sistema, utente, schema, temperatura=0.1, modello=None):
@@ -55,7 +61,9 @@ def chiedi(ruolo, sistema, utente, schema, temperatura=0.1, modello=None):
         req = urllib.request.Request(URL, dati, {"Content-Type": "application/json", "Authorization": "Bearer " + chiave, "User-Agent": UA})
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
-                scelta = json.loads(r.read())["choices"][0]
+                risposta = json.loads(r.read())
+            token_usati[modello] = token_usati.get(modello, 0) + risposta.get("usage", {}).get("total_tokens", 0)
+            scelta = risposta["choices"][0]
             return json.loads(scelta["message"]["content"])
         except urllib.error.HTTPError as e:
             testo = e.read().decode("utf-8", "replace")[:300]

@@ -258,13 +258,15 @@ def scrivi(cfg, c, voci, categorie=True):
             if cat not in cfg["telegram"]["argomenti_ammessi"]:
                 return False, f"argomento: {cat}", fonti
         r = R.redigi(fr, correlate(c, voci), giorno_del_fatto(c))
+        r["categoria"] = cat if categorie else None
     except (groq.RispostaNonValida, R.DatiNonChiari) as e:
         return False, str(e), fonti
     return r["pubblicabile"], (r if r["pubblicabile"] else "; ".join(r["errori"])[:300]), fonti
 
 
 def testo_post(r, fonti, breaking=False):
-    return R.componi_post(r["titolo"], r["riassunto"], [(v["nome"], v["link"]) for v in fonti], breaking=breaking)
+    return R.componi_post(r["titolo"], r["riassunto"], [(v["nome"], v["link"]) for v in fonti], breaking=breaking,
+                          categoria=r.get("categoria"), paesi=r.get("paesi"))
 
 
 def pubblica(cfg, tipo, c, r, fonti, prova, extra=None):
@@ -279,7 +281,7 @@ def pubblica(cfg, tipo, c, r, fonti, prova, extra=None):
     s = storico_cloud()
     s.append({"id": f"tg-{int(util.ora().timestamp())}-{mid}", "message_id": mid, "tipo": tipo, "quando": util.ora().isoformat(timespec="seconds"),
               "titolo": r["titolo"], "riassunto": r["riassunto"], "fonti": [(v["nome"], v["link"]) for v in fonti],
-              "links": c["links"], "firma": c["firma"], "html": testo, "stato": "pubblicato", "correzioni": [], **(extra or {})})
+              "links": c["links"], "firma": c["firma"], "html": testo, "categoria": r.get("categoria"), "stato": "pubblicato", "correzioni": [], **(extra or {})})
     util.scrivi_json(STORICO, s[-400:])
     util.log(f"pubblicata {tipo}: «{r['titolo'][:70]}»")
 
@@ -356,7 +358,8 @@ def cinque(cfg, arc):
             break
         fonti = fonti_per_scrivere(c)
         fr = [{"fonte": v["nome"], "titolo": v["titolo"], "riassunto": v["riassunto"]} for v in fonti]
-        if R.argomento(fr) not in cfg["telegram"]["argomenti_ammessi"]:
+        cat = R.argomento(fr)
+        if cat not in cfg["telegram"]["argomenti_ammessi"]:
             continue
         mostrati += 1
         print(f"\n===== Notizia {mostrati}: {c['vs'][0]['titolo']} ({c['n']} testate indipendenti) =====", flush=True)
@@ -365,9 +368,10 @@ def cinque(cfg, arc):
             ok, r, fonti = scrivi(cfg, c, voci_da(cfg, arc, adesso, cfg["telegram"]["finestra_ore"]), categorie=False)
             print(f"\n--- scritto da {modello}: " + ("SUPERA i controlli" if ok else f"SCARTATO ({r})"))
             if ok:
+                r["categoria"] = cat
                 print(testo_post(r, fonti), flush=True)
     R.SCRITTORE = None
-    util.log(f"post di prova: {mostrati}; richieste usate: {groq.conteggio}")
+    util.log(f"post di prova: {mostrati}; {groq.consumi()}")
 
 
 # ------------------------------------------------------------------ giro
@@ -404,9 +408,10 @@ def esame(cfg):
             voci.append({"nome": v["fonte"], "titolo": v["titolo"], "riassunto": v["riassunto"], "link": f"https://example.org/{i}", "peso": 0.8,
                          "tipo": "nazionale", "data": util.ora() - datetime.timedelta(hours=v["ore_fa"])})
         c = {"vs": voci, "it": voci, "n": len(voci), "firma": dedup.firma([{"titolo_c": v["titolo"]} for v in voci]), "links": [v["link"] for v in voci]}
-        ok, r, fonti = scrivi(cfg, c, voci, categorie=False)
+        ok, r, fonti = scrivi(cfg, c, voci, categorie=caso.get("categoria", False))
         print(f"\n=== CASO: {caso['nome']}\n    atteso: {caso['atteso']}", flush=True)
         print(testo_post(r, fonti) if ok else f"SCARTATO ({r})", flush=True)
+    util.log(groq.consumi())
 
 
 def giro(modo="giro", pausa_breaking=False):

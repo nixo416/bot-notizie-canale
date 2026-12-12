@@ -3,12 +3,17 @@ Il giro automatico segue l'interruttore in stato/interruttori.json: pubblica = "
 import os, sys, traceback
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from motore import pubblica, util
+from motore import pubblica, reazioni, util
 
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "giro"
     if modo not in ("giro", "prova", "cinque", "esame"):
         sys.exit("uso: python giro.py giro|prova|cinque|esame")
+    if modo == "giro":   # prima di tutto il resto: vale anche a PC acceso o a pubblicazione spenta
+        try:
+            reazioni.leggi()
+        except Exception as e:
+            util.log(f"reazioni non lette: {e}")
     interruttori = util.leggi_json(util.DATI / "interruttori.json", {})
     if modo == "giro" and interruttori.get("pubblica") != "on":
         if interruttori.get("pubblica") != "controllo":

@@ -5,7 +5,7 @@ on:
     - cron: "3-59/10 * * * *"   # ogni 10 minuti, mai al minuto 0
       timezone: "Europe/Rome"
   push:
-    branches: [main]
+    branches: [main, prova]
     paths: [richiesta_prova.txt]   # prove lanciate dal PC: non pubblicano mai
   workflow_dispatch:
     inputs:

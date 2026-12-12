@@ -1,7 +1,7 @@
 """Scrive i post per Telegram con un modello su Groq e li controlla. Non pubblica niente.
 Flusso: scrivi -> controlli automatici (numeri, copia, lunghezza) -> rilettura dei fatti -> rilettura dell'italiano.
 Se qualcosa non torna si riscrive (con l'elenco degli errori); se non torna ancora, la notizia si scarta."""
-import html, re
+import datetime, html, re
 
 from . import groq
 
@@ -30,7 +30,9 @@ Compila in quest'ordine:
 - perche: il motivo o il contesto, SOLO se e' scritto nei testi; altrimenti lascia vuoto
 - titolo: una frase di massimo 90 caratteri, con soggetto e verbo, da cui si capisce chi ha fatto cosa anche senza leggere altro
   Nel titolo non usare cognomi poco noti da soli: scrivi il ruolo ("L'aggressore dello scrittore ...", "Il ministro dell'Agricoltura ...")
-- riassunto: 2 o 3 frasi, massimo 320 caratteri. La prima dice il fatto principale, le altre perche' e' successo o il contesto
+- riassunto: 3 o 4 frasi, circa 60-80 parole. Che cosa e' successo, dove, chi lo dice e il contesto, scritto nei testi, che serve a capire perche' conta.
+  Se i testi danno poco, bastano 45-65 parole: non allungare mai con cose inventate, opinioni, previsioni o frasi di riempimento
+- paesi: codici di due lettere (IT, US, RU...) dei Paesi protagonisti del fatto, il principale per primo, massimo 2; lista vuota se non e' chiaro
 
 Regole:
 1. Solo informazioni scritte nei testi. Non aggiungere cause, cifre, ruoli o conseguenze. Se il perche' non c'e', non inventarlo.
@@ -43,9 +45,11 @@ Regole:
 8. Niente virgolettati inventati, niente toni da clickbait. Se un testo finisce troncato, non completare la frase.
 9. Ogni frase deve dare un'informazione. Vietate le frasi vuote ("non sono stati forniti dettagli", "le indagini sono in corso" se e' l'unica cosa che dice, "la notizia e' in aggiornamento").
 10. Se i testi danno numeri diversi per la stessa cosa, usa quello piu' recente (guarda la data e l'ora di ogni fonte) e confermato. Se si parla di piu' episodi, mezzi o luoghi, non attribuire a uno solo il totale.
-11. Se ti viene indicato che il fatto e' di un giorno precedente, scrivi nel riassunto quando e' successo con giorno e data (per esempio "venerdi' 11 dicembre"), senza usare "oggi" o "ieri"."""
+11. Date e giorni: scrivili SOLO se sono scritti nel titolo o nel sommario delle fonti. La data in cui una fonte e' stata pubblicata NON e' la data del fatto. Non usare "oggi" o "ieri": se le fonti dicono "ieri" o "oggi", scrivi il giorno corrispondente (per esempio "venerdi' 11 dicembre").
+12. Un post, un fatto: racconta un solo fatto. Se i testi parlano anche di altri fatti (un altro attacco, un'altra decisione, un altro incontro), lasciali fuori.
+13. Niente consigli (di salute, di spesa o di investimento) e niente previsioni sui prezzi."""
 
-_SCHEMA_POST = _oggetto(chi=S, cosa=S, perche=S, titolo=S, riassunto=S)
+_SCHEMA_POST = _oggetto(chi=S, cosa=S, perche=S, titolo=S, riassunto=S, paesi={"type": "array", "items": S})
 
 
 GIORNI = ("lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica")
@@ -95,15 +99,60 @@ def _parole(t):
     return re.findall(r"\w+", t.lower())
 
 
+_SETTIMANA = ("luned", "marted", "mercoled", "gioved", "venerd", "sabato", "domenica")
+_MESI = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre")
+_RE_GIORNO = r"\b(luned|marted|mercoled|gioved|venerd|sabato\b|domenica\b)"
+_RE_DATA = r"\b(\d{1,2})\s*[°º]?\s+(" + "|".join(_MESI) + r")\b(\s+\d{4})?"
+
+
+def giorni_scritti(testo):
+    """Giorni della settimana e date ("11 dicembre") che compaiono in un testo."""
+    t = testo.lower()
+    return set(re.findall(_RE_GIORNO, t)) | {f"{int(g)} {m}" for g, m, _ in re.findall(_RE_DATA, t)}
+
+
+def giorni_permessi(fonti):
+    """Solo cio' che le fonti scrivono; "ieri" e "oggi" si traducono con la data di pubblicazione."""
+    ok = set()
+    for f in fonti:
+        testo = (f["titolo"] + " " + f["riassunto"]).lower()
+        scritti = giorni_scritti(testo)
+        ok |= scritti
+        d = f.get("data")
+        if not d:
+            continue
+        giorni = []
+        if re.search(r"\bieri\b", testo):
+            giorni.append(d - datetime.timedelta(days=1))
+        if re.search(r"\b(oggi|stamattina|stamane|stanotte|stasera|questa mattina|questa notte|nella notte)\b", testo):
+            giorni.append(d)
+        for i, nome in enumerate(_SETTIMANA):
+            if nome in scritti:
+                giorni.append(d - datetime.timedelta(days=(d.weekday() - i) % 7))
+        for x in scritti:
+            if x[0].isdigit():
+                g, m = x.split()
+                try:
+                    giorni.append(d.replace(month=_MESI.index(m) + 1, day=int(g)))
+                except ValueError:
+                    pass
+        for g in giorni:
+            ok |= {_SETTIMANA[g.weekday()], f"{g.day} {_MESI[g.month - 1]}"}
+    return ok
+
+
 def controlli_automatici(fonti, titolo, riassunto):
     errori = []
     origine = " ".join(f["titolo"] + " " + f["riassunto"] for f in fonti)
     scritto = titolo + " " + riassunto
-    cifre = {n for n in numeri(" ".join(re.findall(r"\d[\d.,  ]*", scritto)))}
-    date = {str(f["data"].day) for f in fonti if f.get("data")}
-    nuovi = sorted(cifre - numeri(origine) - date)
+    senza_date = re.sub(_RE_DATA, " ", scritto, flags=re.I)
+    cifre = {n for n in numeri(" ".join(re.findall(r"\d[\d.,  ]*", senza_date)))}
+    nuovi = sorted(cifre - numeri(origine))
     if nuovi:
         errori.append("numeri che non sono nella fonte: " + ", ".join(nuovi))
+    inventati = sorted(giorni_scritti(scritto) - giorni_permessi(fonti))
+    if inventati:
+        errori.append("giorno o data che le fonti non scrivono (toglilo): " + ", ".join(inventati))
     o = _parole(origine)
     pezzi = {tuple(o[i:i + 12]) for i in range(len(o) - 11)}
     r = _parole(riassunto)
@@ -111,8 +160,8 @@ def controlli_automatici(fonti, titolo, riassunto):
         errori.append("il riassunto copia una frase della fonte: riscrivila con parole tue")
     if len(titolo) > 110:
         errori.append("titolo troppo lungo")
-    if len(riassunto) > 380:
-        errori.append("riassunto troppo lungo (massimo 320 caratteri)")
+    if len(riassunto) > 650 or len(riassunto.split()) > 90:
+        errori.append("riassunto troppo lungo (massimo 80 parole)")
     if len(riassunto) < 60:
         errori.append("riassunto troppo corto o incompleto")
     return errori
@@ -126,7 +175,8 @@ Per ogni domanda scrivi prima 'nota' (una frase che confronta fonti e post) e po
 - ruoli: nel titolo o nel riassunto chi compie l'azione e chi la subisce sono scambiati, oppure dal solo titolo non si capisce a chi succede la cosa?
 - inventato: il post afferma un fatto, una causa o un ruolo che nelle fonti non c'e'?
 - dati: un numero, una data, un nome o un luogo e' diverso da quello delle fonti?
-- certezza: una negazione e' sparita, oppure un'ipotesi o un'accusa e' diventata un fatto certo?"""
+- certezza: una negazione e' sparita, oppure un'ipotesi o un'accusa e' diventata un fatto certo?
+- due_fatti: il riassunto racconta anche un secondo fatto, diverso da quello del titolo? (il contesto o le conseguenze dello stesso fatto NON contano)"""
 
 ITALIANO = """Sei il correttore di bozze di un giornale italiano. Leggi il POST e rispondi alle domande.
 Per ogni domanda scrivi prima 'nota' (cita le parole sbagliate, se ci sono) e poi 'errore' (true solo se l'errore c'e' davvero; lo stile non conta).
@@ -135,7 +185,7 @@ Per ogni domanda scrivi prima 'nota' (cita le parole sbagliate, se ci sono) e po
 - comprensione: c'e' una frase incompleta o senza senso?"""
 
 _DOMANDA = _oggetto(nota=S, errore={"type": "boolean"})
-_SCHEMA_FATTI = _oggetto(ruoli=_DOMANDA, inventato=_DOMANDA, dati=_DOMANDA, certezza=_DOMANDA)
+_SCHEMA_FATTI = _oggetto(ruoli=_DOMANDA, inventato=_DOMANDA, dati=_DOMANDA, certezza=_DOMANDA, due_fatti=_DOMANDA)
 _SCHEMA_ITALIANO = _oggetto(grammatica=_DOMANDA, lessico=_DOMANDA, comprensione=_DOMANDA)
 
 # Sbagli gia' visti: si fermano senza chiedere al modello
@@ -220,32 +270,31 @@ def coerenza(correlate, titolo, riassunto):
     return ["dati da correggere: " + r["nota"]] if r["errore"] else []
 
 
-def manca_quando(giorno_fatto, riassunto):
-    if not giorno_fatto:
+def manca_quando(giorno_fatto, riassunto, fonti):
+    """Se il fatto e' di un giorno precedente e le fonti dicono quale, il post deve dirlo."""
+    if not giorno_fatto or not (giorni_scritti(giorno_fatto) & giorni_permessi(fonti)) or giorni_scritti(riassunto):
         return []
-    if re.search(r"\b(" + "|".join(GIORNI) + r")\b|\b\d{1,2}°? (" + "|".join(MESI) + r")\b", riassunto, re.I):
-        return []
-    return [f"il fatto non e' di oggi: scrivi nel riassunto quando e' successo (la prima notizia e' di {giorno_fatto})"]
+    return [f"il fatto non e' di oggi: scrivi nel riassunto quando e' successo ({giorno_fatto})"]
 
 
 def redigi(fonti, correlate=None, giorno_fatto=None):
     """fonti: lista di {fonte, titolo, riassunto, data}. correlate: tutte le notizie sullo stesso tema, per confrontare i dati.
     giorno_fatto: testo del giorno se il fatto non e' di oggi. Ritorna {titolo, riassunto, pubblicabile, errori, tentativi}."""
     base = testo_fonti(fonti)
-    if giorno_fatto:
-        base += f"\n\nATTENZIONE: il fatto non e' di oggi. La prima notizia e' di {giorno_fatto}: scrivi nel riassunto quando e' successo."
+    if giorno_fatto and giorni_scritti(giorno_fatto) & giorni_permessi(fonti):
+        base += f"\n\nATTENZIONE: il fatto non e' di oggi ma di {giorno_fatto}: scrivi nel riassunto quando e' successo."
     richiesta = base
     for t in range(1, TENTATIVI + 1):
         p = _chiedi(SCRITTURA, richiesta, _SCHEMA_POST, 0.1 if t == 1 else 0.3)
         c = _chiedi(CORRETTORE, f"Titolo: {p['titolo']}\nRiassunto: {p['riassunto']}", _oggetto(titolo=S, riassunto=S), 0.0)
         titolo, riassunto = eufonica(c["titolo"].strip().rstrip(".")), eufonica(c["riassunto"].strip())
-        errori = controlli_automatici(fonti, titolo, riassunto) + manca_quando(giorno_fatto, riassunto)
+        errori = controlli_automatici(fonti, titolo, riassunto) + manca_quando(giorno_fatto, riassunto, fonti)
         errori = errori or rileggi(fonti, titolo, riassunto) or coerenza(correlate or fonti, titolo, riassunto)
         if not errori:
             break
         richiesta = (base + f"\n\nLa tua versione precedente era:\nTitolo: {titolo}\nRiassunto: {riassunto}\n"
                      "Un revisore ha trovato questi problemi, correggili:\n- " + "\n- ".join(errori[:6]))
-    return {"titolo": titolo, "riassunto": riassunto, "pubblicabile": not errori, "errori": errori, "tentativi": t}
+    return {"titolo": titolo, "riassunto": riassunto, "paesi": p.get("paesi", []), "pubblicabile": not errori, "errori": errori, "tentativi": t}
 
 
 # ------------------------------------------------------------------ post
@@ -253,16 +302,48 @@ def nome_testata(nome):
     return re.sub(r"\s+(Top news|Mondo|Esteri|Estero|italiano|World|International|Ausland|Politica|Economia|Cronaca)$", "", nome).strip()
 
 
-def componi_post(titolo, riassunto, fonti, breaking=False):
+CATEGORIE = {"geopolitica": "🌍 GEOPOLITICA", "politica": "🏛️ POLITICA", "economia": "💶 ECONOMIA E FINANZA",
+             "grande_fatto": "⚠️ CRONACA", "salute": "🩺 SALUTE", "scienza_tech": "🔬 SCIENZA E TECH"}
+# bandiera solo se il Paese e' davvero nominato nel testo: codice -> inizio delle parole che lo indicano
+PAESI = {"IT": "italia|roma\\b|italian", "US": "stati uniti|usa\\b|americ|washington|trump", "RU": "russ|mosca|putin|cremlino",
+         "UA": "ucrain|kiev|zelensk", "IL": "israel|netanyahu|gerusalemme", "PS": "palestin|gaza|cisgiordania|hamas", "IR": "iran|teheran",
+         "CN": "cina\\b|cines|pechino", "FR": "franci|frances|parigi|macron", "DE": "german|tedesc|berlino", "GB": "regno unito|britannic|londra",
+         "ES": "spagn|madrid|catalan|barcellona", "PT": "portog|lisbona", "BE": "belgio|belga|belgi", "NL": "olanda|olandes|paesi bassi",
+         "CH": "svizzer", "AT": "austria", "PL": "polon|polacc|varsavia", "HU": "ungher|budapest", "RO": "romen|bucarest", "RS": "serbi|belgrado",
+         "GR": "greci|greco\\b|atene", "TR": "turch|turco\\b|ankara|erdogan", "SE": "svezia|svedes", "NO": "norveg", "FI": "finland|finlandes",
+         "DK": "danimarca|danes", "IE": "irland", "CZ": "repubblica ceca|ceco\\b|praga", "SK": "slovacc", "SI": "sloven", "HR": "croaz|croat",
+         "BA": "bosni", "AL": "alban", "BG": "bulgar", "LT": "lituan", "LV": "letton", "EE": "estoni", "BY": "bieloruss", "MD": "moldav",
+         "GE": "georgia\\b|georgian", "AM": "armeni", "AZ": "azerbaig|azer", "LB": "liban|beirut", "SY": "siria|damasco", "IQ": "iraq|iracheno|baghdad",
+         "JO": "giordania\\b|giordano\\b", "SA": "saudi", "YE": "yemen|houthi", "AE": "emirati|dubai", "QA": "qatar", "EG": "egitt|egizian|il cairo",
+         "LY": "libia|libic", "TN": "tunisi", "DZ": "algeri", "MA": "marocc", "SD": "sudan", "ET": "etiopi", "SO": "somali", "NG": "nigeri",
+         "ZA": "sudafric", "CD": "congo", "ML": "mali\\b|maliano", "NE": "niger\\b", "AF": "afghan|kabul", "PK": "pakistan", "IN": "india\\b|indian",
+         "BD": "bangladesh", "MM": "myanmar|birman", "TH": "thailand|tailand", "VN": "vietnam", "PH": "filippin", "ID": "indonesi", "JP": "giappon|tokyo",
+         "KR": "corea del sud|sudcorean|seul", "KP": "corea del nord|nordcorean|pyongyang", "TW": "taiwan", "AU": "australi", "NZ": "nuova zelanda",
+         "CA": "canad", "MX": "messic", "CU": "cuba", "VE": "venezuel|caracas", "CO": "colombi", "BR": "brasil", "AR": "argentin", "CL": "cile\\b|cilen",
+         "PE": "peru|perù", "HT": "haiti", "PA": "panama", "VA": "vaticano|papa\\b|santa sede"}
+
+
+def bandiere(codici, testo):
+    t, out = testo.lower(), []
+    for c in codici or []:
+        c = str(c).strip().upper()
+        if c in PAESI and c not in out and re.search(r"\b(?:" + PAESI[c] + ")", t):
+            out.append(c)
+    return "".join("".join(chr(0x1F1E6 + ord(x) - 65) for x in c) for c in out[:2])
+
+
+def componi_post(titolo, riassunto, fonti, breaking=False, categoria=None, paesi=None):
     """HTML per Telegram (parse_mode=HTML). fonti: lista di (testata, link) usate per scrivere il post:
     il nome e' cliccabile, l'indirizzo non si vede."""
     e = lambda t: html.escape(t, quote=False)
     visti = {}
     for nome, link in fonti:
         visti.setdefault(nome_testata(nome), link)
-    elenco = ", ".join(f'<a href="{html.escape(link)}">{e(nome)}</a>' for nome, link in visti.items())
-    righe = (["🔥 ULTIM'ORA"] if breaking else []) + [f"<b>{e(titolo)}</b>", "", e(riassunto), "",
-             ("Fonte: " if len(visti) == 1 else "Fonti: ") + elenco]
+    elenco = " · ".join(f'<a href="{html.escape(link)}">{e(nome)}</a>' for nome, link in visti.items())
+    etichetta = " ".join(x for x in (CATEGORIE.get(categoria, ""), bandiere(paesi, titolo + " " + riassunto)) if x)
+    testa = " · ".join(x for x in ("🔥 ULTIM'ORA" if breaking else "", etichetta) if x)
+    righe = ([testa, ""] if testa else []) + [f"<b>{e(titolo)}</b>", "", e(riassunto), "", "📰 " + elenco, "",
+             "Hai trovato interessante questa notizia?", "👍 Sì · 👎 No"]
     if breaking:
         righe += ["", "⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa."]
     return "\n".join(righe)
@@ -277,15 +358,19 @@ def accettabile(fascia, n_indipendenti):
 ARGOMENTO = """Classifica questa notizia in UNA categoria:
 - geopolitica: guerre, diplomazia, rapporti tra Stati, sanzioni, terrorismo, sicurezza internazionale
 - politica: governi, elezioni, parlamenti, leggi, partiti, istituzioni (Italia o estero)
-- economia: mercati, imprese, lavoro, prezzi, banche, commercio, bilanci pubblici
-- grande_fatto: evento di grande rilievo nazionale o mondiale (disastro, strage, epidemia, scoperta importante, morte di una figura di primo piano)
+- economia: mercati, imprese, lavoro, prezzi, banche, criptovalute, commercio, bilanci pubblici
+- grande_fatto: SOLO un disastro, una strage, un incidente con molte vittime o la morte di una figura di primo piano
+- salute: notizia rilevante di sanita' o medicina (epidemie, farmaci approvati, sanita' pubblica)
+- scienza_tech: scoperta o missione scientifica, tecnologia di grande rilievo
 - sport
 - spettacolo_gossip: cinema, musica, tv, videogiochi, personaggi famosi
-- cronaca_locale: fatto di cronaca nera o giudiziaria di rilievo solo locale (rapina, lite, incidente, omicidio singolo)
-- offerte_oroscopi: offerte, sconti, oroscopi, lotterie, meteo ordinario
-- altro"""
-_SCHEMA_ARG = _oggetto(categoria={"type": "string", "enum": ["geopolitica", "politica", "economia", "grande_fatto", "sport", "spettacolo_gossip",
-                                                              "cronaca_locale", "offerte_oroscopi", "altro"]})
+- cronaca_locale: cronaca nera o giudiziaria che riguarda una o poche persone comuni (rissa, accoltellamento, aggressione a scuola, omicidio, incidente, morte di un bambino, arresto), anche se ne parlano molte testate
+- offerte_oroscopi: offerte, sconti, oroscopi, lotterie, meteo ordinario, consigli (salute, dieta, investimenti), recensioni di prodotti, previsioni sui prezzi
+- altro
+Poi compila poche_persone_comuni: true se il fatto e' un reato, un incidente o una morte che riguarda una o poche persone non famose."""
+_SCHEMA_ARG = _oggetto(categoria={"type": "string", "enum": ["geopolitica", "politica", "economia", "grande_fatto", "salute", "scienza_tech",
+                                                              "sport", "spettacolo_gossip", "cronaca_locale", "offerte_oroscopi", "altro"]},
+                       poche_persone_comuni={"type": "boolean"})
 
 
 DOPPIONE = """Ricevi una NOTIZIA NUOVA e un elenco di titoli GIA' PUBBLICATI. Rispondi doppione = true se la notizia nuova parla dello stesso fatto
@@ -299,5 +384,8 @@ def gia_raccontata(titolo, riassunto, pubblicati):
 
 
 def argomento(fonti):
-    return _chiedi(ARGOMENTO, testo_fonti(fonti), _SCHEMA_ARG, 0.0)["categoria"]
+    r = _chiedi(ARGOMENTO, testo_fonti(fonti), _SCHEMA_ARG, 0.0)
+    if r["categoria"] == "grande_fatto" and r["poche_persone_comuni"]:
+        return "cronaca_locale"
+    return r["categoria"]
 

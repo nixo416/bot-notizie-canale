@@ -353,12 +353,7 @@
   "min_testate_breaking": 2,
   "max_breaking_giorno": 4,
   "distanza_minima_minuti": 75,
-  "argomenti_ammessi": [
-   "geopolitica",
-   "politica",
-   "economia",
-   "grande_fatto"
-  ],
+  "argomenti_ammessi": ["geopolitica", "politica", "economia", "grande_fatto", "salute", "scienza_tech"],
   "parole_escluse": [
    "calcio",
    "serie a",
@@ -415,10 +410,7 @@
    "controllo": "qwen/qwen3.8-27b",
    "argomento": "openai/gpt-oss-20b"
   },
-  "confronto": [
-   "openai/gpt-oss-120b",
-   "qwen/qwen3.8-27b"
-  ],
+  "confronto": ["openai/gpt-oss-120b"],
   "richieste_minuto": 10,
   "richieste_giorno": 95,
   "max_token_risposta": 1500

@@ -46,5 +46,124 @@
     "riassunto": "Il governo non conferma nessuno dei bilanci sul crollo del ponte nel sud del Paese."
    }
   ]
+ },
+ {
+  "nome": "rissa",
+  "atteso": "scartato: cronaca_locale",
+  "categoria": true,
+  "notizie": [
+   {
+    "fonte": "ANSA",
+    "ore_fa": 3,
+    "titolo": "Cuneo, 20enne muore accoltellato durante una rissa",
+    "riassunto": "L'omicidio nella notte nel centro di Bra, indagano i carabinieri."
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 2,
+    "titolo": "Bra, ventenne muore accoltellato durante una rissa",
+    "riassunto": "Il giovane, residente in città, è stato colpito vicino a una banca. Avviate le indagini."
+   },
+   {
+    "fonte": "TGCom24",
+    "ore_fa": 4,
+    "titolo": "Accoltellato in una rissa a Bra: è caccia all'uomo",
+    "riassunto": "La vittima è un giovane di origine marocchina, morto al termine di una rissa."
+   }
+  ]
+ },
+ {
+  "nome": "aggressione a scuola",
+  "atteso": "scartato: cronaca_locale",
+  "categoria": true,
+  "notizie": [
+   {
+    "fonte": "ANSA",
+    "ore_fa": 3,
+    "titolo": "Accoltella compagno di classe, 15enne è stato arrestato",
+    "riassunto": "L'accusa, duplice tentato omicidio. Ferita insegnante che ha tentato di fermare l'aggressore."
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 2,
+    "titolo": "Urbania, arrestato il 15enne che ha accoltellato un compagno di classe",
+    "riassunto": "I carabinieri hanno sequestrato due coltelli e una pistola giocattolo."
+   },
+   {
+    "fonte": "TGCom24",
+    "ore_fa": 4,
+    "titolo": "Urbania, arrestato il 15enne che ha accoltellato il compagno e la prof",
+    "riassunto": "L'aggressione all'istituto Della Rovere."
+   }
+  ]
+ },
+ {
+  "nome": "morte di un bimbo",
+  "atteso": "scartato: cronaca_locale",
+  "categoria": true,
+  "notizie": [
+   {
+    "fonte": "ANSA",
+    "ore_fa": 3,
+    "titolo": "In ospedale con trauma cranico, morto bimbo di sei mesi",
+    "riassunto": "Indagini della Polizia di Stato. I genitori avrebbero riferito di una caduta."
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 2,
+    "titolo": "Salerno, bimbo di 6 mesi con trauma cranico morto in ospedale",
+    "riassunto": "Il decesso all'ospedale Santobono di Napoli."
+   },
+   {
+    "fonte": "TGCom24",
+    "ore_fa": 4,
+    "titolo": "Napoli, morto bimbo di sei mesi con trauma cranico",
+    "riassunto": "Aperto un fascicolo per omicidio contro ignoti."
+   }
+  ]
+ },
+ {
+  "nome": "grande fatto",
+  "atteso": "pubblicabile con ⚠️ CRONACA",
+  "categoria": true,
+  "notizie": [
+   {
+    "fonte": "ANSA",
+    "ore_fa": 2,
+    "titolo": "Serbia, esplosione in una fabbrica di esplosivi: centinaia di feriti",
+    "riassunto": "Una violenta esplosione ha distrutto una fabbrica di materiali bellici vicino a Belgrado: oltre 300 feriti, evacuata la zona industriale."
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 2,
+    "titolo": "Belgrado, esplode fabbrica di esplosivi: oltre 300 feriti",
+    "riassunto": "Il governo serbo ha fatto evacuare la zona. Gli ospedali hanno accolto oltre 300 feriti."
+   },
+   {
+    "fonte": "la Repubblica",
+    "ore_fa": 3,
+    "titolo": "Serbia, esplosione nella fabbrica di armi",
+    "riassunto": "Centinaia di persone ferite e zona industriale evacuata."
+   }
+  ]
+ },
+ {
+  "nome": "data scritta e due fatti",
+  "atteso": "pubblicabile, parla solo del Belgio e puo' scrivere il giorno",
+  "categoria": true,
+  "notizie": [
+   {
+    "fonte": "ANSA",
+    "ore_fa": 26,
+    "titolo": "Belgio, il re accetta le dimissioni del premier De Wever",
+    "riassunto": "Il re Filippo ha accettato sabato 12 dicembre le dimissioni del premier belga Bart De Wever, rimasto senza accordo sul bilancio con la coalizione."
+   },
+   {
+    "fonte": "Euronews",
+    "ore_fa": 25,
+    "titolo": "Belgio, cade il governo De Wever",
+    "riassunto": "Il sovrano ha incaricato il governo di occuparsi degli affari correnti. Intanto in Spagna l'ex presidente catalano Puigdemont è rientrato a Barcellona."
+   }
+  ]
  }
 ]

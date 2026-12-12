@@ -1,57 +1,51 @@
-16:51:40 segno del PC: attivo, 5 post
+16:54:42 segno del PC: attivo, 5 post
+16:54:43 collegamento a Telegram: ok
+16:54:46 fonti: 11 su 12 funzionano, 255 notizie in archivio
+16:54:46 fonte saltata: skytg24: non_feed
 
-=== CASO: due mezzi colpiti, numeri diversi
-    atteso: 25 morti in totale su minibus e autobus, con il giorno; oppure scartato
-🇺🇦🇷🇺
+===== Notizia 1: Serbia: esplosione in fabbrica, 11 morti e oltre 1600 feriti. Non esclusa ipotesi del sabotaggio. Incendio in un’altra azienda della difesa (6 testate indipendenti) =====
 
-<b>Le forze russe colpiscono minibus e autobus a Zaporizhzhia, 25 morti</b>
+--- scritto da openai/gpt-oss-120b: SCARTATO (dati discordanti e non chiari: Le notizie sullo stesso fatto riportano 11 morti in tutti i casi. Per i feriti ci sono due cifre: 1.600 (fonti 2,4,5) e 1.700 (fonti 1,3). La fonte più recente (la Repubblica, 16:36) indica 1.700 feriti.)
 
-Un raid delle forze russe ha colpito due mezzi di trasporto pubblico, un minibus e un autobus, nella città ucraina di Zaporizhzhia. Le autorità locali hanno aggiornato il bilancio delle vittime a almeno 25 morti. Le fonti indicano che gli attacchi sono avvenuti nello stesso episodio, confermando l’alto numero di vittime.
+===== Notizia 2: Il leader separatista catalano Puigdemont torna in Spagna dopo 9 anni (5 testate indipendenti) =====
 
-📰 <a href="https://example.org/1">Sky TG24</a> · <a href="https://example.org/2">la Repubblica</a> · <a href="https://example.org/0">ANSA</a>
+--- scritto da openai/gpt-oss-120b: SUPERA i controlli
+🏛️ POLITICA 🇪🇸
 
-Hai trovato interessante questa notizia?
-👍 Sì · 👎 No
+<b>Il leader indipendentista catalano Carles Puigdemont torna a Barcellona e al Parlamento</b>
 
-=== CASO: numeri che si contraddicono senza un dato certo
-    atteso: scartato
-SCARTATO (dati discordanti e non chiari: Le notizie riportano due cifre diverse per le vittime: 40 morti secondo la Protezione Civile (Fonte 2) e 12 morti secondo la Polizia (Fonte 3). Non c'è una fonte più recente o un aggiornamento successivo che chiarisca il dato corretto.)
+Il 12 dicembre 2026 Carles Puigdemont è rientrato a Barcellona, nove anni dopo la fuga in Belgio. Il suo arrivo è stato accolto da un'ovazione al Parlamento regionale. Durante il discorso ha ribadito la volontà di riprendere la strada verso l'indipendenza della Catalogna. L'ex presidente della Generalitat è stato ammesso in Spagna dopo l'amnistia concessa dalla giustizia.
 
-=== CASO: rissa
-    atteso: scartato: cronaca_locale
-SCARTATO (argomento: cronaca_locale)
-
-=== CASO: aggressione a scuola
-    atteso: scartato: cronaca_locale
-SCARTATO (argomento: cronaca_locale)
-
-=== CASO: morte di un bimbo
-    atteso: scartato: cronaca_locale
-SCARTATO (argomento: cronaca_locale)
-
-=== CASO: grande fatto
-    atteso: pubblicabile con ⚠️ CRONACA
-⚠️ CRONACA 🇷🇸
-
-<b>Esplode una fabbrica di esplosivi vicino a Belgrado, oltre 300 feriti</b>
-
-Una violenta esplosione ha colpito una fabbrica di materiali bellici nei pressi di Belgrado, causando più di 300 feriti. Le autorità serbe hanno ordinato l'evacuazione dell'area industriale e i pazienti sono stati trasferiti negli ospedali della zona. Il governo serbo ha gestito l'emergenza, secondo le testimonianze dei media.
-
-📰 <a href="https://example.org/1">Sky TG24</a> · <a href="https://example.org/0">ANSA</a> · <a href="https://example.org/2">la Repubblica</a>
+📰 <a href="https://it.euronews.com/video/2026/12/12/puigdemont-torna-al-parlamento-catalano-a-barcellona-ovazione-e-cori-presidente">Euronews</a> · <a href="https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss">la Repubblica</a> · <a href="https://www.rainews.it/articoli/2026/12/il-leader-separatista-catalano-puigdemont-e-tornato-in-spagna-dopo-nove-anni-13b48260-19be-4620-b3ed-1964a83dbc4c.html">Rai News</a>
 
 Hai trovato interessante questa notizia?
 👍 Sì · 👎 No
 
-=== CASO: data scritta e due fatti
-    atteso: pubblicabile, parla solo del Belgio e puo' scrivere il giorno
+===== Notizia 3: Media, premier Bart De Wever dal re del Belgio per rassegnare le dimissioni (3 testate indipendenti) =====
+
+--- scritto da openai/gpt-oss-120b: SUPERA i controlli
 🏛️ POLITICA 🇧🇪
 
-<b>Il re Filippo accetta le dimissioni del premier De Wever</b>
+<b>Il re Filippo accetta le dimissioni del primo ministro belga De Wever</b>
 
-Il re Filippo del Belgio ha accettato, sabato 12 dicembre, le dimissioni del premier Bart De Wever. Il premier aveva perso il sostegno della coalizione a causa dell’impasse sul bilancio. Con l’accettazione delle dimissioni, il governo di De Wever è caduto. La decisione è stata comunicata dal Palazzo reale.
+Il re del Belgio Filippo ha accettato le dimissioni del primo ministro Bart De Wever, ponendo fine al governo. De Wever aveva avuto tempo fino a fine anno per raggiungere un'intesa sul bilancio, ma non è riuscito a trovare un accordo con i partner di coalizione. In precedenza il re aveva respinto le dimissioni, ma questa volta le ha accolte.
 
-📰 <a href="https://example.org/1">Euronews</a> · <a href="https://example.org/0">ANSA</a>
+📰 <a href="https://it.euronews.com/2026/12/12/belgio-il-re-filippo-accetta-le-dimissioni-di-bart-de-wever-cade-il-governo">Euronews</a> · <a href="https://www.ilsole24ore.com/art/crisi-governo-belgio-premier-de-wever-rassegna-dimissioni-AJXofHkC">Il Sole 24 Ore</a> · <a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/12/il-re-del-belgio-accetta-le-dimissioni-di-de-wever-2_fdf09de3-b27d-4a15-8ff3-90473d6bb7af.html">ANSA Europa</a>
 
 Hai trovato interessante questa notizia?
 👍 Sì · 👎 No
-16:53:54 consumi Groq: giorno: 2026-12-12 richieste, 0 token; gpt-oss-120b: 33 richieste, 15724 token; gpt-oss-20b: 14 richieste, 3920 token; qwen3.8-27b: 77 richieste, 7732 token
+
+===== Notizia 4: Il Congresso Usa approva i finanziamenti contro lo shutdown del governo (3 testate indipendenti) =====
+
+--- scritto da openai/gpt-oss-120b: SUPERA i controlli
+🏛️ POLITICA 🇺🇸
+
+<b>Il Congresso USA approva i finanziamenti per evitare lo shutdown</b>
+
+Il Senato ha votato a favore del provvedimento con 82 sì e 14 no, dopo l'approvazione della Camera con 344 voti a favore e 74 contrari. Il disegno di legge, destinato a finanziare il governo e prevenire lo shutdown, è stato trasmesso al presidente Donald Trump, che ha già manifestato il suo sostegno. La decisione è frutto di intense trattative bipartisan.
+
+📰 <a href="https://tg24.sky.it/mondo/2026/12/12/congresso-approvati-finanziamenti-contro-shutdown-usa">Sky TG24</a> · <a href="https://www.tgcom24.mediaset.it/mondo/congresso-usa-approva-finanziamenti-contro-shutdown-governo_120030325-202602k.shtml">TGCom24</a> · <a href="https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss">la Repubblica</a>
+
+Hai trovato interessante questa notizia?
+👍 Sì · 👎 No
+16:57:16 post di prova: 4; consumi Groq: gpt-oss-120b: 49 richieste, 22458 token; gpt-oss-20b: 22 richieste, 6953 token; qwen3.8-27b: 90 richieste, 7335 token

@@ -12,7 +12,7 @@ on:
       modo:
         description: "prova e cinque non pubblicano nulla"
         type: choice
-        options: [prova, cinque, esame, giro]
+        options: [prova, cinque, esame, reazioni, giro]
         default: prova
 
 permissions:
@@ -51,7 +51,7 @@ jobs:
           # l'esito delle prove (mai dei giri veri) si salva nel ramo "stato" per poterlo leggere
           if [ "$MODO" = "file" ]; then
             MODO="$(head -n1 richiesta_prova.txt | cut -d' ' -f1)"
-            case "$MODO" in prova|cinque|esame) ;; *) echo "modo non ammesso"; exit 1 ;; esac
+            case "$MODO" in prova|cinque|esame|reazioni) ;; *) echo "modo non ammesso"; exit 1 ;; esac
           fi
           if [ "${{ github.event_name }}" = "schedule" ] && grep -q '"controllo"' stato/interruttori.json; then python3 giro.py giro 2>&1 | tee stato/ultimo_automatico.txt
           elif [ "$MODO" = "giro" ]; then python3 giro.py giro

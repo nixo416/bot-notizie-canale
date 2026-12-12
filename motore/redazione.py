@@ -10,7 +10,7 @@ SCRITTORE = None  # per le prove: forza il modello che scrive
 
 
 def _chiedi(sistema, utente, schema, temperatura=0.1):
-    ruolo = "scrittura" if sistema in (SCRITTURA, CORRETTORE) else "argomento" if sistema in (ARGOMENTO, DOPPIONE) else "controllo"
+    ruolo = "scrittura" if sistema in (SCRITTURA, CORRETTORE) else "scrittura" if sistema == COERENZA else "argomento" if sistema in (ARGOMENTO, DOPPIONE) else "controllo"
     return groq.chiedi(ruolo, sistema, utente, schema, temperatura, SCRITTORE if ruolo == "scrittura" else None)
 
 
@@ -40,13 +40,25 @@ Regole:
 5. Non confondere chi fa l'azione con chi la subisce.
 6. Italiano corretto e naturale, con le parole che userebbe un giornale italiano. Per esempio: un governo "ottiene la fiducia" (non "viene eletto"); una pena "si sconta" (non "si serve"); di piu' morti si dice "le vittime sono quattro, secondo la polizia" (non "confermato il decesso").
 7. Controlla gli accordi di genere e di singolare e plurale.
-8. Niente virgolettati inventati, niente toni da clickbait. Se un testo finisce troncato, non completare la frase."""
+8. Niente virgolettati inventati, niente toni da clickbait. Se un testo finisce troncato, non completare la frase.
+9. Ogni frase deve dare un'informazione. Vietate le frasi vuote ("non sono stati forniti dettagli", "le indagini sono in corso" se e' l'unica cosa che dice, "la notizia e' in aggiornamento").
+10. Se i testi danno numeri diversi per la stessa cosa, usa quello piu' recente (guarda la data e l'ora di ogni fonte) e confermato. Se si parla di piu' episodi, mezzi o luoghi, non attribuire a uno solo il totale.
+11. Se ti viene indicato che il fatto e' di un giorno precedente, scrivi nel riassunto quando e' successo con giorno e data (per esempio "venerdi' 11 dicembre"), senza usare "oggi" o "ieri"."""
 
 _SCHEMA_POST = _oggetto(chi=S, cosa=S, perche=S, titolo=S, riassunto=S)
 
 
+GIORNI = ("lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica")
+MESI = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre")
+
+
+def giorno(d):
+    return f"{GIORNI[d.weekday()]} {d.day} {MESI[d.month - 1]}"
+
+
 def testo_fonti(fonti):
-    return "\n\n".join(f"FONTE {i} ({f['fonte']})\nTitolo: {f['titolo']}\nSommario: {f['riassunto'][:700]}" for i, f in enumerate(fonti, 1))
+    return "\n\n".join(f"FONTE {i} ({f['fonte']}" + (f", pubblicata {giorno(f['data'])} alle {f['data']:%H:%M}" if f.get("data") else "")
+                       + f")\nTitolo: {f['titolo']}\nSommario: {f['riassunto'][:700]}" for i, f in enumerate(fonti, 1))
 
 
 CORRETTORE = """Sei il correttore di bozze di un giornale italiano. Ricevi titolo e riassunto di una notizia.
@@ -88,7 +100,8 @@ def controlli_automatici(fonti, titolo, riassunto):
     origine = " ".join(f["titolo"] + " " + f["riassunto"] for f in fonti)
     scritto = titolo + " " + riassunto
     cifre = {n for n in numeri(" ".join(re.findall(r"\d[\d.,  ]*", scritto)))}
-    nuovi = sorted(cifre - numeri(origine))
+    date = {str(f["data"].day) for f in fonti if f.get("data")}
+    nuovi = sorted(cifre - numeri(origine) - date)
     if nuovi:
         errori.append("numeri che non sono nella fonte: " + ", ".join(nuovi))
     o = _parole(origine)
@@ -131,6 +144,9 @@ IMPROPRIE = (
     (r"confermat[oa] (il decesso|i decessi)", "non si 'conferma il decesso': scrivi quante sono le vittime e chi lo dice"),
     (r"\bserv(ire|irà|e|irebbe) [^.]{0,30}\b(anni|mesi) (di )?(prigione|carcere)", "una pena si sconta, non si 'serve'"),
     (r"\binclusi le\b|\binclusi la\b|\bincluse il\b", "accordo sbagliato (incluse le / inclusa la)"),
+    (r"non (sono|è|e') (ancora )?(stat[oaie] )?(forniti|fornite|rilasciati|resi noti|rese note|comunicati|comunicate|disponibili|not[ie])\b"
+     r"|non (ci sono|si hanno|si conoscono)[^.]{0,30}(dettagli|informazioni)|(notizia|situazione) (è )?in (continuo )?aggiornamento"
+     r"|(è stato|è stata) riportat[oa] nel contesto", "frase vuota che non dice nulla: toglila"),
 )
 
 
@@ -178,15 +194,52 @@ def rileggi(fonti, titolo, riassunto):
     return errori + nomi_senza_ruolo(titolo, riassunto)
 
 
-def redigi(fonti):
-    """fonti: lista di {fonte, titolo, riassunto}. Ritorna {titolo, riassunto, pubblicabile, errori, tentativi}."""
+def eufonica(t):
+    """"e esplosione" -> "ed esplosione"."""
+    return re.sub(r"\b([Ee]) (?!ed\b)(?=[eèéEÈÉ]\w|è\b)", r"\1d ", t)
+
+
+COERENZA = """Ricevi un POST e un elenco di NOTIZIE con data e ora. Alcune parlano dello stesso fatto del post, altre no: ignora quelle che parlano d'altro.
+Confronta i dati delle notizie sullo stesso fatto e compila:
+- nota: quali numeri o episodi diversi compaiono (vittime, feriti, cifre, mezzi colpiti, luoghi) e quale dato e' il piu' recente
+- errore: true se il post usa un numero superato o non confermato, se attribuisce a un solo episodio il totale di piu' episodi (o il contrario), o se tace un episodio che cambia il bilancio
+- chiaro: false se le notizie si contraddicono e non si capisce quale sia il dato piu' aggiornato e confermato
+Se tutte le notizie sullo stesso fatto concordano col post: errore false, chiaro true."""
+_SCHEMA_COERENZA = _oggetto(nota=S, errore={"type": "boolean"}, chiaro={"type": "boolean"})
+
+
+class DatiNonChiari(Exception):
+    pass
+
+
+def coerenza(correlate, titolo, riassunto):
+    r = _chiedi(COERENZA, "NOTIZIE\n" + testo_fonti(correlate) + f"\n\nPOST\nTitolo: {titolo}\nRiassunto: {riassunto}", _SCHEMA_COERENZA, 0.0)
+    if not r["chiaro"]:
+        raise DatiNonChiari("dati discordanti e non chiari: " + r["nota"])
+    return ["dati da correggere: " + r["nota"]] if r["errore"] else []
+
+
+def manca_quando(giorno_fatto, riassunto):
+    if not giorno_fatto:
+        return []
+    if re.search(r"\b(" + "|".join(GIORNI) + r")\b|\b\d{1,2}°? (" + "|".join(MESI) + r")\b", riassunto, re.I):
+        return []
+    return [f"il fatto non e' di oggi: scrivi nel riassunto quando e' successo (la prima notizia e' di {giorno_fatto})"]
+
+
+def redigi(fonti, correlate=None, giorno_fatto=None):
+    """fonti: lista di {fonte, titolo, riassunto, data}. correlate: tutte le notizie sullo stesso tema, per confrontare i dati.
+    giorno_fatto: testo del giorno se il fatto non e' di oggi. Ritorna {titolo, riassunto, pubblicabile, errori, tentativi}."""
     base = testo_fonti(fonti)
+    if giorno_fatto:
+        base += f"\n\nATTENZIONE: il fatto non e' di oggi. La prima notizia e' di {giorno_fatto}: scrivi nel riassunto quando e' successo."
     richiesta = base
     for t in range(1, TENTATIVI + 1):
         p = _chiedi(SCRITTURA, richiesta, _SCHEMA_POST, 0.1 if t == 1 else 0.3)
         c = _chiedi(CORRETTORE, f"Titolo: {p['titolo']}\nRiassunto: {p['riassunto']}", _oggetto(titolo=S, riassunto=S), 0.0)
-        titolo, riassunto = c["titolo"].strip().rstrip("."), c["riassunto"].strip()
-        errori = controlli_automatici(fonti, titolo, riassunto) or rileggi(fonti, titolo, riassunto)
+        titolo, riassunto = eufonica(c["titolo"].strip().rstrip(".")), eufonica(c["riassunto"].strip())
+        errori = controlli_automatici(fonti, titolo, riassunto) + manca_quando(giorno_fatto, riassunto)
+        errori = errori or rileggi(fonti, titolo, riassunto) or coerenza(correlate or fonti, titolo, riassunto)
         if not errori:
             break
         richiesta = (base + f"\n\nLa tua versione precedente era:\nTitolo: {titolo}\nRiassunto: {riassunto}\n"

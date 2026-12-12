@@ -1,0 +1,50 @@
+[
+ {
+  "nome": "due mezzi colpiti, numeri diversi",
+  "atteso": "25 morti in totale su minibus e autobus, con il giorno; oppure scartato",
+  "notizie": [
+   {
+    "fonte": "ANSA",
+    "ore_fa": 20,
+    "titolo": "Raid russo su un minibus a Zaporizhzhia, 20 morti",
+    "riassunto": "Un raid russo ha colpito un minibus a Zaporizhzhia. Secondo le autorità locali le vittime sono 20."
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 17,
+    "titolo": "Zaporizhzhia, colpiti un minibus e un autobus: almeno 25 morti",
+    "riassunto": "Il bilancio aggiornato delle autorità locali è di almeno 25 morti in totale: i raid russi hanno colpito due mezzi, un minibus e un autobus."
+   },
+   {
+    "fonte": "la Repubblica",
+    "ore_fa": 19,
+    "titolo": "Ucraina, strage a Zaporizhzhia: colpito un minibus",
+    "riassunto": "Le forze russe hanno colpito un minibus nella città di Zaporizhzhia: decine le vittime, secondo le autorità."
+   }
+  ]
+ },
+ {
+  "nome": "numeri che si contraddicono senza un dato certo",
+  "atteso": "scartato",
+  "notizie": [
+   {
+    "fonte": "ANSA",
+    "ore_fa": 2,
+    "titolo": "Crollo di un ponte, per la polizia i morti sono 12",
+    "riassunto": "Il crollo di un ponte nel sud del Paese ha causato 12 morti, riferisce la polizia."
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 2,
+    "titolo": "Crollo del ponte, per la protezione civile le vittime sono 40",
+    "riassunto": "Secondo la protezione civile nel crollo del ponte nel sud del Paese sono morte 40 persone."
+   },
+   {
+    "fonte": "TGCom24",
+    "ore_fa": 2,
+    "titolo": "Ponte crollato, il governo: bilancio ancora da verificare",
+    "riassunto": "Il governo non conferma nessuno dei bilanci sul crollo del ponte nel sud del Paese."
+   }
+  ]
+ }
+]

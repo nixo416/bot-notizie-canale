@@ -4,12 +4,15 @@ on:
   schedule:
     - cron: "3-59/10 * * * *"   # ogni 10 minuti, mai al minuto 0
       timezone: "Europe/Rome"
+  push:
+    branches: [main]
+    paths: [richiesta_prova.txt]   # prove lanciate dal PC: non pubblicano mai
   workflow_dispatch:
     inputs:
       modo:
         description: "prova e cinque non pubblicano nulla"
         type: choice
-        options: [prova, cinque, giro]
+        options: [prova, cinque, esame, giro]
         default: prova
 
 permissions:
@@ -22,7 +25,6 @@ concurrency:
 
 jobs:
   giro:
-    if: github.event_name == 'workflow_dispatch' || vars.PUBBLICA == 'on'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -40,16 +42,20 @@ jobs:
           restore-keys: feed-
       - name: Giro
         env:
-          PUBBLICA: ${{ vars.PUBBLICA }}
-          PAUSA_BREAKING: ${{ vars.PAUSA_BREAKING }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          MODO: ${{ inputs.modo || 'giro' }}
+          MODO: ${{ inputs.modo || (github.event_name == 'push' && 'file') || 'giro' }}
         shell: bash
         run: |
           # l'esito delle prove (mai dei giri veri) si salva nel ramo "stato" per poterlo leggere
-          if [ "$MODO" = "giro" ]; then python3 giro.py giro; else python3 giro.py "$MODO" 2>&1 | tee stato/ultima_prova.txt; fi
+          if [ "$MODO" = "file" ]; then
+            MODO="$(head -n1 richiesta_prova.txt | cut -d' ' -f1)"
+            case "$MODO" in prova|cinque|esame) ;; *) echo "modo non ammesso"; exit 1 ;; esac
+          fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then python3 giro.py giro 2>&1 | tee stato/ultimo_automatico.txt
+          elif [ "$MODO" = "giro" ]; then python3 giro.py giro
+          else python3 giro.py "$MODO" 2>&1 | tee stato/ultima_prova.txt; fi
       - name: Salva lo storico
         if: always()
         working-directory: stato

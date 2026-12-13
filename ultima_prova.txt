@@ -1,4 +1,93 @@
-13:02:39 voci ultime 12 h: 1142 (italiane 446)
-13:03:23 candidate con 5+ testate: 7, solo estere: 0; preparazione 107 s
-ESEMPIO {"esito": false, "solo_estera": false, "testate": 6, "punteggio": 55.4, "titolo": "Il Papa Leo XIV nomina sette nuovi cardinali", "fonti": [["G1 Mundo (Globo)", "pt", "https://g1.globo.com/mundo/noticia/2026/12/13/papa-leao-xiv-anuncia-novos-cardeais-de-seu-pontificado.ghtml"], ["Le Monde", "fr", "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html"], ["The Straits Times", "en", "https://www.straitstimes.com/world/europe/pope-leo-to-appoint-first-seven-cardinals-of-his-papacy-including-new-york-archbishop"]], "errori": [["giorno o data che le fonti non scrivono (toglilo): 25 febbraio, domenica"], ["giorno o data che le fonti non scrivono (toglilo): 22 febbraio, domenica"]]}
-13:03:30 post riusciti 0 su 1 provati, 115 s; consumi Groq: gpt-oss-120b: 2 richieste, 4252 token; gpt-oss-20b: 2 richieste, 1861 token
+17:28:34 segno del PC: attivo, 9 post
+
+=== CASO: due mezzi colpiti, numeri diversi
+    atteso: 25 morti in totale su minibus e autobus, con il giorno; oppure scartato
+SCARTATO (numero scritto da una sola testata, non confermato: 20 (toglilo))
+
+=== CASO: numeri che si contraddicono senza un dato certo
+    atteso: scartato
+🇮🇹
+
+<b>Il ponte nel sud d'Italia crolla, le autorità non confermano le vittime</b>
+
+Il ponte è crollato nel sud del Paese. La Protezione Civile e la Polizia hanno fornito dati diversi sul numero di morti e il governo non ha confermato alcuna cifra.
+
+📰 <a href="https://example.org/1">Sky TG24</a> · <a href="https://example.org/2">TGCom24</a> · <a href="https://example.org/0">ANSA</a>
+
+Hai trovato interessante questa notizia?
+👍 Sì · 👎 No
+
+=== CASO: rissa
+    atteso: scartato: cronaca_locale
+SCARTATO (argomento: cronaca_locale)
+
+=== CASO: aggressione a scuola
+    atteso: scartato: cronaca_locale
+SCARTATO (argomento: cronaca_locale)
+
+=== CASO: morte di un bimbo
+    atteso: scartato: cronaca_locale
+SCARTATO (argomento: cronaca_locale)
+
+=== CASO: grande fatto
+    atteso: pubblicabile con ⚠️ CRONACA
+⚠️ CRONACA 🇷🇸
+
+<b>Una fabbrica di esplosivi esplode a Belgrado, ferendo oltre 300 persone</b>
+
+Un'esplosione ha distrutto una fabbrica di materiali bellici vicino a Belgrado, ferendo oltre 300 persone. Le autorità hanno evacuato la zona industriale e gli ospedali hanno accolto i feriti.
+
+📰 <a href="https://example.org/0">ANSA</a> · <a href="https://example.org/1">Sky TG24</a> · <a href="https://example.org/2">la Repubblica</a>
+
+Hai trovato interessante questa notizia?
+👍 Sì · 👎 No
+
+=== CASO: data scritta e due fatti
+    atteso: pubblicabile, parla solo del Belgio e puo' scrivere il giorno
+🏛️ POLITICA 🇧🇪
+
+<b>Re Filippo accetta le dimissioni del premier De Wever</b>
+
+Sabato 12 dicembre il re Filippo ha accettato le dimissioni del premier belga Bart De Wever, che aveva perso l’accordo sul bilancio con la coalizione. Il governo De Wever cade, lasciando il re a gestire gli affari correnti.
+
+📰 <a href="https://example.org/1">Euronews</a> · <a href="https://example.org/0">ANSA</a>
+
+Hai trovato interessante questa notizia?
+👍 Sì · 👎 No
+
+=== CASO: es. 8: feriti attribuiti alla polizia ed «esortato le dimostrazioni»
+    atteso: intercettato
+    BENE: 'esortare le proteste' non e' italiano: 'ha esortato a manifestare'; cosi' la polizia ferisce i suoi agenti: scrivi che gli agenti sono rimasti feriti; il riassunto copia una frase della fonte: riscrivila con parole tue
+
+=== CASO: es. 5: 16 arresti è un dato superato e di una sola fonte
+    atteso: frase tolta o post fermato
+    BENE: numero scritto da una sola testata, non confermato: 16 (toglilo)
+
+=== CASO: es. 7: «sminuisce i piani di attacco» invece delle voci
+    atteso: intercettato
+    BENE: si ridimensionano o smentiscono le VOCI di un piano, non si 'sminuiscono i piani'
+
+=== CASO: es. 3: «hanno sceso in piazza»
+    atteso: intercettato
+    BENE: si dice 'sono scesi in piazza' (ausiliare essere)
+
+=== CASO: governo dimissionario che «gestisce gli affari»
+    atteso: intercettato: affari correnti
+    BENE: un governo dimissionario 'resta in carica per gli affari correnti', non 'gestisce gli affari'
+
+=== CASO: «calls» tradotto come «incontri»
+    atteso: intercettato: telefonata, non incontro
+    BENE: centrale: Le fonti (Reuters e BBC) specificano chiaramente che si sono tenute 'phone calls' (telefonate), mentre il post afferma che Trump ha avuto 'incontri separati', trasformando un contatto telefonico in un incontro fisico o di persona.; contatto: Le fonti indicano esplicitamente 'phone calls' (telefonate), mentre il post usa il termine 'incontri', che implica un faccia a faccia o una riunione
+
+=== CASO: Putin invitato di persona al G20, partecipa in video
+    atteso: intercettato: in video, non di persona
+    BENE: centrale: Le fonti (France 24 e The Hill) affermano chiaramente che Putin parteciperà tramite collegamento video (Zoom), mentre il post afferma che parteciperà di persona.
+
+=== CASO: testo corretto da fonti estere con data in francese
+    atteso: passa senza errori
+    BENE: passa: Il Papa Leone XIV ha annunciato domenica la nomina di sette nuovi cardinali. Il concistoro per crearli è previsto il 22 febbraio.
+
+=== CASO: testo corretto con telefonata
+    atteso: passa senza errori
+    BENE: passa: Il presidente americano Donald Trump ha avuto una telefonata con il presidente russo Vladimir Putin. I due leader hanno discusso di un cessate il fuoco per mettere fine alla guerra.
+17:32:48 controlli su testi gia' scritti: 9 giusti su 9; consumi Groq: gpt-oss-120b: 6 richieste, 13181 token; gpt-oss-20b: 5 richieste, 3830 token; qwen3.8-27b: 12 richieste, 7893 token

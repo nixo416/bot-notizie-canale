@@ -25,14 +25,29 @@
     "feriti",
     "morti",
     "serbia"
+   ],
+   [
+    "12",
+    "accord",
+    "alle",
+    "condon",
+    "ediliz",
+    "giuli",
+    "mesi",
+    "parere",
+    "raggiu",
+    "soprin"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-13",
-  "openai/gpt-oss-20b": 10,
-  "openai/gpt-oss-120b": 16,
-  "qwen/qwen3.8-27b": 22
+  "openai/gpt-oss-20b": 12,
+  "openai/gpt-oss-120b": 17,
+  "qwen/qwen3.8-27b": 23,
+  "limite:openai/gpt-oss-20b": 1000,
+  "limite:openai/gpt-oss-120b": 1000,
+  "limite:qwen/qwen3.8-27b": 1000
  },
  "avvisi": {},
  "scartate": [
@@ -95,6 +110,24 @@
     "noccio",
     "soffoc"
    ]
+  ]
+ ],
+ "argomenti": [
+  [
+   "2026-12-13T20:04:31+01:00",
+   [
+    "12",
+    "accord",
+    "alle",
+    "condon",
+    "ediliz",
+    "giuli",
+    "mesi",
+    "parere",
+    "raggiu",
+    "soprin"
+   ],
+   "politica"
   ]
  ]
 }

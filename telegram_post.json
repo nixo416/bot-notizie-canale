@@ -327,5 +327,70 @@
   "correzioni": [],
   "punteggio": 45.2,
   "testate": 3
+ },
+ {
+  "id": "tg-1797188678-23",
+  "message_id": 23,
+  "tipo": "breaking",
+  "quando": "2026-12-13T20:04:38+01:00",
+  "titolo": "Il ministro della Cultura Giuli approva 12 mesi di tempo per le soprintendenze sul condono edilizio",
+  "riassunto": "Il ministro della Cultura Alessandro Giuli ha confermato l’accordo sulla sanatoria edilizia, definito un’intesa ragionevole. I tecnici dei ministeri hanno stabilito che le soprintendenze avranno 12 mesi effettivi, a partire dalla richiesta del Comune, per rilasciare il loro parere. La misura sarà inserita con un emendamento nella legge di bilancio.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/politica/news/2026-12-13/condono-intesa-maggioranza-giuli-40410156/"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/economia/2026/12/13/condono-edilizio-2027-novita"
+   ],
+   [
+    "Open",
+    "https://www.open.online/2026/12/13/condono-accordo-governo-meloni-come-funzionera/"
+   ],
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/economia/news/condono_edilizio_accordo_giuli_cosa_cambia-9949214.html"
+   ],
+   [
+    "Il Sole 24 Ore",
+    "https://www.ilsole24ore.com/art/accordo-raggiunto-condono-c-e-parere-favorevole-giuli-AJmmQ4kC"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/economia/2026/12/13/news/condono_edilizio_parere_soprintendenze_manovra-425792647/"
+   ]
+  ],
+  "links": [
+   "https://www.repubblica.it/economia/2026/12/13/news/condono_edilizio_parere_soprintendenze_manovra-425792647/",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/13/accordo-raggiunto-sul-condono-ce-parere-favorevole-giuli_f0382d2a-d2b8-4186-a364-d9f82f145ac0.html",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/13/accordo-raggiunto-sul-condono-ce-parere-favorevole-giuli_5632d5c8-bdb3-4002-aad5-e30a530cb0b3.html",
+   "https://www.ilsole24ore.com/art/accordo-raggiunto-condono-c-e-parere-favorevole-giuli-AJmmQ4kC",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/13/soddisfazione-giuli-per-modifica-sul-condono-12-mesi-per-le-soprintendenze_f4f0b92b-799f-45c5-abd6-5e641f6a8cf8.html",
+   "https://www.quotidiano.net/economia/condono-la-maggioranza-trova-laccordo-alle-soprintendenze-12-mesi-effettivi-per-valutare-le-pratiche-fk2olm49",
+   "https://www.tgcom24.mediaset.it/politica/condono-edilizio-maggioranza-raggiunge-accordo-via-libera-giuli_120101602-202602k.shtml",
+   "https://www.open.online/2026/12/13/condono-accordo-governo-meloni-come-funzionera/",
+   "https://www.ilmessaggero.it/economia/news/condono_edilizio_accordo_giuli_cosa_cambia-9949214.html",
+   "https://www.agi.it/politica/news/2026-12-13/condono-intesa-maggioranza-giuli-40410156/",
+   "https://www.repubblica.it/economia/2026/12/13/news/condono_edilizio_parere_soprintendenze_manovra-425792647/?rss",
+   "https://tg24.sky.it/economia/2026/12/13/condono-edilizio-2027-novita"
+  ],
+  "firma": [
+   "12",
+   "accord",
+   "alle",
+   "condon",
+   "ediliz",
+   "giuli",
+   "mesi",
+   "parere",
+   "raggiu",
+   "soprin"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA\n\n<b>Il ministro della Cultura Giuli approva 12 mesi di tempo per le soprintendenze sul condono edilizio</b>\n\nIl ministro della Cultura Alessandro Giuli ha confermato l’accordo sulla sanatoria edilizia, definito un’intesa ragionevole. I tecnici dei ministeri hanno stabilito che le soprintendenze avranno 12 mesi effettivi, a partire dalla richiesta del Comune, per rilasciare il loro parere. La misura sarà inserita con un emendamento nella legge di bilancio.\n\n📰 <a href=\"https://www.agi.it/politica/news/2026-12-13/condono-intesa-maggioranza-giuli-40410156/\">AGI</a> · <a href=\"https://tg24.sky.it/economia/2026/12/13/condono-edilizio-2027-novita\">Sky TG24</a> · <a href=\"https://www.open.online/2026/12/13/condono-accordo-governo-meloni-come-funzionera/\">Open</a> · <a href=\"https://www.ilmessaggero.it/economia/news/condono_edilizio_accordo_giuli_cosa_cambia-9949214.html\">Il Messaggero</a> · <a href=\"https://www.ilsole24ore.com/art/accordo-raggiunto-condono-c-e-parere-favorevole-giuli-AJmmQ4kC\">Il Sole 24 Ore</a> · <a href=\"https://www.repubblica.it/economia/2026/12/13/news/condono_edilizio_parere_soprintendenze_manovra-425792647/\">la Repubblica</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 9
  }
 ]

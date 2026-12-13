@@ -17,3 +17,4 @@
 13/12 20:04 | giro | fonti 146/147 | ultim'ora ok | PUBBLICATA ultim'ora «Il ministro della Cultura Giuli approva 12 mesi di tempo per le soprin» | in pausa | gpt-oss-120b=17 gpt-oss-20b=12 qwen3.8-27b=23 | 45 s
 13/12 20:14 | giro | fonti 146/147 | in pausa | 15 s
 13/12 20:15 | giro | fonti 137/147 | in pausa | 17 s
+13/12 20:24 | giro | fonti 146/147 | in pausa | 16 s

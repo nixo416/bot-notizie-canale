@@ -235,5 +235,51 @@
   "correzioni": [],
   "punteggio": 41.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1797145173-17",
+  "message_id": 17,
+  "tipo": "normale",
+  "quando": "2026-12-13T07:59:33+01:00",
+  "titolo": "Il presidente degli USA Donald Trump esorta Zelensky a trovare un accordo",
+  "riassunto": "Donald Trump ha riferito ai media di una telefonata tesa avuta venerdì con il presidente ucraino Volodymyr Zelensky, affermando che quest'ultimo deve trovare un accordo per evitare ulteriori morti. Trump ha aggiunto che, se non lo farà, continuerà a causare la morte di molte persone. Ha inoltre annunciato che Vladimir Putin parteciperà in collegamento via Zoom al G20 di Miami la prossima settimana.",
+  "fonti": [
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-13-dicembre_120066271-202602k.shtml"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/13/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "ANSA Mondo",
+    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_154c9589-beb7-4362-b97a-9d7c9a6dd336.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_05e51085-488c-4d9b-94c8-dc6580627ee7.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_154c9589-beb7-4362-b97a-9d7c9a6dd336.html",
+   "https://tg24.sky.it/mondo/2026/12/13/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-13-dicembre_120066271-202602k.shtml"
+  ],
+  "firma": [
+   "accord",
+   "deve",
+   "guerra",
+   "piu",
+   "propen",
+   "putin",
+   "trovar",
+   "trump",
+   "ucrain",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇺🇦\n\n<b>Il presidente degli USA Donald Trump esorta Zelensky a trovare un accordo</b>\n\nDonald Trump ha riferito ai media di una telefonata tesa avuta venerdì con il presidente ucraino Volodymyr Zelensky, affermando che quest'ultimo deve trovare un accordo per evitare ulteriori morti. Trump ha aggiunto che, se non lo farà, continuerà a causare la morte di molte persone. Ha inoltre annunciato che Vladimir Putin parteciperà in collegamento via Zoom al G20 di Miami la prossima settimana.\n\n📰 <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-13-dicembre_120066271-202602k.shtml\">TGCom24</a> · <a href=\"https://tg24.sky.it/mondo/2026/12/13/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_154c9589-beb7-4362-b97a-9d7c9a6dd336.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 46.8,
+  "testate": 3
  }
 ]

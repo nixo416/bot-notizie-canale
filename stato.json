@@ -15,8 +15,27 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-13"
+  "giorno": "2026-12-13",
+  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-120b": 3,
+  "qwen/qwen3.8-27b": 6
  },
  "avvisi": {},
- "scartate": []
+ "scartate": [
+  [
+   "2026-12-13T07:59:32+01:00",
+   [
+    "accord",
+    "deve",
+    "guerra",
+    "piu",
+    "propen",
+    "putin",
+    "trovar",
+    "trump",
+    "ucrain",
+    "zelens"
+   ]
+  ]
+ ]
 }

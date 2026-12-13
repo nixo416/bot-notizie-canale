@@ -1,0 +1,1670 @@
+{
+ "quando": "2026-12-13T11:45:12+00:00",
+ "secondi_fonti": 62.5,
+ "fonti": [
+  {
+   "id": "ansa_top",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 10,
+   "ore12": 10
+  },
+  {
+   "id": "ansa_cronaca",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.49,
+   "voci": 107,
+   "ore12": 15
+  },
+  {
+   "id": "ansa_economia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.36,
+   "voci": 12,
+   "ore12": 2
+  },
+  {
+   "id": "ansa_politica",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 15,
+   "ore12": 2
+  },
+  {
+   "id": "ansa_mondo",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.38,
+   "voci": 31,
+   "ore12": 10
+  },
+  {
+   "id": "ansa_sport",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 32,
+   "ore12": 8
+  },
+  {
+   "id": "ansa_cultura",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.59,
+   "voci": 126,
+   "ore12": 4
+  },
+  {
+   "id": "ansa_europa",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 12,
+   "ore12": 0
+  },
+  {
+   "id": "ansa_lombardia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 35,
+   "ore12": 2
+  },
+  {
+   "id": "ansa_lazio",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.28,
+   "voci": 31,
+   "ore12": 3
+  },
+  {
+   "id": "ansa_campania",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.39,
+   "voci": 58,
+   "ore12": 3
+  },
+  {
+   "id": "ansa_sicilia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 29,
+   "ore12": 6
+  },
+  {
+   "id": "ansa_veneto",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 23,
+   "ore12": 3
+  },
+  {
+   "id": "ansa_piemonte",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.44,
+   "voci": 36,
+   "ore12": 5
+  },
+  {
+   "id": "ansa_emiliaromagna",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.45,
+   "voci": 27,
+   "ore12": 4
+  },
+  {
+   "id": "ansa_toscana",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 17,
+   "ore12": 2
+  },
+  {
+   "id": "ansa_puglia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.44,
+   "voci": 21,
+   "ore12": 5
+  },
+  {
+   "id": "ansa_liguria",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.44,
+   "voci": 37,
+   "ore12": 2
+  },
+  {
+   "id": "ansa_sardegna",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.68,
+   "voci": 21,
+   "ore12": 4
+  },
+  {
+   "id": "ansa_calabria",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.66,
+   "voci": 35,
+   "ore12": 0
+  },
+  {
+   "id": "ansa_marche",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.55,
+   "voci": 61,
+   "ore12": 4
+  },
+  {
+   "id": "ansa_abruzzo",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.67,
+   "voci": 62,
+   "ore12": 1
+  },
+  {
+   "id": "ansa_friuliveneziagiulia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 54,
+   "ore12": 4
+  },
+  {
+   "id": "ansa_umbria",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.78,
+   "voci": 39,
+   "ore12": 5
+  },
+  {
+   "id": "ansa_basilicata",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.1,
+   "voci": 93,
+   "ore12": 0
+  },
+  {
+   "id": "ansa_molise",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.37,
+   "voci": 24,
+   "ore12": 2
+  },
+  {
+   "id": "ansa_trentino",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.38,
+   "voci": 28,
+   "ore12": 1
+  },
+  {
+   "id": "agi",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.48,
+   "voci": 20,
+   "ore12": 14
+  },
+  {
+   "id": "agi_cronaca",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.47,
+   "voci": 20,
+   "ore12": 5
+  },
+  {
+   "id": "agi_economia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.17,
+   "voci": 20,
+   "ore12": 0
+  },
+  {
+   "id": "agi_estero",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.49,
+   "voci": 20,
+   "ore12": 8
+  },
+  {
+   "id": "adnkronos",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.5,
+   "voci": 20,
+   "ore12": 20
+  },
+  {
+   "id": "adnkronos_cronaca",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.49,
+   "voci": 20,
+   "ore12": 10
+  },
+  {
+   "id": "italpress",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 30,
+   "ore12": 18
+  },
+  {
+   "id": "rainews",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.24,
+   "voci": 40,
+   "ore12": 40
+  },
+  {
+   "id": "rainews_politica",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.27,
+   "voci": 41,
+   "ore12": 4
+  },
+  {
+   "id": "rainews_cronaca",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.29,
+   "voci": 41,
+   "ore12": 10
+  },
+  {
+   "id": "rainews_esteri",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.33,
+   "voci": 41,
+   "ore12": 12
+  },
+  {
+   "id": "rainews_sport",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 5.74,
+   "voci": 41,
+   "ore12": 1
+  },
+  {
+   "id": "skytg24",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.1,
+   "voci": 100,
+   "ore12": 44
+  },
+  {
+   "id": "tgcom24",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 30,
+   "ore12": 22
+  },
+  {
+   "id": "tgcom24_cronaca",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.16,
+   "voci": 30,
+   "ore12": 8
+  },
+  {
+   "id": "tgcom24_economia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 30,
+   "ore12": 0
+  },
+  {
+   "id": "tgcom24_mondo",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 30,
+   "ore12": 13
+  },
+  {
+   "id": "tgcom24_politica",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.16,
+   "voci": 30,
+   "ore12": 1
+  },
+  {
+   "id": "tgcom24_sport",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 30,
+   "ore12": 0
+  },
+  {
+   "id": "euronews_it",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.49,
+   "voci": 50,
+   "ore12": 26
+  },
+  {
+   "id": "repubblica",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.27,
+   "voci": 30,
+   "ore12": 17
+  },
+  {
+   "id": "repubblica_cronaca",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.26,
+   "voci": 25,
+   "ore12": 8
+  },
+  {
+   "id": "repubblica_economia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.25,
+   "voci": 25,
+   "ore12": 8
+  },
+  {
+   "id": "repubblica_esteri",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.35,
+   "voci": 25,
+   "ore12": 10
+  },
+  {
+   "id": "repubblica_politica",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.26,
+   "voci": 25,
+   "ore12": 6
+  },
+  {
+   "id": "repubblica_salute",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.3,
+   "voci": 25,
+   "ore12": 0
+  },
+  {
+   "id": "repubblica_scienze",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.23,
+   "voci": 2,
+   "ore12": 0
+  },
+  {
+   "id": "repubblica_tecnologia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.28,
+   "voci": 25,
+   "ore12": 0
+  },
+  {
+   "id": "repubblica_ambiente",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.18,
+   "voci": 25,
+   "ore12": 0
+  },
+  {
+   "id": "ilmessaggero",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.58,
+   "voci": 20,
+   "ore12": 13
+  },
+  {
+   "id": "sole24ore",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.21,
+   "voci": 11,
+   "ore12": 4
+  },
+  {
+   "id": "sole24ore_economia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.23,
+   "voci": 12,
+   "ore12": 1
+  },
+  {
+   "id": "sole24ore_mondo",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.24,
+   "voci": 8,
+   "ore12": 5
+  },
+  {
+   "id": "domani",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 100,
+   "ore12": 11
+  },
+  {
+   "id": "ilmanifesto",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.35,
+   "voci": 50,
+   "ore12": 0
+  },
+  {
+   "id": "quotidiano_net",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.51,
+   "voci": 100,
+   "ore12": 50
+  },
+  {
+   "id": "open",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.2,
+   "voci": 12,
+   "ore12": 12
+  },
+  {
+   "id": "money_it",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.32,
+   "voci": 76,
+   "ore12": 2
+  },
+  {
+   "id": "laverita",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 10,
+   "ore12": 10
+  },
+  {
+   "id": "lettera43",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.84,
+   "voci": 50,
+   "ore12": 1
+  },
+  {
+   "id": "carlino",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.02,
+   "voci": 100,
+   "ore12": 100
+  },
+  {
+   "id": "nazione",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.96,
+   "voci": 100,
+   "ore12": 100
+  },
+  {
+   "id": "giorno",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.61,
+   "voci": 100,
+   "ore12": 68
+  },
+  {
+   "id": "gazzettino",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.48,
+   "voci": 20,
+   "ore12": 17
+  },
+  {
+   "id": "mattino",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.89,
+   "voci": 20,
+   "ore12": 18
+  },
+  {
+   "id": "giornaledisicilia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.69,
+   "voci": 120,
+   "ore12": 9
+  },
+  {
+   "id": "gazzettadelsud",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.46,
+   "voci": 120,
+   "ore12": 20
+  },
+  {
+   "id": "ladige",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 100,
+   "ore12": 20
+  },
+  {
+   "id": "quotidianodipuglia",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.47,
+   "voci": 20,
+   "ore12": 11
+  },
+  {
+   "id": "gazzettamezzogiorno",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.11,
+   "voci": 45,
+   "ore12": 13
+  },
+  {
+   "id": "ilsecoloxix2",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.41,
+   "voci": 15,
+   "ore12": 8
+  },
+  {
+   "id": "corrieresport",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.28,
+   "voci": 30,
+   "ore12": 27
+  },
+  {
+   "id": "tuttosport",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.24,
+   "voci": 30,
+   "ore12": 27
+  },
+  {
+   "id": "bbc_world",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 28,
+   "ore12": 9
+  },
+  {
+   "id": "bbc_europe",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.18,
+   "voci": 30,
+   "ore12": 2
+  },
+  {
+   "id": "bbc_middle_east",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 28,
+   "ore12": 0
+  },
+  {
+   "id": "bbc_asia",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.21,
+   "voci": 17,
+   "ore12": 2
+  },
+  {
+   "id": "bbc_africa",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.22,
+   "voci": 31,
+   "ore12": 1
+  },
+  {
+   "id": "bbc_business",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 54,
+   "ore12": 5
+  },
+  {
+   "id": "bbc_us_and_canada",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 28,
+   "ore12": 3
+  },
+  {
+   "id": "bbc_latin_america",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.21,
+   "voci": 17,
+   "ore12": 0
+  },
+  {
+   "id": "bbc_science_and_environment",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.16,
+   "voci": 42,
+   "ore12": 1
+  },
+  {
+   "id": "bbc_health",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.23,
+   "voci": 55,
+   "ore12": 4
+  },
+  {
+   "id": "bbc_technology",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 21,
+   "ore12": 0
+  },
+  {
+   "id": "aljazeera",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.04,
+   "voci": 25,
+   "ore12": 25
+  },
+  {
+   "id": "guardian_world",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 45,
+   "ore12": 16
+  },
+  {
+   "id": "guardian_europe-news",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 21,
+   "ore12": 7
+  },
+  {
+   "id": "guardian_us-news",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 33,
+   "ore12": 6
+  },
+  {
+   "id": "guardian_middleeast",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.38,
+   "voci": 20,
+   "ore12": 0
+  },
+  {
+   "id": "guardian_business",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.31,
+   "voci": 20,
+   "ore12": 0
+  },
+  {
+   "id": "guardian_science",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.16,
+   "voci": 27,
+   "ore12": 1
+  },
+  {
+   "id": "guardian_environment",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.18,
+   "voci": 34,
+   "ore12": 2
+  },
+  {
+   "id": "guardian_italy",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 20,
+   "ore12": 0
+  },
+  {
+   "id": "guardian_global-development",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.17,
+   "voci": 44,
+   "ore12": 0
+  },
+  {
+   "id": "guardian_technology",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.33,
+   "voci": 36,
+   "ore12": 2
+  },
+  {
+   "id": "dw",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.27,
+   "voci": 142,
+   "ore12": 11
+  },
+  {
+   "id": "france24",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 24,
+   "ore12": 12
+  },
+  {
+   "id": "france24_fr",
+   "lingua": "fr",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 24,
+   "ore12": 18
+  },
+  {
+   "id": "npr_world",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 10,
+   "ore12": 2
+  },
+  {
+   "id": "npr_news",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 10,
+   "ore12": 5
+  },
+  {
+   "id": "politico_eu",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 10,
+   "ore12": 3
+  },
+  {
+   "id": "euronews_en",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.16,
+   "voci": 50,
+   "ore12": 18
+  },
+  {
+   "id": "nyt_world",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 56,
+   "ore12": 8
+  },
+  {
+   "id": "nyt_business",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 49,
+   "ore12": 5
+  },
+  {
+   "id": "wapo_world",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 8.21,
+   "voci": 17,
+   "ore12": 1
+  },
+  {
+   "id": "cbs_world",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 30,
+   "ore12": 2
+  },
+  {
+   "id": "abc_intl",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.25,
+   "voci": 25,
+   "ore12": 7
+  },
+  {
+   "id": "nbc_world",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 25,
+   "ore12": 0
+  },
+  {
+   "id": "thehill",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.25,
+   "voci": 100,
+   "ore12": 9
+  },
+  {
+   "id": "bloomberg",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.24,
+   "voci": 16,
+   "ore12": 4
+  },
+  {
+   "id": "bloomberg_markets",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.29,
+   "voci": 20,
+   "ore12": 10
+  },
+  {
+   "id": "ft",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.25,
+   "voci": 25,
+   "ore12": 17
+  },
+  {
+   "id": "economist",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.09,
+   "voci": 300,
+   "ore12": 0
+  },
+  {
+   "id": "euractiv",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.54,
+   "voci": 100,
+   "ore12": 4
+  },
+  {
+   "id": "euobserver",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.79,
+   "voci": 20,
+   "ore12": 1
+  },
+  {
+   "id": "lemonde",
+   "lingua": "fr",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 16,
+   "ore12": 16
+  },
+  {
+   "id": "lemonde_intl",
+   "lingua": "fr",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 20,
+   "ore12": 13
+  },
+  {
+   "id": "lefigaro",
+   "lingua": "fr",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.12,
+   "voci": 20,
+   "ore12": 4
+  },
+  {
+   "id": "franceinfo",
+   "lingua": "fr",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 32,
+   "ore12": 29
+  },
+  {
+   "id": "franceinfo_monde",
+   "lingua": "fr",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.16,
+   "voci": 19,
+   "ore12": 8
+  },
+  {
+   "id": "elmundo",
+   "lingua": "es",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 20,
+   "ore12": 14
+  },
+  {
+   "id": "elmundo_intl",
+   "lingua": "es",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 49,
+   "ore12": 10
+  },
+  {
+   "id": "spiegel_intl",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.54,
+   "voci": 20,
+   "ore12": 0
+  },
+  {
+   "id": "spiegel",
+   "lingua": "de",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.53,
+   "voci": 30,
+   "ore12": 30
+  },
+  {
+   "id": "tagesschau",
+   "lingua": "de",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.5,
+   "voci": 65,
+   "ore12": 23
+  },
+  {
+   "id": "tagesschau_ausland",
+   "lingua": "de",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.53,
+   "voci": 70,
+   "ore12": 7
+  },
+  {
+   "id": "kyivindependent",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.19,
+   "voci": 15,
+   "ore12": 8
+  },
+  {
+   "id": "ukrpravda",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 20,
+   "ore12": 12
+  },
+  {
+   "id": "notesfrompoland",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 12,
+   "ore12": 0
+  },
+  {
+   "id": "telegraph",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 120,
+   "ore12": 0
+  },
+  {
+   "id": "skynews",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.11,
+   "voci": 10,
+   "ore12": 3
+  },
+  {
+   "id": "rte",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.23,
+   "voci": 20,
+   "ore12": 14
+  },
+  {
+   "id": "rferl",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.12,
+   "voci": 20,
+   "ore12": 1
+  },
+  {
+   "id": "jpost",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.13,
+   "voci": 26,
+   "ore12": 19
+  },
+  {
+   "id": "mee",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 20,
+   "ore12": 20
+  },
+  {
+   "id": "thenational",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.13,
+   "voci": 100,
+   "ore12": 23
+  },
+  {
+   "id": "scmp",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.5,
+   "voci": 50,
+   "ore12": 36
+  },
+  {
+   "id": "straitstimes",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.19,
+   "voci": 50,
+   "ore12": 33
+  },
+  {
+   "id": "cna",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 20,
+   "ore12": 17
+  },
+  {
+   "id": "hindustantimes",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.09,
+   "voci": 100,
+   "ore12": 35
+  },
+  {
+   "id": "timesofindia",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 20,
+   "ore12": 20
+  },
+  {
+   "id": "dawn",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 29,
+   "ore12": 28
+  },
+  {
+   "id": "koreaherald",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.98,
+   "voci": 50,
+   "ore12": 7
+  },
+  {
+   "id": "koreatimes",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.12,
+   "voci": 10,
+   "ore12": 10
+  },
+  {
+   "id": "scmp_asia",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.52,
+   "voci": 50,
+   "ore12": 6
+  },
+  {
+   "id": "africanews",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 50,
+   "ore12": 3
+  },
+  {
+   "id": "mailguardian",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.09,
+   "voci": 50,
+   "ore12": 0
+  },
+  {
+   "id": "dailymaverick",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.09,
+   "voci": 52,
+   "ore12": 7
+  },
+  {
+   "id": "globo",
+   "lingua": "pt",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.23,
+   "voci": 100,
+   "ore12": 12
+  },
+  {
+   "id": "batimes",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.15,
+   "voci": 100,
+   "ore12": 2
+  },
+  {
+   "id": "mercopress",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 10,
+   "ore12": 2
+  },
+  {
+   "id": "abc_au",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.27,
+   "voci": 25,
+   "ore12": 18
+  },
+  {
+   "id": "cgtn",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.1,
+   "voci": 50,
+   "ore12": 3
+  },
+  {
+   "id": "anadolu",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.84,
+   "voci": 30,
+   "ore12": 11
+  },
+  {
+   "id": "trt",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 100,
+   "ore12": 12
+  },
+  {
+   "id": "foreignpolicy",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.06,
+   "voci": 25,
+   "ore12": 0
+  },
+  {
+   "id": "foreignaffairs",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 20,
+   "ore12": 0
+  },
+  {
+   "id": "atlanticcouncil",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 100,
+   "ore12": 0
+  },
+  {
+   "id": "limes",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 1.07,
+   "voci": 20,
+   "ore12": 0
+  },
+  {
+   "id": "lowy",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.17,
+   "voci": 50,
+   "ore12": 0
+  },
+  {
+   "id": "gnn",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.22,
+   "voci": 50,
+   "ore12": 0
+  },
+  {
+   "id": "rtbc",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.08,
+   "voci": 10,
+   "ore12": 0
+  },
+  {
+   "id": "optimistdaily",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.12,
+   "voci": 10,
+   "ore12": 0
+  },
+  {
+   "id": "upworthy",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.17,
+   "voci": 10,
+   "ore12": 5
+  },
+  {
+   "id": "sunnyskyz",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.28,
+   "voci": 40,
+   "ore12": 0
+  },
+  {
+   "id": "sciencedaily",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 60,
+   "ore12": 4
+  },
+  {
+   "id": "sciencedaily_health",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.05,
+   "voci": 60,
+   "ore12": 3
+  },
+  {
+   "id": "physorg",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.13,
+   "voci": 30,
+   "ore12": 2
+  },
+  {
+   "id": "medicalxpress",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.13,
+   "voci": 30,
+   "ore12": 1
+  },
+  {
+   "id": "nasa",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 10,
+   "ore12": 1
+  },
+  {
+   "id": "nature",
+   "lingua": "en",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.09,
+   "voci": 75,
+   "ore12": 0
+  },
+  {
+   "id": "focus",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.07,
+   "voci": 30,
+   "ore12": 3
+  },
+  {
+   "id": "greenreport",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 2.86,
+   "voci": 10,
+   "ore12": 0
+  },
+  {
+   "id": "rinnovabili",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 0.75,
+   "voci": 10,
+   "ore12": 0
+  },
+  {
+   "id": "galileo",
+   "lingua": "it",
+   "stato": "ok",
+   "errore": "",
+   "s": 2.16,
+   "voci": 10,
+   "ore12": 0
+  }
+ ],
+ "groq": {
+  "openai/gpt-oss-120b": {
+   "x-ratelimit-limit-requests": "1000",
+   "x-ratelimit-limit-tokens": "8000",
+   "x-ratelimit-remaining-requests": "999",
+   "x-ratelimit-remaining-tokens": "7908",
+   "x-ratelimit-reset-requests": "1m26.4s",
+   "x-ratelimit-reset-tokens": "690ms"
+  },
+  "qwen/qwen3.8-27b": {
+   "x-ratelimit-limit-requests": "1000",
+   "x-ratelimit-limit-tokens": "8000",
+   "x-ratelimit-remaining-requests": "999",
+   "x-ratelimit-remaining-tokens": "7967",
+   "x-ratelimit-reset-requests": "1m26.4s",
+   "x-ratelimit-reset-tokens": "247ms"
+  },
+  "openai/gpt-oss-20b": {
+   "x-ratelimit-limit-requests": "1000",
+   "x-ratelimit-limit-tokens": "8000",
+   "x-ratelimit-remaining-requests": "999",
+   "x-ratelimit-remaining-tokens": "7908",
+   "x-ratelimit-reset-requests": "1m26.4s",
+   "x-ratelimit-reset-tokens": "690ms"
+  }
+ }
+}

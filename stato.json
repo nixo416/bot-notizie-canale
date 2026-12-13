@@ -16,25 +16,40 @@
  },
  "quota": {
   "giorno": "2026-12-13",
-  "openai/gpt-oss-20b": 2,
-  "openai/gpt-oss-120b": 3,
-  "qwen/qwen3.8-27b": 6
+  "openai/gpt-oss-20b": 6,
+  "openai/gpt-oss-120b": 11,
+  "qwen/qwen3.8-27b": 15
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-13T07:59:32+01:00",
+   "2026-12-13T15:02:47+01:00",
    [
-    "accord",
-    "deve",
-    "guerra",
-    "piu",
-    "propen",
-    "putin",
-    "trovar",
-    "trump",
-    "ucrain",
-    "zelens"
+    "11",
+    "13",
+    "800",
+    "esplos",
+    "fabbri",
+    "feriti",
+    "giorni",
+    "lutto",
+    "morti",
+    "serbia"
+   ]
+  ],
+  [
+   "2026-12-13T15:03:33+01:00",
+   [
+    "22",
+    "agrico",
+    "all",
+    "annunc",
+    "cardin",
+    "febbra",
+    "italia",
+    "nuovi",
+    "papa",
+    "sette"
    ]
   ]
  ]

@@ -281,5 +281,51 @@
   "correzioni": [],
   "punteggio": 46.8,
   "testate": 3
+ },
+ {
+  "id": "tg-1797170614-20",
+  "message_id": 20,
+  "tipo": "normale",
+  "quando": "2026-12-13T15:03:34+01:00",
+  "titolo": "Papa Leone XIV annuncia sette nuovi cardinali, incluso l'italiano Iannone",
+  "riassunto": "Durante l'Angelus del 13 dicembre il Papa ha comunicato che il 22 febbraio, al concistoro già fissato, saranno creati sette nuovi membri del collegio cardinalizio. Tra i nominati figura l'italiano monsignor Filippo Iannone, prefetto del Dicastero dei Vescovi. L'annuncio è stato fatto dal Pontefice stesso.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/13/nuovi-cardinali-chi-sono-papa-leone"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/video/2026/12/lappello-del-papa-con-gli-agricoltori-italiani-pace-e-pane-a-febbraio-7-nuovi-cardinali-aa1860f7-087c-4399-b188-2148c44dd585.html"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_00b379d9-aeaa-4abd-8602-c60eb6a3fa73.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_00b379d9-aeaa-4abd-8602-c60eb6a3fa73.html",
+   "https://www.rainews.it/articoli/2026/12/lannuncio-del-papa-allangelus-il-22-febbraio-saranno-creati-7-nuovi-cardinali-17a68dac-2bb4-4cd2-b93f-22db4fc7a927.html",
+   "https://www.rainews.it/video/2026/12/lappello-del-papa-con-gli-agricoltori-italiani-pace-e-pane-a-febbraio-7-nuovi-cardinali-aa1860f7-087c-4399-b188-2148c44dd585.html",
+   "https://tg24.sky.it/mondo/2026/12/13/nuovi-cardinali-chi-sono-papa-leone"
+  ],
+  "firma": [
+   "22",
+   "agrico",
+   "all",
+   "annunc",
+   "cardin",
+   "febbra",
+   "italia",
+   "nuovi",
+   "papa",
+   "sette"
+  ],
+  "html": "🏛️ POLITICA 🇮🇹\n\n<b>Papa Leone XIV annuncia sette nuovi cardinali, incluso l'italiano Iannone</b>\n\nDurante l'Angelus del 13 dicembre il Papa ha comunicato che il 22 febbraio, al concistoro già fissato, saranno creati sette nuovi membri del collegio cardinalizio. Tra i nominati figura l'italiano monsignor Filippo Iannone, prefetto del Dicastero dei Vescovi. L'annuncio è stato fatto dal Pontefice stesso.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/13/nuovi-cardinali-chi-sono-papa-leone\">Sky TG24</a> · <a href=\"https://www.rainews.it/video/2026/12/lappello-del-papa-con-gli-agricoltori-italiani-pace-e-pane-a-febbraio-7-nuovi-cardinali-aa1860f7-087c-4399-b188-2148c44dd585.html\">Rai News</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_00b379d9-aeaa-4abd-8602-c60eb6a3fa73.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 45.2,
+  "testate": 3
  }
 ]

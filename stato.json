@@ -12,13 +12,27 @@
     "shutdo",
     "usa"
    ]
+  ],
+  "2026-12-13-breaking": [
+   [
+    "13",
+    "1700",
+    "800",
+    "baric",
+    "boati",
+    "esplos",
+    "fabbri",
+    "feriti",
+    "morti",
+    "serbia"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-13",
-  "openai/gpt-oss-20b": 6,
-  "openai/gpt-oss-120b": 11,
-  "qwen/qwen3.8-27b": 15
+  "openai/gpt-oss-20b": 10,
+  "openai/gpt-oss-120b": 16,
+  "qwen/qwen3.8-27b": 22
  },
  "avvisi": {},
  "scartate": [
@@ -50,6 +64,36 @@
     "nuovi",
     "papa",
     "sette"
+   ]
+  ],
+  [
+   "2026-12-13T17:03:53+01:00",
+   [
+    "arma",
+    "colpi",
+    "dell",
+    "duplic",
+    "figlio",
+    "fuoco",
+    "nuores",
+    "omicid",
+    "padre",
+    "uccisi"
+   ]
+  ],
+  [
+   "2026-12-13T17:04:00+01:00",
+   [
+    "18",
+    "bimbo",
+    "bolzan",
+    "inutil",
+    "mesi",
+    "morto",
+    "muore",
+    "nicolo",
+    "noccio",
+    "soffoc"
    ]
   ]
  ]

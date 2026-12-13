@@ -392,5 +392,65 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 9
+ },
+ {
+  "id": "tg-1797197057-24",
+  "message_id": 24,
+  "tipo": "normale",
+  "quando": "2026-12-13T22:24:17+01:00",
+  "titolo": "Il premier britannico Burnham affronterà Putin al G20 di Miami",
+  "riassunto": "Il primo ministro del Regno Unito, Andy Burnham, ha affermato che, qualora Vladimir Putin si colleghi al vertice G20 a Miami tramite video, resterà nella sala e lo interrogherà sulla guerra in Ucraina, chiedendo un cessate il fuoco. Burnham vuole denunciare l'invasione russa e spingere per la fine delle ostilità.",
+  "fonti": [
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/usa-g20-xi-arrivato-miami_120100652-202602k.shtml"
+   ],
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20"
+   ],
+   [
+    "Politico Europe",
+    "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+   ],
+   [
+    "Financial Times",
+    "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1"
+   ]
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump",
+   "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+   "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "https://www.straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20",
+   "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
+   "https://www.tgcom24.mediaset.it/mondo/usa-g20-xi-arrivato-miami_120100652-202602k.shtml"
+  ],
+  "firma": [
+   "affron",
+   "arriva",
+   "boicot",
+   "burnha",
+   "cerche",
+   "g20",
+   "putin",
+   "sull",
+   "ucrain",
+   "videoc"
+  ],
+  "html": "🌍 GEOPOLITICA 🇬🇧\n\n<b>Il premier britannico Burnham affronterà Putin al G20 di Miami</b>\n\nIl primo ministro del Regno Unito, Andy Burnham, ha affermato che, qualora Vladimir Putin si colleghi al vertice G20 a Miami tramite video, resterà nella sala e lo interrogherà sulla guerra in Ucraina, chiedendo un cessate il fuoco. Burnham vuole denunciare l'invasione russa e spingere per la fine delle ostilità.\n\n📰 <a href=\"https://www.tgcom24.mediaset.it/mondo/usa-g20-xi-arrivato-miami_120100652-202602k.shtml\">TGCom24</a> · <a href=\"https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit\">The Guardian</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump\">Bloomberg Politics</a> · <a href=\"https://www.straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20\">The Straits Times</a> · <a href=\"https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication\">Politico Europe</a> · <a href=\"https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1\">Financial Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 75.4,
+  "testate": 6
  }
 ]

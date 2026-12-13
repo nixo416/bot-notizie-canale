@@ -42,9 +42,9 @@
  },
  "quota": {
   "giorno": "2026-12-13",
-  "openai/gpt-oss-20b": 12,
-  "openai/gpt-oss-120b": 17,
-  "qwen/qwen3.8-27b": 23,
+  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-120b": 18,
+  "qwen/qwen3.8-27b": 24,
   "limite:openai/gpt-oss-20b": 1000,
   "limite:openai/gpt-oss-120b": 1000,
   "limite:qwen/qwen3.8-27b": 1000
@@ -52,63 +52,18 @@
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-13T15:02:47+01:00",
+   "2026-12-13T22:24:14+01:00",
    [
-    "11",
-    "13",
-    "800",
-    "esplos",
-    "fabbri",
-    "feriti",
-    "giorni",
-    "lutto",
-    "morti",
-    "serbia"
-   ]
-  ],
-  [
-   "2026-12-13T15:03:33+01:00",
-   [
-    "22",
-    "agrico",
-    "all",
-    "annunc",
-    "cardin",
-    "febbra",
-    "italia",
-    "nuovi",
-    "papa",
-    "sette"
-   ]
-  ],
-  [
-   "2026-12-13T17:03:53+01:00",
-   [
-    "arma",
-    "colpi",
-    "dell",
-    "duplic",
-    "figlio",
-    "fuoco",
-    "nuores",
-    "omicid",
-    "padre",
-    "uccisi"
-   ]
-  ],
-  [
-   "2026-12-13T17:04:00+01:00",
-   [
-    "18",
-    "bimbo",
-    "bolzan",
-    "inutil",
-    "mesi",
-    "morto",
-    "muore",
-    "nicolo",
-    "noccio",
-    "soffoc"
+    "affron",
+    "arriva",
+    "boicot",
+    "burnha",
+    "cerche",
+    "g20",
+    "putin",
+    "sull",
+    "ucrain",
+    "videoc"
    ]
   ]
  ],
@@ -128,6 +83,22 @@
     "soprin"
    ],
    "politica"
+  ],
+  [
+   "2026-12-13T22:24:09+01:00",
+   [
+    "affron",
+    "arriva",
+    "boicot",
+    "burnha",
+    "cerche",
+    "g20",
+    "putin",
+    "sull",
+    "ucrain",
+    "videoc"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -452,5 +452,67 @@
   "correzioni": [],
   "punteggio": 75.4,
   "testate": 6
+ },
+ {
+  "id": "tg-1797204754-25",
+  "message_id": 25,
+  "tipo": "normale",
+  "quando": "2026-12-14T00:32:34+01:00",
+  "titolo": "Il presidente Trump incontrerà a Mar‑a‑Lago il nuovo premier israeliano Gadi Eisenkot",
+  "riassunto": "Domenica 13 dicembre è stato annunciato che il presidente degli Stati Uniti Donald Trump ospiterà a Mar‑a‑Lago, in Florida, un incontro con il nuovo primo ministro di Israele Gadi Eisenkot nella settimana successiva. La riunione, confermata da più fonti, dovrebbe includere la discussione della guerra in Iran e altri argomenti di interesse comune.",
+  "fonti": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/"
+   ],
+   [
+    "Washington Post World",
+    "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918055"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/israels-eisenkot-set-for-possible-first-meeting-with-trump-in-florida-next-week-report-101797188308939.html"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918055",
+   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
+   "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week",
+   "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+   "https://www.hindustantimes.com/world-news/us-news/israels-eisenkot-set-for-possible-first-meeting-with-trump-in-florida-next-week-report-101797188308939.html",
+   "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
+   "https://www.straitstimes.com/world/united-states/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida",
+   "https://www.trtworld.com/article/2d3c3a30ca0e"
+  ],
+  "firma": [
+   "eisenk",
+   "florid",
+   "incont",
+   "israel",
+   "lago",
+   "mar",
+   "nuovo",
+   "prossi",
+   "settim",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇮🇱\n\n<b>Il presidente Trump incontrerà a Mar‑a‑Lago il nuovo premier israeliano Gadi Eisenkot</b>\n\nDomenica 13 dicembre è stato annunciato che il presidente degli Stati Uniti Donald Trump ospiterà a Mar‑a‑Lago, in Florida, un incontro con il nuovo primo ministro di Israele Gadi Eisenkot nella settimana successiva. La riunione, confermata da più fonti, dovrebbe includere la discussione della guerra in Iran e altri argomenti di interesse comune.\n\n📰 <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week\">Middle East Eye</a> · <a href=\"https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/\">The Hill</a> · <a href=\"https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/\">Washington Post</a> · <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-918055\">Jerusalem Post</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/israels-eisenkot-set-for-possible-first-meeting-with-trump-in-florida-next-week-report-101797188308939.html\">Hindustan Times</a> · <a href=\"https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/\">CBS News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 68.4,
+  "testate": 7
  }
 ]

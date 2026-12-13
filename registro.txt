@@ -44,3 +44,4 @@
 14/12 00:04 | giro | fonti 145/147 | in pausa | 15 s
 14/12 00:14 | giro | fonti 146/147 | in pausa | 16 s
 14/12 00:24 | giro | fonti 147/147 | in pausa | 15 s
+14/12 00:32 | giro | fonti 147/147 | candidate 39 (4 estere) | ok Eisenkot si aspetta di incontrare il presidente am | PUBBLICATA «Il presidente Trump incontrerà a Mar‑a‑Lago il nuovo premier israelian» | gpt-oss-120b=19 gpt-oss-20b=16 qwen3.8-27b=25 | 23 s

@@ -42,9 +42,9 @@
  },
  "quota": {
   "giorno": "2026-12-13",
-  "openai/gpt-oss-20b": 14,
-  "openai/gpt-oss-120b": 18,
-  "qwen/qwen3.8-27b": 24,
+  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-120b": 19,
+  "qwen/qwen3.8-27b": 25,
   "limite:openai/gpt-oss-20b": 1000,
   "limite:openai/gpt-oss-120b": 1000,
   "limite:qwen/qwen3.8-27b": 1000
@@ -64,6 +64,21 @@
     "sull",
     "ucrain",
     "videoc"
+   ]
+  ],
+  [
+   "2026-12-14T00:32:30+01:00",
+   [
+    "eisenk",
+    "florid",
+    "incont",
+    "israel",
+    "lago",
+    "mar",
+    "nuovo",
+    "prossi",
+    "settim",
+    "trump"
    ]
   ]
  ],
@@ -97,6 +112,22 @@
     "sull",
     "ucrain",
     "videoc"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-14T00:32:26+01:00",
+   [
+    "eisenk",
+    "florid",
+    "incont",
+    "israel",
+    "lago",
+    "mar",
+    "nuovo",
+    "prossi",
+    "settim",
+    "trump"
    ],
    "geopolitica"
   ]

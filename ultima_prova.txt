@@ -1,5 +1,5 @@
-12:46:15 fonti: 182 su 182 leggibili in 62 s; notizie ultime 12 h: 1717
-12:46:18 traduzione non riuscita: ModuleNotFoundError: No module named 'ctranslate2'
-12:46:19 groq openai/gpt-oss-120b: {'x-ratelimit-limit-requests': '1000', 'x-ratelimit-limit-tokens': '8000', 'x-ratelimit-remaining-requests': '999', 'x-ratelimit-remaining-tokens': '7908', 'x-ratelimit-reset-requests': '1m26.4s', 'x-ratelimit-reset-tokens': '690ms'}
-12:46:19 groq qwen/qwen3.8-27b: {'x-ratelimit-limit-requests': '1000', 'x-ratelimit-limit-tokens': '8000', 'x-ratelimit-remaining-requests': '999', 'x-ratelimit-remaining-tokens': '7967', 'x-ratelimit-reset-requests': '1m26.4s', 'x-ratelimit-reset-tokens': '247ms'}
-12:46:19 groq openai/gpt-oss-20b: {'x-ratelimit-limit-requests': '1000', 'x-ratelimit-limit-tokens': '8000', 'x-ratelimit-remaining-requests': '999', 'x-ratelimit-remaining-tokens': '7908', 'x-ratelimit-reset-requests': '1m26.4s', 'x-ratelimit-reset-tokens': '690ms'}
+12:48:05 fonti: 182 su 182 leggibili in 58 s; notizie ultime 12 h: 1721
+12:48:31 traduzione: pip 6 s, modelli 7 s, 759 titoli in 14 s
+12:48:32 groq openai/gpt-oss-120b: {'x-ratelimit-limit-requests': '1000', 'x-ratelimit-limit-tokens': '8000', 'x-ratelimit-remaining-requests': '999', 'x-ratelimit-remaining-tokens': '7908', 'x-ratelimit-reset-requests': '1m26.4s', 'x-ratelimit-reset-tokens': '690ms'}
+12:48:32 groq qwen/qwen3.8-27b: {'x-ratelimit-limit-requests': '1000', 'x-ratelimit-limit-tokens': '8000', 'x-ratelimit-remaining-requests': '999', 'x-ratelimit-remaining-tokens': '7967', 'x-ratelimit-reset-requests': '1m26.4s', 'x-ratelimit-reset-tokens': '247ms'}
+12:48:32 groq openai/gpt-oss-20b: {'x-ratelimit-limit-requests': '1000', 'x-ratelimit-limit-tokens': '8000', 'x-ratelimit-remaining-requests': '999', 'x-ratelimit-remaining-tokens': '7908', 'x-ratelimit-reset-requests': '1m26.4s', 'x-ratelimit-reset-tokens': '690ms'}

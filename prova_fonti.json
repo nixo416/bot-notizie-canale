@@ -1,13 +1,13 @@
 {
- "quando": "2026-12-13T11:45:12+00:00",
- "secondi_fonti": 62.5,
+ "quando": "2026-12-13T11:47:07+00:00",
+ "secondi_fonti": 57.7,
  "fonti": [
   {
    "id": "ansa_top",
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.51,
    "voci": 10,
    "ore12": 10
   },
@@ -16,7 +16,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.49,
+   "s": 0.5,
    "voci": 107,
    "ore12": 15
   },
@@ -25,7 +25,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.36,
+   "s": 0.57,
    "voci": 12,
    "ore12": 2
   },
@@ -34,7 +34,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.51,
    "voci": 15,
    "ore12": 2
   },
@@ -43,7 +43,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.38,
+   "s": 0.51,
    "voci": 31,
    "ore12": 10
   },
@@ -52,7 +52,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.55,
    "voci": 32,
    "ore12": 8
   },
@@ -61,7 +61,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.59,
+   "s": 0.76,
    "voci": 126,
    "ore12": 4
   },
@@ -70,7 +70,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.51,
    "voci": 12,
    "ore12": 0
   },
@@ -79,7 +79,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.53,
    "voci": 35,
    "ore12": 2
   },
@@ -88,7 +88,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.28,
+   "s": 0.53,
    "voci": 31,
    "ore12": 3
   },
@@ -97,7 +97,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.39,
+   "s": 0.57,
    "voci": 58,
    "ore12": 3
   },
@@ -106,7 +106,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.53,
    "voci": 29,
    "ore12": 6
   },
@@ -115,7 +115,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.53,
    "voci": 23,
    "ore12": 3
   },
@@ -124,7 +124,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.44,
+   "s": 0.51,
    "voci": 36,
    "ore12": 5
   },
@@ -133,7 +133,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.45,
+   "s": 0.51,
    "voci": 27,
    "ore12": 4
   },
@@ -142,7 +142,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.53,
    "voci": 17,
    "ore12": 2
   },
@@ -151,7 +151,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.44,
+   "s": 0.51,
    "voci": 21,
    "ore12": 5
   },
@@ -160,7 +160,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.44,
+   "s": 0.57,
    "voci": 37,
    "ore12": 2
   },
@@ -169,7 +169,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.68,
+   "s": 0.57,
    "voci": 21,
    "ore12": 4
   },
@@ -178,7 +178,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.66,
+   "s": 0.57,
    "voci": 35,
    "ore12": 0
   },
@@ -187,7 +187,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.55,
+   "s": 0.59,
    "voci": 61,
    "ore12": 4
   },
@@ -196,7 +196,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.67,
+   "s": 0.52,
    "voci": 62,
    "ore12": 1
   },
@@ -205,7 +205,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.51,
    "voci": 54,
    "ore12": 4
   },
@@ -214,7 +214,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.78,
+   "s": 0.51,
    "voci": 39,
    "ore12": 5
   },
@@ -223,7 +223,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.1,
+   "s": 0.75,
    "voci": 93,
    "ore12": 0
   },
@@ -232,7 +232,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.37,
+   "s": 0.51,
    "voci": 24,
    "ore12": 2
   },
@@ -241,7 +241,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.38,
+   "s": 0.53,
    "voci": 28,
    "ore12": 1
   },
@@ -250,7 +250,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.48,
+   "s": 0.41,
    "voci": 20,
    "ore12": 14
   },
@@ -259,7 +259,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.47,
+   "s": 0.64,
    "voci": 20,
    "ore12": 5
   },
@@ -268,7 +268,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.17,
+   "s": 0.42,
    "voci": 20,
    "ore12": 0
   },
@@ -277,7 +277,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.49,
+   "s": 0.18,
    "voci": 20,
    "ore12": 8
   },
@@ -286,7 +286,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.5,
+   "s": 0.64,
    "voci": 20,
    "ore12": 20
   },
@@ -295,7 +295,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.49,
+   "s": 0.62,
    "voci": 20,
    "ore12": 10
   },
@@ -304,7 +304,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.05,
    "voci": 30,
    "ore12": 18
   },
@@ -313,7 +313,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.24,
+   "s": 0.21,
    "voci": 40,
    "ore12": 40
   },
@@ -322,7 +322,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.27,
+   "s": 0.25,
    "voci": 41,
    "ore12": 4
   },
@@ -331,7 +331,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.29,
+   "s": 0.25,
    "voci": 41,
    "ore12": 10
   },
@@ -340,7 +340,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.33,
+   "s": 0.22,
    "voci": 41,
    "ore12": 12
   },
@@ -349,7 +349,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 5.74,
+   "s": 0.21,
    "voci": 41,
    "ore12": 1
   },
@@ -358,25 +358,25 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.1,
+   "s": 0.05,
    "voci": 100,
-   "ore12": 44
+   "ore12": 40
   },
   {
    "id": "tgcom24",
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.18,
    "voci": 30,
-   "ore12": 22
+   "ore12": 23
   },
   {
    "id": "tgcom24_cronaca",
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.16,
+   "s": 0.03,
    "voci": 30,
    "ore12": 8
   },
@@ -385,7 +385,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.18,
    "voci": 30,
    "ore12": 0
   },
@@ -394,7 +394,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.18,
    "voci": 30,
    "ore12": 13
   },
@@ -403,7 +403,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.16,
+   "s": 0.18,
    "voci": 30,
    "ore12": 1
   },
@@ -412,7 +412,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.18,
    "voci": 30,
    "ore12": 0
   },
@@ -421,7 +421,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.49,
+   "s": 0.18,
    "voci": 50,
    "ore12": 26
   },
@@ -430,7 +430,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.27,
+   "s": 0.2,
    "voci": 30,
    "ore12": 17
   },
@@ -439,7 +439,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.26,
+   "s": 0.19,
    "voci": 25,
    "ore12": 8
   },
@@ -448,7 +448,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.25,
+   "s": 0.22,
    "voci": 25,
    "ore12": 8
   },
@@ -457,7 +457,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.35,
+   "s": 0.22,
    "voci": 25,
    "ore12": 10
   },
@@ -466,7 +466,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.26,
+   "s": 0.22,
    "voci": 25,
    "ore12": 6
   },
@@ -475,7 +475,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.3,
+   "s": 0.23,
    "voci": 25,
    "ore12": 0
   },
@@ -484,7 +484,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.23,
+   "s": 0.22,
    "voci": 2,
    "ore12": 0
   },
@@ -493,7 +493,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.28,
+   "s": 0.2,
    "voci": 25,
    "ore12": 0
   },
@@ -502,7 +502,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.18,
+   "s": 0.2,
    "voci": 25,
    "ore12": 0
   },
@@ -511,7 +511,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.58,
+   "s": 0.63,
    "voci": 20,
    "ore12": 13
   },
@@ -520,7 +520,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.21,
+   "s": 0.25,
    "voci": 11,
    "ore12": 4
   },
@@ -529,7 +529,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.23,
+   "s": 0.43,
    "voci": 12,
    "ore12": 1
   },
@@ -538,7 +538,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.24,
+   "s": 0.22,
    "voci": 8,
    "ore12": 5
   },
@@ -547,7 +547,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.74,
    "voci": 100,
    "ore12": 11
   },
@@ -556,7 +556,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.35,
+   "s": 1.33,
    "voci": 50,
    "ore12": 0
   },
@@ -565,16 +565,16 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.51,
+   "s": 1.01,
    "voci": 100,
-   "ore12": 50
+   "ore12": 51
   },
   {
    "id": "open",
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.2,
+   "s": 1.19,
    "voci": 12,
    "ore12": 12
   },
@@ -583,7 +583,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.32,
+   "s": 1.74,
    "voci": 76,
    "ore12": 2
   },
@@ -592,7 +592,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.04,
    "voci": 10,
    "ore12": 10
   },
@@ -601,7 +601,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.84,
+   "s": 1.64,
    "voci": 50,
    "ore12": 1
   },
@@ -610,7 +610,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.02,
+   "s": 1.21,
    "voci": 100,
    "ore12": 100
   },
@@ -619,7 +619,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.96,
+   "s": 1.06,
    "voci": 100,
    "ore12": 100
   },
@@ -628,7 +628,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.61,
+   "s": 1.05,
    "voci": 100,
    "ore12": 68
   },
@@ -637,7 +637,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.48,
+   "s": 0.2,
    "voci": 20,
    "ore12": 17
   },
@@ -646,16 +646,16 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.89,
+   "s": 0.22,
    "voci": 20,
-   "ore12": 18
+   "ore12": 19
   },
   {
    "id": "giornaledisicilia",
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.69,
+   "s": 0.86,
    "voci": 120,
    "ore12": 9
   },
@@ -664,7 +664,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.46,
+   "s": 1.09,
    "voci": 120,
    "ore12": 20
   },
@@ -673,7 +673,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.04,
    "voci": 100,
    "ore12": 20
   },
@@ -682,7 +682,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.47,
+   "s": 0.64,
    "voci": 20,
    "ore12": 11
   },
@@ -691,7 +691,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.11,
+   "s": 0.23,
    "voci": 45,
    "ore12": 13
   },
@@ -700,7 +700,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.41,
+   "s": 0.2,
    "voci": 15,
    "ore12": 8
   },
@@ -709,16 +709,16 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.28,
+   "s": 0.27,
    "voci": 30,
-   "ore12": 27
+   "ore12": 28
   },
   {
    "id": "tuttosport",
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.24,
+   "s": 0.19,
    "voci": 30,
    "ore12": 27
   },
@@ -727,16 +727,16 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
-   "voci": 28,
-   "ore12": 9
+   "s": 0.03,
+   "voci": 29,
+   "ore12": 10
   },
   {
    "id": "bbc_europe",
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.18,
+   "s": 0.19,
    "voci": 30,
    "ore12": 2
   },
@@ -745,7 +745,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.2,
    "voci": 28,
    "ore12": 0
   },
@@ -754,7 +754,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.21,
+   "s": 0.16,
    "voci": 17,
    "ore12": 2
   },
@@ -763,7 +763,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.22,
+   "s": 0.2,
    "voci": 31,
    "ore12": 1
   },
@@ -772,7 +772,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.04,
    "voci": 54,
    "ore12": 5
   },
@@ -781,7 +781,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.26,
    "voci": 28,
    "ore12": 3
   },
@@ -790,7 +790,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.21,
+   "s": 0.19,
    "voci": 17,
    "ore12": 0
   },
@@ -799,7 +799,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.16,
+   "s": 0.05,
    "voci": 42,
    "ore12": 1
   },
@@ -808,7 +808,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.23,
+   "s": 0.08,
    "voci": 55,
    "ore12": 4
   },
@@ -817,7 +817,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.03,
    "voci": 21,
    "ore12": 0
   },
@@ -826,7 +826,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.04,
+   "s": 0.03,
    "voci": 25,
    "ore12": 25
   },
@@ -835,16 +835,16 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.03,
    "voci": 45,
-   "ore12": 16
+   "ore12": 17
   },
   {
    "id": "guardian_europe-news",
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.17,
    "voci": 21,
    "ore12": 7
   },
@@ -853,7 +853,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.03,
    "voci": 33,
    "ore12": 6
   },
@@ -862,7 +862,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.38,
+   "s": 0.17,
    "voci": 20,
    "ore12": 0
   },
@@ -871,7 +871,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.31,
+   "s": 0.05,
    "voci": 20,
    "ore12": 0
   },
@@ -880,7 +880,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.16,
+   "s": 0.03,
    "voci": 27,
    "ore12": 1
   },
@@ -889,7 +889,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.18,
+   "s": 0.21,
    "voci": 34,
    "ore12": 2
   },
@@ -898,7 +898,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.03,
    "voci": 20,
    "ore12": 0
   },
@@ -907,7 +907,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.17,
+   "s": 0.19,
    "voci": 44,
    "ore12": 0
   },
@@ -925,7 +925,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.27,
+   "s": 0.04,
    "voci": 142,
    "ore12": 11
   },
@@ -934,7 +934,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.04,
    "voci": 24,
    "ore12": 12
   },
@@ -943,7 +943,7 @@
    "lingua": "fr",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.05,
    "voci": 24,
    "ore12": 18
   },
@@ -952,7 +952,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.1,
    "voci": 10,
    "ore12": 2
   },
@@ -961,7 +961,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.05,
    "voci": 10,
    "ore12": 5
   },
@@ -970,7 +970,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.03,
    "voci": 10,
    "ore12": 3
   },
@@ -979,7 +979,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.16,
+   "s": 0.03,
    "voci": 50,
    "ore12": 18
   },
@@ -988,7 +988,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.03,
    "voci": 56,
    "ore12": 8
   },
@@ -997,7 +997,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.03,
    "voci": 49,
    "ore12": 5
   },
@@ -1006,7 +1006,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 8.21,
+   "s": 0.17,
    "voci": 17,
    "ore12": 1
   },
@@ -1015,7 +1015,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.03,
    "voci": 30,
    "ore12": 2
   },
@@ -1024,7 +1024,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.25,
+   "s": 0.09,
    "voci": 25,
    "ore12": 7
   },
@@ -1033,7 +1033,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.04,
    "voci": 25,
    "ore12": 0
   },
@@ -1042,7 +1042,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.25,
+   "s": 0.1,
    "voci": 100,
    "ore12": 9
   },
@@ -1051,7 +1051,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.24,
+   "s": 0.32,
    "voci": 16,
    "ore12": 4
   },
@@ -1060,7 +1060,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.29,
+   "s": 0.33,
    "voci": 20,
    "ore12": 10
   },
@@ -1069,7 +1069,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.25,
+   "s": 0.28,
    "voci": 25,
    "ore12": 17
   },
@@ -1078,7 +1078,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.09,
+   "s": 0.04,
    "voci": 300,
    "ore12": 0
   },
@@ -1087,7 +1087,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.54,
+   "s": 0.41,
    "voci": 100,
    "ore12": 4
   },
@@ -1096,7 +1096,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.79,
+   "s": 0.95,
    "voci": 20,
    "ore12": 1
   },
@@ -1105,7 +1105,7 @@
    "lingua": "fr",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.03,
    "voci": 16,
    "ore12": 16
   },
@@ -1114,7 +1114,7 @@
    "lingua": "fr",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.03,
    "voci": 20,
    "ore12": 13
   },
@@ -1123,7 +1123,7 @@
    "lingua": "fr",
    "stato": "ok",
    "errore": "",
-   "s": 0.12,
+   "s": 0.22,
    "voci": 20,
    "ore12": 4
   },
@@ -1132,7 +1132,7 @@
    "lingua": "fr",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.11,
    "voci": 32,
    "ore12": 29
   },
@@ -1141,7 +1141,7 @@
    "lingua": "fr",
    "stato": "ok",
    "errore": "",
-   "s": 0.16,
+   "s": 0.1,
    "voci": 19,
    "ore12": 8
   },
@@ -1150,7 +1150,7 @@
    "lingua": "es",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.04,
    "voci": 20,
    "ore12": 14
   },
@@ -1159,7 +1159,7 @@
    "lingua": "es",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.19,
    "voci": 49,
    "ore12": 10
   },
@@ -1168,7 +1168,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.54,
+   "s": 0.48,
    "voci": 20,
    "ore12": 0
   },
@@ -1177,7 +1177,7 @@
    "lingua": "de",
    "stato": "ok",
    "errore": "",
-   "s": 0.53,
+   "s": 0.49,
    "voci": 30,
    "ore12": 30
   },
@@ -1186,7 +1186,7 @@
    "lingua": "de",
    "stato": "ok",
    "errore": "",
-   "s": 0.5,
+   "s": 0.68,
    "voci": 65,
    "ore12": 23
   },
@@ -1195,7 +1195,7 @@
    "lingua": "de",
    "stato": "ok",
    "errore": "",
-   "s": 0.53,
+   "s": 0.71,
    "voci": 70,
    "ore12": 7
   },
@@ -1204,7 +1204,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.19,
+   "s": 0.21,
    "voci": 15,
    "ore12": 8
   },
@@ -1213,7 +1213,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.03,
    "voci": 20,
    "ore12": 12
   },
@@ -1231,7 +1231,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.04,
    "voci": 120,
    "ore12": 0
   },
@@ -1240,7 +1240,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.11,
+   "s": 0.03,
    "voci": 10,
    "ore12": 3
   },
@@ -1249,7 +1249,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.23,
+   "s": 0.07,
    "voci": 20,
    "ore12": 14
   },
@@ -1258,7 +1258,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.12,
+   "s": 0.07,
    "voci": 20,
    "ore12": 1
   },
@@ -1267,7 +1267,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.13,
+   "s": 0.1,
    "voci": 26,
    "ore12": 19
   },
@@ -1276,7 +1276,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.03,
    "voci": 20,
    "ore12": 20
   },
@@ -1285,7 +1285,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.13,
+   "s": 0.14,
    "voci": 100,
    "ore12": 23
   },
@@ -1294,7 +1294,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.5,
+   "s": 0.39,
    "voci": 50,
    "ore12": 36
   },
@@ -1303,7 +1303,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.19,
+   "s": 0.09,
    "voci": 50,
    "ore12": 33
   },
@@ -1312,7 +1312,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.05,
    "voci": 20,
    "ore12": 17
   },
@@ -1321,7 +1321,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.09,
+   "s": 0.05,
    "voci": 100,
    "ore12": 35
   },
@@ -1330,7 +1330,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.27,
    "voci": 20,
    "ore12": 20
   },
@@ -1339,16 +1339,16 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.04,
    "voci": 29,
-   "ore12": 28
+   "ore12": 27
   },
   {
    "id": "koreaherald",
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.98,
+   "s": 0.95,
    "voci": 50,
    "ore12": 7
   },
@@ -1357,16 +1357,16 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 1.12,
-   "voci": 10,
-   "ore12": 10
+   "s": 0.84,
+   "voci": 11,
+   "ore12": 11
   },
   {
    "id": "scmp_asia",
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.52,
+   "s": 0.39,
    "voci": 50,
    "ore12": 6
   },
@@ -1375,7 +1375,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.03,
    "voci": 50,
    "ore12": 3
   },
@@ -1384,7 +1384,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.09,
+   "s": 0.07,
    "voci": 50,
    "ore12": 0
   },
@@ -1393,7 +1393,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.09,
+   "s": 0.03,
    "voci": 52,
    "ore12": 7
   },
@@ -1402,16 +1402,16 @@
    "lingua": "pt",
    "stato": "ok",
    "errore": "",
-   "s": 1.23,
+   "s": 1.56,
    "voci": 100,
-   "ore12": 12
+   "ore12": 13
   },
   {
    "id": "batimes",
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.15,
+   "s": 0.37,
    "voci": 100,
    "ore12": 2
   },
@@ -1420,7 +1420,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.16,
    "voci": 10,
    "ore12": 2
   },
@@ -1429,7 +1429,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.27,
+   "s": 0.04,
    "voci": 25,
    "ore12": 18
   },
@@ -1438,7 +1438,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.1,
+   "s": 0.33,
    "voci": 50,
    "ore12": 3
   },
@@ -1447,16 +1447,16 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 1.84,
+   "s": 1.12,
    "voci": 30,
-   "ore12": 11
+   "ore12": 12
   },
   {
    "id": "trt",
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.04,
    "voci": 100,
    "ore12": 12
   },
@@ -1465,7 +1465,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.06,
+   "s": 0.03,
    "voci": 25,
    "ore12": 0
   },
@@ -1474,7 +1474,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.04,
    "voci": 20,
    "ore12": 0
   },
@@ -1483,7 +1483,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.05,
    "voci": 100,
    "ore12": 0
   },
@@ -1492,7 +1492,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 1.07,
+   "s": 0.84,
    "voci": 20,
    "ore12": 0
   },
@@ -1501,7 +1501,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.17,
+   "s": 0.08,
    "voci": 50,
    "ore12": 0
   },
@@ -1510,7 +1510,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.22,
+   "s": 0.21,
    "voci": 50,
    "ore12": 0
   },
@@ -1519,7 +1519,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.08,
+   "s": 0.05,
    "voci": 10,
    "ore12": 0
   },
@@ -1528,7 +1528,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.12,
+   "s": 0.03,
    "voci": 10,
    "ore12": 0
   },
@@ -1537,7 +1537,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.17,
+   "s": 0.38,
    "voci": 10,
    "ore12": 5
   },
@@ -1546,7 +1546,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.28,
+   "s": 0.02,
    "voci": 40,
    "ore12": 0
   },
@@ -1555,7 +1555,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.28,
    "voci": 60,
    "ore12": 4
   },
@@ -1564,7 +1564,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.05,
+   "s": 0.16,
    "voci": 60,
    "ore12": 3
   },
@@ -1573,7 +1573,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.13,
+   "s": 0.12,
    "voci": 30,
    "ore12": 2
   },
@@ -1582,7 +1582,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.13,
+   "s": 0.08,
    "voci": 30,
    "ore12": 1
   },
@@ -1591,7 +1591,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.04,
    "voci": 10,
    "ore12": 1
   },
@@ -1600,7 +1600,7 @@
    "lingua": "en",
    "stato": "ok",
    "errore": "",
-   "s": 0.09,
+   "s": 1.33,
    "voci": 75,
    "ore12": 0
   },
@@ -1609,7 +1609,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.07,
+   "s": 0.04,
    "voci": 30,
    "ore12": 3
   },
@@ -1618,7 +1618,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 2.86,
+   "s": 2.17,
    "voci": 10,
    "ore12": 0
   },
@@ -1627,7 +1627,7 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 0.75,
+   "s": 0.6,
    "voci": 10,
    "ore12": 0
   },
@@ -1636,11 +1636,17 @@
    "lingua": "it",
    "stato": "ok",
    "errore": "",
-   "s": 2.16,
+   "s": 0.71,
    "voci": 10,
    "ore12": 0
   }
  ],
+ "traduzione": {
+  "pip_s": 6,
+  "modelli_s": 7,
+  "titoli": 759,
+  "traduzione_s": 14
+ },
  "groq": {
   "openai/gpt-oss-120b": {
    "x-ratelimit-limit-requests": "1000",

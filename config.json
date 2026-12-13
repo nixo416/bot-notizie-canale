@@ -11,9 +11,49 @@
    "peso": 0.95
   },
   {
+   "id": "ansa_cronaca",
+   "nome": "ANSA Cronaca",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "ANSA",
+   "peso": 0.9
+  },
+  {
+   "id": "ansa_economia",
+   "nome": "ANSA Economia",
+   "url": "https://www.ansa.it/sito/notizie/economia/economia_rss.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "ANSA",
+   "peso": 0.9
+  },
+  {
+   "id": "ansa_politica",
+   "nome": "ANSA Politica",
+   "url": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "ANSA",
+   "peso": 0.9
+  },
+  {
    "id": "ansa_mondo",
    "nome": "ANSA Mondo",
    "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "ANSA",
+   "peso": 0.9
+  },
+  {
+   "id": "ansa_cultura",
+   "nome": "ANSA Cultura",
+   "url": "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml",
    "lingua": "it",
    "paese": "IT",
    "tipo": "agenzia",
@@ -31,6 +71,36 @@
    "peso": 0.8
   },
   {
+   "id": "agi",
+   "nome": "AGI",
+   "url": "https://www.agi.it/rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "AGI",
+   "peso": 0.9
+  },
+  {
+   "id": "agi_cronaca",
+   "nome": "AGI Cronaca",
+   "url": "https://www.agi.it/cronaca/rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "AGI",
+   "peso": 0.85
+  },
+  {
+   "id": "agi_economia",
+   "nome": "AGI Economia",
+   "url": "https://www.agi.it/economia/rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "AGI",
+   "peso": 0.85
+  },
+  {
    "id": "agi_estero",
    "nome": "AGI Estero",
    "url": "https://www.agi.it/estero/rss",
@@ -41,6 +111,36 @@
    "peso": 0.85
   },
   {
+   "id": "adnkronos",
+   "nome": "Adnkronos",
+   "url": "https://www.adnkronos.com/RSS_Ultimora.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "Adnkronos",
+   "peso": 0.8
+  },
+  {
+   "id": "adnkronos_cronaca",
+   "nome": "Adnkronos Cronaca",
+   "url": "https://www.adnkronos.com/RSS_Cronaca.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "Adnkronos",
+   "peso": 0.8
+  },
+  {
+   "id": "italpress",
+   "nome": "Italpress",
+   "url": "https://www.italpress.com/feed/",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "agenzia",
+   "gruppo": "Italpress",
+   "peso": 0.7
+  },
+  {
    "id": "rainews",
    "nome": "Rai News",
    "url": "https://www.rainews.it/rss/tutti",
@@ -49,6 +149,30 @@
    "tipo": "nazionale",
    "gruppo": "Rai",
    "peso": 0.9,
+   "mezzo": "tv",
+   "orientamento": "pubblico"
+  },
+  {
+   "id": "rainews_politica",
+   "nome": "Rai News Politica",
+   "url": "https://www.rainews.it/rss/politica",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Rai",
+   "peso": 0.85,
+   "mezzo": "tv",
+   "orientamento": "pubblico"
+  },
+  {
+   "id": "rainews_cronaca",
+   "nome": "Rai News Cronaca",
+   "url": "https://www.rainews.it/rss/cronaca",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Rai",
+   "peso": 0.85,
    "mezzo": "tv",
    "orientamento": "pubblico"
   },
@@ -89,9 +213,45 @@
    "orientamento": "centro-destra"
   },
   {
+   "id": "tgcom24_cronaca",
+   "nome": "TGCom24 Cronaca",
+   "url": "https://www.tgcom24.mediaset.it/rss/cronaca.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Mediaset",
+   "peso": 0.7,
+   "mezzo": "tv",
+   "orientamento": "centro-destra"
+  },
+  {
+   "id": "tgcom24_economia",
+   "nome": "TGCom24 Economia",
+   "url": "https://www.tgcom24.mediaset.it/rss/economia.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Mediaset",
+   "peso": 0.7,
+   "mezzo": "tv",
+   "orientamento": "centro-destra"
+  },
+  {
    "id": "tgcom24_mondo",
    "nome": "TGCom24 Mondo",
    "url": "https://www.tgcom24.mediaset.it/rss/mondo.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Mediaset",
+   "peso": 0.7,
+   "mezzo": "tv",
+   "orientamento": "centro-destra"
+  },
+  {
+   "id": "tgcom24_politica",
+   "nome": "TGCom24 Politica",
+   "url": "https://www.tgcom24.mediaset.it/rss/politica.xml",
    "lingua": "it",
    "paese": "IT",
    "tipo": "nazionale",
@@ -111,6 +271,39 @@
    "peso": 0.8
   },
   {
+   "id": "repubblica",
+   "nome": "la Repubblica",
+   "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.9,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "repubblica_cronaca",
+   "nome": "la Repubblica Cronaca",
+   "url": "https://www.repubblica.it/rss/cronaca/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.85,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "repubblica_economia",
+   "nome": "la Repubblica Economia",
+   "url": "https://www.repubblica.it/rss/economia/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.85,
+   "orientamento": "centro-sinistra"
+  },
+  {
    "id": "repubblica_esteri",
    "nome": "la Repubblica Esteri",
    "url": "https://www.repubblica.it/rss/esteri/rss2.0.xml",
@@ -122,6 +315,94 @@
    "orientamento": "centro-sinistra"
   },
   {
+   "id": "repubblica_politica",
+   "nome": "la Repubblica Politica",
+   "url": "https://www.repubblica.it/rss/politica/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.85,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "repubblica_salute",
+   "nome": "la Repubblica Salute",
+   "url": "https://www.repubblica.it/rss/salute/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.85,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "repubblica_scienze",
+   "nome": "la Repubblica Scienze",
+   "url": "https://www.repubblica.it/rss/scienze/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.85,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "repubblica_tecnologia",
+   "nome": "la Repubblica Tecnologia",
+   "url": "https://www.repubblica.it/rss/tecnologia/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.85,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "repubblica_ambiente",
+   "nome": "la Repubblica Ambiente",
+   "url": "https://www.repubblica.it/rss/ambiente/rss2.0.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "GEDI",
+   "peso": 0.85,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "ilmessaggero",
+   "nome": "Il Messaggero",
+   "url": "https://www.ilmessaggero.it/rss/home.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Caltagirone",
+   "peso": 0.8,
+   "orientamento": "centro-destra"
+  },
+  {
+   "id": "sole24ore",
+   "nome": "Il Sole 24 Ore",
+   "url": "https://www.ilsole24ore.com/rss/italia.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Confindustria",
+   "peso": 0.9,
+   "orientamento": "centro"
+  },
+  {
+   "id": "sole24ore_economia",
+   "nome": "Il Sole 24 Ore Economia",
+   "url": "https://www.ilsole24ore.com/rss/economia.xml",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Confindustria",
+   "peso": 0.85,
+   "orientamento": "centro"
+  },
+  {
    "id": "sole24ore_mondo",
    "nome": "Il Sole 24 Ore Mondo",
    "url": "https://www.ilsole24ore.com/rss/mondo.xml",
@@ -131,11 +412,1106 @@
    "gruppo": "Confindustria",
    "peso": 0.8,
    "orientamento": "centro"
+  },
+  {
+   "id": "domani",
+   "nome": "Domani",
+   "url": "https://www.editorialedomani.it/rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Domani",
+   "peso": 0.65,
+   "orientamento": "centro-sinistra"
+  },
+  {
+   "id": "ilmanifesto",
+   "nome": "Il Manifesto",
+   "url": "https://ilmanifesto.it/feed",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Il Manifesto",
+   "peso": 0.65,
+   "orientamento": "sinistra"
+  },
+  {
+   "id": "quotidiano_net",
+   "nome": "QN Quotidiano.net",
+   "url": "https://www.quotidiano.net/rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "QN",
+   "peso": 0.7,
+   "orientamento": "centro-destra"
+  },
+  {
+   "id": "open",
+   "nome": "Open",
+   "url": "https://www.open.online/feed/",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Open",
+   "peso": 0.7,
+   "orientamento": "centro"
+  },
+  {
+   "id": "money_it",
+   "nome": "Money.it",
+   "url": "https://www.money.it/spip.php?page=backend",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Money.it",
+   "peso": 0.5
+  },
+  {
+   "id": "laverita",
+   "nome": "La Verità",
+   "url": "https://www.laverita.info/feed",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "La Verità",
+   "peso": 0.55,
+   "orientamento": "destra"
+  },
+  {
+   "id": "lettera43",
+   "nome": "Lettera43",
+   "url": "https://www.lettera43.it/feed/",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "nazionale",
+   "gruppo": "Lettera43",
+   "peso": 0.5
+  },
+  {
+   "id": "bbc_world",
+   "nome": "BBC World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.95
+  },
+  {
+   "id": "bbc_europe",
+   "nome": "BBC Europe",
+   "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_middle_east",
+   "nome": "BBC Middle East",
+   "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_asia",
+   "nome": "BBC Asia",
+   "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_africa",
+   "nome": "BBC Africa",
+   "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_business",
+   "nome": "BBC Business",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_us_and_canada",
+   "nome": "BBC US & Canada",
+   "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_latin_america",
+   "nome": "BBC Latin America",
+   "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_science_and_environment",
+   "nome": "BBC Science & Environment",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_health",
+   "nome": "BBC Health",
+   "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "bbc_technology",
+   "nome": "BBC Technology",
+   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "BBC",
+   "peso": 0.9
+  },
+  {
+   "id": "aljazeera",
+   "nome": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "lingua": "en",
+   "paese": "QA",
+   "tipo": "internazionale",
+   "gruppo": "Al Jazeera",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_world",
+   "nome": "The Guardian World",
+   "url": "https://www.theguardian.com/world/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_europe-news",
+   "nome": "The Guardian Europe",
+   "url": "https://www.theguardian.com/world/europe-news/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_us-news",
+   "nome": "The Guardian US",
+   "url": "https://www.theguardian.com/us-news/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_middleeast",
+   "nome": "The Guardian Middle East",
+   "url": "https://www.theguardian.com/world/middleeast/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_business",
+   "nome": "The Guardian Business",
+   "url": "https://www.theguardian.com/business/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_science",
+   "nome": "The Guardian Science",
+   "url": "https://www.theguardian.com/science/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_environment",
+   "nome": "The Guardian Environment",
+   "url": "https://www.theguardian.com/environment/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_italy",
+   "nome": "The Guardian Italy",
+   "url": "https://www.theguardian.com/world/italy/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_global-development",
+   "nome": "The Guardian Global development",
+   "url": "https://www.theguardian.com/global-development/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "guardian_technology",
+   "nome": "The Guardian Technology",
+   "url": "https://www.theguardian.com/technology/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Guardian",
+   "peso": 0.9
+  },
+  {
+   "id": "dw",
+   "nome": "DW",
+   "url": "https://rss.dw.com/rdf/rss-en-all",
+   "lingua": "en",
+   "paese": "DE",
+   "tipo": "internazionale",
+   "gruppo": "DW",
+   "peso": 0.85
+  },
+  {
+   "id": "france24",
+   "nome": "France 24",
+   "url": "https://www.france24.com/en/rss",
+   "lingua": "en",
+   "paese": "FR",
+   "tipo": "internazionale",
+   "gruppo": "France Médias Monde",
+   "peso": 0.85
+  },
+  {
+   "id": "france24_fr",
+   "nome": "France 24 FR",
+   "url": "https://www.france24.com/fr/rss",
+   "lingua": "fr",
+   "paese": "FR",
+   "tipo": "internazionale",
+   "gruppo": "France Médias Monde",
+   "peso": 0.8
+  },
+  {
+   "id": "npr_world",
+   "nome": "NPR World",
+   "url": "https://feeds.npr.org/1004/rss.xml",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "NPR",
+   "peso": 0.85
+  },
+  {
+   "id": "npr_news",
+   "nome": "NPR News",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "nazionale",
+   "gruppo": "NPR",
+   "peso": 0.8
+  },
+  {
+   "id": "politico_eu",
+   "nome": "Politico Europe",
+   "url": "https://www.politico.eu/feed/",
+   "lingua": "en",
+   "paese": "BE",
+   "tipo": "internazionale",
+   "gruppo": "Axel Springer",
+   "peso": 0.85
+  },
+  {
+   "id": "euronews_en",
+   "nome": "Euronews",
+   "url": "https://www.euronews.com/rss?format=mrss",
+   "lingua": "en",
+   "paese": "FR",
+   "tipo": "internazionale",
+   "gruppo": "Euronews",
+   "peso": 0.8
+  },
+  {
+   "id": "nyt_world",
+   "nome": "New York Times World",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "NYT",
+   "peso": 0.9
+  },
+  {
+   "id": "nyt_business",
+   "nome": "New York Times Business",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "NYT",
+   "peso": 0.85
+  },
+  {
+   "id": "wapo_world",
+   "nome": "Washington Post World",
+   "url": "https://feeds.washingtonpost.com/rss/world",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "WaPo",
+   "peso": 0.9
+  },
+  {
+   "id": "cbs_world",
+   "nome": "CBS News World",
+   "url": "https://www.cbsnews.com/latest/rss/world",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "CBS",
+   "peso": 0.8
+  },
+  {
+   "id": "abc_intl",
+   "nome": "ABC News International",
+   "url": "https://abcnews.go.com/abcnews/internationalheadlines",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "ABC (Disney)",
+   "peso": 0.8
+  },
+  {
+   "id": "nbc_world",
+   "nome": "NBC News World",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/world",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "NBC",
+   "peso": 0.8
+  },
+  {
+   "id": "thehill",
+   "nome": "The Hill",
+   "url": "https://thehill.com/feed/",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "nazionale",
+   "gruppo": "Nexstar",
+   "peso": 0.7
+  },
+  {
+   "id": "bloomberg",
+   "nome": "Bloomberg Politics",
+   "url": "https://feeds.bloomberg.com/politics/news.rss",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "Bloomberg",
+   "peso": 0.85
+  },
+  {
+   "id": "bloomberg_markets",
+   "nome": "Bloomberg Markets",
+   "url": "https://feeds.bloomberg.com/markets/news.rss",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "internazionale",
+   "gruppo": "Bloomberg",
+   "peso": 0.85
+  },
+  {
+   "id": "ft",
+   "nome": "Financial Times",
+   "url": "https://www.ft.com/world?format=rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Nikkei",
+   "peso": 0.9
+  },
+  {
+   "id": "economist",
+   "nome": "The Economist",
+   "url": "https://www.economist.com/international/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Economist",
+   "peso": 0.85
+  },
+  {
+   "id": "euractiv",
+   "nome": "Euractiv",
+   "url": "https://www.euractiv.com/feed/",
+   "lingua": "en",
+   "paese": "BE",
+   "tipo": "internazionale",
+   "gruppo": "Euractiv",
+   "peso": 0.7
+  },
+  {
+   "id": "euobserver",
+   "nome": "EUobserver",
+   "url": "https://euobserver.com/feed/",
+   "lingua": "en",
+   "paese": "BE",
+   "tipo": "internazionale",
+   "gruppo": "EUobserver",
+   "peso": 0.6
+  },
+  {
+   "id": "lemonde",
+   "nome": "Le Monde",
+   "url": "https://www.lemonde.fr/rss/une.xml",
+   "lingua": "fr",
+   "paese": "FR",
+   "tipo": "nazionale",
+   "gruppo": "Le Monde",
+   "peso": 0.9
+  },
+  {
+   "id": "lemonde_intl",
+   "nome": "Le Monde International",
+   "url": "https://www.lemonde.fr/international/rss_full.xml",
+   "lingua": "fr",
+   "paese": "FR",
+   "tipo": "nazionale",
+   "gruppo": "Le Monde",
+   "peso": 0.9
+  },
+  {
+   "id": "lefigaro",
+   "nome": "Le Figaro International",
+   "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
+   "lingua": "fr",
+   "paese": "FR",
+   "tipo": "nazionale",
+   "gruppo": "Dassault",
+   "peso": 0.8
+  },
+  {
+   "id": "franceinfo",
+   "nome": "France Info",
+   "url": "https://www.francetvinfo.fr/titres.rss",
+   "lingua": "fr",
+   "paese": "FR",
+   "tipo": "nazionale",
+   "gruppo": "France TV",
+   "peso": 0.8
+  },
+  {
+   "id": "franceinfo_monde",
+   "nome": "France Info Monde",
+   "url": "https://www.francetvinfo.fr/monde.rss",
+   "lingua": "fr",
+   "paese": "FR",
+   "tipo": "nazionale",
+   "gruppo": "France TV",
+   "peso": 0.8
+  },
+  {
+   "id": "elmundo",
+   "nome": "El Mundo",
+   "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+   "lingua": "es",
+   "paese": "ES",
+   "tipo": "nazionale",
+   "gruppo": "Unidad Editorial",
+   "peso": 0.8
+  },
+  {
+   "id": "elmundo_intl",
+   "nome": "El Mundo Internacional",
+   "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+   "lingua": "es",
+   "paese": "ES",
+   "tipo": "nazionale",
+   "gruppo": "Unidad Editorial",
+   "peso": 0.8
+  },
+  {
+   "id": "spiegel_intl",
+   "nome": "Der Spiegel International",
+   "url": "https://www.spiegel.de/international/index.rss",
+   "lingua": "en",
+   "paese": "DE",
+   "tipo": "nazionale",
+   "gruppo": "Spiegel",
+   "peso": 0.85
+  },
+  {
+   "id": "spiegel",
+   "nome": "Der Spiegel",
+   "url": "https://www.spiegel.de/schlagzeilen/index.rss",
+   "lingua": "de",
+   "paese": "DE",
+   "tipo": "nazionale",
+   "gruppo": "Spiegel",
+   "peso": 0.85
+  },
+  {
+   "id": "tagesschau",
+   "nome": "Tagesschau",
+   "url": "https://www.tagesschau.de/index~rss2.xml",
+   "lingua": "de",
+   "paese": "DE",
+   "tipo": "nazionale",
+   "gruppo": "ARD",
+   "peso": 0.85
+  },
+  {
+   "id": "tagesschau_ausland",
+   "nome": "Tagesschau Ausland",
+   "url": "https://www.tagesschau.de/ausland/index~rss2.xml",
+   "lingua": "de",
+   "paese": "DE",
+   "tipo": "nazionale",
+   "gruppo": "ARD",
+   "peso": 0.85
+  },
+  {
+   "id": "kyivindependent",
+   "nome": "Kyiv Independent",
+   "url": "https://kyivindependent.com/news-archive/rss/",
+   "lingua": "en",
+   "paese": "UA",
+   "tipo": "nazionale",
+   "gruppo": "Kyiv Independent",
+   "peso": 0.85
+  },
+  {
+   "id": "ukrpravda",
+   "nome": "Ukrainska Pravda",
+   "url": "https://www.pravda.com.ua/eng/rss/",
+   "lingua": "en",
+   "paese": "UA",
+   "tipo": "nazionale",
+   "gruppo": "Ukrainska Pravda",
+   "peso": 0.8
+  },
+  {
+   "id": "notesfrompoland",
+   "nome": "Notes from Poland",
+   "url": "https://notesfrompoland.com/feed/",
+   "lingua": "en",
+   "paese": "PL",
+   "tipo": "nazionale",
+   "gruppo": "Notes from Poland",
+   "peso": 0.7
+  },
+  {
+   "id": "telegraph",
+   "nome": "The Telegraph",
+   "url": "https://www.telegraph.co.uk/rss.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "nazionale",
+   "gruppo": "Telegraph",
+   "peso": 0.8
+  },
+  {
+   "id": "skynews",
+   "nome": "Sky News World",
+   "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Sky",
+   "peso": 0.85
+  },
+  {
+   "id": "rte",
+   "nome": "RTÉ News",
+   "url": "https://www.rte.ie/news/rss/news-headlines.xml",
+   "lingua": "en",
+   "paese": "IE",
+   "tipo": "nazionale",
+   "gruppo": "RTÉ",
+   "peso": 0.7
+  },
+  {
+   "id": "rferl",
+   "nome": "Radio Free Europe",
+   "url": "https://www.rferl.org/api/",
+   "lingua": "en",
+   "paese": "CZ",
+   "tipo": "internazionale",
+   "gruppo": "RFE/RL",
+   "peso": 0.7
+  },
+  {
+   "id": "jpost",
+   "nome": "Jerusalem Post",
+   "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
+   "lingua": "en",
+   "paese": "IL",
+   "tipo": "nazionale",
+   "gruppo": "Jerusalem Post",
+   "peso": 0.7
+  },
+  {
+   "id": "mee",
+   "nome": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "internazionale",
+   "gruppo": "Middle East Eye",
+   "peso": 0.7
+  },
+  {
+   "id": "thenational",
+   "nome": "The National",
+   "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+   "lingua": "en",
+   "paese": "AE",
+   "tipo": "nazionale",
+   "gruppo": "The National",
+   "peso": 0.7
+  },
+  {
+   "id": "scmp",
+   "nome": "South China Morning Post",
+   "url": "https://www.scmp.com/rss/91/feed",
+   "lingua": "en",
+   "paese": "HK",
+   "tipo": "internazionale",
+   "gruppo": "Alibaba",
+   "peso": 0.8
+  },
+  {
+   "id": "straitstimes",
+   "nome": "The Straits Times",
+   "url": "https://www.straitstimes.com/news/world/rss.xml",
+   "lingua": "en",
+   "paese": "SG",
+   "tipo": "nazionale",
+   "gruppo": "SPH",
+   "peso": 0.8
+  },
+  {
+   "id": "cna",
+   "nome": "Channel NewsAsia",
+   "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+   "lingua": "en",
+   "paese": "SG",
+   "tipo": "internazionale",
+   "gruppo": "Mediacorp",
+   "peso": 0.8
+  },
+  {
+   "id": "hindustantimes",
+   "nome": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
+   "lingua": "en",
+   "paese": "IN",
+   "tipo": "nazionale",
+   "gruppo": "HT Media",
+   "peso": 0.7
+  },
+  {
+   "id": "timesofindia",
+   "nome": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+   "lingua": "en",
+   "paese": "IN",
+   "tipo": "nazionale",
+   "gruppo": "Times Group",
+   "peso": 0.7
+  },
+  {
+   "id": "dawn",
+   "nome": "Dawn",
+   "url": "https://www.dawn.com/feeds/home",
+   "lingua": "en",
+   "paese": "PK",
+   "tipo": "nazionale",
+   "gruppo": "Dawn",
+   "peso": 0.7
+  },
+  {
+   "id": "koreaherald",
+   "nome": "The Korea Herald",
+   "url": "https://www.koreaherald.com/rss/kh_World",
+   "lingua": "en",
+   "paese": "KR",
+   "tipo": "nazionale",
+   "gruppo": "Herald",
+   "peso": 0.7
+  },
+  {
+   "id": "koreatimes",
+   "nome": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/www/rss/world.xml",
+   "lingua": "en",
+   "paese": "KR",
+   "tipo": "nazionale",
+   "gruppo": "Korea Times",
+   "peso": 0.65
+  },
+  {
+   "id": "scmp_asia",
+   "nome": "SCMP Asia",
+   "url": "https://www.scmp.com/rss/3/feed",
+   "lingua": "en",
+   "paese": "HK",
+   "tipo": "internazionale",
+   "gruppo": "Alibaba",
+   "peso": 0.75
+  },
+  {
+   "id": "africanews",
+   "nome": "Africanews",
+   "url": "https://www.africanews.com/feed/rss",
+   "lingua": "en",
+   "paese": "CG",
+   "tipo": "internazionale",
+   "gruppo": "Euronews",
+   "peso": 0.7
+  },
+  {
+   "id": "mailguardian",
+   "nome": "Mail & Guardian",
+   "url": "https://mg.co.za/atom/",
+   "lingua": "en",
+   "paese": "ZA",
+   "tipo": "nazionale",
+   "gruppo": "M&G",
+   "peso": 0.65
+  },
+  {
+   "id": "dailymaverick",
+   "nome": "Daily Maverick",
+   "url": "https://www.dailymaverick.co.za/dmrss/",
+   "lingua": "en",
+   "paese": "ZA",
+   "tipo": "nazionale",
+   "gruppo": "Daily Maverick",
+   "peso": 0.65
+  },
+  {
+   "id": "globo",
+   "nome": "G1 Mundo (Globo)",
+   "url": "https://g1.globo.com/rss/g1/mundo/",
+   "lingua": "pt",
+   "paese": "BR",
+   "tipo": "nazionale",
+   "gruppo": "Globo",
+   "peso": 0.7
+  },
+  {
+   "id": "batimes",
+   "nome": "Buenos Aires Times",
+   "url": "https://www.batimes.com.ar/feed",
+   "lingua": "en",
+   "paese": "AR",
+   "tipo": "nazionale",
+   "gruppo": "BA Times",
+   "peso": 0.6
+  },
+  {
+   "id": "mercopress",
+   "nome": "MercoPress",
+   "url": "https://en.mercopress.com/rss",
+   "lingua": "en",
+   "paese": "UY",
+   "tipo": "internazionale",
+   "gruppo": "MercoPress",
+   "peso": 0.55
+  },
+  {
+   "id": "abc_au",
+   "nome": "ABC Australia World",
+   "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
+   "lingua": "en",
+   "paese": "AU",
+   "tipo": "nazionale",
+   "gruppo": "ABC AU",
+   "peso": 0.75
+  },
+  {
+   "id": "cgtn",
+   "nome": "CGTN",
+   "url": "https://www.cgtn.com/subscribe/rss/section/world.xml",
+   "lingua": "en",
+   "paese": "CN",
+   "tipo": "statale",
+   "gruppo": "Stato CN",
+   "peso": 0.3
+  },
+  {
+   "id": "anadolu",
+   "nome": "Anadolu",
+   "url": "https://www.aa.com.tr/en/rss/default?cat=world",
+   "lingua": "en",
+   "paese": "TR",
+   "tipo": "statale",
+   "gruppo": "Stato TR",
+   "peso": 0.3
+  },
+  {
+   "id": "trt",
+   "nome": "TRT World",
+   "url": "https://www.trtworld.com/feed/rss.xml",
+   "lingua": "en",
+   "paese": "TR",
+   "tipo": "statale",
+   "gruppo": "Stato TR",
+   "peso": 0.3
+  },
+  {
+   "id": "foreignpolicy",
+   "nome": "Foreign Policy",
+   "url": "https://foreignpolicy.com/feed/",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "think_tank",
+   "gruppo": "FP",
+   "peso": 0.8
+  },
+  {
+   "id": "foreignaffairs",
+   "nome": "Foreign Affairs",
+   "url": "https://www.foreignaffairs.com/rss.xml",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "think_tank",
+   "gruppo": "CFR",
+   "peso": 0.8
+  },
+  {
+   "id": "atlanticcouncil",
+   "nome": "Atlantic Council",
+   "url": "https://www.atlanticcouncil.org/feed/",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "think_tank",
+   "gruppo": "Atlantic Council",
+   "peso": 0.75
+  },
+  {
+   "id": "limes",
+   "nome": "Limes",
+   "url": "https://www.limesonline.com/rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "think_tank",
+   "gruppo": "GEDI",
+   "peso": 0.8
+  },
+  {
+   "id": "lowy",
+   "nome": "Lowy Institute",
+   "url": "https://www.lowyinstitute.org/the-interpreter/rss.xml",
+   "lingua": "en",
+   "paese": "AU",
+   "tipo": "think_tank",
+   "gruppo": "Lowy",
+   "peso": 0.7
+  },
+  {
+   "id": "gnn",
+   "nome": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/feed/",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "GNN",
+   "peso": 0.4
+  },
+  {
+   "id": "rtbc",
+   "nome": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/feed/",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "RTBC",
+   "peso": 0.8
+  },
+  {
+   "id": "optimistdaily",
+   "nome": "The Optimist Daily",
+   "url": "https://www.optimistdaily.com/feed/",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "Optimist Daily",
+   "peso": 0.7
+  },
+  {
+   "id": "upworthy",
+   "nome": "Upworthy",
+   "url": "https://www.upworthy.com/feed",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "Upworthy",
+   "peso": 0.5
+  },
+  {
+   "id": "sunnyskyz",
+   "nome": "Sunny Skyz",
+   "url": "https://www.sunnyskyz.com/rss_tebow.php",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "Sunny Skyz",
+   "peso": 0.5
+  },
+  {
+   "id": "sciencedaily",
+   "nome": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/rss/top/science.xml",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "ScienceDaily",
+   "peso": 0.7
+  },
+  {
+   "id": "sciencedaily_health",
+   "nome": "ScienceDaily Health",
+   "url": "https://www.sciencedaily.com/rss/top/health.xml",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "ScienceDaily",
+   "peso": 0.7
+  },
+  {
+   "id": "physorg",
+   "nome": "Phys.org",
+   "url": "https://phys.org/rss-feed/",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "scienza",
+   "gruppo": "Science X",
+   "peso": 0.75
+  },
+  {
+   "id": "medicalxpress",
+   "nome": "Medical Xpress",
+   "url": "https://medicalxpress.com/rss-feed/",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "scienza",
+   "gruppo": "Science X",
+   "peso": 0.7
+  },
+  {
+   "id": "nasa",
+   "nome": "NASA News",
+   "url": "https://www.nasa.gov/feed/",
+   "lingua": "en",
+   "paese": "US",
+   "tipo": "scienza",
+   "gruppo": "NASA",
+   "peso": 0.85
+  },
+  {
+   "id": "nature",
+   "nome": "Nature News",
+   "url": "https://www.nature.com/nature.rss",
+   "lingua": "en",
+   "paese": "GB",
+   "tipo": "scienza",
+   "gruppo": "Springer Nature",
+   "peso": 0.85
+  },
+  {
+   "id": "focus",
+   "nome": "Focus.it",
+   "url": "https://www.focus.it/rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "scienza",
+   "gruppo": "Mondadori",
+   "peso": 0.65
+  },
+  {
+   "id": "greenreport",
+   "nome": "Greenreport",
+   "url": "https://greenreport.it/?format=feed&type=rss",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "scienza",
+   "gruppo": "Greenreport",
+   "peso": 0.65
+  },
+  {
+   "id": "rinnovabili",
+   "nome": "Rinnovabili.it",
+   "url": "https://www.rinnovabili.it/feed/",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "scienza",
+   "gruppo": "Rinnovabili",
+   "peso": 0.55
+  },
+  {
+   "id": "galileo",
+   "nome": "Galileo",
+   "url": "https://www.galileonet.it/feed/",
+   "lingua": "it",
+   "paese": "IT",
+   "tipo": "scienza",
+   "gruppo": "Galileo",
+   "peso": 0.55
   }
  ],
  "rete": {
-  "parallelo": 6,
-  "timeout_s": 15,
+  "parallelo": 24,
+  "timeout_s": 12,
   "pausa_dominio_s": 1.0,
   "tempo_max_s": 90,
   "lenta_s": 6,
@@ -345,11 +1721,22 @@
   ]
  },
  "telegram": {
-  "pausa_minuti": 120, "riprova_minuti": 180, "suono_dalle": 8, "suono_alle": 23, "finestra_ore": 12,
+  "pausa_minuti": 120,
+  "riprova_minuti": 180,
+  "suono_dalle": 8,
+  "suono_alle": 23,
+  "finestra_ore": 12,
   "min_testate": 3,
   "min_testate_breaking": 2,
   "max_breaking_giorno": 4,
-  "argomenti_ammessi": ["geopolitica", "politica", "economia", "grande_fatto", "salute", "scienza_tech"],
+  "argomenti_ammessi": [
+   "geopolitica",
+   "politica",
+   "economia",
+   "grande_fatto",
+   "salute",
+   "scienza_tech"
+  ],
   "parole_escluse": [
    "calcio",
    "serie a",
@@ -395,18 +1782,35 @@
    "ricetta",
    "moda"
   ],
-  "max_generazioni_per_giro": 2,
-  "pc_fermo_minuti": 20
+  "max_generazioni_per_giro": 3,
+  "pc_fermo_minuti": 20,
+  "min_testate_estere": 5,
+  "min_testate_ferma": 2,
+  "ferma_minuti": 180,
+  "fresche_ore": 3,
+  "estere_attive": true,
+  "tempo_max_scrittura_s": 420
  },
  "groq": {
   "modelli": {
-   "scrittura": "openai/gpt-oss-120b",
-   "controllo": "qwen/qwen3.8-27b",
-   "argomento": "openai/gpt-oss-20b"
+   "scrittura": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "controllo": [
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-120b"
+   ],
+   "argomento": [
+    "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b"
+   ]
   },
-  "confronto": ["openai/gpt-oss-120b"],
-  "richieste_minuto": 10,
+  "richieste_minuto": 9,
   "richieste_giorno": 900,
-  "max_token_risposta": 1500
+  "max_token_risposta": 1800
+ },
+ "traduzione": {
+  "cartella_modelli": "modelli"
  }
 }

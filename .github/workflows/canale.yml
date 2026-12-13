@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "prova e cinque non pubblicano nulla"
+        description: "prova ed esame non pubblicano nulla"
         type: choice
-        options: [prova, cinque, esame, reazioni, giro]
+        options: [prova, esame, reazioni, giro]
         default: prova
 
 permissions:
@@ -40,6 +40,15 @@ jobs:
           path: cache
           key: feed-${{ github.run_id }}
           restore-keys: feed-
+      - uses: actions/cache@v4
+        with:
+          path: modelli
+          key: argos-modelli-v1
+      - name: Traduttore locale (gratuito)
+        run: |
+          pip install -q ctranslate2 sentencepiece subword-nmt
+          # i modelli si scaricano solo la prima volta, poi restano nella cache di Actions
+          python3 -c "from motore import lingue; lingue.aggiungi(['fr','es','de','pt'])" || echo "modelli non scaricati: le estere restano fuori"
       - name: Giro
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -51,7 +60,7 @@ jobs:
           # l'esito delle prove (mai dei giri veri) si salva nel ramo "stato" per poterlo leggere
           if [ "$MODO" = "file" ]; then
             MODO="$(head -n1 richiesta_prova.txt | cut -d' ' -f1)"
-            case "$MODO" in prova|cinque|esame|reazioni) ;; *) echo "modo non ammesso"; exit 1 ;; esac
+            case "$MODO" in prova|esame|reazioni) ;; *) echo "modo non ammesso"; exit 1 ;; esac
           fi
           if [ "${{ github.event_name }}" = "schedule" ] && grep -q '"controllo"' stato/interruttori.json; then python3 giro.py giro 2>&1 | tee stato/ultimo_automatico.txt
           elif [ "$MODO" = "giro" ]; then python3 giro.py giro

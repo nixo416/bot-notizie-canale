@@ -1,4 +1,4 @@
-"""Avvio: python giro.py giro|prova|cinque|esame|reazioni.
+"""Avvio: python giro.py giro|prova|esame|reazioni.
 Il giro automatico segue l'interruttore in stato/interruttori.json: pubblica = "on" | "controllo" (parte ma non pubblica) | "off"."""
 import os, sys, traceback
 
@@ -7,8 +7,8 @@ from motore import pubblica, reazioni, util
 
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "giro"
-    if modo not in ("giro", "prova", "cinque", "esame", "reazioni"):
-        sys.exit("uso: python giro.py giro|prova|cinque|esame|reazioni")
+    if modo not in ("giro", "prova", "esame", "reazioni"):
+        sys.exit("uso: python giro.py giro|prova|esame|reazioni")
     if modo == "reazioni":   # solo lettura dei conteggi, senza fonti ne' modello
         reazioni.leggi()
         sys.exit(0)

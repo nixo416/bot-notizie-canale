@@ -1,210 +1,24 @@
-"""Un giro di pubblicazione sul canale: raccolta delle fonti italiane, ultim'ora, notizia normale (2 ore dopo l'ultimo post).
+"""Un giro di pubblicazione sul canale: raccolta di tutte le fonti, ultim'ora, notizia normale (2 ore dopo l'ultimo post).
 Se una notizia non supera i controlli di redazione.py non esce. Se il modello non e' disponibile non esce niente."""
-import datetime, re
-from concurrent.futures import ThreadPoolExecutor
+import datetime, re, time
 
-from . import util, dedup, groq, classifica, pc, redazione as R, telegram as tg
-from .cluster import raggruppa, token
-from .feed import leggi_feed
-from .punteggio import Valutatore, NON_CONTANO, _re_lista
-from .rete import Rete
+from . import util, dedup, groq, classifica, pc, raccolta, scelta as S, redazione as R, telegram as tg
+from .cluster import token
 
 UTC = datetime.timezone.utc
 STORICO = util.DATI / "telegram_post.json"
 STATO = util.DATI / "stato.json"
 FONTI = util.DATI / "fonti.json"
+REGISTRO = util.DATI / "registro.txt"
+AVVIO = [0.0]
 ARCHIVIO = util.CACHE / "archivio.json"
 CACHE_FEED = util.CACHE / "feed.json"
-
-
-# ------------------------------------------------------------------ raccolta
-def raccogli(cfg):
-    """Scarica i feed (robots.txt rispettato, fonte bloccata = saltata) e tiene le notizie delle ultime ore."""
-    rc = cfg["rete"]
-    cache = util.leggi_json(CACHE_FEED, {"cond": {}, "robots": {}})
-    rete = Rete(rc["timeout_s"], rc["pausa_dominio_s"], cache["robots"])
-
-    def uno(f):
-        r = rete.scarica(f["url"], cache["cond"].get(f["url"]))
-        voci, stato = [], r["stato"]
-        if stato == "ok":
-            try:
-                voci = leggi_feed(r["corpo"])
-                if any((r.get("cond") or {}).values()):
-                    cache["cond"][f["url"]] = r["cond"]
-            except ValueError:
-                stato = "non_feed"
-        return f, stato, r.get("errore", ""), voci
-
-    with ThreadPoolExecutor(rc["parallelo"]) as ex:
-        ris = list(ex.map(uno, cfg["fonti"]))
-    arc = util.leggi_json(ARCHIVIO, {})
-    stato_fonti = {}
-    for f, stato, errore, voci in ris:
-        buona = stato in ("ok", "invariata")
-        stato_fonti[f["id"]] = "ok" if buona else f"{stato} {errore}"[:80].strip()
-        for v in voci:
-            if v["data"] and v["titolo"] and v["link"]:
-                arc[v["link"]] = {"f": f["id"], "t": v["titolo"], "r": v["riassunto"], "d": v["data"].isoformat()}
-    limite = datetime.datetime.now(UTC) - datetime.timedelta(hours=cfg["telegram"]["finestra_ore"] + 1)
-    arc = {k: v for k, v in arc.items() if datetime.datetime.fromisoformat(v["d"]) >= limite}
-    util.scrivi_json(ARCHIVIO, arc)
-    util.scrivi_json(CACHE_FEED, cache)
-    buone = sum(1 for s in stato_fonti.values() if s == "ok")
-    util.log(f"fonti: {buone} su {len(cfg['fonti'])} funzionano, {len(arc)} notizie in archivio")
-    for i, s in stato_fonti.items():
-        if s != "ok":
-            util.log(f"fonte saltata: {i}: {s}")
-    return arc, stato_fonti, buone
-
-
-def voci_da(cfg, arc, adesso, ore):
-    fonti = {s["id"]: s for s in cfg["fonti"]}
-    lim = adesso - datetime.timedelta(hours=ore)
-    voci = []
-    for link, a in arc.items():
-        s = fonti.get(a["f"])
-        d = datetime.datetime.fromisoformat(a["d"])
-        if not s or d < lim or d > adesso + datetime.timedelta(hours=1):
-            continue
-        voci.append({"fonte_id": s["id"], "nome": s["nome"], "paese": s["paese"], "tipo": s["tipo"], "gruppo": s["gruppo"], "peso": s["peso"],
-                     "lingua": s["lingua"], "regione": s.get("regione"), "orientamento": s.get("orientamento"), "mezzo": s.get("mezzo"),
-                     "titolo": a["t"], "titolo_c": a["t"], "link": link, "data": d, "riassunto": a["r"] or ""})
-    return voci
-
-
-# ------------------------------------------------------------------ scelta
-def testate_indipendenti(vs):
-    """Testate davvero diverse: una per gruppo editoriale; chi ripete lo stesso testo (agenzia ripresa tale e quale) conta una volta sola."""
-    per_gruppo = {}
-    for v in sorted((v for v in vs if v["tipo"] not in NON_CONTANO), key=lambda v: -v["peso"]):
-        per_gruppo.setdefault(v["gruppo"], v)
-    reps = list(per_gruppo.values())
-    tok = [set(token(v["titolo"] + " " + v["riassunto"][:250])) for v in reps]
-    padre = list(range(len(reps)))
-
-    def r(x):
-        while padre[x] != x:
-            padre[x] = padre[padre[x]]
-            x = padre[x]
-        return x
-    for i in range(len(reps)):
-        for j in range(i + 1, len(reps)):
-            if classifica.jacc(tok[i], tok[j]) >= 0.75:
-                padre[r(j)] = r(i)
-    capi = {r(i) for i in range(len(reps))}
-    return len(capi), [reps[i] for i in sorted(capi)]
-
-
-def _gruppi(cfg, voci):
-    cl = cfg["clustering"]
-    gruppi = [[voci[i] for i in g] for g in raggruppa(voci, cl["soglia"], cl["peso_riassunto"])] if voci else []
-    return _unisci(gruppi, cfg["breaking"]["unisci_se_firma_simile"])
-
-
-def _unisci(gruppi, soglia):
-    """Unisce i gruppi che parlano evidentemente dello stesso fatto (titoli scritti in modo diverso)."""
-    firme = [dedup.firma(g) for g in gruppi]
-    padre = list(range(len(gruppi)))
-
-    def radice(x):
-        while padre[x] != x:
-            padre[x] = padre[padre[x]]
-            x = padre[x]
-        return x
-    for i in range(len(gruppi)):
-        for j in range(i + 1, len(gruppi)):
-            if classifica.jacc(firme[i], firme[j]) >= soglia:
-                padre[radice(j)] = radice(i)
-    out = {}
-    for i, g in enumerate(gruppi):
-        out.setdefault(radice(i), []).extend(g)
-    return list(out.values())
-
-
-GENERICHE = {"morti", "morto", "almeno", "feriti", "guerra", "nuovo", "govern", "presid", "minist"}
-
-
-def _voce_fonte(v):
-    return {"fonte": v["nome"], "titolo": v["titolo"], "riassunto": v["riassunto"], "lingua": "it", "link": v["link"],
-            "data": v["data"].astimezone()}
-
-
-def correlate(c, voci):
-    """Le notizie del gruppo piu' quelle vicine per argomento (le piu' recenti), per confrontare i numeri."""
-    chiave = set(c["firma"]) - GENERICHE
-    links = set(c["links"])
-    vicine = [v for v in voci if v["link"] in links or len(chiave & set(token(v["titolo"] + " " + v["riassunto"][:200]))) >= 2]
-    return [_voce_fonte(v) | {"riassunto": v["riassunto"][:300]} for v in sorted(vicine, key=lambda v: v["data"], reverse=True)[:10]]
 
 
 def giorno_del_fatto(c):
     """Testo del giorno se la prima notizia non e' di oggi, altrimenti None."""
     prima = min(v["data"] for v in c["vs"]).astimezone()
     return R.giorno(prima) if prima.date() < util.ora().date() else None
-
-
-def _candidata(vs, n, punteggio):
-    return {"vs": vs, "n": n, "punteggio": punteggio, "it": [v for v in vs if v["tipo"] not in NON_CONTANO],
-            "firma": dedup.firma(vs), "links": [v["link"] for v in vs][:40]}
-
-
-def candidati(cfg, arc, adesso, min_testate):
-    """Notizie normali: le migliori delle ultime ore con abbastanza testate indipendenti."""
-    t = cfg["telegram"]
-    val = Valutatore(cfg, "ultime_24h")
-    esc = _re_lista(t["parole_escluse"])
-    out = []
-    for vs in _gruppi(cfg, voci_da(cfg, arc, adesso, t["finestra_ore"])):
-        n, _ = testate_indipendenti(vs)
-        if n < min_testate or (esc and esc.search(" ".join(v["titolo"] for v in vs[:8]))):
-            continue
-        r = val.valuta(vs, adesso)
-        if r:
-            out.append(_candidata(vs, n, r["punteggio"]))
-    out.sort(key=lambda c: (-c["punteggio"], -c["n"]))
-    return out
-
-
-def ultimora(cfg, arc, adesso):
-    """Ultim'ora: almeno N testate italiane entro M minuti, fatto fresco, parola di allerta, almeno 2 testi indipendenti."""
-    b, t = cfg["breaking"], cfg["telegram"]
-    val = Valutatore(cfg, "ultime_24h")
-    rx_all, rx_esc = _re_lista(b["parole_allerta"]), _re_lista(b["parole_escluse"] + t["parole_escluse"])
-    out = []
-    for vs in _gruppi(cfg, voci_da(cfg, arc, adesso, b["finestra_ore"])):
-        prima = {}
-        for v in sorted((v for v in vs if v["tipo"] not in NON_CONTANO), key=lambda v: v["data"]):
-            prima.setdefault(v["gruppo"], v["data"])
-        date, k = sorted(prima.values()), b["testate"]
-        if not any(date[i + k - 1] - date[i] <= datetime.timedelta(minutes=b["minuti"]) for i in range(len(date) - k + 1)):
-            continue
-        if adesso - min(v["data"] for v in vs) > datetime.timedelta(hours=b["fresca_ore"]):
-            continue
-        testo = " ".join(v["titolo"] + " " + v["riassunto"] for v in vs)
-        if (rx_esc and rx_esc.search(" ".join(v["titolo"] for v in vs))) or not (rx_all and rx_all.search(testo)):
-            continue
-        n, _ = testate_indipendenti(vs)
-        if n < t["min_testate_breaking"]:
-            continue
-        r = val.valuta(vs, adesso)
-        if r:
-            out.append(_candidata(vs, n, r["punteggio"]))
-    out.sort(key=lambda c: (-c["punteggio"], -c["n"]))
-    return out
-
-
-def fonti_per_scrivere(c):
-    """Fino a 3 testate diverse, ciascuna con la sua notizia piu' recente."""
-    visti, scelte = set(), []
-    for v in sorted(c["it"], key=lambda v: (v["data"], v["peso"]), reverse=True):
-        k = R.nome_testata(v["nome"])
-        if k not in visti:
-            visti.add(k)
-            scelte.append(v)
-        if len(scelte) >= 3:
-            break
-    return scelte
 
 
 def storico_cloud():
@@ -246,19 +60,32 @@ def stesso_fatto(titolo, riassunto):
 
 
 # ------------------------------------------------------------------ scrittura e invio
-def scrivi(cfg, c, voci, categorie=True):
+def argomento(st, c, fr):
+    """Il tema di una notizia si chiede una volta sola: si ricorda per non consumare richieste."""
+    lim = (util.ora() - datetime.timedelta(hours=24)).isoformat()
+    st["argomenti"] = [x for x in st.get("argomenti", []) if x[0] >= lim][-200:]
+    for _, firma, cat in st["argomenti"]:
+        if classifica.jacc(c["firma"], firma) >= 0.6:
+            return cat
+    cat = R.argomento(fr[:3])
+    st["argomenti"].append([util.ora().isoformat(timespec="seconds"), c["firma"], cat])
+    return cat
+
+
+def scrivi(cfg, st, c, voci, categorie=True):
     """Argomento + scrittura + controlli. Ritorna (esito, risultato|motivo, fonti)."""
-    fonti = fonti_per_scrivere(c)
+    fonti = S.fonti_per_scrivere(c["vs"])
     if not fonti or sum(len(v["riassunto"]) + len(v["titolo"]) for v in fonti) < 120:
         return False, "fonti troppo povere (solo titoli)", fonti
-    fr = [_voce_fonte(v) for v in fonti]
+    fr = S.fonti_r(fonti)
     try:
+        cat = None
         if categorie:
-            cat = R.argomento(fr)
+            cat = argomento(st, c, fr)
             if cat not in cfg["telegram"]["argomenti_ammessi"]:
                 return False, f"argomento: {cat}", fonti
-        r = R.redigi(fr, correlate(c, voci), giorno_del_fatto(c))
-        r["categoria"] = cat if categorie else None
+        r = R.redigi(fr, S.correlate(c, voci), giorno_del_fatto(c))
+        r["categoria"] = cat
     except (groq.RispostaNonValida, R.DatiNonChiari) as e:
         return False, str(e), fonti
     return r["pubblicabile"], (r if r["pubblicabile"] else "; ".join(r["errori"])[:300]), fonti
@@ -273,7 +100,7 @@ def pubblica(cfg, tipo, c, r, fonti, prova, extra=None):
     testo = testo_post(r, fonti, tipo == "breaking")
     if prova:
         print("\n" + testo + "\n", flush=True)
-        return
+        return False
     if pc.attivo(cfg["telegram"]["pc_fermo_minuti"]) or gia_pubblicata(c["links"], c["firma"], r["titolo"]):
         util.log("il PC e' tornato o ha gia' pubblicato: il cloud si ferma")
         return
@@ -287,24 +114,38 @@ def pubblica(cfg, tipo, c, r, fonti, prova, extra=None):
               "links": c["links"], "firma": c["firma"], "html": testo, "categoria": r.get("categoria"), "stato": "pubblicato", "correzioni": [], **(extra or {})})
     util.scrivi_json(STORICO, s[-400:])
     util.log(f"pubblicata {tipo}: «{r['titolo'][:70]}»")
+    return True
 
 
-def fai_ultimora(cfg, st, arc, prova):
-    t = cfg["telegram"]
+def fai_ultimora(cfg, st, arc, prova, diario):
+    t, b = cfg["telegram"], cfg["breaking"]
     gia = sum(1 for x in storico() if x["tipo"] == "breaking" and x["quando"][:10] == util.oggi())
-    lista = ultimora(cfg, arc, datetime.datetime.now(UTC))
-    util.log(f"ultim'ora: {len(lista)} fatti con i requisiti, {gia} gia' usciti oggi")
+    if gia >= t["max_breaking_giorno"]:
+        return
+    adesso = datetime.datetime.now(UTC)
+    lista = S.ultimora(cfg, raccolta.voci(cfg["fonti"], arc, adesso, b["finestra_ore"]), adesso,
+                       b["testate"], b["minuti"], b["fresca_ore"], b["parole_allerta"], b["parole_escluse"])
+    if lista:
+        util.log(f"ultim'ora: {len(lista)} fatti con i requisiti, {gia} gia' usciti oggi")
     for c in lista[:2]:
         if gia >= t["max_breaking_giorno"]:
             return
-        if gia_pubblicata(c["links"], c["firma"]) or any(classifica.jacc(c["firma"], x) >= 0.5 for x in st["provati"].get(util.oggi() + "-breaking", [])):
+        provati = st["provati"].setdefault(util.oggi() + "-breaking", [])
+        if gia_pubblicata(c["links"], c["firma"]) or any(classifica.jacc(c["firma"], x) >= 0.5 for x in provati):
             continue
-        ok, r, fonti = scrivi(cfg, c, voci_da(cfg, arc, datetime.datetime.now(UTC), t["finestra_ore"]))
-        st["provati"].setdefault(util.oggi() + "-breaking", []).append(c["firma"])
-        util.log(f"ultim'ora «{c['vs'][0]['titolo'][:70]}» ({c['n']} testate): {'ok' if ok else r}")
+        ok, r, fonti = scrivi(cfg, st, c, raccolta.voci(cfg["fonti"], arc, adesso, t["finestra_ore"]))
+        provati.append(c["firma"])
+        util.log(f"ultim'ora «{c['vs'][0]['titolo_c'][:70]}» ({c['n']} testate): {'ok' if ok else r}")
+        diario.append("ultim'ora " + ("ok" if ok else f"scartata [{str(r)[:80]}]"))
         if ok and not gia_pubblicata(c["links"], c["firma"], r["titolo"]) and not stesso_fatto(r["titolo"], r["riassunto"]):
-            pubblica(cfg, "breaking", c, r, fonti, prova, {"testate": c["n"]})
+            if pubblica(cfg, "breaking", c, r, fonti, prova, {"testate": c["n"]}):
+                diario.append(f"PUBBLICATA ultim'ora «{r['titolo'][:70]}»")
             gia += 1
+
+
+def ore_dall_ultimo():
+    tempi = [datetime.datetime.fromisoformat(x["quando"]) for x in storico() if x.get("tipo") != "prova"]
+    return (util.ora() - max(tempi)).total_seconds() / 3600 if tempi else 99
 
 
 def silenzioso(t, adesso):
@@ -325,57 +166,38 @@ def scartate_recenti(t, st):
     return st["scartate"]
 
 
-def fai_normale(cfg, st, arc, prova):
+def fai_normale(cfg, st, arc, prova, diario):
     t = cfg["telegram"]
     if not prova and in_pausa(t):
+        diario.append("in pausa")
         return
     scartate = scartate_recenti(t, st)
-    cand = candidati(cfg, arc, datetime.datetime.now(UTC), t["min_testate"])
-    util.log(f"normale: {len(cand)} candidate con almeno {t['min_testate']} testate")
+    adesso = datetime.datetime.now(UTC)
+    ferma = ore_dall_ultimo() * 60 >= t["ferma_minuti"]
+    voci = raccolta.voci(cfg["fonti"], arc, adesso, t["finestra_ore"])
+    cand = S.candidati(cfg, voci, adesso, ferma)
+    if not t.get("estere_attive"):
+        cand = [c for c in cand if not c["solo_estera"]]
+    n_est = sum(c["solo_estera"] for c in cand)
+    util.log(f"normale: {len(cand)} candidate ({n_est} solo estere)" + (", bastano 2 testate per le italiane" if ferma else ""))
+    diario.append(f"candidate {len(cand)} ({n_est} estere)")
     fatti = 0
     for c in cand:
-        if fatti >= t["max_generazioni_per_giro"]:
+        if fatti >= t["max_generazioni_per_giro"] or time.time() - AVVIO[0] > t["tempo_max_scrittura_s"]:
             break
         if any(classifica.jacc(c["firma"], x[1]) >= 0.5 for x in scartate) or gia_pubblicata(c["links"], c["firma"]):
             continue
-        ok, r, fonti = scrivi(cfg, c, voci_da(cfg, arc, datetime.datetime.now(UTC), t["finestra_ore"]))
-        fatti += 1
+        ok, r, fonti = scrivi(cfg, st, c, voci)
         scartate.append([util.ora().isoformat(timespec="seconds"), c["firma"]])
-        util.log(f"- {c['vs'][0]['titolo'][:80]} ({c['n']} testate, punteggio {c['punteggio']}): {'ok' if ok else r}")
+        util.log(f"- {c['vs'][0]['titolo_c'][:80]} ({c['n']} testate, punteggio {c['punteggio']}): {'ok' if ok else r}")
+        if ok or not str(r).startswith("argomento"):
+            fatti += 1   # un tema non ammesso non conta: si passa subito alla successiva
+        diario.append(("ok " if ok else "scartata ") + c["vs"][0]["titolo_c"][:50] + ("" if ok else f" [{str(r)[:80]}]"))
         if ok and not gia_pubblicata(c["links"], c["firma"], r["titolo"]) and not stesso_fatto(r["titolo"], r["riassunto"]):
-            pubblica(cfg, "normale", c, r, fonti, prova, {"punteggio": c["punteggio"], "testate": c["n"]})
+            if pubblica(cfg, "normale", c, r, fonti, prova, {"punteggio": c["punteggio"], "testate": c["n"]}):
+                diario.append(f"PUBBLICATA «{r['titolo'][:70]}»")
             return
     util.log("nessuna notizia valida in questo giro: non pubblico nulla")
-
-
-def cinque(cfg, arc):
-    """Cinque post di prova, scritti da ciascuno dei modelli a confronto, con gli stessi controlli. Non pubblica."""
-    adesso = datetime.datetime.now(UTC)
-    scelti = []
-    for soglia in (cfg["telegram"]["min_testate"], 2):
-        for c in candidati(cfg, arc, adesso, soglia):
-            if len(scelti) < 8 and not any(classifica.jacc(c["firma"], x["firma"]) >= 0.4 for x in scelti):
-                scelti.append(c)
-    mostrati = 0
-    for c in scelti:
-        if mostrati >= 5:
-            break
-        fonti = fonti_per_scrivere(c)
-        fr = [{"fonte": v["nome"], "titolo": v["titolo"], "riassunto": v["riassunto"]} for v in fonti]
-        cat = R.argomento(fr)
-        if cat not in cfg["telegram"]["argomenti_ammessi"]:
-            continue
-        mostrati += 1
-        print(f"\n===== Notizia {mostrati}: {c['vs'][0]['titolo']} ({c['n']} testate indipendenti) =====", flush=True)
-        for modello in cfg["groq"]["confronto"]:
-            R.SCRITTORE = modello
-            ok, r, fonti = scrivi(cfg, c, voci_da(cfg, arc, adesso, cfg["telegram"]["finestra_ore"]), categorie=False)
-            print(f"\n--- scritto da {modello}: " + ("SUPERA i controlli" if ok else f"SCARTATO ({r})"))
-            if ok:
-                r["categoria"] = cat
-                print(testo_post(r, fonti), flush=True)
-    R.SCRITTORE = None
-    util.log(f"post di prova: {mostrati}; {groq.consumi()}")
 
 
 # ------------------------------------------------------------------ giro
@@ -406,31 +228,59 @@ def salva_stato(s):
 
 
 def esame(cfg):
-    """Casi costruiti a mano per controllare le regole sul testo. Non pubblica."""
+    """Casi costruiti a mano per controllare le regole sul testo. Non pubblica.
+    Con "post": si controlla un testo gia' scritto, che deve essere intercettato (salvo "atteso_ok")."""
+    giusti = totali = 0
     for caso in util.leggi_json(util.BASE / "casi.json", []):
         voci = []
         for i, v in enumerate(caso["notizie"]):
-            voci.append({"nome": v["fonte"], "titolo": v["titolo"], "riassunto": v["riassunto"], "link": f"https://example.org/{i}", "peso": 0.8,
+            voci.append({"nome": v["fonte"], "gruppo": v["fonte"], "titolo": v["titolo"], "titolo_c": v.get("titolo_it", v["titolo"]),
+                         "riassunto": v["riassunto"], "link": f"https://example.org/{i}", "peso": 0.8, "lingua": v.get("lingua", "it"),
                          "tipo": "nazionale", "data": util.ora() - datetime.timedelta(hours=v["ore_fa"])})
-        c = {"vs": voci, "it": voci, "n": len(voci), "firma": dedup.firma([{"titolo_c": v["titolo"]} for v in voci]), "links": [v["link"] for v in voci]}
-        ok, r, fonti = scrivi(cfg, c, voci, categorie=caso.get("categoria", False))
+        c = {"vs": voci, "n": len(voci), "firma": dedup.firma(voci), "links": [v["link"] for v in voci]}
         print(f"\n=== CASO: {caso['nome']}\n    atteso: {caso['atteso']}", flush=True)
-        print(testo_post(r, fonti) if ok else f"SCARTATO ({r})", flush=True)
-    util.log(groq.consumi())
+        if "post" in caso:
+            fr = S.fonti_r(voci)
+            originale = caso["post"]["riassunto"]
+            try:
+                _, resto, errori = R.verifica(fr, S.correlate(c, voci), caso["post"]["titolo"], originale)
+            except (R.DatiNonChiari, groq.RispostaNonValida) as e:
+                resto, errori = originale, [str(e)]
+            preso = bool(errori) or resto != originale
+            bene = preso != bool(caso.get("atteso_ok"))
+            totali += 1
+            giusti += bene
+            print(f"    {'BENE' if bene else 'MALE'}: " + ("; ".join(errori)[:400] if errori else f"passa: {resto}"), flush=True)
+        else:
+            ok, r, fonti = scrivi(cfg, {}, c, voci, categorie=caso.get("categoria", False))
+            print(testo_post(r, fonti) if ok else f"SCARTATO ({r})", flush=True)
+    util.log(f"controlli su testi gia' scritti: {giusti} giusti su {totali}; {groq.consumi()}")
+
+
+def annota(diario):
+    """Registro breve di ogni giro, nel ramo "stato" (le ultime 600 righe)."""
+    try:
+        righe = REGISTRO.read_text(encoding="utf-8").splitlines()
+    except FileNotFoundError:
+        righe = []
+    righe.append(util.ora().strftime("%d/%m %H:%M") + " | " + " | ".join(diario))
+    REGISTRO.parent.mkdir(parents=True, exist_ok=True)
+    REGISTRO.write_text("\n".join(righe[-600:]) + "\n", encoding="utf-8")
 
 
 def giro(modo="giro", pausa_breaking=False):
-    """modo: giro (pubblica), prova (mostra cosa uscirebbe), cinque (cinque post a confronto), esame (casi costruiti),
-    controllo (fonti e Telegram, senza modello). Ritorna il codice di uscita."""
+    """modo: giro (pubblica), prova (mostra cosa uscirebbe), esame (casi costruiti), controllo (fonti e Telegram, senza modello)."""
     cfg = util.config()
+    AVVIO[0] = time.time()
     prova = modo != "giro"
     st = stato()
     q = util.leggi_json(util.CACHE / "quota.json", {})   # le prove contano solo qui
     groq.carica(q if q.get("giorno") else st["quota"])
-    errore = None
+    errore, diario = None, [modo]
     minuti = cfg["telegram"]["pc_fermo_minuti"]
     if modo == "giro" and pc.attivo(minuti):
         util.log("il PC e' attivo: pubblica lui, il cloud non fa nulla")
+        annota(diario + ["PC acceso: pubblica lui"])
         return 0
     if modo != "giro":
         util.log(f"segno del PC: {'attivo' if pc.attivo(minuti) else 'assente o vecchio'}, {len(pc.post())} post")
@@ -446,17 +296,22 @@ def giro(modo="giro", pausa_breaking=False):
     if prova:
         controlla_telegram()
     try:
-        arc, stato_fonti, buone = raccogli(cfg)
+        arc, stato_fonti, buone = raccolta.raccogli(cfg["fonti"], cfg["rete"], ARCHIVIO, CACHE_FEED, cfg["telegram"]["finestra_ore"] + 1)
+        diario.append(f"fonti {buone}/{len(cfg['fonti'])}")
+        util.log(f"fonti: {buone} su {len(cfg['fonti'])} funzionano, {len(arc)} notizie in archivio")
+        for i, s in stato_fonti.items():
+            if s != "ok":
+                util.log(f"fonte saltata: {i}: {s}")
         if not buone:
             errore = "nessuna fonte leggibile"
         if modo == "controllo":
-            util.log(f"candidate ora: {len(candidati(cfg, arc, datetime.datetime.now(UTC), cfg['telegram']['min_testate']))}; nessun testo scritto, nulla pubblicato")
-        elif modo == "cinque":
-            cinque(cfg, arc)
+            adesso = datetime.datetime.now(UTC)
+            voci = raccolta.voci(cfg["fonti"], arc, adesso, cfg["telegram"]["finestra_ore"])
+            util.log(f"candidate ora: {len(S.candidati(cfg, voci, adesso))}; nessun testo scritto, nulla pubblicato")
         else:
             if not pausa_breaking:
-                fai_ultimora(cfg, st, arc, prova)
-            fai_normale(cfg, st, arc, prova)
+                fai_ultimora(cfg, st, arc, prova, diario)
+            fai_normale(cfg, st, arc, prova, diario)
         if not prova:
             util.scrivi_json(FONTI, stato_fonti)
     except groq.ModelloNonDisponibile as e:
@@ -468,6 +323,9 @@ def giro(modo="giro", pausa_breaking=False):
         util.scrivi_json(util.CACHE / "quota.json", st["quota"])
         if modo == "giro":
             salva_stato(st)
+    if modo == "giro":
+        usate = " ".join(f"{m.split('/')[-1]}={groq.conteggio.get(m, 0)}" for m in sorted(groq.token_usati))
+        annota(diario + ([usate] if usate else []) + ([f"PROBLEMA {errore[:120]}"] if errore else []) + [f"{time.time() - AVVIO[0]:.0f} s"])
     if errore:
         util.log("PROBLEMA: " + errore)
         # un solo avviso (email di GitHub) al giorno per lo stesso problema

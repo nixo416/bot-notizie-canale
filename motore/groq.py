@@ -9,6 +9,7 @@ UA = "bot.notizie/1.0"
 conteggio = {}  # {"giorno": "...", "<modello>": n}: salvato nello stato dal giro
 token_usati = {}
 _ultima = {}
+esauriti = set()   # modelli senza quota in questo giro
 
 
 class ModelloNonDisponibile(Exception):
@@ -32,16 +33,35 @@ def _giorno():
 
 def consumi():
     """Richieste e token usati in questo giro (le richieste comprendono quelle gia' fatte oggi)."""
-    return "consumi Groq: " + "; ".join(f"{m.split('/')[-1]}: {conteggio.get(m, 0)} richieste, {token_usati.get(m, 0)} token" for m in sorted((set(conteggio) | set(token_usati)) - {"giorno"}))
+    return "consumi Groq: " + "; ".join(f"{m.split('/')[-1]}: {conteggio.get(m, 0)} richieste, {token_usati.get(m, 0)} token" for m in sorted(k for k in set(conteggio) | set(token_usati) if k != "giorno" and not k.startswith("limite:")))
+
+
+def limite(modello, g):
+    """Richieste al giorno per modello: il tetto del config o, se piu' basso, quello che Groq dichiara nelle risposte."""
+    return min(g["richieste_giorno"], conteggio.get("limite:" + modello) or g["richieste_giorno"])
 
 
 def chiedi(ruolo, sistema, utente, schema, temperatura=0.1, modello=None):
+    """Ogni ruolo ha un modello e una riserva: se la quota del primo e' finita si passa al secondo."""
     g = util.config()["groq"]
-    modello = modello or g["modelli"][ruolo]
+    errore = None
+    for m in [modello] if modello else g["modelli"][ruolo]:
+        if m in esauriti:
+            continue
+        try:
+            return _chiedi_a(g, m, sistema, utente, schema, temperatura)
+        except ModelloNonDisponibile as e:
+            errore = e
+            esauriti.add(m)
+            util.log(str(e))
+    raise errore or ModelloNonDisponibile(f"nessun modello disponibile per: {ruolo}")
+
+
+def _chiedi_a(g, modello, sistema, utente, schema, temperatura):
     chiave = os.environ.get("GROQ_API_KEY", "").strip()
     if not chiave:
         raise ModelloNonDisponibile("GROQ_API_KEY mancante")
-    if conteggio.get(modello, 0) >= g["richieste_giorno"]:
+    if conteggio.get(modello, 0) >= limite(modello, g):
         raise ModelloNonDisponibile(f"quota giornaliera finita per {modello}")
     corpo = {"model": modello, "temperature": temperatura, "max_completion_tokens": g["max_token_risposta"],
              "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": utente}],
@@ -62,6 +82,9 @@ def chiedi(ruolo, sistema, utente, schema, temperatura=0.1, modello=None):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 risposta = json.loads(r.read())
+                tetto = r.headers.get("x-ratelimit-limit-requests")
+                if tetto and tetto.isdigit():
+                    conteggio["limite:" + modello] = int(tetto)
             token_usati[modello] = token_usati.get(modello, 0) + risposta.get("usage", {}).get("total_tokens", 0)
             scelta = risposta["choices"][0]
             return json.loads(scelta["message"]["content"])

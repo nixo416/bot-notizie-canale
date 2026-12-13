@@ -1,17 +1,22 @@
-"""Scrive i post per Telegram con un modello su Groq e li controlla. Non pubblica niente.
-Flusso: scrivi -> controlli automatici (numeri, copia, lunghezza) -> rilettura dei fatti -> rilettura dell'italiano.
-Se qualcosa non torna si riscrive (con l'elenco degli errori); se non torna ancora, la notizia si scarta."""
+"""Scrive i post per Telegram e li controlla. Non pubblica niente. Stesso file su PC e cloud (cambia solo il blocco "modello").
+Flusso: scrivi -> frasi riempitive tolte -> controlli automatici (numeri, date, copia, lunghezza) -> UN controllo finale del
+modello contro le fonti originali -> se serve si corregge una volta -> se l'errore resta, la notizia si scarta.
+Un dettaglio secondario non confermato si toglie (la frase), il post esce lo stesso."""
 import datetime, html, re
 
+# >>> modello
 from . import groq
 
-TENTATIVI = 3
 SCRITTORE = None  # per le prove: forza il modello che scrive
 
 
 def _chiedi(sistema, utente, schema, temperatura=0.1):
-    ruolo = "scrittura" if sistema in (SCRITTURA, CORRETTORE) else "scrittura" if sistema == COERENZA else "argomento" if sistema in (ARGOMENTO, DOPPIONE) else "controllo"
+    ruolo = "scrittura" if sistema == SCRITTURA else "argomento" if sistema in (ARGOMENTO, DOPPIONE) else "controllo"
     return groq.chiedi(ruolo, sistema, utente, schema, temperatura, SCRITTORE if ruolo == "scrittura" else None)
+# <<< modello
+
+
+TENTATIVI = 2   # scrittura e una sola correzione
 
 
 def _oggetto(**campi):
@@ -49,7 +54,14 @@ Regole:
 11. Date e giorni: scrivili SOLO se sono scritti nel titolo o nel sommario delle fonti. La data in cui una fonte e' stata pubblicata NON e' la data del fatto. Non usare "oggi" o "ieri": se le fonti dicono "ieri" o "oggi", scrivi il giorno corrispondente (per esempio "venerdi' 11 dicembre").
 12. Un post, un fatto: racconta un solo fatto. Se i testi parlano anche di altri fatti (un altro attacco, un'altra decisione, un altro incontro), lasciali fuori.
 13. Non citare nel testo i giornali o le agenzie delle FONTI (ANSA, Sky TG24...): sono elencati sotto il post. "Chi lo dice" e' l'autorita' o la persona (polizia, governo, medici).
-14. Niente consigli (di salute, di spesa o di investimento) e niente previsioni sui prezzi."""
+14. Niente consigli (di salute, di spesa o di investimento) e niente previsioni sui prezzi.
+15. Le FONTI possono essere in lingue diverse. Scrivi in italiano naturale, senza calchi. In particolare: "call/calls" sono telefonate (non incontri);
+"business" di un governo dimissionario e' "resta in carica per gli affari correnti" (mai "gestire gli affari"); "current affairs" e' l'attualita';
+si "esorta a manifestare" (non "si esortano le proteste"); si "smentisce o ridimensiona una voce" (non "si sminuiscono i piani");
+"sono scesi in piazza" (mai "hanno sceso"); un invito, un rifiuto e una partecipazione in video restano distinti.
+16. I fatti centrali (chi, che cosa, numeri) devono essere in almeno 2 fonti di testate diverse. Un dettaglio che sta in una sola fonte si lascia fuori.
+17. Se un numero e' cambiato nel tempo, usa il piu' recente confermato da almeno 2 testate; se non c'e', non scrivere quel numero.
+18. Con il gerundio attento al soggetto: "la polizia ha usato gli idranti, ferendo cinque agenti" dice che la polizia ha ferito i suoi agenti. Scrivi "cinque agenti sono rimasti feriti"."""
 
 _SCHEMA_POST = _oggetto(chi=S, cosa=S, perche=S, titolo=S, riassunto=S, paesi={"type": "array", "items": S})
 
@@ -74,7 +86,8 @@ def testo_fonti(fonti, per_scrivere=False):
             nota = f", uscita {ore} ore fa"
         elif d:
             nota = f", pubblicata {giorno(d)} alle {d:%H:%M}"
-        riga = f"FONTE {i} ({f['fonte']}{nota})\nTitolo: {f['titolo']}\nSommario: {f['riassunto'][:700]}"
+        lingua = f", lingua {f['lingua']}" if f.get("lingua", "it") != "it" else ""
+        riga = f"FONTE {i} ({f['fonte']}{lingua}{nota})\nTitolo: {f['titolo']}\nSommario: {f['riassunto'][:500]}"
         quando = sorted(giorni_permessi([f])) if per_scrivere else []
         if quando:
             riga += "\nGiorni scritti in questa fonte: " + ", ".join(_intero(x) for x in quando)
@@ -85,13 +98,6 @@ def testo_fonti(fonti, per_scrivere=False):
 def _intero(x):
     return x + "ì" if x in _SETTIMANA[:5] else x
 
-
-CORRETTORE = """Sei il correttore di bozze di un giornale italiano. Ricevi titolo e riassunto di una notizia.
-Rileggi parola per parola e correggi:
-- accordi di genere e numero tra articoli, nomi, aggettivi e participi
-- parole usate col significato sbagliato (una "pena" si sconta, un "mandato" si esercita)
-- calchi da altre lingue e giri di frase che un italiano non direbbe
-Non cambiare i fatti, i numeri, i nomi, il significato o il condizionale. Non aggiungere informazioni. Se una frase e' gia' corretta lasciala identica."""
 
 # ------------------------------------------------------------------ controlli automatici
 _PAROLE_NUM = {}
@@ -132,11 +138,36 @@ def giorni_scritti(testo):
     return set(re.findall(_RE_GIORNO, t)) | {f"{int(g)} {m}" for g, m, _ in re.findall(_RE_DATA, t)}
 
 
+# nomi di giorni e mesi nelle altre lingue delle fonti, portati in italiano prima di cercarli
+_GIORNI_ALTRI = (("monday|lundi|lunes|montag|segunda-feira", "lunedì"), ("tuesday|mardi|martes|dienstag|terça-feira", "martedì"),
+                 ("wednesday|mercredi|miércoles|miercoles|mittwoch|quarta-feira", "mercoledì"), ("thursday|jeudi|jueves|donnerstag|quinta-feira", "giovedì"),
+                 ("friday|vendredi|viernes|freitag|sexta-feira", "venerdì"), ("saturday|samedi|sábado|samstag|sonnabend", "sabato"),
+                 ("sunday|dimanche|domingo|sonntag", "domenica"), ("yesterday|hier|ayer|gestern|ontem", "ieri"), ("today|tonight|aujourd'hui|hoy|heute|hoje|overnight", "oggi"))
+_MESI_ALTRI = ("january|jan|janvier|enero|januar|janeiro", "february|feb|février|febrero|februar|fevereiro", "march|mar|mars|marzo|märz|março",
+               "april|apr|avril|abril", "may|mai|mayo|maio", "june|jun|juin|junio|juni|junho", "july|jul|juillet|julio|juli|julho",
+               "august|aug|août|agosto", "september|sept|sep|septembre|septiembre|setembro", "october|oct|octobre|octubre|oktober|outubro",
+               "november|nov|novembre|noviembre|novembro", "december|dec|décembre|diciembre|dezember|dezembro")
+
+
+def italianizza(testo):
+    t = testo.lower()
+    for i, forme in enumerate(_MESI_ALTRI):
+        m = _MESI[i]
+        t = re.sub(r"\b(\d{1,2})(?:st|nd|rd|th|er|\.|º)?\s+(?:de\s+)?(?:" + forme + r")\b\.?", r"\1 " + m, t)
+        if i != 4:   # "may" e' anche un verbo: davanti al numero solo per gli altri mesi
+            t = re.sub(r"\b(?:" + forme + r")\b\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b", r"\1 " + m, t)
+        else:
+            t = re.sub(r"\bmay\s+(\d{1,2})(?:st|nd|rd|th)?\b(?!\s+(?:people|be|have))", r"\1 " + m, t)
+    for forme, it in _GIORNI_ALTRI:
+        t = re.sub(r"(?<!\w)(?:" + forme + r")(?!\w)", it, t)
+    return t
+
+
 def giorni_permessi(fonti):
     """Solo cio' che le fonti scrivono; "ieri" e "oggi" si traducono con la data di pubblicazione."""
     ok = set()
     for f in fonti:
-        testo = (f["titolo"] + " " + f["riassunto"]).lower()
+        testo = italianizza(f["titolo"] + " " + f["riassunto"])
         scritti = giorni_scritti(testo)
         ok |= scritti
         d = f.get("data")
@@ -162,141 +193,146 @@ def giorni_permessi(fonti):
     return ok
 
 
-def controlli_automatici(fonti, titolo, riassunto):
-    errori = []
-    origine = " ".join(f["titolo"] + " " + f["riassunto"] for f in fonti)
-    scritto = titolo + " " + riassunto
-    senza_date = re.sub(_RE_DATA, " ", scritto, flags=re.I)
-    cifre = {n for n in numeri(" ".join(re.findall(r"\d[\d.,  ]*", senza_date)))}
-    nuovi = sorted(cifre - numeri(origine + " " + " ".join(f.get("fonte", "") for f in fonti)))
-    if nuovi:
-        errori.append("numeri che non sono nella fonte: " + ", ".join(nuovi))
-    inventati = sorted(giorni_scritti(scritto) - giorni_permessi(fonti))
-    if inventati:
-        errori.append("giorno o data che le fonti non scrivono (toglilo): " + ", ".join(inventati))
-    bilanci = {a or b for a, b in re.findall(r"(\d+)\s+(?:persone\s+)?(?:morti|vittime|uccis)|(?:morti|vittime)[^.\d]{0,50}?(\d+)(?!\s+(?:anni|mezzi|feriti))", scritto, re.I)}
-    if len(bilanci) > 1:
-        errori.append("due bilanci diversi (" + ", ".join(sorted(bilanci)) + "): scrivi solo il dato piu' aggiornato, nel titolo e nel testo")
-    o = _parole(origine)
-    pezzi = {tuple(o[i:i + 12]) for i in range(len(o) - 11)}
-    r = _parole(riassunto)
-    if any(tuple(r[i:i + 12]) in pezzi for i in range(len(r) - 11)):
-        errori.append("il riassunto copia una frase della fonte: riscrivila con parole tue")
-    if len(titolo) > 110:
-        errori.append("titolo troppo lungo")
-    if len(riassunto) > 650 or len(riassunto.split()) > 90:
-        errori.append("riassunto troppo lungo (massimo 80 parole)")
-    if len(riassunto) < 60:
-        errori.append("riassunto troppo corto o incompleto")
-    return errori
+# Frasi che non aggiungono un fatto: si tolgono, il post resta
+RIEMPITIVE = re.compile(
+    r"non (sono|è|e') (ancora )?(stat[oaie] )?(forniti|fornite|rilasciati|resi noti|rese note|comunicati|comunicate|disponibili|not[ie])\b"
+    r"|non (ci sono|si hanno|si conoscono)[^.]{0,30}(dettagli|informazioni)|(notizia|situazione) (è )?in (continuo )?aggiornamento"
+    r"|(è stato|è stata) riportat[oa] nel contesto|\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|fonti giornalistiche"
+    r"|i dati provengono|(diverse|varie|numerose) (fonti|testate)|testate (nazionali|internazionali)|\b(la|le) (notizia|vicenda|manifestazion\w+|proteste?) (è|e') stat[oa] (documentat|ripres|riportat)"
+    r"|cifre riportate|hanno fornito i dati|secondo (i|quanto riportato dai) media\b|hanno (quindi )?espresso posizioni (opposte|diverse|contrastanti)"
+    r"|ha (ri)?acceso il dibattito|resta(no)? da (vedere|chiarire) (gli|le|i) (sviluppi|conseguenze)", re.I)
 
-
-# ------------------------------------------------------------------ riletture
-# Domande si'/no su errori precisi: chiedere genericamente "trova gli errori" fa inventare pignolerie al modello.
-FATTI = """Sei un verificatore di notizie. Confronta il POST italiano con le FONTI e rispondi alle domande.
-Il post e' un riassunto: tralasciare dettagli o usare sinonimi va bene.
-Per ogni domanda scrivi prima 'nota' (una frase che confronta fonti e post) e poi 'errore' (true solo se l'errore c'e' davvero).
-- ruoli: nel titolo o nel riassunto chi compie l'azione e chi la subisce sono scambiati, oppure dal solo titolo non si capisce a chi succede la cosa?
-- inventato: il post afferma un fatto, una causa o un ruolo che nelle fonti non c'e'?
-- dati: un numero, una data, un nome o un luogo e' diverso da quello delle fonti?
-- certezza: una negazione e' sparita, oppure un'ipotesi o un'accusa e' diventata un fatto certo?
-- riempitivo: c'e' una frase che non aggiunge un fatto (ripete cose gia' dette, commenta le fonti o i media, tira conclusioni) o che non sta in nessuna fonte? Controlla frase per frase.
-- due_fatti: il riassunto racconta anche un secondo fatto, diverso da quello del titolo? (il contesto o le conseguenze dello stesso fatto NON contano)"""
-
-ITALIANO = """Sei il correttore di bozze di un giornale italiano. Leggi il POST e rispondi alle domande.
-Per ogni domanda scrivi prima 'nota' (cita le parole sbagliate, se ci sono) e poi 'errore' (true solo se l'errore c'e' davvero; lo stile non conta).
-- grammatica: c'e' un errore di grammatica, per esempio un accordo sbagliato di genere o di singolare/plurale?
-- lessico: c'e' una parola usata col significato sbagliato o un calco che un giornale italiano non scriverebbe mai?
-- comprensione: c'e' una frase incompleta o senza senso?"""
-
-_DOMANDA = _oggetto(nota=S, errore={"type": "boolean"})
-_SCHEMA_FATTI = _oggetto(ruoli=_DOMANDA, inventato=_DOMANDA, dati=_DOMANDA, certezza=_DOMANDA, riempitivo=_DOMANDA, due_fatti=_DOMANDA)
-_SCHEMA_ITALIANO = _oggetto(grammatica=_DOMANDA, lessico=_DOMANDA, comprensione=_DOMANDA)
-
-# Sbagli gia' visti: si fermano senza chiedere al modello
+# Errori di italiano e di senso gia' visti: si fermano senza chiedere al modello
 IMPROPRIE = (
     (r"(governo|esecutivo)[^.]{0,40}\b(e'|è|stato|viene|venne) elett|\belett[oa] (un|il) (nuovo )?(governo|esecutivo)", "un governo non viene eletto: ottiene la fiducia"),
     (r"confermat[oa] (il decesso|i decessi)", "non si 'conferma il decesso': scrivi quante sono le vittime e chi lo dice"),
     (r"\bserv(ire|irà|e|irebbe) [^.]{0,30}\b(anni|mesi) (di )?(prigione|carcere)", "una pena si sconta, non si 'serve'"),
     (r"\binclusi le\b|\binclusi la\b|\bincluse il\b", "accordo sbagliato (incluse le / inclusa la)"),
-    (r"non (sono|è|e') (ancora )?(stat[oaie] )?(forniti|fornite|rilasciati|resi noti|rese note|comunicati|comunicate|disponibili|not[ie])\b"
-     r"|non (ci sono|si hanno|si conoscono)[^.]{0,30}(dettagli|informazioni)|(notizia|situazione) (è )?in (continuo )?aggiornamento"
-     r"|(è stato|è stata) riportat[oa] nel contesto", "frase vuota che non dice nulla: toglila"),
-    (r"\ble fonti (indicano|riportano|confermano|riferiscono|concordano)|testimonianze dei media|fonti giornalistiche|i dati provengono|(diverse|varie) fonti|cifre riportate|hanno fornito i dati|agenzie (di stampa )?(ANSA|Sky|TGCom)|secondo (i|quanto riportato dai) media\b|ha gestito l'emergenza",
-     "frase riempitiva sulle fonti o sui media: toglila"),
+    (r"\b(ha|hanno) sces[oaie] in (piazza|strada)", "si dice 'sono scesi in piazza' (ausiliare essere)"),
+    (r"\besort\w+ (le |la |alle |alla )?(dimostrazion|protest|manifestazion)", "'esortare le proteste' non e' italiano: 'ha esortato a manifestare'"),
+    (r"\bsminu\w+ (i |il |l')?(pian[oi]|progett\w+) (di|d')", "si ridimensionano o smentiscono le VOCI di un piano, non si 'sminuiscono i piani'"),
+    (r"\bgesti(re|sce|scono|rà|ranno) (solo |soltanto )?(gli )?affari\b(?! (esteri|interni|europei))", "un governo dimissionario 'resta in carica per gli affari correnti', non 'gestisce gli affari'"),
+    (r"polizia[^.]{0,140}\bferendo\b[^.]{0,30}\bagenti", "cosi' la polizia ferisce i suoi agenti: scrivi che gli agenti sono rimasti feriti"),
     (r"(inizialmente|in un primo momento)[^.]{0,60}\d|\d[^.]{0,40}(inizialmente|in un primo momento)|per poi salire|prime stime",
      "non raccontare il bilancio superato: scrivi solo il dato piu' aggiornato"),
 )
 
 
-NOMI = """Leggi il POST ed elenca le persone, i gruppi armati, i partiti e le sigle poco note che vi compaiono.
-Non elencare Stati, citta', regioni, grandi testate o istituzioni notissime (Ue, Onu, Nato, Fbi).
-Per ognuno scrivi 'nome' e 'ruolo': la descrizione che il POST stesso da' di quella persona o gruppo (per esempio "primo ministro", "scrittore", "gruppo armato"), oppure stringa vuota se il POST non la da'. Non inventare e non usare ruoli che nel POST non ci sono."""
-_SCHEMA_NOMI = _oggetto(persone={"type": "array", "items": _oggetto(nome=S, ruolo=S)})
-RUOLI = (r"\b(premier|ministr\w*|president\w*|leader|general\w*|scrittor\w*|giudic\w*|senator\w*|deputat\w*|cancellier\w*|re|regina|papa|ambasciator\w*|portavoce|"
-         r"sindac\w*|governator\w*|comandant\w*|capo|segretari\w*|ex|candidat\w*|attivist\w*|imputat\w*|aggressor\w*|sospettat\w*|gruppo|movimento|partito|"
-         r"miliziani|milizia|organizzazione|azienda|societ\w*|banca|colosso|ceo|direttor\w*|ufficial\w*|militar\w*|soldat\w*|vittima|giornalist\w*|medic\w*|"
-         r"dottor\w*|professor\w*|arcivescov\w*|cardinal\w*|vescov\w*|principe|re|imprenditor\w*|miliardari\w*|attor\w*|cantant\w*|calciator\w*|allenator\w*)\b")
-NOTI = {"trump", "putin", "zelensky", "zelenskyy", "zelensky", "netanyahu", "macron", "meloni", "mattarella", "biden", "xi", "erdogan", "papa", "hamas",
-        "hezbollah", "nato", "onu", "ue", "fbi", "cia", "kremlino", "von", "leyen", "merz", "starmer", "schlein", "salvini", "tajani", "crosetto", "orban"}
+def frasi(testo):
+    return [x for x in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ú«\"'])", testo.strip()) if x]
 
 
-def nomi_senza_ruolo(titolo, riassunto):
-    """Il modello elenca persone e ruoli; il codice verifica che il ruolo sia davvero scritto nel post."""
-    post = (titolo + " " + riassunto).lower()
+def togli_riempitive(riassunto):
+    f = frasi(riassunto)
+    buone = [x for x in f if not RIEMPITIVE.search(x)]
+    return " ".join(buone) if buone and len(" ".join(buone)) >= 60 else riassunto
+
+
+def _cifre(testo):
+    """Solo i numeri scritti in cifre: "i due leader" non e' un dato da confermare."""
+    senza_date = re.sub(_RE_DATA, " ", testo, flags=re.I)
+    return numeri(" ".join(re.findall(r"\d[\d.,  ]*", senza_date)))
+
+
+def controlli_automatici(fonti, tutte, titolo, riassunto):
+    """Errori certi. Ognuno e' (messaggio, frasi del riassunto colpevoli o None se il problema non e' di una frase sola)."""
     errori = []
-    for x in _chiedi(NOMI, f"POST\nTitolo: {titolo}\nRiassunto: {riassunto}", _SCHEMA_NOMI, 0.0)["persone"]:
-        nome = x["nome"].strip()
-        if not nome or nome.lower() in post.replace(".", "") and False:
-            continue
-        parti = {w for w in re.findall(r"\w+", nome.lower())}
-        if parti & NOTI:
-            continue
-        vicino = any(re.search(RUOLI, post[max(0, m.start() - 45):m.end() + 45]) for m in re.finditer(re.escape(nome.lower()), post)) or \
-            any(re.search(RUOLI, post[max(0, m.start() - 45):m.end() + 45]) for w in re.findall(r"\w{4,}", nome.lower()) for m in re.finditer(w, post))
-        ruolo_ok = vicino or (bool(x["ruolo"].strip()) and any(len(w) >= 4 and w in post for w in re.findall(r"\w+", x["ruolo"].lower())))
-        if not ruolo_ok:
-            errori.append(f"{nome}: nel post non si dice chi e' (scrivi il ruolo, per esempio «il premier {nome}»)")
+    f = frasi(riassunto)
+    scritto = titolo + " " + riassunto
+
+    def dove(cond):
+        if cond(titolo):
+            return None
+        return [x for x in f if cond(x)] or None
+
+    per_testata = {}
+    for v in list(fonti) + list(tutte or []):
+        per_testata.setdefault(nome_testata(v.get("fonte", "")), set()).update(numeri(v["titolo"] + " " + v["riassunto"] + " " + v.get("fonte", "")))
+    conferme = lambda n: sum(1 for s in per_testata.values() if n in s)
+    servono = min(2, len(per_testata))
+    for n in sorted(_cifre(scritto)):
+        c = conferme(n)
+        if c == 0:
+            errori.append((f"numero che non e' nelle fonti: {n}", dove(lambda x: n in _cifre(x))))
+        elif c < servono:
+            errori.append((f"numero scritto da una sola testata, non confermato: {n} (toglilo)", dove(lambda x: n in _cifre(x))))
+    permessi = giorni_permessi(fonti)
+    for g in sorted(giorni_scritti(scritto) - permessi):
+        errori.append((f"giorno o data che le fonti non scrivono (toglilo): {g}", dove(lambda x: g in giorni_scritti(x))))
+    for rx, msg in IMPROPRIE:
+        if re.search(rx, titolo + ". " + riassunto, re.I):
+            errori.append((msg, dove(lambda x: re.search(rx, x, re.I))))
+    origine = " ".join(v["titolo"] + " " + v["riassunto"] for v in fonti)
+    if re.search(r"fiducia|confidence", origine, re.I) and re.search(r"\belett[oaie]\b", scritto, re.I):
+        errori.append(("non scrivere 'eletto': ha ottenuto la fiducia del Parlamento", dove(lambda x: re.search(r"\belett[oaie]\b", x, re.I))))
+    o = _parole(origine)
+    pezzi = {tuple(o[i:i + 12]) for i in range(len(o) - 11)}
+    r = _parole(riassunto)
+    if any(tuple(r[i:i + 12]) in pezzi for i in range(len(r) - 11)):
+        errori.append(("il riassunto copia una frase della fonte: riscrivila con parole tue", None))
+    if len(titolo) > 110:
+        errori.append(("titolo troppo lungo", None))
+    if len(riassunto) > 650 or len(riassunto.split()) > 90:
+        errori.append(("riassunto troppo lungo (massimo 80 parole)", None))
+    if len(riassunto) < 60:
+        errori.append(("riassunto troppo corto o incompleto", None))
     return errori
 
 
-def rileggi(fonti, titolo, riassunto):
-    post = f"POST\nTitolo: {titolo}\nRiassunto: {riassunto}"
-    errori = [msg for rx, msg in IMPROPRIE if re.search(rx, titolo + ". " + riassunto, re.I)]
-    origine = " ".join(f["titolo"] + " " + f["riassunto"] for f in fonti)
-    scritto = titolo + ". " + riassunto
-    if re.search(r"fiducia|confidence", origine, re.I) and re.search(r"\belett[oaie]\b", scritto, re.I):
-        errori.append("non scrivere 'eletto': scrivi che ha ottenuto la fiducia del Parlamento (per esempio «X ottiene la fiducia della Knesset e diventa premier»)")
-    for sistema, utente, schema in ((FATTI, testo_fonti(fonti) + "\n\n" + post, _SCHEMA_FATTI), (ITALIANO, post, _SCHEMA_ITALIANO)):
-        ris = _chiedi(sistema, utente, schema, 0.0)
-        errori += [f"{k}: {v['nota']}" for k, v in ris.items() if v["errore"] and v["nota"].strip()]
-    return errori + nomi_senza_ruolo(titolo, riassunto)
+def senza_frasi(riassunto, da_togliere):
+    """Il riassunto senza quelle frasi, oppure None se non resterebbe abbastanza."""
+    resto = " ".join(x for x in frasi(riassunto) if x not in da_togliere)
+    return resto if len(resto) >= 60 else None
 
 
-def eufonica(t):
-    """"e esplosione" -> "ed esplosione"."""
-    return re.sub(r"\b([Ee]) (?!ed\b)(?=[eèéEÈÉ]\w|è\b)", r"\1d ", t)
-
-
-COERENZA = """Ricevi un POST e un elenco di NOTIZIE con data e ora. Alcune parlano dello stesso fatto del post, altre no: ignora quelle che parlano d'altro.
-Confronta i dati delle notizie sullo stesso fatto e compila:
-- nota: quali numeri o episodi diversi compaiono (vittime, feriti, cifre, mezzi colpiti, luoghi) e quale dato e' il piu' recente
-- due_versioni: true se il POST stesso riporta due cifre diverse per la stessa cosa (per esempio "per la polizia i morti sono 12, per altri 40"): un post cosi' non va pubblicato
-- errore: true se il post usa un numero superato o non confermato, se attribuisce a un solo episodio il totale di piu' episodi (o il contrario), o se tace un episodio che cambia il bilancio
-- chiaro: false se le notizie si contraddicono e non si capisce quale sia il dato piu' aggiornato e confermato. Esempio: nella stessa ora una fonte dice 12 morti e un'altra 40, senza aggiornamenti successivi: chiaro = false
-Se tutte le notizie sullo stesso fatto concordano col post: due_versioni false, errore false, chiaro true."""
-_SCHEMA_COERENZA = _oggetto(nota=S, due_versioni={"type": "boolean"}, errore={"type": "boolean"}, chiaro={"type": "boolean"})
+# ------------------------------------------------------------------ controllo finale
+CONTROLLO = """Sei il verificatore finale di una notizia. Confronta il POST italiano con le FONTI originali (anche in altre lingue) e con le ALTRE NOTIZIE sullo stesso fatto.
+Per ogni domanda scrivi prima 'nota' (una frase che confronta fonti e post) e poi 'errore' (true SOLO se l'errore c'e' davvero; riassumere, omettere o usare sinonimi va bene).
+- chi: chi compie l'azione e chi la subisce sono scambiati, o il fatto e' attribuito alla persona sbagliata? Attento ai gerundi ("la polizia ..., ferendo cinque agenti").
+- invito: chi ha invitato, accettato, rifiutato o partecipa (di persona o in video) e' diverso da quello delle fonti?
+- contatto: una telefonata e' diventata un incontro, o viceversa?
+- certezza: un condizionale, un'ipotesi, una voce, un piano o un'accusa e' diventato un fatto, o una negazione e' sparita, o un incontro o un fatto annunciato per il futuro ("domani") e' presentato come gia' avvenuto o in corso?
+- numeri: un numero, una data, un nome o un luogo del post e' diverso dalle fonti o le fonti non lo scrivono proprio (per esempio un Paese o una citta' aggiunti), oppure e' un dato SUPERATO (le notizie piu' recenti di almeno 2 testate ne danno un altro)?
+- centrale: il fatto centrale (chi ha fatto cosa) e' confermato da meno di due testate diverse?
+- italiano: c'e' un errore di grammatica o di ausiliare, un calco, una parola col significato sbagliato o una frase che un giornale italiano non scriverebbe?
+- nomi: c'e' una persona poco nota o un gruppo nominato senza che il post dica chi e' (ruolo)?
+Poi compila:
+- frasi_da_togliere: i NUMERI delle frasi del riassunto che contengono un dettaglio secondario presente in una sola testata, oppure che non aggiungono un fatto (commenti, conclusioni, ripetizioni). Se l'errore e' solo in quel dettaglio, indica la frase qui e non segnare errore.
+- non_chiaro: true se il numero delle vittime (o la cifra che e' il cuore della notizia) e' diverso tra le fonti e non si capisce quale sia il piu' recente e confermato, ANCHE se il post evita di scriverlo (per esempio nella stessa ora una fonte dice 12 morti e un'altra 40); oppure il post riporta due cifre diverse per la stessa cosa. I numeri secondari non contano, e un bilancio che sale con il passare delle ore e' chiaro: vale il piu' recente."""
+_D = _oggetto(nota=S, errore={"type": "boolean"})
+_SCHEMA_CONTROLLO = _oggetto(chi=_D, invito=_D, contatto=_D, certezza=_D, numeri=_D, centrale=_D, italiano=_D, nomi=_D,
+                             frasi_da_togliere={"type": "array", "items": {"type": "integer"}}, non_chiaro={"type": "boolean"})
 
 
 class DatiNonChiari(Exception):
     pass
 
 
-def coerenza(correlate, titolo, riassunto):
-    r = _chiedi(COERENZA, "NOTIZIE\n" + testo_fonti(correlate) + f"\n\nPOST\nTitolo: {titolo}\nRiassunto: {riassunto}", _SCHEMA_COERENZA, 0.0)
-    if not r["chiaro"] or r.get("due_versioni"):
-        raise DatiNonChiari("dati discordanti e non chiari: " + r["nota"])
-    return ["dati da correggere: " + r["nota"]] if r["errore"] else []
+def _altre(fonti, correlate):
+    """Le altre notizie sullo stesso fatto, in breve e dalla piu' recente: servono per i numeri superati."""
+    viste = {f["titolo"] for f in fonti}
+    adesso = datetime.datetime.now().astimezone()
+    righe = []
+    for f in correlate or []:
+        if f["titolo"] in viste:
+            continue
+        ore = f", {max(0, int((adesso - f['data'].astimezone()).total_seconds() // 3600))} ore fa" if f.get("data") else ""
+        righe.append(f"- {f['fonte']}{ore}: {f['titolo']} {f['riassunto'][:140]}")
+    return "\n".join(righe[:8])
+
+
+def controllo_finale(fonti, correlate, titolo, riassunto):
+    """Ritorna (errori, frasi da togliere)."""
+    numerate = "\n".join(f"{i}. {x}" for i, x in enumerate(frasi(riassunto), 1))
+    altre = _altre(fonti, correlate)
+    utente = testo_fonti(fonti) + (f"\n\nALTRE NOTIZIE\n{altre}" if altre else "") + f"\n\nPOST\nTitolo: {titolo}\nRiassunto, frase per frase:\n{numerate}"
+    r = _chiedi(CONTROLLO, utente, _SCHEMA_CONTROLLO, 0.0)
+    if r["non_chiaro"]:
+        raise DatiNonChiari("dati discordanti e non chiari: " + r["numeri"]["nota"])
+    f = frasi(riassunto)
+    togli = [f[i - 1] for i in r["frasi_da_togliere"] if 0 < i <= len(f)]
+    errori = [f"{k}: {v['nota']}" for k, v in r.items() if isinstance(v, dict) and v["errore"] and v["nota"].strip()]
+    return errori, togli
 
 
 def manca_quando(giorno_fatto, riassunto, fonti):
@@ -309,12 +345,34 @@ def manca_quando(giorno_fatto, riassunto, fonti):
 def misura(fonti):
     """Quanto scrivere: chiedere 70 parole a fonti di 30 fa inventare riempitivi."""
     n = sum(len(f["riassunto"].split()) for f in fonti)
-    frasi, parole = ("2 frasi", "25-40") if n < 60 else ("2 o 3 frasi", "35-55") if n < 120 else ("3 o 4 frasi", "60-80")
-    return f"LUNGHEZZA del riassunto per queste fonti: {frasi}, {parole} parole. Se hai finito i fatti, fermati."
+    n_frasi, parole = ("2 frasi", "25-40") if n < 60 else ("2 o 3 frasi", "35-55") if n < 120 else ("3 o 4 frasi", "60-80")
+    return f"LUNGHEZZA del riassunto per queste fonti: {n_frasi}, {parole} parole. Se hai finito i fatti, fermati."
+
+
+def verifica(fonti, correlate, titolo, riassunto, giorno_fatto=None, ultimo=False):
+    """Controlla un post gia' scritto. Ritorna (titolo, riassunto ripulito, errori).
+    ultimo: seconda e ultima volta, le frasi con errori certi si tolgono invece di scartare il post."""
+    riassunto = togli_riempitive(riassunto)
+    auto = controlli_automatici(fonti, correlate, titolo, riassunto)
+    if auto and ultimo and all(dove for _, dove in auto):
+        resto = senza_frasi(riassunto, [x for _, dove in auto for x in dove])
+        if resto:
+            riassunto, auto = resto, controlli_automatici(fonti, correlate, titolo, resto)
+    errori = [m for m, _ in auto] + manca_quando(giorno_fatto, riassunto, fonti)
+    if errori:
+        return titolo, riassunto, errori
+    errori, togli = controllo_finale(fonti, correlate, titolo, riassunto)
+    if togli:
+        resto = senza_frasi(riassunto, togli)
+        if resto:
+            riassunto = resto
+        elif not errori:
+            errori = ["il riassunto e' fatto di dettagli non confermati: riscrivilo solo con i fatti presenti in almeno 2 testate"]
+    return titolo, riassunto, errori
 
 
 def redigi(fonti, correlate=None, giorno_fatto=None):
-    """fonti: lista di {fonte, titolo, riassunto, data}. correlate: tutte le notizie sullo stesso tema, per confrontare i dati.
+    """fonti: lista di {fonte, titolo, riassunto, data, lingua}. correlate: le altre notizie sullo stesso tema.
     giorno_fatto: testo del giorno se il fatto non e' di oggi. Ritorna {titolo, riassunto, pubblicabile, errori, tentativi}."""
     base = testo_fonti(fonti, per_scrivere=True) + "\n\n" + misura(fonti)
     if giorno_fatto and giorni_scritti(giorno_fatto) & giorni_permessi(fonti):
@@ -322,15 +380,18 @@ def redigi(fonti, correlate=None, giorno_fatto=None):
     richiesta = base
     for t in range(1, TENTATIVI + 1):
         p = _chiedi(SCRITTURA, richiesta, _SCHEMA_POST, 0.1 if t == 1 else 0.3)
-        c = _chiedi(CORRETTORE, f"Titolo: {p['titolo']}\nRiassunto: {p['riassunto']}", _oggetto(titolo=S, riassunto=S), 0.0)
-        titolo, riassunto = eufonica(c["titolo"].strip().rstrip(".")), eufonica(c["riassunto"].strip())
-        errori = controlli_automatici(fonti, titolo, riassunto) + manca_quando(giorno_fatto, riassunto, fonti)
-        errori = errori or rileggi(fonti, titolo, riassunto) or coerenza(correlate or fonti, titolo, riassunto)
+        titolo, riassunto, errori = verifica(fonti, correlate, eufonica(p["titolo"].strip().rstrip(".")), eufonica(p["riassunto"].strip()),
+                                             giorno_fatto, t == TENTATIVI)
         if not errori:
             break
         richiesta = (base + f"\n\nLa tua versione precedente era:\nTitolo: {titolo}\nRiassunto: {riassunto}\n"
                      "Un revisore ha trovato questi problemi, correggili:\n- " + "\n- ".join(errori[:6]))
     return {"titolo": titolo, "riassunto": riassunto, "paesi": p.get("paesi", []), "pubblicabile": not errori, "errori": errori, "tentativi": t}
+
+
+def eufonica(t):
+    """"e esplosione" -> "ed esplosione"."""
+    return re.sub(r"\b([Ee]) (?!ed\b)(?=[eèéEÈÉ]\w|è\b)", r"\1d ", t)
 
 
 # ------------------------------------------------------------------ post

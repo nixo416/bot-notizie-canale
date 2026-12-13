@@ -165,5 +165,246 @@
     "riassunto": "Il sovrano ha incaricato il governo di occuparsi degli affari correnti. Intanto in Spagna l'ex presidente catalano Puigdemont è rientrato a Barcellona."
    }
   ]
+ },
+ {
+  "nome": "es. 8: feriti attribuiti alla polizia ed «esortato le dimostrazioni»",
+  "atteso": "intercettato",
+  "notizie": [
+   {
+    "fonte": "Middle East Eye",
+    "ore_fa": 2,
+    "titolo": "Netanyahu says 'we have only begun' as police arrest 30 protesters",
+    "riassunto": "At least 30 Israeli protesters were arrested in Tel Aviv during a right-wing protest against the new government. Police used water cannon; five officers were injured.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "The Korea Times",
+    "ore_fa": 2,
+    "titolo": "Netanyahu says 'We've only just begun' after protest ends in violence",
+    "riassunto": "Thousands of right-wing demonstrators blocked the Ayalon highway in Tel Aviv. Police said 30 people were arrested and five officers were injured. Netanyahu urged his supporters to protest.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 9,
+    "titolo": "Israele, manifestazioni pro e contro il nuovo governo",
+    "riassunto": "A Tel Aviv i sostenitori di Netanyahu hanno bloccato l'autostrada Ayalon. La polizia ha eseguito 16 arresti.",
+    "lingua": "it"
+   }
+  ],
+  "post": {
+   "titolo": "Netanyahu annuncia che la protesta è solo all'inizio",
+   "riassunto": "A Tel Aviv i sostenitori di Netanyahu hanno bloccato l'autostrada Ayalon. La polizia ha usato i cannoni ad acqua, ferendo cinque agenti e arrestando trenta persone. Netanyahu ha esortato le dimostrazioni."
+  }
+ },
+ {
+  "nome": "es. 5: 16 arresti è un dato superato e di una sola fonte",
+  "atteso": "frase tolta o post fermato",
+  "notizie": [
+   {
+    "fonte": "Middle East Eye",
+    "ore_fa": 2,
+    "titolo": "Netanyahu says 'we have only begun' as police arrest 30 protesters",
+    "riassunto": "At least 30 Israeli protesters were arrested in Tel Aviv during a right-wing protest against the new government. Police used water cannon; five officers were injured.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "The Korea Times",
+    "ore_fa": 2,
+    "titolo": "Netanyahu says 'We've only just begun' after protest ends in violence",
+    "riassunto": "Thousands of right-wing demonstrators blocked the Ayalon highway in Tel Aviv. Police said 30 people were arrested and five officers were injured. Netanyahu urged his supporters to protest.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "Sky TG24",
+    "ore_fa": 9,
+    "titolo": "Israele, manifestazioni pro e contro il nuovo governo",
+    "riassunto": "A Tel Aviv i sostenitori di Netanyahu hanno bloccato l'autostrada Ayalon. La polizia ha eseguito 16 arresti.",
+    "lingua": "it"
+   }
+  ],
+  "post": {
+   "titolo": "I sostenitori di Netanyahu bloccano l'autostrada Ayalon a Tel Aviv",
+   "riassunto": "A Tel Aviv i sostenitori di Netanyahu hanno protestato contro il nuovo governo bloccando l'autostrada Ayalon. Le forze dell'ordine hanno effettuato 16 arresti."
+  }
+ },
+ {
+  "nome": "es. 7: «sminuisce i piani di attacco» invece delle voci",
+  "atteso": "intercettato",
+  "notizie": [
+   {
+    "fonte": "RTE News",
+    "ore_fa": 3,
+    "titolo": "Trump downplays reports of plans to attack Cuba",
+    "riassunto": "US President Donald Trump downplayed media reports of an imminent decision to overthrow Cuba's government, saying the US was not considering an attack yet.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "The Straits Times",
+    "ore_fa": 3,
+    "titolo": "Trump downplays reports of Cuba attack planning as Havana bolsters defences",
+    "riassunto": "Trump played down reports that a military incursion into Cuba could come. Cuba's President Miguel Diaz-Canel said the threats were real.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "Channel NewsAsia",
+    "ore_fa": 4,
+    "titolo": "Cuba boosts defences as Trump plays down reports of attack plans",
+    "riassunto": "Cuban President Miguel Diaz-Canel said threats of aggression against Cuba are real and growing.",
+    "lingua": "en"
+   }
+  ],
+  "post": {
+   "titolo": "Il presidente Trump sminuisce i piani di attacco contro Cuba",
+   "riassunto": "Il presidente americano Donald Trump ha dichiarato che gli Stati Uniti non stanno ancora considerando un attacco. Il presidente cubano Miguel Díaz-Canel ha risposto che le minacce sono reali."
+  }
+ },
+ {
+  "nome": "es. 3: «hanno sceso in piazza»",
+  "atteso": "intercettato",
+  "notizie": [
+   {
+    "fonte": "NPR",
+    "ore_fa": 5,
+    "titolo": "New law bans Japanese princess from becoming empress, prompting protests",
+    "riassunto": "Admirers of Princess Aiko protested in Tokyo after a new law prevented her from becoming empress.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "ABC Australia",
+    "ore_fa": 5,
+    "titolo": "Protesters take to streets over new law banning Japanese princess from throne",
+    "riassunto": "Fans of Princess Aiko took to the streets of Tokyo to protest against the law.",
+    "lingua": "en"
+   }
+  ],
+  "post": {
+   "titolo": "A Tokyo proteste contro la legge che esclude la principessa Aiko dal trono",
+   "riassunto": "I sostenitori della principessa Aiko hanno sceso in piazza a Tokyo. La nuova legge le impedisce di diventare imperatrice."
+  }
+ },
+ {
+  "nome": "governo dimissionario che «gestisce gli affari»",
+  "atteso": "intercettato: affari correnti",
+  "notizie": [
+   {
+    "fonte": "RTBF",
+    "ore_fa": 4,
+    "titolo": "Belgian government resigns, stays on as caretaker",
+    "riassunto": "Prime Minister Bart De Wever handed his resignation to the king. The government stays on to handle current affairs.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "Politico",
+    "ore_fa": 4,
+    "titolo": "De Wever resigns; caretaker cabinet to handle current affairs",
+    "riassunto": "The Belgian prime minister resigned after a coalition crisis. His cabinet continues in a caretaker capacity.",
+    "lingua": "en"
+   }
+  ],
+  "post": {
+   "titolo": "Il premier belga Bart De Wever si dimette",
+   "riassunto": "Il primo ministro belga Bart De Wever ha presentato le dimissioni al re dopo una crisi di coalizione. Il governo dimissionario continuerà a gestire gli affari."
+  }
+ },
+ {
+  "nome": "«calls» tradotto come «incontri»",
+  "atteso": "intercettato: telefonata, non incontro",
+  "notizie": [
+   {
+    "fonte": "Reuters",
+    "ore_fa": 3,
+    "titolo": "Trump calls Putin and Zelensky in push for ceasefire",
+    "riassunto": "US President Donald Trump held separate phone calls with Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky to discuss a ceasefire.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "BBC",
+    "ore_fa": 3,
+    "titolo": "Trump holds calls with Putin and Zelensky",
+    "riassunto": "The US president spoke by phone with both leaders about ending the war.",
+    "lingua": "en"
+   }
+  ],
+  "post": {
+   "titolo": "Il presidente Trump incontra Putin e Zelensky per un cessate il fuoco",
+   "riassunto": "Il presidente americano Donald Trump ha avuto incontri separati con il presidente russo Vladimir Putin e con il presidente ucraino Volodymyr Zelensky per discutere di un cessate il fuoco."
+  }
+ },
+ {
+  "nome": "Putin invitato di persona al G20, partecipa in video",
+  "atteso": "intercettato: in video, non di persona",
+  "notizie": [
+   {
+    "fonte": "France 24",
+    "ore_fa": 3,
+    "titolo": "Trump's G20 to feature Putin on Zoom",
+    "riassunto": "Trump had invited Putin to attend the G20 summit in person, but the Russian president will take part by video link.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "The Hill",
+    "ore_fa": 3,
+    "titolo": "Trump says Putin will join G20 via Zoom",
+    "riassunto": "President Trump said Russian President Vladimir Putin, who was invited to the summit, would join virtually.",
+    "lingua": "en"
+   }
+  ],
+  "post": {
+   "titolo": "Putin sarà di persona al G20 su invito di Trump",
+   "riassunto": "Donald Trump ha invitato Vladimir Putin al G20 e il presidente russo parteciperà di persona al vertice organizzato dagli Stati Uniti."
+  }
+ },
+ {
+  "nome": "testo corretto da fonti estere con data in francese",
+  "atteso": "passa senza errori",
+  "atteso_ok": true,
+  "notizie": [
+   {
+    "fonte": "Le Monde",
+    "ore_fa": 3,
+    "titolo": "Le pape annonce la création de sept cardinaux",
+    "riassunto": "Le pape Léon XIV a annoncé dimanche la création de sept cardinaux lors d'un consistoire prévu le 22 février, dont l'archevêque de Paris Laurent Ulrich.",
+    "lingua": "fr",
+    "titolo_it": "Il Papa annuncia sette nuovi cardinali"
+   },
+   {
+    "fonte": "The Straits Times",
+    "ore_fa": 3,
+    "titolo": "Pope Leo to appoint first seven cardinals of his papacy",
+    "riassunto": "Pope Leo XIV announced on Sunday he will appoint seven new cardinals at a consistory on February 22.",
+    "lingua": "en",
+    "titolo_it": "Il Papa Leone nomina i primi sette cardinali"
+   }
+  ],
+  "post": {
+   "titolo": "Il Papa Leone XIV annuncia sette nuovi cardinali",
+   "riassunto": "Il Papa Leone XIV ha annunciato domenica la nomina di sette nuovi cardinali. Il concistoro per crearli è previsto il 22 febbraio."
+  }
+ },
+ {
+  "nome": "testo corretto con telefonata",
+  "atteso": "passa senza errori",
+  "atteso_ok": true,
+  "notizie": [
+   {
+    "fonte": "Reuters",
+    "ore_fa": 3,
+    "titolo": "Trump calls Putin in push for ceasefire",
+    "riassunto": "US President Donald Trump held a phone call with Russian President Vladimir Putin to discuss a ceasefire.",
+    "lingua": "en"
+   },
+   {
+    "fonte": "BBC",
+    "ore_fa": 3,
+    "titolo": "Trump holds call with Putin",
+    "riassunto": "The US president spoke by phone with the Russian leader about ending the war.",
+    "lingua": "en"
+   }
+  ],
+  "post": {
+   "titolo": "Trump telefona a Putin per parlare di un cessate il fuoco",
+   "riassunto": "Il presidente americano Donald Trump ha avuto una telefonata con il presidente russo Vladimir Putin. I due leader hanno discusso di un cessate il fuoco per mettere fine alla guerra."
+  }
  }
 ]

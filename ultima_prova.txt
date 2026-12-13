@@ -1,3 +1,4 @@
-13:00:22 voci ultime 12 h: 1166 (italiane 467)
-13:01:06 candidate con 5+ testate: 2, solo estere: 2; preparazione 104 s
-13:01:12 post riusciti 0 su 0 provati, 110 s; consumi Groq: gpt-oss-20b: 2 richieste, 1899 token
+13:02:39 voci ultime 12 h: 1142 (italiane 446)
+13:03:23 candidate con 5+ testate: 7, solo estere: 0; preparazione 107 s
+ESEMPIO {"esito": false, "solo_estera": false, "testate": 6, "punteggio": 55.4, "titolo": "Il Papa Leo XIV nomina sette nuovi cardinali", "fonti": [["G1 Mundo (Globo)", "pt", "https://g1.globo.com/mundo/noticia/2026/12/13/papa-leao-xiv-anuncia-novos-cardeais-de-seu-pontificado.ghtml"], ["Le Monde", "fr", "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html"], ["The Straits Times", "en", "https://www.straitstimes.com/world/europe/pope-leo-to-appoint-first-seven-cardinals-of-his-papacy-including-new-york-archbishop"]], "errori": [["giorno o data che le fonti non scrivono (toglilo): 25 febbraio, domenica"], ["giorno o data che le fonti non scrivono (toglilo): 22 febbraio, domenica"]]}
+13:03:30 post riusciti 0 su 1 provati, 115 s; consumi Groq: gpt-oss-120b: 2 richieste, 4252 token; gpt-oss-20b: 2 richieste, 1861 token

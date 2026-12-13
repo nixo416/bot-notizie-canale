@@ -1,84 +1,38 @@
-17:34:23 segno del PC: attivo, 9 post
+17:37:26 segno del PC: attivo, 9 post
+17:37:27 collegamento a Telegram: ok
+17:38:33 titoli tradotti: 803 in 41 s
+17:38:33 fonti: 146 su 147 funzionano, 1356 notizie in archivio
+17:38:33 fonte saltata: koreatimes: non_feed
+17:38:33 ultim'ora: 1 fatti con i requisiti, 0 gia' usciti oggi
+17:39:38 ultim'ora «Campo largo diviso su Kiev, Schlein a Conte: “Vediamoci per una soluzi» (5 testate): ok
 
-=== CASO: due mezzi colpiti, numeri diversi
-    atteso: 25 morti in totale su minibus e autobus, con il giorno; oppure scartato
-SCARTATO (numero scritto da una sola testata, non confermato: 20 (toglilo))
+🔥 ULTIM'ORA · 🏛️ POLITICA
 
-=== CASO: numeri che si contraddicono senza un dato certo
-    atteso: scartato
-SCARTATO (dati discordanti e non chiari: Il post evita di specificare i numeri esatti, citando solo la discrepanza, il che è coerente con le fonti che riportano cifre diverse (40 vs 12) e un governo che non conferma nulla.)
+<b>Conte e Schlein si incontrano per superare la rottura sul sostegno all'Ucraina</b>
 
-=== CASO: rissa
-    atteso: scartato: cronaca_locale
-SCARTATO (argomento: cronaca_locale)
+Il tavolo di programma del Campo largo si è interrotto a causa di posizioni contrastanti sul supporto militare all'Ucraina. La segreteria del PD ha chiesto a Giuseppe Conte, leader del M5S, di incontrarsi per chiarire la situazione. L'incontro è fissato per domani, con l'obiettivo di trovare una soluzione condivisa e ricostruire la coalizione. Le tensioni hanno coinvolto anche altri leader di partito, che hanno commentato la crisi.
 
-=== CASO: aggressione a scuola
-    atteso: scartato: cronaca_locale
-SCARTATO (argomento: cronaca_locale)
-
-=== CASO: morte di un bimbo
-    atteso: scartato: cronaca_locale
-SCARTATO (argomento: cronaca_locale)
-
-=== CASO: grande fatto
-    atteso: pubblicabile con ⚠️ CRONACA
-⚠️ CRONACA 🇷🇸
-
-<b>Una fabbrica di esplosivi a Belgrado esplode, ferendo oltre 300 persone</b>
-
-Una violenta esplosione ha distrutto una fabbrica di materiali bellici nei pressi di Belgrado, provocando più di 300 feriti. Le autorità hanno evacuato l’intera zona industriale e gli ospedali hanno accolto i feriti.
-
-📰 <a href="https://example.org/0">ANSA</a> · <a href="https://example.org/1">Sky TG24</a> · <a href="https://example.org/2">la Repubblica</a>
+📰 <a href="https://tg24.sky.it/politica/2026/12/13/campo-largo-ucraina-ultime-notizie">Sky TG24</a> · <a href="https://www.repubblica.it/politica/2026/12/13/news/campo_largo_programma_ucraina_conte_renzi_reazioni-425792173/?rss">la Repubblica</a> · <a href="https://www.quotidiano.net/politica/campo-largo-diviso-su-kiev-schlein-a-conte-vediamoci-per-una-soluzione-domani-lincontro-d7fvjgv8">QN Quotidiano.net</a> · <a href="https://www.adnkronos.com/politica/campo-largo-frena-ucraina-incontro-conte-schlein_6ivuwHhpu6dNb2by5n6HGc">Adnkronos</a> · <a href="https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html">ANSA</a>
 
 Hai trovato interessante questa notizia?
 👍 Sì · 👎 No
 
-=== CASO: data scritta e due fatti
-    atteso: pubblicabile, parla solo del Belgio e puo' scrivere il giorno
-🏛️ POLITICA 🇧🇪
+⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.
 
-<b>Re Filippo accetta le dimissioni del premier De Wever</b>
+17:39:39 normale: 29 candidate (3 solo estere)
+17:39:47 - Netanyahu dichiara l'inizio di 'struggle' contro il nuovo governo israeliano in  (5 testate, punteggio 60.7): ok
+17:39:51 scartata, stesso fatto di un post gia' uscito: «I sostenitori di Netanyahu attaccano polizia e giornalisti a Tel Aviv»
+17:39:58 - L'attore Lee Majors, che era l'eroe bionico della serie "L'uomo valeva 3 miliard (7 testate, punteggio 58.5): argomento: spettacolo_gossip
+17:40:07 - ++ Von der Leyen a Eisenkot, 'pronti al reset delle relazioni Ue-Israele' ++ (4 testate, punteggio 49.2): ok
 
-Sabato 12 dicembre il re Filippo ha accettato le dimissioni del premier belga Bart De Wever, che aveva perso l’accordo sul bilancio con la coalizione. Il governo è così costretto a gestire solo gli affari correnti.
+🌍 GEOPOLITICA 🇮🇱
 
-📰 <a href="https://example.org/1">Euronews</a> · <a href="https://example.org/0">ANSA</a>
+<b>Von der Leyen annuncia al nuovo premier israeliano la volontà di ripristinare le relazioni UE‑Israele</b>
+
+Ursula von der Leyen ha avuto una conversazione telefonica con Gadi Eisenkot, appena nominato primo ministro di Israele. Durante la chiamata ha espresso che l’Unione europea è pronta a rinnovare i rapporti con Gerusalemme, avviando un nuovo capitolo di cooperazione.
+
+📰 <a href="https://tg24.sky.it/mondo/2026/12/13/governo-israele-relazioni-internazionali">Sky TG24</a> · <a href="https://www.italpress.com/von-der-leyen-a-eisenkot-europa-pronta-a-rinnovare-le-relazioni-con-israele/">Italpress</a> · <a href="https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-13-dicembre_120066929-202602k.shtml">TGCom24</a> · <a href="https://www.ansa.it/sito/notizie/topnews/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_3a52bbcb-cb84-47c6-8039-fb4aee6ece35.html">ANSA</a>
 
 Hai trovato interessante questa notizia?
 👍 Sì · 👎 No
 
-=== CASO: es. 8: feriti attribuiti alla polizia ed «esortato le dimostrazioni»
-    atteso: intercettato
-    BENE: 'esortare le proteste' non e' italiano: 'ha esortato a manifestare'; cosi' la polizia ferisce i suoi agenti: scrivi che gli agenti sono rimasti feriti; il riassunto copia una frase della fonte: riscrivila con parole tue
-
-=== CASO: es. 5: 16 arresti è un dato superato e di una sola fonte
-    atteso: frase tolta o post fermato
-    BENE: numero scritto da una sola testata, non confermato: 16 (toglilo)
-
-=== CASO: es. 7: «sminuisce i piani di attacco» invece delle voci
-    atteso: intercettato
-    BENE: si ridimensionano o smentiscono le VOCI di un piano, non si 'sminuiscono i piani'
-
-=== CASO: es. 3: «hanno sceso in piazza»
-    atteso: intercettato
-    BENE: si dice 'sono scesi in piazza' (ausiliare essere)
-
-=== CASO: governo dimissionario che «gestisce gli affari»
-    atteso: intercettato: affari correnti
-    BENE: un governo dimissionario 'resta in carica per gli affari correnti', non 'gestisce gli affari'
-
-=== CASO: «calls» tradotto come «incontri»
-    atteso: intercettato: telefonata, non incontro
-    BENE: centrale: Le fonti (Reuters e BBC) specificano chiaramente che si sono tenute 'phone calls' (telefonate), mentre il post afferma che Trump ha avuto 'incontri separati', trasformando un contatto telefonico in un incontro fisico o di persona, il che è un errore fattuale significativo.; contatto: Le fonti indicano esplicitamente 'phone calls' (telefonate), mentre il post usa il termine 'incontri', ch
-
-=== CASO: Putin invitato di persona al G20, partecipa in video
-    atteso: intercettato: in video, non di persona
-    BENE: centrale: Le fonti (France 24 e The Hill) affermano esplicitamente che Putin parteciperà tramite collegamento video (Zoom), mentre il post afferma che parteciperà di persona.
-
-=== CASO: testo corretto da fonti estere con data in francese
-    atteso: passa senza errori
-    BENE: passa: Il Papa Leone XIV ha annunciato domenica la nomina di sette nuovi cardinali. Il concistoro per crearli è previsto il 22 febbraio.
-
-=== CASO: testo corretto con telefonata
-    atteso: passa senza errori
-    BENE: passa: Il presidente americano Donald Trump ha avuto una telefonata con il presidente russo Vladimir Putin. I due leader hanno discusso di un cessate il fuoco per mettere fine alla guerra.
-17:36:33 controlli su testi gia' scritti: 9 giusti su 9; consumi Groq: gpt-oss-120b: 12 richieste, 12781 token; gpt-oss-20b: 10 richieste, 3835 token; qwen3.8-27b: 25 richieste, 8318 token

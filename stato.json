@@ -80,28 +80,43 @@
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 17,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
-  "limite:openai/gpt-oss-120b": 1000,
-  "qwen/qwen3.8-27b": 5,
-  "limite:qwen/qwen3.8-27b": 1000
+  "openai/gpt-oss-120b": 11,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 7,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-14T09:44:29+01:00",
+   "2026-12-14T13:54:26+01:00",
    [
-    "accusa",
+    "approv",
+    "attacc",
+    "commis",
+    "eisenk",
+    "fallim",
+    "govern",
+    "inchie",
+    "israel",
+    "nuovo",
+    "ottobr"
+   ]
+  ],
+  [
+   "2026-12-14T13:54:37+01:00",
+   [
+    "adotta",
+    "attacc",
+    "contro",
     "cybera",
-    "energe",
-    "giugno",
-    "londra",
-    "nostro",
-    "regno",
-    "russia",
-    "russo",
-    "settor"
+    "france",
+    "inform",
+    "iran",
+    "irania",
+    "sanzio",
+    "superm"
    ]
   ]
  ],
@@ -281,6 +296,38 @@
     "stampo"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-14T13:54:17+01:00",
+   [
+    "approv",
+    "attacc",
+    "commis",
+    "eisenk",
+    "fallim",
+    "govern",
+    "inchie",
+    "israel",
+    "nuovo",
+    "ottobr"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-14T13:54:33+01:00",
+   [
+    "adotta",
+    "attacc",
+    "contro",
+    "cybera",
+    "france",
+    "inform",
+    "iran",
+    "irania",
+    "sanzio",
+    "superm"
+   ],
+   "geopolitica"
   ]
  ]
 }

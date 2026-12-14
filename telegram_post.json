@@ -838,5 +838,68 @@
   "correzioni": [],
   "punteggio": 76.0,
   "testate": 7
+ },
+ {
+  "id": "tg-1797252881-32",
+  "message_id": 32,
+  "tipo": "normale",
+  "quando": "2026-12-14T13:54:41+01:00",
+  "titolo": "Unione Europea sanziona unità cyber iraniana per attacchi a supermercati francesi",
+  "riassunto": "L'Unione Europea ha adottato lunedì 14 dicembre sanzioni contro un'unità cyber iraniana dei Pasdaran e tre suoi comandanti, ritenuti responsabili di attacchi informatici che hanno alzato la temperatura di frigoriferi e congelatori in circa 700 supermercati francesi. Gli attacchi hanno causato più di quindici incendi e danni per milioni di euro. Le autorità francesi hanno collegato gli eventi all'Iran, definendoli una minaccia alla sicurezza nazionale.",
+  "fonti": [
+   [
+    "ANSA Europa",
+    "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/14/ue-sanzioni-alliran-per-i-cyberattacchi-a-700-supermercati-francesi_01c78178-2f9a-4b3c-9d1c-54af1bac80da.html"
+   ],
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261214/eu-adopts-sanctions-against-iran-over-french-supermarket-cyberattack?utm_source=rss"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/middle-east/iran-news/article-918143"
+   ]
+  ],
+  "links": [
+   "https://www.rapporteur.com/news/eu-sanctions-iran-over-supermarket-cyberattacks/",
+   "https://www.straitstimes.com/world/europe/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
+   "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/14/ue-sanzioni-alliran-per-i-cyberattacchi-a-700-supermercati-francesi_01c78178-2f9a-4b3c-9d1c-54af1bac80da.html",
+   "https://www.jpost.com/middle-east/iran-news/article-918143",
+   "https://www.koreatimes.co.kr/world/20261214/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack?utm_source=rss",
+   "https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms",
+   "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+   "https://www.trtworld.com/article/c2dae23e36ef",
+   "https://www.koreatimes.co.kr/world/20261214/eu-adopts-sanctions-against-iran-over-french-supermarket-cyberattack?utm_source=rss"
+  ],
+  "firma": [
+   "adotta",
+   "attacc",
+   "contro",
+   "cybera",
+   "france",
+   "inform",
+   "iran",
+   "irania",
+   "sanzio",
+   "superm"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇷🇫🇷\n\n<b>Unione Europea sanziona unità cyber iraniana per attacchi a supermercati francesi</b>\n\nL'Unione Europea ha adottato lunedì 14 dicembre sanzioni contro un'unità cyber iraniana dei Pasdaran e tre suoi comandanti, ritenuti responsabili di attacchi informatici che hanno alzato la temperatura di frigoriferi e congelatori in circa 700 supermercati francesi. Gli attacchi hanno causato più di quindici incendi e danni per milioni di euro. Le autorità francesi hanno collegato gli eventi all'Iran, definendoli una minaccia alla sicurezza nazionale.\n\n📰 <a href=\"https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/14/ue-sanzioni-alliran-per-i-cyberattacchi-a-700-supermercati-francesi_01c78178-2f9a-4b3c-9d1c-54af1bac80da.html\">ANSA Europa</a> · <a href=\"https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms\">Times of India</a> · <a href=\"https://www.koreatimes.co.kr/world/20261214/eu-adopts-sanctions-against-iran-over-french-supermarket-cyberattack?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks\">France 24</a> · <a href=\"https://www.straitstimes.com/world/europe/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack\">The Straits Times</a> · <a href=\"https://www.jpost.com/middle-east/iran-news/article-918143\">Jerusalem Post</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 76.2,
+  "testate": 5
  }
 ]

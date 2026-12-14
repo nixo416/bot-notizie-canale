@@ -712,5 +712,65 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 8
+ },
+ {
+  "id": "tg-1797230066-29",
+  "message_id": 29,
+  "tipo": "breaking",
+  "quando": "2026-12-14T07:34:26+01:00",
+  "titolo": "Il sisma colpisce la provincia di Cosenza con tre scosse, la più forte 4,1",
+  "riassunto": "Tre scosse sono state registrate in circa quattordici minuti nella zona di Acri, in provincia di Cosenza, alle prime ore del mattino. La scossa principale, di magnitudo 4,1, è stata avvertita in tutta la provincia. Il terremoto è stato localizzato a 12 km di profondità.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/cronaca/2026/12/14/terremoto-acri-oggi"
+   ],
+   [
+    "Il Sole 24 Ore",
+    "https://www.ilsole24ore.com/art/terremoti-3-scosse-provincia-cosenza-piu-forte-magnitudo-41-AJSATNlC"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/cronaca/terremoto-in-calabria-tre-scosse-nel-cosentino-la-piu-forte-di-magnitudo-41-we88o43k"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/cronaca/terremoto-oggi-cosenza-scosse-acri_1eINNqH8TJmOCjUmu88DOr"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/cronaca/2026/12/14/news/terremoto_cosentino_magnitudo_41-425793356/"
+   ],
+   [
+    "Rai News Cronaca",
+    "https://www.rainews.it/articoli/2026/12/scossa-di-terremoto-nel-cosentino-allalba-9255440e-03ac-43ca-93e0-98046c2620ef.html"
+   ]
+  ],
+  "links": [
+   "https://www.rainews.it/articoli/2026/12/scossa-di-terremoto-nel-cosentino-allalba-9255440e-03ac-43ca-93e0-98046c2620ef.html",
+   "https://www.repubblica.it/cronaca/2026/12/14/news/terremoto_cosentino_magnitudo_41-425793356/?rss",
+   "https://www.repubblica.it/cronaca/2026/12/14/news/terremoto_cosentino_magnitudo_41-425793356/",
+   "https://www.adnkronos.com/cronaca/terremoto-oggi-cosenza-scosse-acri_1eINNqH8TJmOCjUmu88DOr",
+   "https://www.quotidiano.net/cronaca/terremoto-in-calabria-tre-scosse-nel-cosentino-la-piu-forte-di-magnitudo-41-we88o43k",
+   "https://www.ilsole24ore.com/art/terremoti-3-scosse-provincia-cosenza-piu-forte-magnitudo-41-AJSATNlC",
+   "https://tg24.sky.it/cronaca/2026/12/14/terremoto-acri-oggi"
+  ],
+  "firma": [
+   "calabr",
+   "cosent",
+   "cosenz",
+   "forte",
+   "magnit",
+   "piu",
+   "provin",
+   "scosse",
+   "terrem",
+   "tre"
+  ],
+  "html": "🔥 ULTIM'ORA · ⚠️ CRONACA\n\n<b>Il sisma colpisce la provincia di Cosenza con tre scosse, la più forte 4,1</b>\n\nTre scosse sono state registrate in circa quattordici minuti nella zona di Acri, in provincia di Cosenza, alle prime ore del mattino. La scossa principale, di magnitudo 4,1, è stata avvertita in tutta la provincia. Il terremoto è stato localizzato a 12 km di profondità.\n\n📰 <a href=\"https://tg24.sky.it/cronaca/2026/12/14/terremoto-acri-oggi\">Sky TG24</a> · <a href=\"https://www.ilsole24ore.com/art/terremoti-3-scosse-provincia-cosenza-piu-forte-magnitudo-41-AJSATNlC\">Il Sole 24 Ore</a> · <a href=\"https://www.quotidiano.net/cronaca/terremoto-in-calabria-tre-scosse-nel-cosentino-la-piu-forte-di-magnitudo-41-we88o43k\">QN Quotidiano.net</a> · <a href=\"https://www.adnkronos.com/cronaca/terremoto-oggi-cosenza-scosse-acri_1eINNqH8TJmOCjUmu88DOr\">Adnkronos</a> · <a href=\"https://www.repubblica.it/cronaca/2026/12/14/news/terremoto_cosentino_magnitudo_41-425793356/\">la Repubblica</a> · <a href=\"https://www.rainews.it/articoli/2026/12/scossa-di-terremoto-nel-cosentino-allalba-9255440e-03ac-43ca-93e0-98046c2620ef.html\">Rai News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 6
  }
 ]

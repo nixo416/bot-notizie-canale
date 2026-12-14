@@ -51,16 +51,28 @@
     "morti",
     "person",
     "terrem"
+   ],
+   [
+    "calabr",
+    "cosent",
+    "cosenz",
+    "forte",
+    "magnit",
+    "piu",
+    "provin",
+    "scosse",
+    "terrem",
+    "tre"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 8,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 1000,
-  "openai/gpt-oss-120b": 5,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 1000,
-  "qwen/qwen3.8-27b": 3,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 1000
  },
  "avvisi": {},
@@ -252,6 +264,22 @@
     "morti",
     "person",
     "terrem"
+   ],
+   "grande_fatto"
+  ],
+  [
+   "2026-12-14T07:34:15+01:00",
+   [
+    "calabr",
+    "cosent",
+    "cosenz",
+    "forte",
+    "magnit",
+    "piu",
+    "provin",
+    "scosse",
+    "terrem",
+    "tre"
    ],
    "grande_fatto"
   ]

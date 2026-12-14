@@ -1082,5 +1082,68 @@
   "correzioni": [],
   "punteggio": 58.5,
   "testate": 6
+ },
+ {
+  "id": "tg-1797285870-37",
+  "message_id": 37,
+  "tipo": "normale",
+  "quando": "2026-12-14T23:04:30+01:00",
+  "titolo": "Il re del Marocco nomina la prima ambasciatrice in Israele",
+  "riassunto": "Lunedì 14 dicembre il re Mohammed VI ha designato Zineb Bentahila come prima ambasciatrice del Marocco a Tel Aviv, secondo un comunicato del palazzo reale. La nomina segue la normalizzazione dei rapporti avviata nel 2020 con gli Accordi di Abramo. Con questa mossa il Marocco rafforza i legami diplomatici con Israele, appena insediato un nuovo governo israeliano.",
+  "fonti": [
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/us/2026/12/14/morocco-appoints-its-first-ambassador-to-israel/"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/morocco-names-first-ambassador-to-israel-eisenkot-hails-move"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/marokko-zineb-bentahila-wird-erste-botschafterin-des-landes-in-israel-a-0042fc32-9b18-4795-b2ec-70d296321098#ref=rss"
+   ],
+   [
+    "France Info Monde",
+    "https://www.franceinfo.fr/monde/israel/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-apres-l-arrivee-au-pouvoir-de-gadi-eisenkot_8329407.html#xtor=RSS-3-%5Bmonde%5D"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/14/6b204bc721efa0c4028b4583.html"
+   ]
+  ],
+  "links": [
+   "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
+   "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+   "https://www.jpost.com/israel-news/article-918199",
+   "https://www.elmundo.es/internacional/2026/12/14/6b204bc721efa0c4028b4583.html",
+   "https://www.thenationalnews.com/news/us/2026/12/14/morocco-appoints-its-first-ambassador-to-israel/",
+   "https://www.franceinfo.fr/monde/israel/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-apres-l-arrivee-au-pouvoir-de-gadi-eisenkot_8329407.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.straitstimes.com/world/middle-east/morocco-names-first-ambassador-to-israel-eisenkot-hails-move",
+   "https://www.spiegel.de/ausland/marokko-zineb-bentahila-wird-erste-botschafterin-des-landes-in-israel-a-0042fc32-9b18-4795-b2ec-70d296321098#ref=rss",
+   "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
+  ],
+  "firma": [
+   "ambasc",
+   "bentah",
+   "divent",
+   "eisenk",
+   "israel",
+   "marocc",
+   "nomina",
+   "paese",
+   "primo",
+   "zineb"
+  ],
+  "html": "🌍 GEOPOLITICA 🇲🇦🇮🇱\n\n<b>Il re del Marocco nomina la prima ambasciatrice in Israele</b>\n\nLunedì 14 dicembre il re Mohammed VI ha designato Zineb Bentahila come prima ambasciatrice del Marocco a Tel Aviv, secondo un comunicato del palazzo reale. La nomina segue la normalizzazione dei rapporti avviata nel 2020 con gli Accordi di Abramo. Con questa mossa il Marocco rafforza i legami diplomatici con Israele, appena insediato un nuovo governo israeliano.\n\n📰 <a href=\"https://www.thenationalnews.com/news/us/2026/12/14/morocco-appoints-its-first-ambassador-to-israel/\">The National</a> · <a href=\"https://www.straitstimes.com/world/middle-east/morocco-names-first-ambassador-to-israel-eisenkot-hails-move\">The Straits Times</a> · <a href=\"https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel\">France 24</a> · <a href=\"https://www.spiegel.de/ausland/marokko-zineb-bentahila-wird-erste-botschafterin-des-landes-in-israel-a-0042fc32-9b18-4795-b2ec-70d296321098#ref=rss\">Der Spiegel</a> · <a href=\"https://www.franceinfo.fr/monde/israel/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-apres-l-arrivee-au-pouvoir-de-gadi-eisenkot_8329407.html#xtor=RSS-3-%5Bmonde%5D\">France Info Monde</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/14/6b204bc721efa0c4028b4583.html\">El Mundo Internacional</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 79.8,
+  "testate": 7
  }
 ]

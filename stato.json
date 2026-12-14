@@ -92,11 +92,11 @@
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 25,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 15,
+  "openai/gpt-oss-120b": 16,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 15,
+  "qwen/qwen3.8-27b": 16,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -130,25 +130,24 @@
     "muore",
     "raoni"
    ]
+  ],
+  [
+   "2026-12-14T23:04:25+01:00",
+   [
+    "ambasc",
+    "bentah",
+    "divent",
+    "eisenk",
+    "israel",
+    "marocc",
+    "nomina",
+    "paese",
+    "primo",
+    "zineb"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-13T22:24:09+01:00",
-   [
-    "affron",
-    "arriva",
-    "boicot",
-    "burnha",
-    "cerche",
-    "g20",
-    "putin",
-    "sull",
-    "ucrain",
-    "videoc"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-14T00:32:26+01:00",
    [
@@ -388,6 +387,22 @@
     "raoni"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-14T23:04:22+01:00",
+   [
+    "ambasc",
+    "bentah",
+    "divent",
+    "eisenk",
+    "israel",
+    "marocc",
+    "nomina",
+    "paese",
+    "primo",
+    "zineb"
+   ],
+   "geopolitica"
   ]
  ]
 }

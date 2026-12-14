@@ -84,3 +84,4 @@
 14/12 06:34 | giro | fonti 146/147 | in pausa | 15 s
 14/12 06:44 | giro | fonti 147/147 | in pausa | 16 s
 14/12 06:46 | giro | fonti 147/147 | ultim'ora ok | PUBBLICATA ultim'ora «Le autorità cinesi avvertono la popolazione dopo il sisma che ha uccis» | in pausa | gpt-oss-120b=5 gpt-oss-20b=8 qwen3.8-27b=3 | 27 s
+14/12 06:54 | giro | fonti 147/147 | in pausa | 17 s

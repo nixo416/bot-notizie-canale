@@ -651,5 +651,66 @@
   "correzioni": [],
   "punteggio": 89.9,
   "testate": 9
+ },
+ {
+  "id": "tg-1797227211-28",
+  "message_id": 28,
+  "tipo": "breaking",
+  "quando": "2026-12-14T06:46:51+01:00",
+  "titolo": "Le autorità cinesi avvertono la popolazione dopo il sisma che ha ucciso 61 persone",
+  "riassunto": "Le autorità locali hanno avvertito che potrebbero verificarsi ulteriori scosse di assestamento e hanno chiesto ai residenti di rispettare le istruzioni ufficiali. Il presidente Xi Jinping, impegnato a Miami per il G20, ha ordinato sforzi a tutto campo per il soccorso.",
+  "fonti": [
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/14/terremoto-di-magnitudo-58-in-gansu-e-ningxia-cina-almeno-61-morti-e-88-feriti-si-scava-tra"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/world/2026/1214/1602793-china-earthquake/"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/forte-terremoto-in-cina-magnitudo-58-nella-provincia-del-gansu-decine-di-vittime-9a4071a0-e6fe-4166-be8d-94f65c2f3faa.html"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/mondo/terremoto-cina-gansu-morti-feriti_120115937-202602k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.ilsole24ore.com/art/forte-terremoto-cina-almeno-39-morti-AJTPiHlC",
+   "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
+   "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+   "https://www.rte.ie/news/world/2026/1214/1602793-china-earthquake/",
+   "https://www.tgcom24.mediaset.it/mondo/terremoto-cina-gansu-morti-feriti_120115937-202602k.shtml",
+   "https://www.rainews.it/articoli/2026/12/forte-terremoto-in-cina-magnitudo-58-nella-provincia-del-gansu-decine-di-vittime-9a4071a0-e6fe-4166-be8d-94f65c2f3faa.html",
+   "https://it.euronews.com/2026/12/14/terremoto-di-magnitudo-58-in-gansu-e-ningxia-cina-almeno-61-morti-e-88-feriti-si-scava-tra",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/14/terremoto-in-cina-si-aggrava-il-bilancio-61-i-morti_0795be92-ca89-4311-b6c8-b870a7ee1185.html"
+  ],
+  "firma": [
+   "61",
+   "almeno",
+   "cina",
+   "feriti",
+   "forte",
+   "gansu",
+   "magnit",
+   "morti",
+   "person",
+   "terrem"
+  ],
+  "html": "🔥 ULTIM'ORA · ⚠️ CRONACA 🇨🇳\n\n<b>Le autorità cinesi avvertono la popolazione dopo il sisma che ha ucciso 61 persone</b>\n\nLe autorità locali hanno avvertito che potrebbero verificarsi ulteriori scosse di assestamento e hanno chiesto ai residenti di rispettare le istruzioni ufficiali. Il presidente Xi Jinping, impegnato a Miami per il G20, ha ordinato sforzi a tutto campo per il soccorso.\n\n📰 <a href=\"https://it.euronews.com/2026/12/14/terremoto-di-magnitudo-58-in-gansu-e-ningxia-cina-almeno-61-morti-e-88-feriti-si-scava-tra\">Euronews</a> · <a href=\"https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html\">Le Monde</a> · <a href=\"https://www.rte.ie/news/world/2026/1214/1602793-china-earthquake/\">RTÉ News</a> · <a href=\"https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062\">ABC Australia</a> · <a href=\"https://www.rainews.it/articoli/2026/12/forte-terremoto-in-cina-magnitudo-58-nella-provincia-del-gansu-decine-di-vittime-9a4071a0-e6fe-4166-be8d-94f65c2f3faa.html\">Rai News</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/terremoto-cina-gansu-morti-feriti_120115937-202602k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 8
  }
 ]

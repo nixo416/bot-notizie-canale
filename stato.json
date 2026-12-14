@@ -38,15 +38,29 @@
     "raggiu",
     "soprin"
    ]
+  ],
+  "2026-12-14-breaking": [
+   [
+    "61",
+    "almeno",
+    "cina",
+    "feriti",
+    "forte",
+    "gansu",
+    "magnit",
+    "morti",
+    "person",
+    "terrem"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 6,
+  "openai/gpt-oss-20b": 8,
   "limite:openai/gpt-oss-20b": 1000,
-  "openai/gpt-oss-120b": 3,
+  "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 1000,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 3,
   "limite:qwen/qwen3.8-27b": 1000
  },
  "avvisi": {},
@@ -224,6 +238,22 @@
     "vertic"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-14T06:46:41+01:00",
+   [
+    "61",
+    "almeno",
+    "cina",
+    "feriti",
+    "forte",
+    "gansu",
+    "magnit",
+    "morti",
+    "person",
+    "terrem"
+   ],
+   "grande_fatto"
   ]
  ]
 }

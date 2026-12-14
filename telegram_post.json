@@ -514,5 +514,68 @@
   "correzioni": [],
   "punteggio": 68.4,
   "testate": 7
+ },
+ {
+  "id": "tg-1797212669-26",
+  "message_id": 26,
+  "tipo": "normale",
+  "quando": "2026-12-14T02:44:29+01:00",
+  "titolo": "L'ex primo ministro canadese Paul Martin muore a 88 anni",
+  "riassunto": "Domenica 13 dicembre è deceduto Paul Martin, 21° primo ministro del Canada, all'età di 88 anni. L'annuncio è stato fatto dai suoi figli e confermato dal nuovo capo del governo, Mark Carney, in una dichiarazione.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml"
+   ],
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-918078"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-13/paul-martin-who-ended-canada-s-string-of-deficits-dies-at-88"
+   ],
+   [
+    "New York Times World",
+    "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/international/article-918078",
+   "https://www.bloomberg.com/news/articles/2026-12-13/paul-martin-who-ended-canada-s-string-of-deficits-dies-at-88",
+   "https://www.straitstimes.com/world/former-canadian-prime-minister-paul-martin-dies-at-88",
+   "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88",
+   "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+   "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
+   "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+   "https://www.hindustantimes.com/world-news/former-canadian-prime-minister-paul-martin-who-helped-create-g20-dies-at-88-101797210816476.html",
+   "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+  ],
+  "firma": [
+   "88",
+   "all",
+   "anni",
+   "canada",
+   "canade",
+   "martin",
+   "minist",
+   "muore",
+   "paul",
+   "primo"
+  ],
+  "html": "🏛️ POLITICA 🇨🇦\n\n<b>L'ex primo ministro canadese Paul Martin muore a 88 anni</b>\n\nDomenica 13 dicembre è deceduto Paul Martin, 21° primo ministro del Canada, all'età di 88 anni. L'annuncio è stato fatto dai suoi figli e confermato dal nuovo capo del governo, Mark Carney, in una dichiarazione.\n\n📰 <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88\">South China Morning Post</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88\">The Guardian</a> · <a href=\"https://www.jpost.com/international/article-918078\">Jerusalem Post</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-13/paul-martin-who-ended-canada-s-string-of-deficits-dies-at-88\">Bloomberg Politics</a> · <a href=\"https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html\">New York Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 72.8,
+  "testate": 5
  }
 ]

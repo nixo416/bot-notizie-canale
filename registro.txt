@@ -58,3 +58,4 @@
 14/12 02:04 | giro | fonti 138/147 | in pausa | 17 s
 14/12 02:14 | giro | fonti 146/147 | in pausa | 15 s
 14/12 02:24 | giro | fonti 146/147 | in pausa | 15 s
+14/12 02:44 | giro | fonti 147/147 | candidate 28 (6 estere) | ok L'ex primo ministro canadese Paul Martin muore a 8 | PUBBLICATA «L'ex primo ministro canadese Paul Martin muore a 88 anni» | gpt-oss-120b=2 gpt-oss-20b=2 qwen3.8-27b=1 | 32 s

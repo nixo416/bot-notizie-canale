@@ -41,25 +41,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-14"
+  "giorno": "2026-12-14",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 1000,
+  "openai/gpt-oss-120b": 2,
+  "limite:openai/gpt-oss-120b": 1000,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 1000
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-13T22:24:14+01:00",
-   [
-    "affron",
-    "arriva",
-    "boicot",
-    "burnha",
-    "cerche",
-    "g20",
-    "putin",
-    "sull",
-    "ucrain",
-    "videoc"
-   ]
-  ],
   [
    "2026-12-14T00:32:30+01:00",
    [
@@ -73,6 +64,21 @@
     "prossi",
     "settim",
     "trump"
+   ]
+  ],
+  [
+   "2026-12-14T02:44:28+01:00",
+   [
+    "88",
+    "all",
+    "anni",
+    "canada",
+    "canade",
+    "martin",
+    "minist",
+    "muore",
+    "paul",
+    "primo"
    ]
   ]
  ],
@@ -124,6 +130,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-14T02:44:18+01:00",
+   [
+    "88",
+    "all",
+    "anni",
+    "canada",
+    "canade",
+    "martin",
+    "minist",
+    "muore",
+    "paul",
+    "primo"
+   ],
+   "politica"
   ]
  ]
 }

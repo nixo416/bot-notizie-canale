@@ -42,30 +42,15 @@
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 6,
   "limite:openai/gpt-oss-20b": 1000,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 3,
   "limite:openai/gpt-oss-120b": 1000,
-  "qwen/qwen3.8-27b": 1,
+  "qwen/qwen3.8-27b": 2,
   "limite:qwen/qwen3.8-27b": 1000
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-14T00:32:30+01:00",
-   [
-    "eisenk",
-    "florid",
-    "incont",
-    "israel",
-    "lago",
-    "mar",
-    "nuovo",
-    "prossi",
-    "settim",
-    "trump"
-   ]
-  ],
   [
    "2026-12-14T02:44:28+01:00",
    [
@@ -79,6 +64,51 @@
     "muore",
     "paul",
     "primo"
+   ]
+  ],
+  [
+   "2026-12-14T04:54:20+01:00",
+   [
+    "14",
+    "39",
+    "almeno",
+    "cina",
+    "colpis",
+    "magnit",
+    "morti",
+    "nord",
+    "occide",
+    "terrem"
+   ]
+  ],
+  [
+   "2026-12-14T04:54:26+01:00",
+   [
+    "40",
+    "avvert",
+    "carbon",
+    "circa",
+    "esplos",
+    "india",
+    "indian",
+    "intrap",
+    "minato",
+    "minier"
+   ]
+  ],
+  [
+   "2026-12-14T04:54:35+01:00",
+   [
+    "arriva",
+    "erdoga",
+    "g20",
+    "leader",
+    "meloni",
+    "miami",
+    "mondia",
+    "putin",
+    "trump",
+    "vertic"
    ]
   ]
  ],
@@ -146,6 +176,54 @@
     "primo"
    ],
    "politica"
+  ],
+  [
+   "2026-12-14T04:54:20+01:00",
+   [
+    "14",
+    "39",
+    "almeno",
+    "cina",
+    "colpis",
+    "magnit",
+    "morti",
+    "nord",
+    "occide",
+    "terrem"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-14T04:54:26+01:00",
+   [
+    "40",
+    "avvert",
+    "carbon",
+    "circa",
+    "esplos",
+    "india",
+    "indian",
+    "intrap",
+    "minato",
+    "minier"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-14T04:54:33+01:00",
+   [
+    "arriva",
+    "erdoga",
+    "g20",
+    "leader",
+    "meloni",
+    "miami",
+    "mondia",
+    "putin",
+    "trump",
+    "vertic"
+   ],
+   "geopolitica"
   ]
  ]
 }

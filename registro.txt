@@ -64,3 +64,4 @@
 14/12 03:20 | giro | fonti 146/147 | in pausa | 16 s
 14/12 03:24 | giro | fonti 147/147 | in pausa | 16 s
 14/12 03:34 | giro | fonti 146/147 | in pausa | 15 s
+14/12 03:44 | giro | fonti 147/147 | in pausa | 17 s

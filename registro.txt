@@ -163,3 +163,4 @@
 14/12 18:33 | giro | PC acceso: pubblica lui
 14/12 18:44 | giro | fonti 147/147 | ultim'ora ok | PUBBLICATA ultim'ora «La segretaria del Pd Elly Schlein incontra Giuseppe Conte per l'unità » | in pausa | gpt-oss-120b=13 gpt-oss-20b=21 qwen3.8-27b=9 | 35 s
 14/12 18:54 | giro | fonti 147/147 | in pausa | 18 s
+14/12 19:04 | giro | fonti 147/147 | in pausa | 20 s

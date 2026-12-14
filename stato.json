@@ -68,73 +68,28 @@
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 10,
+  "openai/gpt-oss-20b": 12,
   "limite:openai/gpt-oss-20b": 1000,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 1000,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 1000
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-14T02:44:28+01:00",
+   "2026-12-14T09:44:29+01:00",
    [
-    "88",
-    "all",
-    "anni",
-    "canada",
-    "canade",
-    "martin",
-    "minist",
-    "muore",
-    "paul",
-    "primo"
-   ]
-  ],
-  [
-   "2026-12-14T04:54:20+01:00",
-   [
-    "14",
-    "39",
-    "almeno",
-    "cina",
-    "colpis",
-    "magnit",
-    "morti",
-    "nord",
-    "occide",
-    "terrem"
-   ]
-  ],
-  [
-   "2026-12-14T04:54:26+01:00",
-   [
-    "40",
-    "avvert",
-    "carbon",
-    "circa",
-    "esplos",
-    "india",
-    "indian",
-    "intrap",
-    "minato",
-    "minier"
-   ]
-  ],
-  [
-   "2026-12-14T04:54:35+01:00",
-   [
-    "arriva",
-    "erdoga",
-    "g20",
-    "leader",
-    "meloni",
-    "miami",
-    "mondia",
-    "putin",
-    "trump",
-    "vertic"
+    "accusa",
+    "cybera",
+    "energe",
+    "giugno",
+    "londra",
+    "nostro",
+    "regno",
+    "russia",
+    "russo",
+    "settor"
    ]
   ]
  ],
@@ -282,6 +237,22 @@
     "tre"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-14T09:44:24+01:00",
+   [
+    "accusa",
+    "cybera",
+    "energe",
+    "giugno",
+    "londra",
+    "nostro",
+    "regno",
+    "russia",
+    "russo",
+    "settor"
+   ],
+   "geopolitica"
   ]
  ]
 }

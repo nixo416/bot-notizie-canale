@@ -128,3 +128,4 @@
 14/12 13:14 | giro | fonti 147/147 | in pausa | 19 s
 14/12 13:24 | giro | fonti 147/147 | in pausa | 19 s
 14/12 13:34 | giro | fonti 147/147 | in pausa | 19 s
+14/12 13:44 | giro | fonti 145/147 | in pausa | 14 s

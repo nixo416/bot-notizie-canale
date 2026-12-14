@@ -63,13 +63,25 @@
     "scosse",
     "terrem",
     "tre"
+   ],
+   [
+    "aggrav",
+    "arrest",
+    "carell",
+    "carmin",
+    "cautel",
+    "estors",
+    "mafios",
+    "massim",
+    "misura",
+    "stampo"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 12,
-  "limite:openai/gpt-oss-20b": 1000,
+  "openai/gpt-oss-20b": 13,
+  "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 1000,
   "qwen/qwen3.8-27b": 5,
@@ -253,6 +265,22 @@
     "settor"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-14T12:58:53+01:00",
+   [
+    "aggrav",
+    "arrest",
+    "carell",
+    "carmin",
+    "cautel",
+    "estors",
+    "mafios",
+    "massim",
+    "misura",
+    "stampo"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

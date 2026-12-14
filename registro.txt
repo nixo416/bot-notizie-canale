@@ -50,3 +50,4 @@
 14/12 00:54 | giro | fonti 145/147 | in pausa | 13 s
 14/12 01:04 | giro | fonti 147/147 | in pausa | 17 s
 14/12 01:14 | giro | fonti 146/147 | in pausa | 13 s
+14/12 01:24 | giro | fonti 145/147 | in pausa | 20 s

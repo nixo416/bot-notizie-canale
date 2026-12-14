@@ -75,16 +75,28 @@
     "massim",
     "misura",
     "stampo"
+   ],
+   [
+    "alla",
+    "anni",
+    "camera",
+    "conte",
+    "incont",
+    "lavora",
+    "lavori",
+    "schlei",
+    "stiamo",
+    "unita"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 19,
+  "openai/gpt-oss-20b": 21,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -359,6 +371,22 @@
     "ucrain"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-14T18:44:23+01:00",
+   [
+    "alla",
+    "anni",
+    "camera",
+    "conte",
+    "incont",
+    "lavora",
+    "lavori",
+    "schlei",
+    "stiamo",
+    "unita"
+   ],
+   "politica"
   ]
  ]
 }

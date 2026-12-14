@@ -957,5 +957,66 @@
   "correzioni": [],
   "punteggio": 75.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1797270270-35",
+  "message_id": 35,
+  "tipo": "breaking",
+  "quando": "2026-12-14T18:44:30+01:00",
+  "titolo": "La segretaria del Pd Elly Schlein incontra Giuseppe Conte per l'unità di centro‑sinistra",
+  "riassunto": "Elly Schlein è arrivata alla Camera per un incontro con Giuseppe Conte, presidente del Movimento 5 Stelle. Durante la riunione i due leader hanno ribadito l'impegno a lavorare per l'unità del centrosinistra, ma non hanno trovato un accordo sulla linea da adottare verso l'Ucraina. L'incontro si è svolto in un clima di tensione tra i gruppi parlamentari.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/politica/2026/12/14/conte-schlein-campo-largo-ucraina-primarie-news"
+   ],
+   [
+    "Open",
+    "https://www.open.online/2026/12/14/incontro-schlein-conte-camera-ucraina-primarie-centrosinistra/"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/politica-salta-il-tavolo-dei-progressisti-sullucraina-scontro-tra-pd-m5s-e-alleati-588fbb8d-866b-4854-9332-b35a8fcd22bd.html"
+   ],
+   [
+    "Il Sole 24 Ore",
+    "https://www.ilsole24ore.com/art/incontro-schlein-conte-camera-segretaria-dem-lavoriamo-l-unita-come-4-anni-AJtWStlC"
+   ],
+   [
+    "la Repubblica Politica",
+    "https://www.repubblica.it/politica/2026/12/14/news/primarie_ucraina_incontro_schleinconte_oggi_17_alla_camera-425794585/?rss"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/politica/centrosinistra-campo-largo-schlein-conte_27NSUW8NvWRT8Ua7j1JAnj"
+   ]
+  ],
+  "links": [
+   "https://www.quotidiano.net/politica/faccia-a-faccia-negli-uffici-di-conte-schlein-lavoriamo-per-lunita-e1fqeaxp",
+   "https://www.rainews.it/articoli/2026/12/politica-salta-il-tavolo-dei-progressisti-sullucraina-scontro-tra-pd-m5s-e-alleati-588fbb8d-866b-4854-9332-b35a8fcd22bd.html",
+   "https://www.adnkronos.com/politica/centrosinistra-campo-largo-schlein-conte_27NSUW8NvWRT8Ua7j1JAnj",
+   "https://www.repubblica.it/politica/2026/12/14/news/primarie_ucraina_incontro_schleinconte_oggi_17_alla_camera-425794585/?rss",
+   "https://www.ilsole24ore.com/art/incontro-schlein-conte-camera-segretaria-dem-lavoriamo-l-unita-come-4-anni-AJtWStlC",
+   "https://www.open.online/2026/12/14/incontro-schlein-conte-camera-ucraina-primarie-centrosinistra/",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/14/vertice-schlein-conte-alle-17-alla-camera_dd46973d-0644-4d0d-947a-0818fad54596.html",
+   "https://tg24.sky.it/politica/2026/12/14/conte-schlein-campo-largo-ucraina-primarie-news"
+  ],
+  "firma": [
+   "alla",
+   "anni",
+   "camera",
+   "conte",
+   "incont",
+   "lavora",
+   "lavori",
+   "schlei",
+   "stiamo",
+   "unita"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA\n\n<b>La segretaria del Pd Elly Schlein incontra Giuseppe Conte per l'unità di centro‑sinistra</b>\n\nElly Schlein è arrivata alla Camera per un incontro con Giuseppe Conte, presidente del Movimento 5 Stelle. Durante la riunione i due leader hanno ribadito l'impegno a lavorare per l'unità del centrosinistra, ma non hanno trovato un accordo sulla linea da adottare verso l'Ucraina. L'incontro si è svolto in un clima di tensione tra i gruppi parlamentari.\n\n📰 <a href=\"https://tg24.sky.it/politica/2026/12/14/conte-schlein-campo-largo-ucraina-primarie-news\">Sky TG24</a> · <a href=\"https://www.open.online/2026/12/14/incontro-schlein-conte-camera-ucraina-primarie-centrosinistra/\">Open</a> · <a href=\"https://www.rainews.it/articoli/2026/12/politica-salta-il-tavolo-dei-progressisti-sullucraina-scontro-tra-pd-m5s-e-alleati-588fbb8d-866b-4854-9332-b35a8fcd22bd.html\">Rai News</a> · <a href=\"https://www.ilsole24ore.com/art/incontro-schlein-conte-camera-segretaria-dem-lavoriamo-l-unita-come-4-anni-AJtWStlC\">Il Sole 24 Ore</a> · <a href=\"https://www.repubblica.it/politica/2026/12/14/news/primarie_ucraina_incontro_schleinconte_oggi_17_alla_camera-425794585/?rss\">la Repubblica</a> · <a href=\"https://www.adnkronos.com/politica/centrosinistra-campo-largo-schlein-conte_27NSUW8NvWRT8Ua7j1JAnj\">Adnkronos</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 8
  }
 ]

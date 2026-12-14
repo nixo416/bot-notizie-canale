@@ -1018,5 +1018,69 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 8
+ },
+ {
+  "id": "tg-1797278316-36",
+  "message_id": 36,
+  "tipo": "normale",
+  "quando": "2026-12-14T20:58:36+01:00",
+  "titolo": "Il capo indigeno Raoni Metuktire muore a 94 anni",
+  "riassunto": "Il capo Kayapó Raoni Metuktire è deceduto lunedì 14 dicembre in Brasile all'età di 94 anni. Il leader, noto a livello internazionale per la difesa dell'Amazzonia e dei diritti delle popolazioni indigene, era stato seguito da numerosi capi di Stato e personalità del mondo della cultura.",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/14/morto-lo-storico-leader-indigeno-raoni-simbolo-della-difesa-dellamazzonia_30bd3e9d-6d13-4837-9a09-12b8ac3fda52.html"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94"
+   ],
+   [
+    "France Info Monde",
+    "https://www.franceinfo.fr/monde/bresil/raoni-metuktire-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-94-ans_8329296.html#xtor=RSS-3-%5Bmonde%5D"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575"
+   ],
+   [
+    "New York Times World",
+    "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+   ],
+   [
+    "NPR News",
+    "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+   ]
+  ],
+  "links": [
+   "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
+   "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
+   "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]",
+   "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/14/morto-lo-storico-leader-indigeno-raoni-simbolo-della-difesa-dellamazzonia_30bd3e9d-6d13-4837-9a09-12b8ac3fda52.html",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/14/morto-lo-storico-leader-indigeno-raoni-simbolo-della-difesa-dellamazzonia_a8bbe6e1-a488-467f-acc4-fe18526a9b25.html",
+   "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+   "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
+   "https://www.franceinfo.fr/monde/bresil/raoni-metuktire-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-94-ans_8329296.html#xtor=RSS-3-%5Bmonde%5D"
+  ],
+  "firma": [
+   "94",
+   "amazzo",
+   "anni",
+   "capo",
+   "dell",
+   "difens",
+   "indige",
+   "metukt",
+   "muore",
+   "raoni"
+  ],
+  "html": "⚠️ CRONACA 🇧🇷\n\n<b>Il capo indigeno Raoni Metuktire muore a 94 anni</b>\n\nIl capo Kayapó Raoni Metuktire è deceduto lunedì 14 dicembre in Brasile all'età di 94 anni. Il leader, noto a livello internazionale per la difesa dell'Amazzonia e dei diritti delle popolazioni indigene, era stato seguito da numerosi capi di Stato e personalità del mondo della cultura.\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/14/morto-lo-storico-leader-indigeno-raoni-simbolo-della-difesa-dellamazzonia_30bd3e9d-6d13-4837-9a09-12b8ac3fda52.html\">ANSA</a> · <a href=\"https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94\">South China Morning Post</a> · <a href=\"https://www.franceinfo.fr/monde/bresil/raoni-metuktire-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-94-ans_8329296.html#xtor=RSS-3-%5Bmonde%5D\">France Info Monde</a> · <a href=\"https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575\">ABC News</a> · <a href=\"https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html\">New York Times</a> · <a href=\"https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies\">NPR News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 58.5,
+  "testate": 6
  }
 ]

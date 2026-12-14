@@ -92,78 +92,47 @@
  },
  "quota": {
   "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 21,
+  "openai/gpt-oss-20b": 25,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 13,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-14T13:54:26+01:00",
+   "2026-12-14T20:55:22+01:00",
    [
-    "approv",
-    "attacc",
-    "commis",
-    "eisenk",
-    "fallim",
-    "govern",
-    "inchie",
-    "israel",
-    "nuovo",
-    "ottobr"
+    "apre",
+    "avere",
+    "cina",
+    "commer",
+    "florid",
+    "g20",
+    "leader",
+    "mondia",
+    "trump",
+    "vertic"
    ]
   ],
   [
-   "2026-12-14T13:54:37+01:00",
+   "2026-12-14T20:58:34+01:00",
    [
-    "adotta",
-    "attacc",
-    "contro",
-    "cybera",
-    "france",
-    "inform",
-    "iran",
-    "irania",
-    "sanzio",
-    "superm"
-   ]
-  ],
-  [
-   "2026-12-14T16:04:28+01:00",
-   [
-    "24",
-    "25",
-    "cessat",
-    "dice",
-    "dicemb",
-    "fuoco",
-    "natale",
-    "osserv",
-    "russia",
-    "ucrain"
+    "94",
+    "amazzo",
+    "anni",
+    "capo",
+    "dell",
+    "difens",
+    "indige",
+    "metukt",
+    "muore",
+    "raoni"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-13T20:04:31+01:00",
-   [
-    "12",
-    "accord",
-    "alle",
-    "condon",
-    "ediliz",
-    "giuli",
-    "mesi",
-    "parere",
-    "raggiu",
-    "soprin"
-   ],
-   "politica"
-  ],
   [
    "2026-12-13T22:24:09+01:00",
    [
@@ -387,6 +356,38 @@
     "unita"
    ],
    "politica"
+  ],
+  [
+   "2026-12-14T20:54:18+01:00",
+   [
+    "apre",
+    "avere",
+    "cina",
+    "commer",
+    "florid",
+    "g20",
+    "leader",
+    "mondia",
+    "trump",
+    "vertic"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-14T20:55:29+01:00",
+   [
+    "94",
+    "amazzo",
+    "anni",
+    "capo",
+    "dell",
+    "difens",
+    "indige",
+    "metukt",
+    "muore",
+    "raoni"
+   ],
+   "grande_fatto"
   ]
  ]
 }

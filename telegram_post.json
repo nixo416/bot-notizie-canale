@@ -901,5 +901,61 @@
   "correzioni": [],
   "punteggio": 76.2,
   "testate": 5
+ },
+ {
+  "id": "tg-1797260673-33",
+  "message_id": 33,
+  "tipo": "normale",
+  "quando": "2026-12-14T16:04:33+01:00",
+  "titolo": "Il Ministero della Difesa russo osserva una tregua il 24‑25 dicembre in Ucraina",
+  "riassunto": "Il Ministero della Difesa della Russia ha comunicato che, su disposizione di Vladimir Putin, le truppe russe sospenderanno le operazioni offensive in Ucraina dal 24 al 25 dicembre. La cessazione del fuoco coprirà l’intera linea del fronte per tutta la durata dei due giorni. La decisione è stata presa per allinearsi alle celebrazioni del Natale occidentale. La dichiarazione è stata riportata da diversi media internazionali.",
+  "fonti": [
+   [
+    "Italpress",
+    "https://www.italpress.com/ucraina-da-mosca-ok-tregua-anche-il-24-e-25-dicembre/"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-ultime-news-oggi-14-dicembre_70Xfl3KJcAKCVxHbM28iqv"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918155"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-2425-101797258163755.html"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-ultime-news-oggi-14-dicembre_70Xfl3KJcAKCVxHbM28iqv",
+   "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-natale-ultime-news-oggi-14-dicembre_70Xfl3KJcAKCVxHbM28iqv",
+   "https://www.straitstimes.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25",
+   "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918155",
+   "https://www.italpress.com/ucraina-da-mosca-ok-tregua-anche-il-24-e-25-dicembre/",
+   "https://www.hindustantimes.com/world-news/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-2425-101797258163755.html"
+  ],
+  "firma": [
+   "24",
+   "25",
+   "cessat",
+   "dice",
+   "dicemb",
+   "fuoco",
+   "natale",
+   "osserv",
+   "russia",
+   "ucrain"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇺🇦\n\n<b>Il Ministero della Difesa russo osserva una tregua il 24‑25 dicembre in Ucraina</b>\n\nIl Ministero della Difesa della Russia ha comunicato che, su disposizione di Vladimir Putin, le truppe russe sospenderanno le operazioni offensive in Ucraina dal 24 al 25 dicembre. La cessazione del fuoco coprirà l’intera linea del fronte per tutta la durata dei due giorni. La decisione è stata presa per allinearsi alle celebrazioni del Natale occidentale. La dichiarazione è stata riportata da diversi media internazionali.\n\n📰 <a href=\"https://www.italpress.com/ucraina-da-mosca-ok-tregua-anche-il-24-e-25-dicembre/\">Italpress</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-ultime-news-oggi-14-dicembre_70Xfl3KJcAKCVxHbM28iqv\">Adnkronos</a> · <a href=\"https://www.straitstimes.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25\">The Straits Times</a> · <a href=\"https://www.jpost.com/international/internationalrussia-ukraine-war/article-918155\">Jerusalem Post</a> · <a href=\"https://www.hindustantimes.com/world-news/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-2425-101797258163755.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 75.0,
+  "testate": 3
  }
 ]

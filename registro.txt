@@ -143,3 +143,4 @@
 14/12 15:34 | giro | fonti 146/147 | in pausa | 22 s
 14/12 15:44 | giro | fonti 147/147 | in pausa | 21 s
 14/12 15:54 | giro | fonti 147/147 | in pausa | 19 s
+14/12 16:04 | giro | fonti 143/147 | candidate 52 (3 estere) | ok Ucraina, Russia annuncia tregua anche per Natale:  | PUBBLICATA «Il Ministero della Difesa russo osserva una tregua il 24‑25 dicembre i» | gpt-oss-120b=12 gpt-oss-20b=19 qwen3.8-27b=8 | 25 s

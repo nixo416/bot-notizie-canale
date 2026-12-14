@@ -103,3 +103,4 @@
 14/12 09:24 | giro | fonti 147/147 | in pausa | 18 s
 14/12 09:34 | giro | fonti 147/147 | in pausa | 18 s
 14/12 09:44 | giro | fonti 144/147 | candidate 22 (3 estere) | ok IN DIRECT, guerra in Ucraina: il Regno Unito accus | PUBBLICATA «Il primo ministro Burnham accusa la Russia di un cyberattacco al setto» | gpt-oss-120b=8 gpt-oss-20b=12 qwen3.8-27b=5 | 30 s
+14/12 09:53 | giro | PC acceso: pubblica lui

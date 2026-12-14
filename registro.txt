@@ -176,3 +176,4 @@
 14/12 20:34 | giro | fonti 147/147 | in pausa | 19 s
 14/12 20:44 | giro | fonti 147/147 | in pausa | 20 s
 14/12 20:58 | giro | fonti 138/147 | candidate 66 (2 estere) | ok Trump riunisce leader mondiali in Florida per il v | ok Il leader brasiliano indigeno Raoni, difensore del | PUBBLICATA «Il capo indigeno Raoni Metuktire muore a 94 anni» | gpt-oss-120b=15 gpt-oss-20b=25 qwen3.8-27b=15 | 279 s
+14/12 20:59 | giro | fonti 147/147 | in pausa | 16 s

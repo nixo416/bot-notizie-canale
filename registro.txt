@@ -228,3 +228,4 @@
 15/12 04:14 | giro | fonti 144/147 | in pausa | 22 s
 15/12 04:24 | giro | fonti 145/147 | in pausa | 14 s
 15/12 04:34 | giro | fonti 146/147 | in pausa | 15 s
+15/12 04:44 | giro | fonti 147/147 | in pausa | 16 s

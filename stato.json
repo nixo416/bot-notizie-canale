@@ -1,18 +1,5 @@
 {
  "provati": {
-  "2026-12-12-14": [
-   [
-    "approv",
-    "congre",
-    "contro",
-    "evita",
-    "finanz",
-    "govern",
-    "legge",
-    "shutdo",
-    "usa"
-   ]
-  ],
   "2026-12-13-breaking": [
    [
     "13",
@@ -166,80 +153,47 @@
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 23,
+  "openai/gpt-oss-20b": 26,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 17,
+  "openai/gpt-oss-120b": 18,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 18,
+  "qwen/qwen3.8-27b": 19,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-15T14:04:27+01:00",
+   "2026-12-16T00:14:20+01:00",
    [
-    "alla",
-    "bancon",
-    "bassan",
+    "accusa",
+    "agente",
+    "alex",
     "dell",
-    "design",
-    "euro",
-    "europe",
-    "fiumi",
-    "nuove",
-    "uccell"
+    "federa",
+    "immigr",
+    "omicid",
+    "pretti",
+    "sparat",
+    "uffici"
+   ]
+  ],
+  [
+   "2026-12-16T00:14:30+01:00",
+   [
+    "farmi",
+    "ferma",
+    "guerra",
+    "parte",
+    "pronto",
+    "putin",
+    "russia",
+    "scende",
+    "ucrain",
+    "zelens"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T20:54:18+01:00",
-   [
-    "apre",
-    "avere",
-    "cina",
-    "commer",
-    "florid",
-    "g20",
-    "leader",
-    "mondia",
-    "trump",
-    "vertic"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-14T20:55:29+01:00",
-   [
-    "94",
-    "amazzo",
-    "anni",
-    "capo",
-    "dell",
-    "difens",
-    "indige",
-    "metukt",
-    "muore",
-    "raoni"
-   ],
-   "grande_fatto"
-  ],
-  [
-   "2026-12-14T23:04:22+01:00",
-   [
-    "ambasc",
-    "bentah",
-    "divent",
-    "eisenk",
-    "israel",
-    "marocc",
-    "nomina",
-    "paese",
-    "primo",
-    "zineb"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-15T01:14:15+01:00",
    [
@@ -447,6 +401,38 @@
     "zelens"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-16T00:14:20+01:00",
+   [
+    "accusa",
+    "agente",
+    "alex",
+    "dell",
+    "federa",
+    "immigr",
+    "omicid",
+    "pretti",
+    "sparat",
+    "uffici"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-16T00:14:27+01:00",
+   [
+    "farmi",
+    "ferma",
+    "guerra",
+    "parte",
+    "pronto",
+    "putin",
+    "russia",
+    "scende",
+    "ucrain",
+    "zelens"
+   ],
+   "politica"
   ]
  ]
 }

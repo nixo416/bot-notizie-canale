@@ -1651,5 +1651,69 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 7
+ },
+ {
+  "id": "tg-1797376474-51",
+  "message_id": 51,
+  "tipo": "normale",
+  "quando": "2026-12-16T00:14:34+01:00",
+  "titolo": "Zelensky pronto a farsi da parte se Putin ferma la guerra",
+  "riassunto": "Il presidente ucraino Volodymyr Zelensky ha affermato, in un’intervista rilasciata martedì 15 dicembre, che rinuncerebbe a ricandidarsi alle prossime elezioni qualora il presidente russo Vladimir Putin decidesse di fermare la guerra. Ha inoltre respinto le affermazioni di Putin sulla presunta illegittimità del governo ucraino, definendole un pretesto per prolungare il conflitto. La dichiarazione è stata riportata da Reuters e confermata da fonti italiane.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/15/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918341"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/ucarina-attacco-kiev-morti-zelensky-putin-ultime-news_2SHeFXNn39PNrEIEQI0v5l"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_01026ebc-fcb0-489f-b1cd-0a8676df0de0.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/ukraines-zelensky-ready-to-step-down-if-russia-stops-the-war"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918341",
+   "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+   "https://www.straitstimes.com/world/europe/ukraines-zelensky-ready-to-step-down-if-russia-stops-the-war",
+   "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+   "https://www.france24.com/fr/europe/20261215-volodymyr-zelensky-quitter-le-pouvoir-russie-fin-guerre",
+   "https://www.adnkronos.com/internazionale/esteri/ucarina-attacco-kiev-morti-zelensky-putin-ultime-news_2SHeFXNn39PNrEIEQI0v5l",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_01026ebc-fcb0-489f-b1cd-0a8676df0de0.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_e3d3f962-998a-4faf-acf7-866dde7511a8.html",
+   "https://tg24.sky.it/mondo/video/2026/12/15/ucraina-zelensky-pronto-a-farmi-da-parte-per-la-pace-1147788",
+   "https://tg24.sky.it/mondo/2026/12/15/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "farmi",
+   "ferma",
+   "guerra",
+   "parte",
+   "pronto",
+   "putin",
+   "russia",
+   "scende",
+   "ucrain",
+   "zelens"
+  ],
+  "html": "🏛️ POLITICA 🇺🇦🇷🇺\n\n<b>Zelensky pronto a farsi da parte se Putin ferma la guerra</b>\n\nIl presidente ucraino Volodymyr Zelensky ha affermato, in un’intervista rilasciata martedì 15 dicembre, che rinuncerebbe a ricandidarsi alle prossime elezioni qualora il presidente russo Vladimir Putin decidesse di fermare la guerra. Ha inoltre respinto le affermazioni di Putin sulla presunta illegittimità del governo ucraino, definendole un pretesto per prolungare il conflitto. La dichiarazione è stata riportata da Reuters e confermata da fonti italiane.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/15/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war\">France 24</a> · <a href=\"https://www.jpost.com/international/internationalrussia-ukraine-war/article-918341\">Jerusalem Post</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/ucarina-attacco-kiev-morti-zelensky-putin-ultime-news_2SHeFXNn39PNrEIEQI0v5l\">Adnkronos</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_01026ebc-fcb0-489f-b1cd-0a8676df0de0.html\">ANSA</a> · <a href=\"https://www.straitstimes.com/world/europe/ukraines-zelensky-ready-to-step-down-if-russia-stops-the-war\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 71.0,
+  "testate": 6
  }
 ]

@@ -330,3 +330,4 @@
 15/12 19:42 | giro | PC acceso: pubblica lui
 15/12 19:43 | giro | PC acceso: pubblica lui
 15/12 19:54 | giro | fonti 146/147 | ultim'ora ok | PUBBLICATA ultim'ora «Meloni al G20 di Miami: avrebbe invitato Zelensky e chiede a Putin di » | in pausa | gpt-oss-120b=17 gpt-oss-20b=23 qwen3.8-27b=18 | 36 s
+15/12 20:04 | giro | fonti 146/147 | in pausa | 22 s

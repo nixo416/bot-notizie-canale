@@ -93,45 +93,15 @@
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 11,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 5,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-15T03:24:25+01:00",
-   [
-    "70",
-    "anni",
-    "arrest",
-    "colpit",
-    "dimett",
-    "donna",
-    "intera",
-    "oklaho",
-    "polizi",
-    "shock"
-   ]
-  ],
-  [
-   "2026-12-15T03:24:34+01:00",
-   [
-    "alla",
-    "approc",
-    "burnha",
-    "comple",
-    "fine",
-    "g20",
-    "guerra",
-    "porre",
-    "putin",
-    "solo"
-   ]
-  ],
   [
    "2026-12-15T05:34:14+01:00",
    [
@@ -161,41 +131,24 @@
     "rodrig",
     "venezu"
    ]
+  ],
+  [
+   "2026-12-15T07:47:19+01:00",
+   [
+    "attacc",
+    "balist",
+    "coaliz",
+    "dice",
+    "guidat",
+    "houthi",
+    "interc",
+    "missil",
+    "riyadh",
+    "saudit"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T06:46:41+01:00",
-   [
-    "61",
-    "almeno",
-    "cina",
-    "feriti",
-    "forte",
-    "gansu",
-    "magnit",
-    "morti",
-    "person",
-    "terrem"
-   ],
-   "grande_fatto"
-  ],
-  [
-   "2026-12-14T07:34:15+01:00",
-   [
-    "calabr",
-    "cosent",
-    "cosenz",
-    "forte",
-    "magnit",
-    "piu",
-    "provin",
-    "scosse",
-    "terrem",
-    "tre"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-14T09:44:24+01:00",
    [
@@ -419,6 +372,22 @@
     "venezu"
    ],
    "politica"
+  ],
+  [
+   "2026-12-15T07:44:13+01:00",
+   [
+    "attacc",
+    "balist",
+    "coaliz",
+    "dice",
+    "guidat",
+    "houthi",
+    "interc",
+    "missil",
+    "riyadh",
+    "saudit"
+   ],
+   "geopolitica"
   ]
  ]
 }

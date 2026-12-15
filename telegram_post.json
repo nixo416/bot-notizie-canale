@@ -1312,5 +1312,62 @@
   "correzioni": [],
   "punteggio": 56.7,
   "testate": 6
+ },
+ {
+  "id": "tg-1797317241-41",
+  "message_id": 41,
+  "tipo": "normale",
+  "quando": "2026-12-15T07:47:21+01:00",
+  "titolo": "La coalizione saudita intercetta un missile Houthi diretto a Riyad",
+  "riassunto": "Un missile balistico lanciato dal gruppo Houthi dello Yemen è stato intercettato dalla coalizione guidata dall'Arabia Saudita prima di colpire la capitale saudita. I residenti di Riyad hanno avvertito una forte esplosione, ma l'allerta aerea è stata successivamente revocata. Il portavoce della coalizione, Turki al-Malki, ha confermato l'intercettazione sui social. L'evento si inserisce in una serie di attacchi recenti dei ribelli contro obiettivi sauditi.",
+  "fonti": [
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-15-dicembre_120154365-202602k.shtml"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/saudiled-coalition-down-houthi-ballistic-missile-aimed-at-riyadh-as-attacks-on-capital-mount-101797303109688.html"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/mena/2026/12/15/live-iran-war-houthis-saudi-arabia/"
+   ]
+  ],
+  "links": [
+   "https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower",
+   "https://www.straitstimes.com/world/middle-east/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile",
+   "https://news.cgtn.com/news/2026-12-15/Saudi-led-coalition-says-it-foiled-Houthi-drone-attack-in-Riyadh-1SSVn3qTckM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "https://www.trtworld.com/article/a357a2ca2e31",
+   "https://www.hindustantimes.com/world-news/saudiled-coalition-down-houthi-ballistic-missile-aimed-at-riyadh-as-attacks-on-capital-mount-101797303109688.html",
+   "https://www.thenationalnews.com/news/mena/2026/12/15/live-iran-war-houthis-saudi-arabia/",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-15-dicembre_120154365-202602k.shtml"
+  ],
+  "firma": [
+   "attacc",
+   "balist",
+   "coaliz",
+   "dice",
+   "guidat",
+   "houthi",
+   "interc",
+   "missil",
+   "riyadh",
+   "saudit"
+  ],
+  "html": "🌍 GEOPOLITICA 🇸🇦🇾🇪\n\n<b>La coalizione saudita intercetta un missile Houthi diretto a Riyad</b>\n\nUn missile balistico lanciato dal gruppo Houthi dello Yemen è stato intercettato dalla coalizione guidata dall'Arabia Saudita prima di colpire la capitale saudita. I residenti di Riyad hanno avvertito una forte esplosione, ma l'allerta aerea è stata successivamente revocata. Il portavoce della coalizione, Turki al-Malki, ha confermato l'intercettazione sui social. L'evento si inserisce in una serie di attacchi recenti dei ribelli contro obiettivi sauditi.\n\n📰 <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-15-dicembre_120154365-202602k.shtml\">TGCom24</a> · <a href=\"https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower\">South China Morning Post</a> · <a href=\"https://www.straitstimes.com/world/middle-east/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile\">The Straits Times</a> · <a href=\"https://www.hindustantimes.com/world-news/saudiled-coalition-down-houthi-ballistic-missile-aimed-at-riyadh-as-attacks-on-capital-mount-101797303109688.html\">Hindustan Times</a> · <a href=\"https://www.thenationalnews.com/news/mena/2026/12/15/live-iran-war-houthis-saudi-arabia/\">The National</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 68.9,
+  "testate": 5
  }
 ]

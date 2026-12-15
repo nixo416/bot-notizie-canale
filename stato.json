@@ -101,16 +101,40 @@
     "rispet",
     "trump",
     "voi"
+   ],
+   [
+    "100mil",
+    "bottin",
+    "casa",
+    "coppia",
+    "euro",
+    "impren",
+    "milano",
+    "minacc",
+    "rapina",
+    "seques"
+   ],
+   [
+    "armi",
+    "dell",
+    "europa",
+    "fronti",
+    "futuro",
+    "gioco",
+    "mattar",
+    "ridise",
+    "sicure",
+    "ucrain"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 14,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -339,6 +363,38 @@
     "voi"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-15T15:24:40+01:00",
+   [
+    "100mil",
+    "bottin",
+    "casa",
+    "coppia",
+    "euro",
+    "impren",
+    "milano",
+    "minacc",
+    "rapina",
+    "seques"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-15T15:24:47+01:00",
+   [
+    "armi",
+    "dell",
+    "europa",
+    "fronti",
+    "futuro",
+    "gioco",
+    "mattar",
+    "ridise",
+    "sicure",
+    "ucrain"
+   ],
+   "politica"
   ]
  ]
 }

@@ -1486,5 +1486,59 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 8
+ },
+ {
+  "id": "tg-1797344697-46",
+  "message_id": 46,
+  "tipo": "breaking",
+  "quando": "2026-12-15T15:24:57+01:00",
+  "titolo": "Il presidente Mattarella avverte: le frontiere non si ridisegnano con le armi",
+  "riassunto": "Durante la conferenza degli ambasciatori tenutasi alla Farnesina, il capo dello Stato ha ribadito la condanna dell'Italia alla guerra russa in Ucraina. Ha sottolineato che la sicurezza e il futuro dell'Europa dipendono dalla difesa del diritto internazionale. Il presidente ha ricordato che le frontiere non possono essere ridisegnate mediante l'uso della forza, invitando a sostenere ogni sforzo per una pace duratura.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/politica/news/2026-12-15/mattarella-europa-ucraina-russia-40427941/"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/mattarella-le-frontiere-non-si-ridisegnano-con-le-armi/"
+   ],
+   [
+    "ANSA Politica",
+    "https://www.ansa.it/sito/notizie/politica/2026/12/15/mattarella-il-diritto-internazionale-non-e-un-accessorio_639add86-fcee-4c53-8229-33945d4cdf85.html"
+   ],
+   [
+    "la Repubblica Politica",
+    "https://www.repubblica.it/politica/2026/12/15/news/mattarella_ucraina_sicurezza_europa_conflitti_farnesina_ambasciatori-425796503/?rss"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/mattarella-le-frontiere-non-si-ridisegnano-con-le-armi-lv320nsp"
+   ]
+  ],
+  "links": [
+   "https://www.italpress.com/mattarella-le-frontiere-non-si-ridisegnano-con-le-armi/",
+   "https://www.quotidiano.net/video/mattarella-le-frontiere-non-si-ridisegnano-con-le-armi-lv320nsp",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/15/mattarella-il-diritto-internazionale-non-e-un-accessorio_639add86-fcee-4c53-8229-33945d4cdf85.html",
+   "https://www.repubblica.it/politica/2026/12/15/news/mattarella_ucraina_sicurezza_europa_conflitti_farnesina_ambasciatori-425796503/?rss",
+   "https://www.agi.it/politica/news/2026-12-15/mattarella-europa-ucraina-russia-40427941/"
+  ],
+  "firma": [
+   "armi",
+   "dell",
+   "europa",
+   "fronti",
+   "futuro",
+   "gioco",
+   "mattar",
+   "ridise",
+   "sicure",
+   "ucrain"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA 🇮🇹🇺🇦\n\n<b>Il presidente Mattarella avverte: le frontiere non si ridisegnano con le armi</b>\n\nDurante la conferenza degli ambasciatori tenutasi alla Farnesina, il capo dello Stato ha ribadito la condanna dell'Italia alla guerra russa in Ucraina. Ha sottolineato che la sicurezza e il futuro dell'Europa dipendono dalla difesa del diritto internazionale. Il presidente ha ricordato che le frontiere non possono essere ridisegnate mediante l'uso della forza, invitando a sostenere ogni sforzo per una pace duratura.\n\n📰 <a href=\"https://www.agi.it/politica/news/2026-12-15/mattarella-europa-ucraina-russia-40427941/\">AGI</a> · <a href=\"https://www.italpress.com/mattarella-le-frontiere-non-si-ridisegnano-con-le-armi/\">Italpress</a> · <a href=\"https://www.ansa.it/sito/notizie/politica/2026/12/15/mattarella-il-diritto-internazionale-non-e-un-accessorio_639add86-fcee-4c53-8229-33945d4cdf85.html\">ANSA</a> · <a href=\"https://www.repubblica.it/politica/2026/12/15/news/mattarella_ucraina_sicurezza_europa_conflitti_farnesina_ambasciatori-425796503/?rss\">la Repubblica</a> · <a href=\"https://www.quotidiano.net/video/mattarella-le-frontiere-non-si-ridisegnano-con-le-armi-lv320nsp\">QN Quotidiano.net</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 5
  }
 ]

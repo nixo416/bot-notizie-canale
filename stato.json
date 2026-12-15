@@ -125,16 +125,28 @@
     "ridise",
     "sicure",
     "ucrain"
+   ],
+   [
+    "abband",
+    "amelio",
+    "antima",
+    "blitz",
+    "commis",
+    "m5s",
+    "morta",
+    "plenar",
+    "scarpi",
+    "via"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 18,
+  "openai/gpt-oss-20b": 20,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 13,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 16,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -393,6 +405,22 @@
     "ridise",
     "sicure",
     "ucrain"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-15T15:54:20+01:00",
+   [
+    "abband",
+    "amelio",
+    "antima",
+    "blitz",
+    "commis",
+    "m5s",
+    "morta",
+    "plenar",
+    "scarpi",
+    "via"
    ],
    "politica"
   ]

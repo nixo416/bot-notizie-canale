@@ -1540,5 +1540,54 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 5
+ },
+ {
+  "id": "tg-1797346472-47",
+  "message_id": 47,
+  "tipo": "breaking",
+  "quando": "2026-12-15T15:54:32+01:00",
+  "titolo": "Il senatore Scarpinato (M5S) annuncia l'abbandono delle plenarie Antimafia",
+  "riassunto": "Il senatore Scarpinato, rappresentante del Movimento 5 Stelle, ha affermato che il partito non prenderà più parte alle sedute della commissione Antimafia, definendola \"mort​a\". L’annuncio è avvenuto dopo che il senatore Colosimo ha presentato una bozza di relazione sulla strage di via D'Amelio. Il M5S prevede di presentare una relazione di minoranza sull’evento.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/politica/2026/12/15/m5s-plenaria-commissione-antimafia-uscita"
+   ],
+   [
+    "la Repubblica Politica",
+    "https://www.repubblica.it/politica/2026/12/15/news/antimafia_colosimo_bozza_relazione_via_d_amelio_opposizioni-425797325/?rss"
+   ],
+   [
+    "ANSA Cronaca",
+    "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/colosimo-presenta-una-bozza-di-relazione-sulla-strage-via-damelio-in-antimafia_fb9e8d87-f5ce-4d7f-a83b-b01159cefa8c.html"
+   ],
+   [
+    "TGCom24 Politica",
+    "https://www.tgcom24.mediaset.it/politica/commissione-antimafia-m5s-abbandona-plenarie_120173124-202602k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/colosimo-presenta-una-bozza-di-relazione-sulla-strage-via-damelio-in-antimafia_fb9e8d87-f5ce-4d7f-a83b-b01159cefa8c.html",
+   "https://www.tgcom24.mediaset.it/politica/commissione-antimafia-m5s-abbandona-plenarie_120173124-202602k.shtml",
+   "https://www.repubblica.it/politica/2026/12/15/news/antimafia_colosimo_bozza_relazione_via_d_amelio_opposizioni-425797325/?rss",
+   "https://tg24.sky.it/politica/2026/12/15/m5s-plenaria-commissione-antimafia-uscita"
+  ],
+  "firma": [
+   "abband",
+   "amelio",
+   "antima",
+   "blitz",
+   "commis",
+   "m5s",
+   "morta",
+   "plenar",
+   "scarpi",
+   "via"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA\n\n<b>Il senatore Scarpinato (M5S) annuncia l'abbandono delle plenarie Antimafia</b>\n\nIl senatore Scarpinato, rappresentante del Movimento 5 Stelle, ha affermato che il partito non prenderà più parte alle sedute della commissione Antimafia, definendola \"mort​a\". L’annuncio è avvenuto dopo che il senatore Colosimo ha presentato una bozza di relazione sulla strage di via D'Amelio. Il M5S prevede di presentare una relazione di minoranza sull’evento.\n\n📰 <a href=\"https://tg24.sky.it/politica/2026/12/15/m5s-plenaria-commissione-antimafia-uscita\">Sky TG24</a> · <a href=\"https://www.repubblica.it/politica/2026/12/15/news/antimafia_colosimo_bozza_relazione_via_d_amelio_opposizioni-425797325/?rss\">la Repubblica</a> · <a href=\"https://www.ansa.it/sito/notizie/cronaca/2026/12/15/colosimo-presenta-una-bozza-di-relazione-sulla-strage-via-damelio-in-antimafia_fb9e8d87-f5ce-4d7f-a83b-b01159cefa8c.html\">ANSA</a> · <a href=\"https://www.tgcom24.mediaset.it/politica/commissione-antimafia-m5s-abbandona-plenarie_120173124-202602k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 4
  }
 ]

@@ -92,13 +92,7 @@
   "2026-12-15-breaking": []
  },
  "quota": {
-  "giorno": "2026-12-14",
-  "openai/gpt-oss-20b": 27,
-  "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 16,
-  "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 16,
-  "limite:qwen/qwen3.8-27b": 100
+  "giorno": "2026-12-15"
  },
  "avvisi": {},
  "scartate": [

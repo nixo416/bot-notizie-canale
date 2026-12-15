@@ -1207,5 +1207,50 @@
   "correzioni": [],
   "punteggio": 79.2,
   "testate": 6
+ },
+ {
+  "id": "tg-1797301480-39",
+  "message_id": 39,
+  "tipo": "normale",
+  "quando": "2026-12-15T03:24:40+01:00",
+  "titolo": "I leader del G20 condannano l'invasione russa e chiedono a Putin di fermare la guerra",
+  "riassunto": "Durante il vertice del G20 a Miami, il premier britannico Andy Burnham e altri capi di Stato hanno denunciato senza riserve l'invasione dell'Ucraina da parte della Russia. Hanno invitato direttamente il presidente Vladimir Putin a porre fine alle ostilità, rifiutando le giustificazioni di Mosca. L'appello è stato ribadito da più leader presenti al summit.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/video/2026/12/14/g20-burnham-1147534"
+   ],
+   [
+    "Radio Free Europe",
+    "https://www.rferl.org/a/g20-russia-putin-europe-trump-summit/33919794.html"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/14/8067730/"
+   ]
+  ],
+  "links": [
+   "https://www.pravda.com.ua/eng/news/2026/12/14/8067730/",
+   "https://tg24.sky.it/mondo/video/2026/12/14/g20-burnham-1147534",
+   "https://www.rferl.org/a/g20-russia-putin-europe-trump-summit/33919794.html"
+  ],
+  "firma": [
+   "alla",
+   "approc",
+   "burnha",
+   "comple",
+   "fine",
+   "g20",
+   "guerra",
+   "porre",
+   "putin",
+   "solo"
+  ],
+  "html": "🌍 GEOPOLITICA 🇬🇧\n\n<b>I leader del G20 condannano l'invasione russa e chiedono a Putin di fermare la guerra</b>\n\nDurante il vertice del G20 a Miami, il premier britannico Andy Burnham e altri capi di Stato hanno denunciato senza riserve l'invasione dell'Ucraina da parte della Russia. Hanno invitato direttamente il presidente Vladimir Putin a porre fine alle ostilità, rifiutando le giustificazioni di Mosca. L'appello è stato ribadito da più leader presenti al summit.\n\n📰 <a href=\"https://tg24.sky.it/mondo/video/2026/12/14/g20-burnham-1147534\">Sky TG24</a> · <a href=\"https://www.rferl.org/a/g20-russia-putin-europe-trump-summit/33919794.html\">Radio Free Europe</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/14/8067730/\">Ukrainska Pravda</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 51.4,
+  "testate": 3
  }
 ]

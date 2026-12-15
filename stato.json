@@ -93,30 +93,15 @@
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 5,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 2,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 3,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-14T23:04:25+01:00",
-   [
-    "ambasc",
-    "bentah",
-    "divent",
-    "eisenk",
-    "israel",
-    "marocc",
-    "nomina",
-    "paese",
-    "primo",
-    "zineb"
-   ]
-  ],
   [
    "2026-12-15T01:15:19+01:00",
    [
@@ -131,25 +116,39 @@
     "uniti",
     "vertic"
    ]
+  ],
+  [
+   "2026-12-15T03:24:25+01:00",
+   [
+    "70",
+    "anni",
+    "arrest",
+    "colpit",
+    "dimett",
+    "donna",
+    "intera",
+    "oklaho",
+    "polizi",
+    "shock"
+   ]
+  ],
+  [
+   "2026-12-15T03:24:34+01:00",
+   [
+    "alla",
+    "approc",
+    "burnha",
+    "comple",
+    "fine",
+    "g20",
+    "guerra",
+    "porre",
+    "putin",
+    "solo"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T02:44:18+01:00",
-   [
-    "88",
-    "all",
-    "anni",
-    "canada",
-    "canade",
-    "martin",
-    "minist",
-    "muore",
-    "paul",
-    "primo"
-   ],
-   "politica"
-  ],
   [
    "2026-12-14T04:54:20+01:00",
    [
@@ -389,6 +388,38 @@
     "vertic"
    ],
    "economia"
+  ],
+  [
+   "2026-12-15T03:24:25+01:00",
+   [
+    "70",
+    "anni",
+    "arrest",
+    "colpit",
+    "dimett",
+    "donna",
+    "intera",
+    "oklaho",
+    "polizi",
+    "shock"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-15T03:24:32+01:00",
+   [
+    "alla",
+    "approc",
+    "burnha",
+    "comple",
+    "fine",
+    "g20",
+    "guerra",
+    "porre",
+    "putin",
+    "solo"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -92,40 +92,16 @@
   "2026-12-15-breaking": []
  },
  "quota": {
-  "giorno": "2026-12-15"
+  "giorno": "2026-12-15",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 2,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-14T20:55:22+01:00",
-   [
-    "apre",
-    "avere",
-    "cina",
-    "commer",
-    "florid",
-    "g20",
-    "leader",
-    "mondia",
-    "trump",
-    "vertic"
-   ]
-  ],
-  [
-   "2026-12-14T20:58:34+01:00",
-   [
-    "94",
-    "amazzo",
-    "anni",
-    "capo",
-    "dell",
-    "difens",
-    "indige",
-    "metukt",
-    "muore",
-    "raoni"
-   ]
-  ],
   [
    "2026-12-14T23:04:25+01:00",
    [
@@ -140,25 +116,24 @@
     "primo",
     "zineb"
    ]
+  ],
+  [
+   "2026-12-15T01:15:19+01:00",
+   [
+    "accord",
+    "commer",
+    "firman",
+    "g20",
+    "india",
+    "latera",
+    "stati",
+    "trump",
+    "uniti",
+    "vertic"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T00:32:26+01:00",
-   [
-    "eisenk",
-    "florid",
-    "incont",
-    "israel",
-    "lago",
-    "mar",
-    "nuovo",
-    "prossi",
-    "settim",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-14T02:44:18+01:00",
    [
@@ -398,6 +373,22 @@
     "zineb"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-15T01:14:15+01:00",
+   [
+    "accord",
+    "commer",
+    "firman",
+    "g20",
+    "india",
+    "latera",
+    "stati",
+    "trump",
+    "uniti",
+    "vertic"
+   ],
+   "economia"
   ]
  ]
 }

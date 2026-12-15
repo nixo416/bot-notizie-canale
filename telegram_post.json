@@ -1145,5 +1145,67 @@
   "correzioni": [],
   "punteggio": 79.8,
   "testate": 7
+ },
+ {
+  "id": "tg-1797293720-38",
+  "message_id": 38,
+  "tipo": "normale",
+  "quando": "2026-12-15T01:15:20+01:00",
+  "titolo": "Trump e Modi firmano un accordo commerciale USA‑India al G20 di Miami",
+  "riassunto": "Lunedì 14 dicembre, durante il vertice G20 a Miami, il presidente Donald Trump e il primo ministro Narendra Modi hanno sottoscritto un accordo commerciale tra Stati Uniti e India. L’accordo, atteso da mesi, prevede l’acquisto da parte dell’India di beni per 500 miliardi di dollari nei prossimi cinque anni e mira a ridurre le tariffe.",
+  "fonti": [
+   [
+    "La Verità",
+    "https://www.laverita.info/geopolitica/accordo-india-usa-2020"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/us/2026/12/14/what-trade-deals-has-the-us-signed-at-the-g20/"
+   ],
+   [
+    "Il Sole 24 Ore Mondo",
+    "https://www.ilsole24ore.com/art/g20-trump-india-e-usa-vicine-ad-accordo-commerciale-AJGGkilC"
+   ],
+   [
+    "France Info",
+    "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-[lestitres]"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/us-india-trade-deal-g20-summit-6716176"
+   ]
+  ],
+  "links": [
+   "https://www.ilsole24ore.com/art/g20-trump-india-e-usa-vicine-ad-accordo-commerciale-AJGGkilC",
+   "https://www.laverita.info/geopolitica/accordo-india-usa-2020",
+   "https://www.aa.com.tr/en/americas/us-to-sign-trade-deal-with-india-trump-says-ahead-of-talks-with-modi/4159032",
+   "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+   "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-[lestitres]",
+   "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.channelnewsasia.com/world/us-india-trade-deal-g20-summit-6716176",
+   "https://www.thenationalnews.com/news/us/2026/12/14/what-trade-deals-has-the-us-signed-at-the-g20/"
+  ],
+  "firma": [
+   "accord",
+   "commer",
+   "firman",
+   "g20",
+   "india",
+   "latera",
+   "stati",
+   "trump",
+   "uniti",
+   "vertic"
+  ],
+  "html": "💶 ECONOMIA E FINANZA 🇺🇸🇮🇳\n\n<b>Trump e Modi firmano un accordo commerciale USA‑India al G20 di Miami</b>\n\nLunedì 14 dicembre, durante il vertice G20 a Miami, il presidente Donald Trump e il primo ministro Narendra Modi hanno sottoscritto un accordo commerciale tra Stati Uniti e India. L’accordo, atteso da mesi, prevede l’acquisto da parte dell’India di beni per 500 miliardi di dollari nei prossimi cinque anni e mira a ridurre le tariffe.\n\n📰 <a href=\"https://www.laverita.info/geopolitica/accordo-india-usa-2020\">La Verità</a> · <a href=\"https://www.thenationalnews.com/news/us/2026/12/14/what-trade-deals-has-the-us-signed-at-the-g20/\">The National</a> · <a href=\"https://www.ilsole24ore.com/art/g20-trump-india-e-usa-vicine-ad-accordo-commerciale-AJGGkilC\">Il Sole 24 Ore</a> · <a href=\"https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-[lestitres]\">France Info</a> · <a href=\"https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://www.channelnewsasia.com/world/us-india-trade-deal-g20-summit-6716176\">Channel NewsAsia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "economia",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 79.2,
+  "testate": 6
  }
 ]

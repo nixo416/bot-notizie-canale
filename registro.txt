@@ -305,3 +305,4 @@
 15/12 15:54 | giro | fonti 146/147 | ultim'ora ok | PUBBLICATA ultim'ora «Il senatore Scarpinato (M5S) annuncia l'abbandono delle plenarie Antim» | in pausa | gpt-oss-120b=15 gpt-oss-20b=20 qwen3.8-27b=16 | 33 s
 15/12 16:04 | giro | fonti 146/147 | in pausa | 18 s
 15/12 16:14 | giro | fonti 146/147 | ultim'ora scartata [argomento: cronaca_locale] | in pausa | gpt-oss-20b=21 | 18 s
+15/12 16:24 | giro | fonti 145/147 | in pausa | 18 s

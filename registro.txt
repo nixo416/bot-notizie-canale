@@ -221,3 +221,4 @@
 15/12 03:14 | giro | fonti 146/147 | in pausa | 15 s
 15/12 03:24 | giro | fonti 146/147 | candidate 42 (5 estere) | scartata Intera forza di polizia di Oklahoma si dimette dop [argomento: cronaca_locale] | ok Presidente finlandese: l'incontro Zelenskyy-Putin  | PUBBLICATA «I leader del G20 condannano l'invasione russa e chiedono a Putin di fe» | gpt-oss-120b=2 gpt-oss-20b=5 qwen3.8-27b=3 | 32 s
 15/12 03:25 | giro | fonti 146/147 | in pausa | 18 s
+15/12 03:34 | giro | fonti 147/147 | in pausa | 15 s

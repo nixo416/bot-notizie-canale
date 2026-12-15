@@ -137,12 +137,24 @@
     "plenar",
     "scarpi",
     "via"
+   ],
+   [
+    "11",
+    "anni",
+    "bambin",
+    "incide",
+    "muore",
+    "piste",
+    "sci",
+    "senale",
+    "sugli",
+    "val"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 21,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
@@ -168,22 +180,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T16:04:25+01:00",
-   [
-    "24",
-    "25",
-    "cessat",
-    "dice",
-    "dicemb",
-    "fuoco",
-    "natale",
-    "osserv",
-    "russia",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-14T18:44:23+01:00",
    [
@@ -423,6 +419,22 @@
     "via"
    ],
    "politica"
+  ],
+  [
+   "2026-12-15T16:14:16+01:00",
+   [
+    "11",
+    "anni",
+    "bambin",
+    "incide",
+    "muore",
+    "piste",
+    "sci",
+    "senale",
+    "sugli",
+    "val"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

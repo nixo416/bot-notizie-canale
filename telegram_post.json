@@ -1369,5 +1369,60 @@
   "correzioni": [],
   "punteggio": 68.9,
   "testate": 5
+ },
+ {
+  "id": "tg-1797339868-44",
+  "message_id": 44,
+  "tipo": "normale",
+  "quando": "2026-12-15T14:04:28+01:00",
+  "titolo": "La presidente della BCE svela le nuove banconote euro con fiumi e uccelli",
+  "riassunto": "Christine Lagarde ha mostrato a Francoforte la nuova serie di banconote euro, che sostituisce i motivi culturali con immagini di fiumi e di sei uccelli tipici dell’Europa, tra cui cicogna bianca, picchio muraiolo, martin pescatore, wallcreeper, sula bassana e gannetto. I nuovi disegni saranno stampati sui sei tagli da 5 a 200 euro. La scelta è stata decisa dalla BCE per valorizzare la natura europea.",
+  "fonti": [
+   [
+    "TGCom24 Economia",
+    "https://www.tgcom24.mediaset.it/2026/video/fiumi-e-uccelli-protagonisti-delle-nuove-banconote-dell-euro-_120167341-02k.shtml"
+   ],
+   [
+    "The Korea Herald",
+    "https://www.koreaherald.com/article/10969676"
+   ],
+   [
+    "Tagesschau",
+    "https://www.tagesschau.de/video/video-1701430.html"
+   ],
+   [
+    "Galileo",
+    "https://www.galileonet.it/picchio-muraiolo-sula-bassana-sei-uccelli-nuove-banconote-euro/"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/birds-rivers-to-feature-on-new-euro-banknotes-after-makeover"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/europe/birds-rivers-to-feature-on-new-euro-banknotes-after-makeover",
+   "https://www.koreaherald.com/article/10969676",
+   "https://www.tagesschau.de/video/video-1701430.html",
+   "https://www.galileonet.it/picchio-muraiolo-sula-bassana-sei-uccelli-nuove-banconote-euro/",
+   "https://www.tgcom24.mediaset.it/2026/video/fiumi-e-uccelli-protagonisti-delle-nuove-banconote-dell-euro-_120167341-02k.shtml"
+  ],
+  "firma": [
+   "alla",
+   "bancon",
+   "bassan",
+   "dell",
+   "design",
+   "euro",
+   "europe",
+   "fiumi",
+   "nuove",
+   "uccell"
+  ],
+  "html": "💶 ECONOMIA E FINANZA\n\n<b>La presidente della BCE svela le nuove banconote euro con fiumi e uccelli</b>\n\nChristine Lagarde ha mostrato a Francoforte la nuova serie di banconote euro, che sostituisce i motivi culturali con immagini di fiumi e di sei uccelli tipici dell’Europa, tra cui cicogna bianca, picchio muraiolo, martin pescatore, wallcreeper, sula bassana e gannetto. I nuovi disegni saranno stampati sui sei tagli da 5 a 200 euro. La scelta è stata decisa dalla BCE per valorizzare la natura europea.\n\n📰 <a href=\"https://www.tgcom24.mediaset.it/2026/video/fiumi-e-uccelli-protagonisti-delle-nuove-banconote-dell-euro-_120167341-02k.shtml\">TGCom24</a> · <a href=\"https://www.koreaherald.com/article/10969676\">The Korea Herald</a> · <a href=\"https://www.tagesschau.de/video/video-1701430.html\">Tagesschau</a> · <a href=\"https://www.galileonet.it/picchio-muraiolo-sula-bassana-sei-uccelli-nuove-banconote-euro/\">Galileo</a> · <a href=\"https://www.straitstimes.com/world/europe/birds-rivers-to-feature-on-new-euro-banknotes-after-makeover\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "economia",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.1,
+  "testate": 5
  }
 ]

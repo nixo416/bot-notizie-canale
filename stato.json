@@ -93,126 +93,32 @@
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-15T05:34:14+01:00",
+   "2026-12-15T14:04:27+01:00",
    [
-    "banche",
-    "cena",
-    "coniug",
-    "florid",
-    "g20",
-    "lago",
-    "leader",
-    "mar",
-    "ospita",
-    "trump"
-   ]
-  ],
-  [
-   "2026-12-15T05:34:39+01:00",
-   [
-    "000",
-    "annunc",
-    "delcy",
-    "grande",
-    "perdon",
-    "person",
-    "piu",
-    "presid",
-    "rodrig",
-    "venezu"
-   ]
-  ],
-  [
-   "2026-12-15T07:47:19+01:00",
-   [
-    "attacc",
-    "balist",
-    "coaliz",
-    "dice",
-    "guidat",
-    "houthi",
-    "interc",
-    "missil",
-    "riyadh",
-    "saudit"
+    "alla",
+    "bancon",
+    "bassan",
+    "dell",
+    "design",
+    "euro",
+    "europe",
+    "fiumi",
+    "nuove",
+    "uccell"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T09:44:24+01:00",
-   [
-    "accusa",
-    "cybera",
-    "energe",
-    "giugno",
-    "londra",
-    "nostro",
-    "regno",
-    "russia",
-    "russo",
-    "settor"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-14T12:58:53+01:00",
-   [
-    "aggrav",
-    "arrest",
-    "carell",
-    "carmin",
-    "cautel",
-    "estors",
-    "mafios",
-    "massim",
-    "misura",
-    "stampo"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-14T13:54:17+01:00",
-   [
-    "approv",
-    "attacc",
-    "commis",
-    "eisenk",
-    "fallim",
-    "govern",
-    "inchie",
-    "israel",
-    "nuovo",
-    "ottobr"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-14T13:54:33+01:00",
-   [
-    "adotta",
-    "attacc",
-    "contro",
-    "cybera",
-    "france",
-    "inform",
-    "iran",
-    "irania",
-    "sanzio",
-    "superm"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-14T16:04:25+01:00",
    [
@@ -388,6 +294,22 @@
     "saudit"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-15T14:04:15+01:00",
+   [
+    "alla",
+    "bancon",
+    "bassan",
+    "dell",
+    "design",
+    "euro",
+    "europe",
+    "fiumi",
+    "nuove",
+    "uccell"
+   ],
+   "economia"
   ]
  ]
 }

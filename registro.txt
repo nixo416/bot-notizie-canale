@@ -290,3 +290,4 @@
 15/12 13:36 | giro | fonti 146/147 | in pausa | 21 s
 15/12 13:44 | giro | fonti 147/147 | in pausa | 19 s
 15/12 13:54 | giro | fonti 147/147 | in pausa | 21 s
+15/12 14:04 | giro | fonti 147/147 | candidate 33 (2 estere) | ok Uccelli, fiumi da utilizzare su nuove banconote in | PUBBLICATA «La presidente della BCE svela le nuove banconote euro con fiumi e ucce» | gpt-oss-120b=9 gpt-oss-20b=13 qwen3.8-27b=12 | 33 s

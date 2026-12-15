@@ -292,3 +292,4 @@
 15/12 13:54 | giro | fonti 147/147 | in pausa | 21 s
 15/12 14:04 | giro | fonti 147/147 | candidate 33 (2 estere) | ok Uccelli, fiumi da utilizzare su nuove banconote in | PUBBLICATA «La presidente della BCE svela le nuove banconote euro con fiumi e ucce» | gpt-oss-120b=9 gpt-oss-20b=13 qwen3.8-27b=12 | 33 s
 15/12 14:14 | giro | fonti 147/147 | ultim'ora ok | PUBBLICATA ultim'ora «Il presidente Trump dichiara di non rispettare alcuni leader del G20 a» | in pausa | gpt-oss-120b=11 gpt-oss-20b=15 qwen3.8-27b=13 | 32 s
+15/12 14:24 | giro | fonti 147/147 | in pausa | 18 s

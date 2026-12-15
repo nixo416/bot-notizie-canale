@@ -89,15 +89,28 @@
     "unita"
    ]
   ],
-  "2026-12-15-breaking": []
+  "2026-12-15-breaking": [
+   [
+    "alcuni",
+    "alla",
+    "altri",
+    "cena",
+    "g20",
+    "leader",
+    "piacci",
+    "rispet",
+    "trump",
+    "voi"
+   ]
+  ]
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -310,6 +323,22 @@
     "uccell"
    ],
    "economia"
+  ],
+  [
+   "2026-12-15T14:14:15+01:00",
+   [
+    "alcuni",
+    "alla",
+    "altri",
+    "cena",
+    "g20",
+    "leader",
+    "piacci",
+    "rispet",
+    "trump",
+    "voi"
+   ],
+   "geopolitica"
   ]
  ]
 }

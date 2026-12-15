@@ -1424,5 +1424,67 @@
   "correzioni": [],
   "punteggio": 55.1,
   "testate": 5
+ },
+ {
+  "id": "tg-1797340467-45",
+  "message_id": 45,
+  "tipo": "breaking",
+  "quando": "2026-12-15T14:14:27+01:00",
+  "titolo": "Il presidente Trump dichiara di non rispettare alcuni leader del G20 a Mar‑a‑Lago",
+  "riassunto": "Durante la cena di gala organizzata nella sua residenza di Mar‑a‑Lago, in Florida, il presidente degli Stati Uniti Donald Trump ha detto ai leader del G20 che non rispetta né gli è simpatico un certo numero di loro. Ha precisato di conoscere molti di questi capi di Stato da circa dieci anni. L’intervento è avvenuto lunedì 14 dicembre, in occasione del summit del G20.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/vista-tv/video/2026-12-15/trump-ai-leader-del-g20-alcuni-di-voi-non-mi-piacciono-ce-ne-sono-che-non-rispetto-minimamente-40430876/"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/2026/video/trump-al-g20-alcuni-di-voi-mi-piacciono-altri-non-li-rispetto-nemmeno-_120166805-02k.shtml"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/"
+   ],
+   [
+    "La Verità",
+    "https://www.laverita.info/video/mondo-video/g20-trump-mar-a-lago"
+   ],
+   [
+    "NBC News World",
+    "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/2026/1215/1602972-donald-trump-g20/"
+   ]
+  ],
+  "links": [
+   "https://www.agi.it/vista-tv/video/2026-12-15/trump-ai-leader-del-g20-alcuni-di-voi-non-mi-piacciono-ce-ne-sono-che-non-rispetto-minimamente-40430876/",
+   "https://www.rte.ie/news/2026/1215/1602972-donald-trump-g20/",
+   "https://tg24.sky.it/mondo/video/2026/12/15/trump-alla-cena-dei-leader-alcuni-di-voi-mi-piacciono-altri-no-ma-aiuto-tutti-1147636",
+   "https://www.laverita.info/video/mondo-video/g20-trump-mar-a-lago",
+   "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+   "https://www.quotidiano.net/video/in-vista/trump-ai-leader-del-g20-alcuni-di-voi-non-mi-piacciono-ce-ne-sono-che-non-rispetto-minimamente-wowrvgp5",
+   "https://www.tgcom24.mediaset.it/2026/video/trump-al-g20-alcuni-di-voi-mi-piacciono-altri-non-li-rispetto-nemmeno-_120166805-02k.shtml",
+   "https://www.tgcom24.mediaset.it/mondo/g20-miami-oggi-news_120153830-202602k.shtml",
+   "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/"
+  ],
+  "firma": [
+   "alcuni",
+   "alla",
+   "altri",
+   "cena",
+   "g20",
+   "leader",
+   "piacci",
+   "rispet",
+   "trump",
+   "voi"
+  ],
+  "html": "🔥 ULTIM'ORA · 🌍 GEOPOLITICA 🇺🇸\n\n<b>Il presidente Trump dichiara di non rispettare alcuni leader del G20 a Mar‑a‑Lago</b>\n\nDurante la cena di gala organizzata nella sua residenza di Mar‑a‑Lago, in Florida, il presidente degli Stati Uniti Donald Trump ha detto ai leader del G20 che non rispetta né gli è simpatico un certo numero di loro. Ha precisato di conoscere molti di questi capi di Stato da circa dieci anni. L’intervento è avvenuto lunedì 14 dicembre, in occasione del summit del G20.\n\n📰 <a href=\"https://www.agi.it/vista-tv/video/2026-12-15/trump-ai-leader-del-g20-alcuni-di-voi-non-mi-piacciono-ce-ne-sono-che-non-rispetto-minimamente-40430876/\">AGI</a> · <a href=\"https://www.tgcom24.mediaset.it/2026/video/trump-al-g20-alcuni-di-voi-mi-piacciono-altri-non-li-rispetto-nemmeno-_120166805-02k.shtml\">TGCom24</a> · <a href=\"https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/\">The Hill</a> · <a href=\"https://www.laverita.info/video/mondo-video/g20-trump-mar-a-lago\">La Verità</a> · <a href=\"https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673\">NBC News</a> · <a href=\"https://www.rte.ie/news/2026/1215/1602972-donald-trump-g20/\">RTÉ News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 8
  }
 ]

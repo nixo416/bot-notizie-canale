@@ -1252,5 +1252,65 @@
   "correzioni": [],
   "punteggio": 51.4,
   "testate": 3
+ },
+ {
+  "id": "tg-1797309280-40",
+  "message_id": 40,
+  "tipo": "normale",
+  "quando": "2026-12-15T05:34:40+01:00",
+  "titolo": "Il presidente ad interim del Venezuela annuncia un indulto per più di 1.000 persone",
+  "riassunto": "Lunedì 14 dicembre Delcy Rodríguez, presidente ad interim del Venezuela, ha dichiarato di concedere un indulto a più di 1.000 individui collegati al conflitto politico. Tra i beneficiati vi sono più di 300 prigionieri attualmente in carcere. Rodríguez ha definito l’operazione la più grande amnistia della storia del paese.",
+  "fonti": [
+   [
+    "MercoPress",
+    "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
+   ],
+   [
+    "Washington Post World",
+    "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+   "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+   "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506",
+   "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/",
+   "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
+  ],
+  "firma": [
+   "000",
+   "annunc",
+   "delcy",
+   "grande",
+   "perdon",
+   "person",
+   "piu",
+   "presid",
+   "rodrig",
+   "venezu"
+  ],
+  "html": "🏛️ POLITICA 🇻🇪\n\n<b>Il presidente ad interim del Venezuela annuncia un indulto per più di 1.000 persone</b>\n\nLunedì 14 dicembre Delcy Rodríguez, presidente ad interim del Venezuela, ha dichiarato di concedere un indulto a più di 1.000 individui collegati al conflitto politico. Tra i beneficiati vi sono più di 300 prigionieri attualmente in carcere. Rodríguez ha definito l’operazione la più grande amnistia della storia del paese.\n\n📰 <a href=\"https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&amp;utm_medium=rss&amp;utm_content=main&amp;utm_campaign=rss\">MercoPress</a> · <a href=\"https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html\">Tagesschau</a> · <a href=\"https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/\">Washington Post</a> · <a href=\"https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506\">ABC News</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html\">El Mundo Internacional</a> · <a href=\"https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 56.7,
+  "testate": 6
  }
 ]

@@ -234,3 +234,4 @@
 15/12 05:04 | giro | fonti 147/147 | in pausa | 17 s
 15/12 05:14 | giro | fonti 137/147 | in pausa | 17 s
 15/12 05:24 | giro | fonti 147/147 | in pausa | 18 s
+15/12 05:34 | giro | fonti 147/147 | candidate 26 (7 estere) | ok Live: PM si unisce ai leader mondiali nella reside | ok Delcy Rodriguez annuncia il “più grande” perdono p | PUBBLICATA «Il presidente ad interim del Venezuela annuncia un indulto per più di » | gpt-oss-120b=5 gpt-oss-20b=9 qwen3.8-27b=7 | 49 s

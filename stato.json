@@ -93,30 +93,15 @@
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 5,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 3,
+  "qwen/qwen3.8-27b": 7,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-15T01:15:19+01:00",
-   [
-    "accord",
-    "commer",
-    "firman",
-    "g20",
-    "india",
-    "latera",
-    "stati",
-    "trump",
-    "uniti",
-    "vertic"
-   ]
-  ],
   [
    "2026-12-15T03:24:25+01:00",
    [
@@ -146,57 +131,39 @@
     "putin",
     "solo"
    ]
+  ],
+  [
+   "2026-12-15T05:34:14+01:00",
+   [
+    "banche",
+    "cena",
+    "coniug",
+    "florid",
+    "g20",
+    "lago",
+    "leader",
+    "mar",
+    "ospita",
+    "trump"
+   ]
+  ],
+  [
+   "2026-12-15T05:34:39+01:00",
+   [
+    "000",
+    "annunc",
+    "delcy",
+    "grande",
+    "perdon",
+    "person",
+    "piu",
+    "presid",
+    "rodrig",
+    "venezu"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T04:54:20+01:00",
-   [
-    "14",
-    "39",
-    "almeno",
-    "cina",
-    "colpis",
-    "magnit",
-    "morti",
-    "nord",
-    "occide",
-    "terrem"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-14T04:54:26+01:00",
-   [
-    "40",
-    "avvert",
-    "carbon",
-    "circa",
-    "esplos",
-    "india",
-    "indian",
-    "intrap",
-    "minato",
-    "minier"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-14T04:54:33+01:00",
-   [
-    "arriva",
-    "erdoga",
-    "g20",
-    "leader",
-    "meloni",
-    "miami",
-    "mondia",
-    "putin",
-    "trump",
-    "vertic"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-14T06:46:41+01:00",
    [
@@ -420,6 +387,38 @@
     "solo"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-15T05:34:10+01:00",
+   [
+    "banche",
+    "cena",
+    "coniug",
+    "florid",
+    "g20",
+    "lago",
+    "leader",
+    "mar",
+    "ospita",
+    "trump"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-15T05:34:24+01:00",
+   [
+    "000",
+    "annunc",
+    "delcy",
+    "grande",
+    "perdon",
+    "person",
+    "piu",
+    "presid",
+    "rodrig",
+    "venezu"
+   ],
+   "politica"
   ]
  ]
 }

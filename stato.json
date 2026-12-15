@@ -149,16 +149,28 @@
     "senale",
     "sugli",
     "val"
+   ],
+   [
+    "avrei",
+    "balla",
+    "dimost",
+    "due",
+    "g20",
+    "invita",
+    "meloni",
+    "putin",
+    "tango",
+    "zelens"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-15",
-  "openai/gpt-oss-20b": 21,
+  "openai/gpt-oss-20b": 23,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 15,
+  "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 16,
+  "qwen/qwen3.8-27b": 18,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -180,22 +192,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-14T18:44:23+01:00",
-   [
-    "alla",
-    "anni",
-    "camera",
-    "conte",
-    "incont",
-    "lavora",
-    "lavori",
-    "schlei",
-    "stiamo",
-    "unita"
-   ],
-   "politica"
-  ],
   [
    "2026-12-14T20:54:18+01:00",
    [
@@ -435,6 +431,22 @@
     "val"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-15T19:54:36+01:00",
+   [
+    "avrei",
+    "balla",
+    "dimost",
+    "due",
+    "g20",
+    "invita",
+    "meloni",
+    "putin",
+    "tango",
+    "zelens"
+   ],
+   "geopolitica"
   ]
  ]
 }

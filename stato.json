@@ -149,15 +149,41 @@
     "tango",
     "zelens"
    ]
+  ],
+  "2026-12-16-breaking": [
+   [
+    "700",
+    "chiede",
+    "contri",
+    "delive",
+    "fattor",
+    "inps",
+    "milion",
+    "omessi",
+    "rider",
+    "versat"
+   ],
+   [
+    "anni",
+    "barre",
+    "bimbo",
+    "casa",
+    "ferro",
+    "lastre",
+    "legno",
+    "monfer",
+    "muore",
+    "travol"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 10,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 4,
+  "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 6,
+  "qwen/qwen3.8-27b": 7,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -448,6 +474,38 @@
     "tutte"
    ],
    "politica"
+  ],
+  [
+   "2026-12-16T11:44:17+01:00",
+   [
+    "700",
+    "chiede",
+    "contri",
+    "delive",
+    "fattor",
+    "inps",
+    "milion",
+    "omessi",
+    "rider",
+    "versat"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-16T11:44:30+01:00",
+   [
+    "anni",
+    "barre",
+    "bimbo",
+    "casa",
+    "ferro",
+    "lastre",
+    "legno",
+    "monfer",
+    "muore",
+    "travol"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

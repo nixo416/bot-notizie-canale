@@ -1947,5 +1947,67 @@
   "correzioni": [],
   "punteggio": 56.5,
   "testate": 5
+ },
+ {
+  "id": "tg-1797417864-57",
+  "message_id": 57,
+  "tipo": "breaking",
+  "quando": "2026-12-16T11:44:24+01:00",
+  "titolo": "L'Inps chiede 700 milioni a Deliveroo per contributi non versati ai rider",
+  "riassunto": "L'Inps, con l'ispettorato di Milano, ha notificato a Deliveroo Italia srl un verbale di accertamento da 700 milioni di euro per contributi previdenziali non versati ai circa 33 mila rider dal 2020 al 2026. La piattaforma, che fattura 240 milioni di euro, è accusata di averli considerati autonomi anziché dipendenti. L'azienda ha definito la richiesta \"irragionevole\" e ha annunciato una battaglia legale. L'indagine è stata condotta anche dai carabinieri del lavoro di Milano.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/cronaca/news/2026-12-16/deliveroo-inps-contributi-rider-40440323/"
+   ],
+   [
+    "Open",
+    "https://www.open.online/2026/12/16/deliveroo-inps-700-milioni-contributi-previdenziali-rider/"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/economia/2026/12/16/inps-deliveroo-italia-contributi-omessi-rider"
+   ],
+   [
+    "la Repubblica Economia",
+    "https://milano.repubblica.it/cronaca/2026/12/16/news/inps_multa_deliveroo_contributi_previdenziali_rider-425799179/?rss"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/inps-deliveroo-rider-p65cpc0c"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/contributi-omessi-ai-rider-linps-chiede-il-conto-a-deliveroo-per-700-milioni--3d106b32-ea05-4054-9553-25b93971d5b1.html"
+   ]
+  ],
+  "links": [
+   "https://www.rainews.it/articoli/2026/12/contributi-omessi-ai-rider-linps-chiede-il-conto-a-deliveroo-per-700-milioni--3d106b32-ea05-4054-9553-25b93971d5b1.html",
+   "https://www.quotidiano.net/inps-deliveroo-rider-p65cpc0c",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/linps-chiede-700-milioni-a-deliveroo-per-lomissione-di-contributi-ai-fattorini_b2c05a3d-6fff-46da-9f8b-43064773990b.html",
+   "https://milano.repubblica.it/cronaca/2026/12/16/news/inps_multa_deliveroo_contributi_previdenziali_rider-425799179/?rss",
+   "https://tg24.sky.it/economia/2026/12/16/inps-deliveroo-italia-contributi-omessi-rider",
+   "https://www.agi.it/cronaca/news/2026-12-16/deliveroo-inps-contributi-rider-40440323/",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/16/inps-chiede-700-milioni-a-deliveroo-contributi-fattorini-omessi_948e5214-3b31-46c4-8377-75c3f2b152f0.html",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/16/inps-chiede-700-milioni-a-deliveroo-contributi-fattorini-omessi_44bd0315-ebac-4c80-8e7a-97190695a008.html",
+   "https://www.open.online/2026/12/16/deliveroo-inps-700-milioni-contributi-previdenziali-rider/"
+  ],
+  "firma": [
+   "700",
+   "chiede",
+   "contri",
+   "delive",
+   "fattor",
+   "inps",
+   "milion",
+   "omessi",
+   "rider",
+   "versat"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA 🇮🇹\n\n<b>L'Inps chiede 700 milioni a Deliveroo per contributi non versati ai rider</b>\n\nL'Inps, con l'ispettorato di Milano, ha notificato a Deliveroo Italia srl un verbale di accertamento da 700 milioni di euro per contributi previdenziali non versati ai circa 33 mila rider dal 2020 al 2026. La piattaforma, che fattura 240 milioni di euro, è accusata di averli considerati autonomi anziché dipendenti. L'azienda ha definito la richiesta \"irragionevole\" e ha annunciato una battaglia legale. L'indagine è stata condotta anche dai carabinieri del lavoro di Milano.\n\n📰 <a href=\"https://www.agi.it/cronaca/news/2026-12-16/deliveroo-inps-contributi-rider-40440323/\">AGI</a> · <a href=\"https://www.open.online/2026/12/16/deliveroo-inps-700-milioni-contributi-previdenziali-rider/\">Open</a> · <a href=\"https://tg24.sky.it/economia/2026/12/16/inps-deliveroo-italia-contributi-omessi-rider\">Sky TG24</a> · <a href=\"https://milano.repubblica.it/cronaca/2026/12/16/news/inps_multa_deliveroo_contributi_previdenziali_rider-425799179/?rss\">la Repubblica</a> · <a href=\"https://www.quotidiano.net/inps-deliveroo-rider-p65cpc0c\">QN Quotidiano.net</a> · <a href=\"https://www.rainews.it/articoli/2026/12/contributi-omessi-ai-rider-linps-chiede-il-conto-a-deliveroo-per-700-milioni--3d106b32-ea05-4054-9553-25b93971d5b1.html\">Rai News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 7
  }
 ]

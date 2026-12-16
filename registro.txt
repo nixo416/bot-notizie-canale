@@ -520,3 +520,4 @@
 16/12 22:15 | giro | fonti 146/147 | candidate 66 (4 estere) | ok La Corte Suprema accetta di sentire l'appello dell | PUBBLICATA «La Corte Suprema accetta di esaminare l’appello di Trump sul risarcime» | gpt-oss-120b=12 gpt-oss-20b=24 qwen3.8-27b=14 | 89 s
 16/12 22:24 | giro | fonti 147/147 | in pausa | 17 s
 16/12 22:30 | giro | fonti 145/147 | in pausa | 15 s
+16/12 22:34 | giro | fonti 147/147 | in pausa | 19 s

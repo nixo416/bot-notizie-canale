@@ -445,3 +445,4 @@
 16/12 11:54 | giro | fonti 144/147 | in pausa | 15 s
 16/12 11:56 | giro | fonti 146/147 | in pausa | 17 s
 16/12 12:04 | giro | fonti 147/147 | in pausa | 21 s
+16/12 12:13 | giro | PC acceso: pubblica lui

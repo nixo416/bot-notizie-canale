@@ -179,58 +179,28 @@
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 5,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-16T06:44:27+01:00",
+   "2026-12-16T13:54:34+01:00",
    [
-    "16",
-    "2010",
-    "29",
-    "accuse",
-    "affron",
-    "colpos",
-    "nuova",
-    "omicid",
-    "uomo",
-    "zeland"
-   ]
-  ],
-  [
-   "2026-12-16T08:54:08+01:00",
-   [
-    "18",
-    "carbon",
-    "colpo",
-    "decenn",
-    "esplos",
-    "india",
-    "minier",
-    "morte",
-    "pedagg",
-    "sale"
-   ]
-  ],
-  [
-   "2026-12-16T08:54:16+01:00",
-   [
-    "150",
-    "bbc",
-    "britan",
-    "burnha",
-    "famigl",
-    "finanz",
-    "ogni",
-    "regno",
-    "tassa",
-    "tutte"
+    "corea",
+    "disegn",
+    "figlia",
+    "g20",
+    "ginevr",
+    "meloni",
+    "pop",
+    "presid",
+    "regala",
+    "sudcor"
    ]
   ]
  ],
@@ -506,6 +476,22 @@
     "travol"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-16T13:54:25+01:00",
+   [
+    "corea",
+    "disegn",
+    "figlia",
+    "g20",
+    "ginevr",
+    "meloni",
+    "pop",
+    "presid",
+    "regala",
+    "sudcor"
+   ],
+   "geopolitica"
   ]
  ]
 }

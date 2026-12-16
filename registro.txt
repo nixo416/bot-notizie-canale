@@ -502,3 +502,4 @@
 16/12 19:44 | giro | fonti 147/147 | ultim'ora scartata [dati discordanti e non chiari: Il post riporta 4 morti e circa 15 feriti. Le fon] | in pausa | gpt-oss-120b=8 gpt-oss-20b=17 qwen3.8-27b=9 | 60 s
 16/12 19:54 | giro | fonti 147/147 | in pausa | 17 s
 16/12 20:04 | giro | fonti 147/147 | candidate 66 (4 estere) | ok Siria, l’esercito israeliano colpisce forza Onu pe | ok Trump la chiama "grande ballerina", la risposta ta | PUBBLICATA «La presidente messicana Claudia Sheinbaum risponde a Trump con il dott» | gpt-oss-120b=10 gpt-oss-20b=20 qwen3.8-27b=11 | 37 s
+16/12 20:14 | giro | fonti 147/147 | in pausa | 19 s

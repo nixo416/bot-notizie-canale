@@ -153,30 +153,15 @@
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 5,
+  "openai/gpt-oss-20b": 7,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 3,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-16T02:24:24+01:00",
-   [
-    "attacc",
-    "balist",
-    "citta",
-    "kiev",
-    "missil",
-    "morti",
-    "raid",
-    "russo",
-    "sette",
-    "sindac"
-   ]
-  ],
   [
    "2026-12-16T04:34:11+01:00",
    [
@@ -206,41 +191,24 @@
     "piu",
     "prigio"
    ]
+  ],
+  [
+   "2026-12-16T06:44:27+01:00",
+   [
+    "16",
+    "2010",
+    "29",
+    "accuse",
+    "affron",
+    "colpos",
+    "nuova",
+    "omicid",
+    "uomo",
+    "zeland"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-15T05:34:10+01:00",
-   [
-    "banche",
-    "cena",
-    "coniug",
-    "florid",
-    "g20",
-    "lago",
-    "leader",
-    "mar",
-    "ospita",
-    "trump"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-15T05:34:24+01:00",
-   [
-    "000",
-    "annunc",
-    "delcy",
-    "grande",
-    "perdon",
-    "person",
-    "piu",
-    "presid",
-    "rodrig",
-    "venezu"
-   ],
-   "politica"
-  ],
   [
    "2026-12-15T07:44:13+01:00",
    [
@@ -446,6 +414,22 @@
     "perdon",
     "piu",
     "prigio"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-16T06:44:24+01:00",
+   [
+    "16",
+    "2010",
+    "29",
+    "accuse",
+    "affron",
+    "colpos",
+    "nuova",
+    "omicid",
+    "uomo",
+    "zeland"
    ],
    "politica"
   ]

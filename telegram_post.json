@@ -1832,5 +1832,65 @@
   "correzioni": [],
   "punteggio": 55.7,
   "testate": 6
+ },
+ {
+  "id": "tg-1797399872-54",
+  "message_id": 54,
+  "tipo": "normale",
+  "quando": "2026-12-16T06:44:32+01:00",
+  "titolo": "Polizia neozelandese annuncia estradizione per 29 capi d'accusa di omicidio colposo",
+  "riassunto": "La polizia della Nuova Zelanda ha comunicato che un uomo, arrestato all'estero, sarà estradato per rispondere di 29 capi d'accusa di omicidio colposo legati all'esplosione di metano nella miniera di Pike River, avvenuta a novembre 2010. L'incidente ha seppellito 29 minatori e operai, lasciando soltanto due sopravvissuti. Nessuno era stato finora perseguito per la tragedia, una delle peggiori nella storia del paese. L'arresto è avvenuto martedì, e l'estradizione è in attesa.",
+  "fonti": [
+   [
+    "SCMP Asia",
+    "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast"
+   ],
+   [
+    "New York Times World",
+    "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/2010-new-zealand-pike-river-mine-disaster-manslaughter-charges-6719511"
+   ]
+  ],
+  "links": [
+   "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
+   "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
+   "https://www.channelnewsasia.com/world/2010-new-zealand-pike-river-mine-disaster-manslaughter-charges-6719511",
+   "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+   "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+   "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394"
+  ],
+  "firma": [
+   "16",
+   "2010",
+   "29",
+   "accuse",
+   "affron",
+   "colpos",
+   "nuova",
+   "omicid",
+   "uomo",
+   "zeland"
+  ],
+  "html": "🏛️ POLITICA 🇳🇿\n\n<b>Polizia neozelandese annuncia estradizione per 29 capi d'accusa di omicidio colposo</b>\n\nLa polizia della Nuova Zelanda ha comunicato che un uomo, arrestato all'estero, sarà estradato per rispondere di 29 capi d'accusa di omicidio colposo legati all'esplosione di metano nella miniera di Pike River, avvenuta a novembre 2010. L'incidente ha seppellito 29 minatori e operai, lasciando soltanto due sopravvissuti. Nessuno era stato finora perseguito per la tragedia, una delle peggiori nella storia del paese. L'arresto è avvenuto martedì, e l'estradizione è in attesa.\n\n📰 <a href=\"https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast\">SCMP Asia</a> · <a href=\"https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html\">New York Times</a> · <a href=\"https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078\">ABC News</a> · <a href=\"https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394\">ABC Australia</a> · <a href=\"https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://www.channelnewsasia.com/world/2010-new-zealand-pike-river-mine-disaster-manslaughter-charges-6719511\">Channel NewsAsia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 64.2,
+  "testate": 6
  }
 ]

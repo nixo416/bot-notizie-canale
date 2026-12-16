@@ -444,3 +444,4 @@
 16/12 11:44 | giro | fonti 146/147 | ultim'ora ok | PUBBLICATA ultim'ora «L'Inps chiede 700 milioni a Deliveroo per contributi non versati ai ri» | ultim'ora scartata [argomento: cronaca_locale] | in pausa | gpt-oss-120b=5 gpt-oss-20b=13 qwen3.8-27b=7 | 37 s
 16/12 11:54 | giro | fonti 144/147 | in pausa | 15 s
 16/12 11:56 | giro | fonti 146/147 | in pausa | 17 s
+16/12 12:04 | giro | fonti 147/147 | in pausa | 21 s

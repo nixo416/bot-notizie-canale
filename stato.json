@@ -198,16 +198,28 @@
     "onu",
     "siria",
     "spari"
+   ],
+   [
+    "blu",
+    "caschi",
+    "colpis",
+    "errore",
+    "idf",
+    "israel",
+    "morti",
+    "onu",
+    "postaz",
+    "siria"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 22,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -467,6 +479,22 @@
     "trump"
    ],
    "politica"
+  ],
+  [
+   "2026-12-16T21:59:21+01:00",
+   [
+    "blu",
+    "caschi",
+    "colpis",
+    "errore",
+    "idf",
+    "israel",
+    "morti",
+    "onu",
+    "postaz",
+    "siria"
+   ],
+   "geopolitica"
   ]
  ]
 }

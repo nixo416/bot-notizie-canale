@@ -537,3 +537,4 @@
 17/12 00:24 | giro | fonti 143/147 | candidate 66 (6 estere) | ok Esclusiva-Google a pagare $1 miliardo, lasciare ch | PUBBLICATA «Google paga 1 miliardo e permette alle scuole di disattivare l’AI» | gpt-oss-120b=13 gpt-oss-20b=26 qwen3.8-27b=15 | 29 s
 17/12 00:34 | giro | fonti 147/147 | in pausa | 17 s
 17/12 00:38 | giro | fonti 147/147 | in pausa | 16 s
+17/12 00:44 | giro | fonti 147/147 | in pausa | 18 s

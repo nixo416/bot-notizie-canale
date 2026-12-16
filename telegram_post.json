@@ -2173,5 +2173,69 @@
   "correzioni": [],
   "punteggio": 65.6,
   "testate": 5
+ },
+ {
+  "id": "tg-1797463478-63",
+  "message_id": 63,
+  "tipo": "normale",
+  "quando": "2026-12-17T00:24:38+01:00",
+  "titolo": "Google paga 1 miliardo e permette alle scuole di disattivare l’AI",
+  "riassunto": "Mercoledì 16 dicembre la Federal Trade Commission ha annunciato un accordo con Google. L’azienda ha accettato di versare 1 miliardo di dollari e di mettere a disposizione delle scuole e dei genitori una versione del motore di ricerca priva di AI Mode, AI Overviews e Gemini. L’accordo risponde alle accuse di violazione della privacy dei bambini. La misura sarà applicabile a livello globale nei prossimi mesi.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261217/google-to-let-schools-opt-out-of-ai-search-under-ftc-settlement?utm_source=rss"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
+   ],
+   [
+    "NPR News",
+    "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+   ],
+   [
+    "New York Times Business",
+    "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+   ]
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/business/exclusive-google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971",
+   "https://www.channelnewsasia.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971",
+   "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/",
+   "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
+   "https://www.hindustantimes.com/world-news/us-news/google-to-pay-1-billion-give-parents-and-schools-more-control-over-ai-features-in-ftc-settlement-101797448403386.html",
+   "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "https://www.straitstimes.com/world/united-states/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features",
+   "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+   "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+   "https://www.koreatimes.co.kr/world/20261217/google-to-let-schools-opt-out-of-ai-search-under-ftc-settlement?utm_source=rss"
+  ],
+  "firma": [
+   "accord",
+   "dollar",
+   "ftc",
+   "google",
+   "lascia",
+   "miliar",
+   "modali",
+   "pagare",
+   "ricerc",
+   "scuole"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>Google paga 1 miliardo e permette alle scuole di disattivare l’AI</b>\n\nMercoledì 16 dicembre la Federal Trade Commission ha annunciato un accordo con Google. L’azienda ha accettato di versare 1 miliardo di dollari e di mettere a disposizione delle scuole e dei genitori una versione del motore di ricerca priva di AI Mode, AI Overviews e Gemini. L’accordo risponde alle accuse di violazione della privacy dei bambini. La misura sarà applicabile a livello globale nei prossimi mesi.\n\n📰 <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement\">South China Morning Post</a> · <a href=\"https://www.koreatimes.co.kr/world/20261217/google-to-let-schools-opt-out-of-ai-search-under-ftc-settlement?utm_source=rss\">The Korea Times</a> · <a href=\"https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/\">The Hill</a> · <a href=\"https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search\">France 24</a> · <a href=\"https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement\">NPR News</a> · <a href=\"https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html\">New York Times Business</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 70.0,
+  "testate": 6
  }
 ]

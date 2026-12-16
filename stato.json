@@ -189,45 +189,15 @@
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 26,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-16T20:04:17+01:00",
-   [
-    "15",
-    "colpis",
-    "dell",
-    "errore",
-    "feriti",
-    "idf",
-    "morti",
-    "onu",
-    "siria",
-    "spari"
-   ]
-  ],
-  [
-   "2026-12-16T20:04:28+01:00",
-   [
-    "baller",
-    "ballet",
-    "chiama",
-    "claudi",
-    "dottor",
-    "energe",
-    "grande",
-    "ingegn",
-    "messic",
-    "trump"
-   ]
-  ],
   [
    "2026-12-16T22:15:31+01:00",
    [
@@ -242,41 +212,24 @@
     "trump",
     "verdet"
    ]
+  ],
+  [
+   "2026-12-17T00:24:32+01:00",
+   [
+    "accord",
+    "dollar",
+    "ftc",
+    "google",
+    "lascia",
+    "miliar",
+    "modali",
+    "pagare",
+    "ricerc",
+    "scuole"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-16T00:14:20+01:00",
-   [
-    "accusa",
-    "agente",
-    "alex",
-    "dell",
-    "federa",
-    "immigr",
-    "omicid",
-    "pretti",
-    "sparat",
-    "uffici"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-16T00:14:27+01:00",
-   [
-    "farmi",
-    "ferma",
-    "guerra",
-    "parte",
-    "pronto",
-    "putin",
-    "russia",
-    "scende",
-    "ucrain",
-    "zelens"
-   ],
-   "politica"
-  ],
   [
    "2026-12-16T02:24:20+01:00",
    [
@@ -498,6 +451,22 @@
     "suprem",
     "trump",
     "verdet"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-17T00:24:30+01:00",
+   [
+    "accord",
+    "dollar",
+    "ftc",
+    "google",
+    "lascia",
+    "miliar",
+    "modali",
+    "pagare",
+    "ricerc",
+    "scuole"
    ],
    "politica"
   ]

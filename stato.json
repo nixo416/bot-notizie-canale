@@ -153,45 +153,15 @@
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 7,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 3,
+  "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 6,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-16T04:34:11+01:00",
-   [
-    "affari",
-    "ammess",
-    "ceo",
-    "donne",
-    "huang",
-    "jensen",
-    "nvidia",
-    "piu",
-    "sesso",
-    "strani"
-   ]
-  ],
-  [
-   "2026-12-16T04:36:25+01:00",
-   [
-    "700",
-    "709",
-    "annunc",
-    "conver",
-    "cuba",
-    "natale",
-    "oltre",
-    "perdon",
-    "piu",
-    "prigio"
-   ]
-  ],
   [
    "2026-12-16T06:44:27+01:00",
    [
@@ -206,25 +176,39 @@
     "uomo",
     "zeland"
    ]
+  ],
+  [
+   "2026-12-16T08:54:08+01:00",
+   [
+    "18",
+    "carbon",
+    "colpo",
+    "decenn",
+    "esplos",
+    "india",
+    "minier",
+    "morte",
+    "pedagg",
+    "sale"
+   ]
+  ],
+  [
+   "2026-12-16T08:54:16+01:00",
+   [
+    "150",
+    "bbc",
+    "britan",
+    "burnha",
+    "famigl",
+    "finanz",
+    "ogni",
+    "regno",
+    "tassa",
+    "tutte"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-15T07:44:13+01:00",
-   [
-    "attacc",
-    "balist",
-    "coaliz",
-    "dice",
-    "guidat",
-    "houthi",
-    "interc",
-    "missil",
-    "riyadh",
-    "saudit"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-15T14:04:15+01:00",
    [
@@ -430,6 +414,38 @@
     "omicid",
     "uomo",
     "zeland"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-16T08:54:08+01:00",
+   [
+    "18",
+    "carbon",
+    "colpo",
+    "decenn",
+    "esplos",
+    "india",
+    "minier",
+    "morte",
+    "pedagg",
+    "sale"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-16T08:54:15+01:00",
+   [
+    "150",
+    "bbc",
+    "britan",
+    "burnha",
+    "famigl",
+    "finanz",
+    "ogni",
+    "regno",
+    "tassa",
+    "tutte"
    ],
    "politica"
   ]

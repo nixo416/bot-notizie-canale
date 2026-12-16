@@ -1892,5 +1892,60 @@
   "correzioni": [],
   "punteggio": 64.2,
   "testate": 6
+ },
+ {
+  "id": "tg-1797407662-55",
+  "message_id": 55,
+  "tipo": "normale",
+  "quando": "2026-12-16T08:54:22+01:00",
+  "titolo": "Il primo ministro Andy Burnham annuncia tassa annuale di £150 per tutte le famiglie per finanziare la BBC",
+  "riassunto": "Il primo ministro Andy Burnham ha presentato un nuovo modello di finanziamento per la BBC, prevedendo un contributo fisso di £150 all'anno per ogni nucleo familiare nel Regno Unito. La misura sostituirà la licenza televisiva attuale, riducendo l'importo da £180 a £150. Burnham ha difeso la proposta, sottolineando che tutti saranno chiamati a contribuire.",
+  "fonti": [
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/"
+   ],
+   [
+    "BBC Business",
+    "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "Financial Times",
+    "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/british-pm-burnham-announces-universal-fee-to-fund-the-bbc"
+   ]
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc",
+   "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+   "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/",
+   "https://www.straitstimes.com/world/europe/british-pm-burnham-announces-universal-fee-to-fund-the-bbc",
+   "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
+  ],
+  "firma": [
+   "150",
+   "bbc",
+   "britan",
+   "burnha",
+   "famigl",
+   "finanz",
+   "ogni",
+   "regno",
+   "tassa",
+   "tutte"
+  ],
+  "html": "🏛️ POLITICA 🇬🇧\n\n<b>Il primo ministro Andy Burnham annuncia tassa annuale di £150 per tutte le famiglie per finanziare la BBC</b>\n\nIl primo ministro Andy Burnham ha presentato un nuovo modello di finanziamento per la BBC, prevedendo un contributo fisso di £150 all'anno per ogni nucleo familiare nel Regno Unito. La misura sostituirà la licenza televisiva attuale, riducendo l'importo da £180 a £150. Burnham ha difeso la proposta, sottolineando che tutti saranno chiamati a contribuire.\n\n📰 <a href=\"https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc\">Bloomberg Politics</a> · <a href=\"https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/\">RTÉ News</a> · <a href=\"https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&amp;at_campaign=rss\">BBC Business</a> · <a href=\"https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1\">Financial Times</a> · <a href=\"https://www.straitstimes.com/world/europe/british-pm-burnham-announces-universal-fee-to-fund-the-bbc\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 56.5,
+  "testate": 5
  }
 ]

@@ -385,3 +385,4 @@
 16/12 03:34 | giro | fonti 146/147 | in pausa | 17 s
 16/12 03:44 | giro | fonti 147/147 | in pausa | 16 s
 16/12 03:54 | giro | fonti 147/147 | in pausa | 15 s
+16/12 04:04 | giro | fonti 138/147 | in pausa | 16 s

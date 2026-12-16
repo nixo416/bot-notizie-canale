@@ -503,3 +503,4 @@
 16/12 19:54 | giro | fonti 147/147 | in pausa | 17 s
 16/12 20:04 | giro | fonti 147/147 | candidate 66 (4 estere) | ok Siria, l’esercito israeliano colpisce forza Onu pe | ok Trump la chiama "grande ballerina", la risposta ta | PUBBLICATA «La presidente messicana Claudia Sheinbaum risponde a Trump con il dott» | gpt-oss-120b=10 gpt-oss-20b=20 qwen3.8-27b=11 | 37 s
 16/12 20:14 | giro | fonti 147/147 | in pausa | 19 s
+16/12 20:15 | giro | fonti 144/147 | in pausa | 19 s

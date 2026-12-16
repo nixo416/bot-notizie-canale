@@ -215,11 +215,11 @@
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 22,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 14,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -252,6 +252,21 @@
     "ingegn",
     "messic",
     "trump"
+   ]
+  ],
+  [
+   "2026-12-16T22:15:31+01:00",
+   [
+    "appell",
+    "carrol",
+    "caso",
+    "corte",
+    "jean",
+    "sentir",
+    "stati",
+    "suprem",
+    "trump",
+    "verdet"
    ]
   ]
  ],
@@ -495,6 +510,22 @@
     "siria"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-16T22:14:26+01:00",
+   [
+    "appell",
+    "carrol",
+    "caso",
+    "corte",
+    "jean",
+    "sentir",
+    "stati",
+    "suprem",
+    "trump",
+    "verdet"
+   ],
+   "politica"
   ]
  ]
 }

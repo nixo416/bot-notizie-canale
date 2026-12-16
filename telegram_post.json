@@ -2112,5 +2112,66 @@
   "correzioni": [],
   "punteggio": 55.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1797455732-62",
+  "message_id": 62,
+  "tipo": "normale",
+  "quando": "2026-12-16T22:15:32+01:00",
+  "titolo": "La Corte Suprema accetta di esaminare l’appello di Trump sul risarcimento da 83 milioni",
+  "riassunto": "Mercoledì 16 dicembre la Corte Suprema degli Stati Uniti ha deciso di esaminare l'appello presentato dal Dipartimento di Giustizia a nome dell’ex presidente Donald Trump contro il verdetto di 83 milioni di dollari per diffamazione a favore di E. Jean Carroll. La decisione segue una precedente sentenza che ha confermato un risarcimento di 5 milioni per l’accusa di aggressione sessuale. L’appello sostiene che Trump non possa essere citato in giudizio per dichiarazioni fatte durante la sua presidenza.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict"
+   ],
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762"
+   ],
+   [
+    "DW",
+    "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/us-supreme-court-hear-trump-administration-appeal-his-loss-in-e-jean-carroll-case-6721411"
+   ]
+  ],
+  "links": [
+   "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
+   "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
+   "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
+   "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+   "https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762",
+   "https://www.channelnewsasia.com/world/us-supreme-court-hear-trump-administration-appeal-his-loss-in-e-jean-carroll-case-6721411"
+  ],
+  "firma": [
+   "appell",
+   "carrol",
+   "caso",
+   "corte",
+   "jean",
+   "sentir",
+   "stati",
+   "suprem",
+   "trump",
+   "verdet"
+  ],
+  "html": "🏛️ POLITICA 🇺🇸\n\n<b>La Corte Suprema accetta di esaminare l’appello di Trump sul risarcimento da 83 milioni</b>\n\nMercoledì 16 dicembre la Corte Suprema degli Stati Uniti ha deciso di esaminare l'appello presentato dal Dipartimento di Giustizia a nome dell’ex presidente Donald Trump contro il verdetto di 83 milioni di dollari per diffamazione a favore di E. Jean Carroll. La decisione segue una precedente sentenza che ha confermato un risarcimento di 5 milioni per l’accusa di aggressione sessuale. L’appello sostiene che Trump non possa essere citato in giudizio per dichiarazioni fatte durante la sua presidenza.\n\n📰 <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict\">South China Morning Post</a> · <a href=\"https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review\">The Guardian US</a> · <a href=\"https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/\">The Hill</a> · <a href=\"https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762\">ABC Australia</a> · <a href=\"https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf\">DW</a> · <a href=\"https://www.channelnewsasia.com/world/us-supreme-court-hear-trump-administration-appeal-his-loss-in-e-jean-carroll-case-6721411\">Channel NewsAsia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 65.6,
+  "testate": 5
  }
 ]

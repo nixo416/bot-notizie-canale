@@ -516,3 +516,4 @@
 16/12 21:44 | giro | fonti 145/147 | in pausa | 19 s
 16/12 21:54 | giro | fonti 145/147 | in pausa | 15 s
 16/12 21:59 | giro | fonti 147/147 | ultim'ora ok | in pausa | gpt-oss-120b=11 gpt-oss-20b=22 qwen3.8-27b=12 | 23 s
+16/12 22:04 | giro | fonti 147/147 | in pausa | 17 s

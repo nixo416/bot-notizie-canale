@@ -1772,5 +1772,65 @@
   "correzioni": [],
   "punteggio": 61.0,
   "testate": 4
+ },
+ {
+  "id": "tg-1797392186-53",
+  "message_id": 53,
+  "tipo": "normale",
+  "quando": "2026-12-16T04:36:26+01:00",
+  "titolo": "Il governo cubano concede perdono a 709 detenuti prima di Natale",
+  "riassunto": "Il governo di Cuba ha annunciato, martedì 15 dicembre, la concessione di un indulto presidenziale a 709 persone detenute. La decisione è stata presa in vista delle celebrazioni natalizie e a seguito di colloqui con il papa Leone XIV. Le autorità non hanno specificato chi sarà beneficiato né se tra i beneficiati vi siano prigionieri politici. La misura rientra in una serie di grazie annunciate quest'anno.",
+  "fonti": [
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/15/cuba-anuncia-perdao-a-mais-de-700-presos-apos-conversas-com-o-papa-leao-xiv.ghtml"
+   ],
+   [
+    "France 24 FR",
+    "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/cuba-to-pardon-709-prisoners-before-christmas"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html"
+   ]
+  ],
+  "links": [
+   "https://g1.globo.com/mundo/noticia/2026/12/15/cuba-anuncia-perdao-a-mais-de-700-presos-apos-conversas-com-o-papa-leao-xiv.ghtml",
+   "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
+   "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers",
+   "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html",
+   "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+   "https://www.straitstimes.com/world/cuba-to-pardon-709-prisoners-before-christmas"
+  ],
+  "firma": [
+   "700",
+   "709",
+   "annunc",
+   "conver",
+   "cuba",
+   "natale",
+   "oltre",
+   "perdon",
+   "piu",
+   "prigio"
+  ],
+  "html": "🏛️ POLITICA 🇨🇺\n\n<b>Il governo cubano concede perdono a 709 detenuti prima di Natale</b>\n\nIl governo di Cuba ha annunciato, martedì 15 dicembre, la concessione di un indulto presidenziale a 709 persone detenute. La decisione è stata presa in vista delle celebrazioni natalizie e a seguito di colloqui con il papa Leone XIV. Le autorità non hanno specificato chi sarà beneficiato né se tra i beneficiati vi siano prigionieri politici. La misura rientra in una serie di grazie annunciate quest'anno.\n\n📰 <a href=\"https://g1.globo.com/mundo/noticia/2026/12/15/cuba-anuncia-perdao-a-mais-de-700-presos-apos-conversas-com-o-papa-leao-xiv.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers\">France 24 FR</a> · <a href=\"https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html\">Tagesschau</a> · <a href=\"https://www.straitstimes.com/world/cuba-to-pardon-709-prisoners-before-christmas\">The Straits Times</a> · <a href=\"https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157\">ABC News</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html\">El Mundo Internacional</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.7,
+  "testate": 6
  }
 ]

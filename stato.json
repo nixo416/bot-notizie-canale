@@ -153,45 +153,15 @@
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 5,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 2,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 1,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-16T00:14:20+01:00",
-   [
-    "accusa",
-    "agente",
-    "alex",
-    "dell",
-    "federa",
-    "immigr",
-    "omicid",
-    "pretti",
-    "sparat",
-    "uffici"
-   ]
-  ],
-  [
-   "2026-12-16T00:14:30+01:00",
-   [
-    "farmi",
-    "ferma",
-    "guerra",
-    "parte",
-    "pronto",
-    "putin",
-    "russia",
-    "scende",
-    "ucrain",
-    "zelens"
-   ]
-  ],
   [
    "2026-12-16T02:24:24+01:00",
    [
@@ -206,41 +176,39 @@
     "sette",
     "sindac"
    ]
+  ],
+  [
+   "2026-12-16T04:34:11+01:00",
+   [
+    "affari",
+    "ammess",
+    "ceo",
+    "donne",
+    "huang",
+    "jensen",
+    "nvidia",
+    "piu",
+    "sesso",
+    "strani"
+   ]
+  ],
+  [
+   "2026-12-16T04:36:25+01:00",
+   [
+    "700",
+    "709",
+    "annunc",
+    "conver",
+    "cuba",
+    "natale",
+    "oltre",
+    "perdon",
+    "piu",
+    "prigio"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-15T03:24:25+01:00",
-   [
-    "70",
-    "anni",
-    "arrest",
-    "colpit",
-    "dimett",
-    "donna",
-    "intera",
-    "oklaho",
-    "polizi",
-    "shock"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-15T03:24:32+01:00",
-   [
-    "alla",
-    "approc",
-    "burnha",
-    "comple",
-    "fine",
-    "g20",
-    "guerra",
-    "porre",
-    "putin",
-    "solo"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-15T05:34:10+01:00",
    [
@@ -448,6 +416,38 @@
     "sindac"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-16T04:34:11+01:00",
+   [
+    "affari",
+    "ammess",
+    "ceo",
+    "donne",
+    "huang",
+    "jensen",
+    "nvidia",
+    "piu",
+    "sesso",
+    "strani"
+   ],
+   "spettacolo_gossip"
+  ],
+  [
+   "2026-12-16T04:34:18+01:00",
+   [
+    "700",
+    "709",
+    "annunc",
+    "conver",
+    "cuba",
+    "natale",
+    "oltre",
+    "perdon",
+    "piu",
+    "prigio"
+   ],
+   "politica"
   ]
  ]
 }

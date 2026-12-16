@@ -186,16 +186,28 @@
     "schian",
     "suicid",
     "uccide"
+   ],
+   [
+    "15",
+    "blu",
+    "dell",
+    "errore",
+    "feriti",
+    "idf",
+    "morti",
+    "onu",
+    "siria",
+    "spari"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 17,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -217,70 +229,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-15T15:24:40+01:00",
-   [
-    "100mil",
-    "bottin",
-    "casa",
-    "coppia",
-    "euro",
-    "impren",
-    "milano",
-    "minacc",
-    "rapina",
-    "seques"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-15T15:24:47+01:00",
-   [
-    "armi",
-    "dell",
-    "europa",
-    "fronti",
-    "futuro",
-    "gioco",
-    "mattar",
-    "ridise",
-    "sicure",
-    "ucrain"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-15T15:54:20+01:00",
-   [
-    "abband",
-    "amelio",
-    "antima",
-    "blitz",
-    "commis",
-    "m5s",
-    "morta",
-    "plenar",
-    "scarpi",
-    "via"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-15T16:14:16+01:00",
-   [
-    "11",
-    "anni",
-    "bambin",
-    "incide",
-    "muore",
-    "piste",
-    "sci",
-    "senale",
-    "sugli",
-    "val"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-15T19:54:36+01:00",
    [
@@ -488,6 +436,22 @@
     "uccide"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-16T19:44:51+01:00",
+   [
+    "15",
+    "blu",
+    "dell",
+    "errore",
+    "feriti",
+    "idf",
+    "morti",
+    "onu",
+    "siria",
+    "spari"
+   ],
+   "geopolitica"
   ]
  ]
 }

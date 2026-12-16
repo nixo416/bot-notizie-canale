@@ -203,48 +203,47 @@
  },
  "quota": {
   "giorno": "2026-12-16",
-  "openai/gpt-oss-20b": 17,
+  "openai/gpt-oss-20b": 20,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-16T13:54:34+01:00",
+   "2026-12-16T20:04:17+01:00",
    [
-    "corea",
-    "disegn",
-    "figlia",
-    "g20",
-    "ginevr",
-    "meloni",
-    "pop",
-    "presid",
-    "regala",
-    "sudcor"
+    "15",
+    "colpis",
+    "dell",
+    "errore",
+    "feriti",
+    "idf",
+    "morti",
+    "onu",
+    "siria",
+    "spari"
+   ]
+  ],
+  [
+   "2026-12-16T20:04:28+01:00",
+   [
+    "baller",
+    "ballet",
+    "chiama",
+    "claudi",
+    "dottor",
+    "energe",
+    "grande",
+    "ingegn",
+    "messic",
+    "trump"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-15T19:54:36+01:00",
-   [
-    "avrei",
-    "balla",
-    "dimost",
-    "due",
-    "g20",
-    "invita",
-    "meloni",
-    "putin",
-    "tango",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-16T00:14:20+01:00",
    [
@@ -452,6 +451,22 @@
     "spari"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-16T20:04:24+01:00",
+   [
+    "baller",
+    "ballet",
+    "chiama",
+    "claudi",
+    "dottor",
+    "energe",
+    "grande",
+    "ingegn",
+    "messic",
+    "trump"
+   ],
+   "politica"
   ]
  ]
 }

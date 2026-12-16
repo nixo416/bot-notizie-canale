@@ -2067,5 +2067,50 @@
   "correzioni": [],
   "punteggio": 62.0,
   "testate": 5
+ },
+ {
+  "id": "tg-1797447872-61",
+  "message_id": 61,
+  "tipo": "normale",
+  "quando": "2026-12-16T20:04:32+01:00",
+  "titolo": "La presidente messicana Claudia Sheinbaum risponde a Trump con il dottorato in ingegneria energetica",
+  "riassunto": "Durante il vertice G20 a Miami, Donald Trump ha definito Claudia Sheinbaum \"grande ballerina\". La presidente messicana ha replicato affermando di aver conseguito un dottorato in ingegneria energetica e di avere vent'anni di esperienza di insegnamento. La risposta è stata registrata in video e diffusa dai media.",
+  "fonti": [
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/claudia-sheinbaum-risposta-trump-ballerina-g20_3X799FINqVBzhxYRh7oAxm"
+   ],
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/world/video/2026/dec/16/mexicos-claudia-sheinbaum-responds-to-trump-calling-her-a-great-ballet-dancer-video"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/i-earned-a-phd-in-energy-engineering-mexicos-president-claudia-sheinbaums-sharp-response-to-trump-over-ballet-dancer-jibe-101797435964951.html"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/internazionale/esteri/claudia-sheinbaum-risposta-trump-ballerina-g20_3X799FINqVBzhxYRh7oAxm",
+   "https://www.hindustantimes.com/world-news/us-news/i-earned-a-phd-in-energy-engineering-mexicos-president-claudia-sheinbaums-sharp-response-to-trump-over-ballet-dancer-jibe-101797435964951.html",
+   "https://www.theguardian.com/world/video/2026/dec/16/mexicos-claudia-sheinbaum-responds-to-trump-calling-her-a-great-ballet-dancer-video"
+  ],
+  "firma": [
+   "baller",
+   "ballet",
+   "chiama",
+   "claudi",
+   "dottor",
+   "energe",
+   "grande",
+   "ingegn",
+   "messic",
+   "trump"
+  ],
+  "html": "🏛️ POLITICA 🇲🇽🇺🇸\n\n<b>La presidente messicana Claudia Sheinbaum risponde a Trump con il dottorato in ingegneria energetica</b>\n\nDurante il vertice G20 a Miami, Donald Trump ha definito Claudia Sheinbaum \"grande ballerina\". La presidente messicana ha replicato affermando di aver conseguito un dottorato in ingegneria energetica e di avere vent'anni di esperienza di insegnamento. La risposta è stata registrata in video e diffusa dai media.\n\n📰 <a href=\"https://www.adnkronos.com/internazionale/esteri/claudia-sheinbaum-risposta-trump-ballerina-g20_3X799FINqVBzhxYRh7oAxm\">Adnkronos</a> · <a href=\"https://www.theguardian.com/world/video/2026/dec/16/mexicos-claudia-sheinbaum-responds-to-trump-calling-her-a-great-ballet-dancer-video\">The Guardian US</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/i-earned-a-phd-in-energy-engineering-mexicos-president-claudia-sheinbaums-sharp-response-to-trump-over-ballet-dancer-jibe-101797435964951.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.3,
+  "testate": 3
  }
 ]

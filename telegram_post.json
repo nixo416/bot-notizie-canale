@@ -1715,5 +1715,62 @@
   "correzioni": [],
   "punteggio": 71.0,
   "testate": 6
+ },
+ {
+  "id": "tg-1797384267-52",
+  "message_id": 52,
+  "tipo": "normale",
+  "quando": "2026-12-16T02:24:27+01:00",
+  "titolo": "Le forze russe colpiscono Kiev con missili balistici, uccidendo almeno sette persone",
+  "riassunto": "Martedì 15 dicembre le forze russe hanno effettuato un attacco con missili balistici sulla capitale ucraina, uccidendo almeno sette persone e ferendone dieci, quattro dei quali bambini. L’attacco ha causato anche interruzioni nella fornitura di riscaldamento. Il sindaco di Kiev, Vitali Klitschko, ha confermato i danni alle infrastrutture critiche, mentre il mediatore per i diritti umani Dmytro Lubinets ha riferito che le vittime erano in attesa di un autobus.",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_a9b85e8f-9e5e-4340-84fc-6b306051d349.html"
+   ],
+   [
+    "France 24 FR",
+    "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/16/6b21c9dbfc6c83e16f8b459a.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_65532969-cab7-49ab-9521-dfdd5b511bab.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_a9b85e8f-9e5e-4340-84fc-6b306051d349.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_75fe2015-c6d1-4619-bd40-b94c3aa26b9b.html",
+   "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html",
+   "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine",
+   "https://www.elmundo.es/internacional/2026/12/16/6b21c9dbfc6c83e16f8b459a.html",
+   "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
+  ],
+  "firma": [
+   "attacc",
+   "balist",
+   "citta",
+   "kiev",
+   "missil",
+   "morti",
+   "raid",
+   "russo",
+   "sette",
+   "sindac"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇺🇦\n\n<b>Le forze russe colpiscono Kiev con missili balistici, uccidendo almeno sette persone</b>\n\nMartedì 15 dicembre le forze russe hanno effettuato un attacco con missili balistici sulla capitale ucraina, uccidendo almeno sette persone e ferendone dieci, quattro dei quali bambini. L’attacco ha causato anche interruzioni nella fornitura di riscaldamento. Il sindaco di Kiev, Vitali Klitschko, ha confermato i danni alle infrastrutture critiche, mentre il mediatore per i diritti umani Dmytro Lubinets ha riferito che le vittime erano in attesa di un autobus.\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_a9b85e8f-9e5e-4340-84fc-6b306051d349.html\">ANSA</a> · <a href=\"https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine\">France 24 FR</a> · <a href=\"https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html\">Le Monde</a> · <a href=\"https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html\">Tagesschau</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/16/6b21c9dbfc6c83e16f8b459a.html\">El Mundo Internacional</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 61.0,
+  "testate": 4
  }
 ]

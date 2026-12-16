@@ -152,7 +152,13 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-16"
+  "giorno": "2026-12-16",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
@@ -185,25 +191,24 @@
     "ucrain",
     "zelens"
    ]
+  ],
+  [
+   "2026-12-16T02:24:24+01:00",
+   [
+    "attacc",
+    "balist",
+    "citta",
+    "kiev",
+    "missil",
+    "morti",
+    "raid",
+    "russo",
+    "sette",
+    "sindac"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-15T01:14:15+01:00",
-   [
-    "accord",
-    "commer",
-    "firman",
-    "g20",
-    "india",
-    "latera",
-    "stati",
-    "trump",
-    "uniti",
-    "vertic"
-   ],
-   "economia"
-  ],
   [
    "2026-12-15T03:24:25+01:00",
    [
@@ -427,6 +432,22 @@
     "zelens"
    ],
    "politica"
+  ],
+  [
+   "2026-12-16T02:24:20+01:00",
+   [
+    "attacc",
+    "balist",
+    "citta",
+    "kiev",
+    "missil",
+    "morti",
+    "raid",
+    "russo",
+    "sette",
+    "sindac"
+   ],
+   "geopolitica"
   ]
  ]
 }

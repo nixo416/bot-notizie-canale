@@ -500,3 +500,4 @@
 16/12 19:32 | giro | PC acceso: pubblica lui
 16/12 19:34 | giro | PC acceso: pubblica lui
 16/12 19:44 | giro | fonti 147/147 | ultim'ora scartata [dati discordanti e non chiari: Il post riporta 4 morti e circa 15 feriti. Le fon] | in pausa | gpt-oss-120b=8 gpt-oss-20b=17 qwen3.8-27b=9 | 60 s
+16/12 19:54 | giro | fonti 147/147 | in pausa | 17 s

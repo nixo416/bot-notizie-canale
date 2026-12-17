@@ -185,15 +185,29 @@
     "postaz",
     "siria"
    ]
+  ],
+  "2026-12-17-breaking": [
+   [
+    "alla",
+    "caso",
+    "epstei",
+    "file",
+    "legge",
+    "mette",
+    "nuovi",
+    "pubbli",
+    "trump",
+    "veto"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 6,
+  "openai/gpt-oss-20b": 7,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 4,
+  "openai/gpt-oss-120b": 6,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -451,6 +465,22 @@
     "scaden",
     "trump",
     "vetoes"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-17T07:44:18+01:00",
+   [
+    "alla",
+    "caso",
+    "epstei",
+    "file",
+    "legge",
+    "mette",
+    "nuovi",
+    "pubbli",
+    "trump",
+    "veto"
    ],
    "politica"
   ]

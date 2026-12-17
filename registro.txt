@@ -589,3 +589,4 @@
 17/12 07:24 | giro | fonti 147/147 | in pausa | 16 s
 17/12 07:30 | giro | fonti 147/147 | in pausa | 18 s
 17/12 07:34 | giro | fonti 147/147 | in pausa | 16 s
+17/12 07:44 | giro | fonti 146/147 | ultim'ora scartata [italiano: Il titolo contiene un errore grammaticale grave: manca il verbo ausili] | in pausa | gpt-oss-120b=6 gpt-oss-20b=7 qwen3.8-27b=5 | 28 s

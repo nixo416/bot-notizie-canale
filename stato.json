@@ -215,30 +215,15 @@
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 8,
+  "openai/gpt-oss-20b": 11,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 6,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-17T04:44:22+01:00",
-   [
-    "affron",
-    "avra",
-    "dutert",
-    "filipp",
-    "impatt",
-    "impeac",
-    "presid",
-    "sara",
-    "senato",
-    "voto"
-   ]
-  ],
   [
    "2026-12-17T06:52:23+01:00",
    [
@@ -253,41 +238,39 @@
     "trump",
     "vetoes"
    ]
+  ],
+  [
+   "2026-12-17T08:59:47+01:00",
+   [
+    "alla",
+    "caso",
+    "epstei",
+    "file",
+    "legge",
+    "mette",
+    "nuovi",
+    "pubbli",
+    "trump",
+    "veto"
+   ]
+  ],
+  [
+   "2026-12-17T09:00:11+01:00",
+   [
+    "agli",
+    "austra",
+    "dall",
+    "duggan",
+    "estrad",
+    "formaz",
+    "marine",
+    "pilota",
+    "stati",
+    "uniti"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-16T08:54:08+01:00",
-   [
-    "18",
-    "carbon",
-    "colpo",
-    "decenn",
-    "esplos",
-    "india",
-    "minier",
-    "morte",
-    "pedagg",
-    "sale"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-16T08:54:15+01:00",
-   [
-    "150",
-    "bbc",
-    "britan",
-    "burnha",
-    "famigl",
-    "finanz",
-    "ogni",
-    "regno",
-    "tassa",
-    "tutte"
-   ],
-   "politica"
-  ],
   [
    "2026-12-16T11:44:17+01:00",
    [
@@ -511,6 +494,22 @@
     "roma"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-17T08:59:54+01:00",
+   [
+    "agli",
+    "austra",
+    "dall",
+    "duggan",
+    "estrad",
+    "formaz",
+    "marine",
+    "pilota",
+    "stati",
+    "uniti"
+   ],
+   "geopolitica"
   ]
  ]
 }

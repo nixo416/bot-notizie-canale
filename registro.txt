@@ -597,3 +597,4 @@
 17/12 08:34 | giro | fonti 146/147 | in pausa | 22 s
 17/12 08:35 | giro | fonti 137/147 | in pausa | 15 s
 17/12 08:44 | giro | fonti 146/147 | ultim'ora scartata [argomento: cronaca_locale] | in pausa | gpt-oss-20b=8 | 17 s
+17/12 09:00 | giro | fonti 147/147 | candidate 26 (8 estere) | ok Epstein, Trump mette il veto alla legge sulla pubb | ok Ex pilota di caccia in viaggio verso gli Stati Uni | PUBBLICATA «L'ex pilota dei Marine Daniel Duggan estradato negli USA» | gpt-oss-120b=10 gpt-oss-20b=11 qwen3.8-27b=9 | 51 s

@@ -2421,5 +2421,61 @@
   "correzioni": [],
   "punteggio": 76.8,
   "testate": 7
+ },
+ {
+  "id": "tg-1797494412-67",
+  "message_id": 67,
+  "tipo": "normale",
+  "quando": "2026-12-17T09:00:12+01:00",
+  "titolo": "L'ex pilota dei Marine Daniel Duggan estradato negli USA",
+  "riassunto": "La moglie di Daniel Duggan ha confermato che l'ex pilota dei Marine è stato estradato dall'Australia verso gli Stati Uniti. Duggan è accusato dal governo americano di aver addestrato piloti cinesi a operare su portaerei, violando la legge sul traffico di armi. È stato arrestato nel 2022 nello stato del New South Wales e ha trascorso quattro anni in custodia prima dell'estradizione.",
+  "fonti": [
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+   ],
+   [
+    "SCMP Asia",
+    "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556",
+   "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+   "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
+   "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+   "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges",
+   "https://www.trtworld.com/article/066fb200527b"
+  ],
+  "firma": [
+   "agli",
+   "austra",
+   "dall",
+   "duggan",
+   "estrad",
+   "formaz",
+   "marine",
+   "pilota",
+   "stati",
+   "uniti"
+  ],
+  "html": "🌍 GEOPOLITICA 🇦🇺🇺🇸\n\n<b>L'ex pilota dei Marine Daniel Duggan estradato negli USA</b>\n\nLa moglie di Daniel Duggan ha confermato che l'ex pilota dei Marine è stato estradato dall'Australia verso gli Stati Uniti. Duggan è accusato dal governo americano di aver addestrato piloti cinesi a operare su portaerei, violando la legge sul traffico di armi. È stato arrestato nel 2022 nello stato del New South Wales e ha trascorso quattro anni in custodia prima dell'estradizione.\n\n📰 <a href=\"https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb\">The Guardian</a> · <a href=\"https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges\">SCMP Asia</a> · <a href=\"https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/\">CBS News</a> · <a href=\"https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556\">ABC Australia</a> · <a href=\"https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.5,
+  "testate": 5
  }
 ]

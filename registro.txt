@@ -596,3 +596,4 @@
 17/12 08:24 | giro | fonti 145/147 | in pausa | 14 s
 17/12 08:34 | giro | fonti 146/147 | in pausa | 22 s
 17/12 08:35 | giro | fonti 137/147 | in pausa | 15 s
+17/12 08:44 | giro | fonti 146/147 | ultim'ora scartata [argomento: cronaca_locale] | in pausa | gpt-oss-20b=8 | 17 s

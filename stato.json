@@ -198,12 +198,24 @@
     "pubbli",
     "trump",
     "veto"
+   ],
+   [
+    "23",
+    "25",
+    "anni",
+    "due",
+    "giovan",
+    "incide",
+    "morti",
+    "notte",
+    "paolo",
+    "roma"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 7,
+  "openai/gpt-oss-20b": 8,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 6,
   "limite:openai/gpt-oss-120b": 100,
@@ -483,6 +495,22 @@
     "veto"
    ],
    "politica"
+  ],
+  [
+   "2026-12-17T08:44:13+01:00",
+   [
+    "23",
+    "25",
+    "anni",
+    "due",
+    "giovan",
+    "incide",
+    "morti",
+    "notte",
+    "paolo",
+    "roma"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

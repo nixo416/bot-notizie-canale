@@ -188,25 +188,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-17"
+  "giorno": "2026-12-17",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-16T22:15:31+01:00",
-   [
-    "appell",
-    "carrol",
-    "caso",
-    "corte",
-    "jean",
-    "sentir",
-    "stati",
-    "suprem",
-    "trump",
-    "verdet"
-   ]
-  ],
   [
    "2026-12-17T00:24:32+01:00",
    [
@@ -221,25 +212,24 @@
     "ricerc",
     "scuole"
    ]
+  ],
+  [
+   "2026-12-17T02:34:54+01:00",
+   [
+    "mediat",
+    "mediaz",
+    "parti",
+    "piu",
+    "prende",
+    "putin",
+    "russia",
+    "sta",
+    "trump",
+    "zelens"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-16T02:24:20+01:00",
-   [
-    "attacc",
-    "balist",
-    "citta",
-    "kiev",
-    "missil",
-    "morti",
-    "raid",
-    "russo",
-    "sette",
-    "sindac"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-16T04:34:11+01:00",
    [
@@ -463,6 +453,22 @@
     "scuole"
    ],
    "politica"
+  ],
+  [
+   "2026-12-17T02:34:50+01:00",
+   [
+    "mediat",
+    "mediaz",
+    "parti",
+    "piu",
+    "prende",
+    "putin",
+    "russia",
+    "sta",
+    "trump",
+    "zelens"
+   ],
+   "geopolitica"
   ]
  ]
 }

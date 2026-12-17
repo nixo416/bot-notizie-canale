@@ -2237,5 +2237,57 @@
   "correzioni": [],
   "punteggio": 70.0,
   "testate": 6
+ },
+ {
+  "id": "tg-1797471298-64",
+  "message_id": 64,
+  "tipo": "normale",
+  "quando": "2026-12-17T02:34:58+01:00",
+  "titolo": "Zelensky accusa Trump di schierarsi dalla Russia e di non mediare più",
+  "riassunto": "Il presidente ucraino Volodymyr Zelensky ha dichiarato che Donald Trump sta prendendo le parti della Russia, definendo le sue affermazioni su un possibile accordo di Putin una sciocchezza. Zelensky ha sottolineato che le parole di Trump rappresentano segnali pericolosi e che non costituiscono una mediazione.",
+  "fonti": [
+   [
+    "AGI Estero",
+    "https://www.agi.it/estero/news/2026-12-16/ucraina-zelensky-trump-putin-40450618/"
+   ],
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/mondo/g20_tutti_contro_trump_perche_cosa_e_successo-9955316.html"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-16-dicembre_120187891-202602k.shtml"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/16/zelensky-trump-sta-prendendo-le-parti-della-russia-non-e-una-mediazione_03f0d201-217a-4a45-9306-f1d58288059e.html"
+   ]
+  ],
+  "links": [
+   "https://www.ilmessaggero.it/mondo/g20_tutti_contro_trump_perche_cosa_e_successo-9955316.html",
+   "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/16/zelensky-trump-sta-prendendo-le-parti-della-russia-non-e-una-mediazione_6fdf9c1a-ddef-4b5a-9d7c-ef9d6bf24d8a.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/zelensky-trump-sta-prendendo-le-parti-della-russia-non-e-una-mediazione_7b36ceb8-6e64-4e85-a4f6-721c36315964.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/16/zelensky-trump-sta-prendendo-le-parti-della-russia-non-e-una-mediazione_03f0d201-217a-4a45-9306-f1d58288059e.html",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-16-dicembre_120187891-202602k.shtml",
+   "https://www.agi.it/estero/news/2026-12-16/ucraina-zelensky-trump-putin-40450618/"
+  ],
+  "firma": [
+   "mediat",
+   "mediaz",
+   "parti",
+   "piu",
+   "prende",
+   "putin",
+   "russia",
+   "sta",
+   "trump",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇺🇸\n\n<b>Zelensky accusa Trump di schierarsi dalla Russia e di non mediare più</b>\n\nIl presidente ucraino Volodymyr Zelensky ha dichiarato che Donald Trump sta prendendo le parti della Russia, definendo le sue affermazioni su un possibile accordo di Putin una sciocchezza. Zelensky ha sottolineato che le parole di Trump rappresentano segnali pericolosi e che non costituiscono una mediazione.\n\n📰 <a href=\"https://www.agi.it/estero/news/2026-12-16/ucraina-zelensky-trump-putin-40450618/\">AGI</a> · <a href=\"https://www.ilmessaggero.it/mondo/g20_tutti_contro_trump_perche_cosa_e_successo-9955316.html\">Il Messaggero</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-16-dicembre_120187891-202602k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/16/zelensky-trump-sta-prendendo-le-parti-della-russia-non-e-una-mediazione_03f0d201-217a-4a45-9306-f1d58288059e.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 48.6,
+  "testate": 4
  }
 ]

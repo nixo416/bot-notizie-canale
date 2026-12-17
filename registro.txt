@@ -585,3 +585,4 @@
 17/12 06:52 | giro | fonti 147/147 | candidate 29 (7 estere) | ok Trump pesa il veto dell'ultimo minuto della bollet | PUBBLICATA «Il presidente Trump veta la legge per la pubblicazione dei fascicoli E» | gpt-oss-120b=4 gpt-oss-20b=6 qwen3.8-27b=4 | 85 s
 17/12 06:54 | giro | fonti 147/147 | in pausa | 18 s
 17/12 07:04 | giro | fonti 147/147 | in pausa | 17 s
+17/12 07:14 | giro | fonti 147/147 | in pausa | 19 s

@@ -553,3 +553,4 @@
 17/12 02:34 | giro | fonti 146/147 | candidate 45 (5 estere) | ok G20, tutti contro Trump: «È manipolato da Putin».  | PUBBLICATA «Zelensky accusa Trump di schierarsi dalla Russia e di non mediare più» | gpt-oss-120b=1 gpt-oss-20b=2 qwen3.8-27b=1 | 24 s
 17/12 02:44 | giro | fonti 147/147 | in pausa | 17 s
 17/12 02:46 | giro | fonti 147/147 | in pausa | 15 s
+17/12 02:54 | giro | fonti 147/147 | in pausa | 17 s

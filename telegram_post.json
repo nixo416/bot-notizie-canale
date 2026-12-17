@@ -2289,5 +2289,66 @@
   "correzioni": [],
   "punteggio": 48.6,
   "testate": 4
+ },
+ {
+  "id": "tg-1797479063-65",
+  "message_id": 65,
+  "tipo": "normale",
+  "quando": "2026-12-17T04:44:23+01:00",
+  "titolo": "I senatori filippini votano sull’impeachment della vicepresidente Sara Duterte",
+  "riassunto": "Il voto deciderà se assolverla o condannarla per tradimento della fiducia pubblica. La decisione sarà seguita da Washington e Pechino per le sue possibili ripercussioni politiche.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/week-asia/politics/article/3378370/will-philippines-impeachment-voting-sara-duterte-see-last-minute-drama"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261217/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact?utm_source=rss"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-17/sara-duterte-s-impeachment-trial-why-it-matters-for-the-philippines"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss"
+   ],
+   [
+    "BBC Asia",
+    "https://www.bbc.co.uk/news/videos/c6808zmgx77vo?at_medium=RSS&at_campaign=rss"
+   ]
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+   "https://www.bbc.co.uk/news/videos/c6808zmgx77vo?at_medium=RSS&at_campaign=rss",
+   "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226",
+   "https://www.scmp.com/week-asia/politics/article/3378370/will-philippines-impeachment-voting-sara-duterte-see-last-minute-drama",
+   "https://www.bloomberg.com/news/articles/2026-12-17/sara-duterte-s-impeachment-trial-why-it-matters-for-the-philippines",
+   "https://www.koreatimes.co.kr/world/20261217/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact?utm_source=rss"
+  ],
+  "firma": [
+   "affron",
+   "avra",
+   "dutert",
+   "filipp",
+   "impatt",
+   "impeac",
+   "presid",
+   "sara",
+   "senato",
+   "voto"
+  ],
+  "html": "🏛️ POLITICA 🇵🇭\n\n<b>I senatori filippini votano sull’impeachment della vicepresidente Sara Duterte</b>\n\nIl voto deciderà se assolverla o condannarla per tradimento della fiducia pubblica. La decisione sarà seguita da Washington e Pechino per le sue possibili ripercussioni politiche.\n\n📰 <a href=\"https://www.scmp.com/week-asia/politics/article/3378370/will-philippines-impeachment-voting-sara-duterte-see-last-minute-drama\">South China Morning Post</a> · <a href=\"https://www.koreatimes.co.kr/world/20261217/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-17/sara-duterte-s-impeachment-trial-why-it-matters-for-the-philippines\">Bloomberg Politics</a> · <a href=\"https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226\">ABC News</a> · <a href=\"https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://www.bbc.co.uk/news/videos/c6808zmgx77vo?at_medium=RSS&amp;at_campaign=rss\">BBC Asia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 71.7,
+  "testate": 6
  }
 ]

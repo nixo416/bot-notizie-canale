@@ -189,30 +189,15 @@
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 4,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 3,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 1,
+  "qwen/qwen3.8-27b": 2,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-17T00:24:32+01:00",
-   [
-    "accord",
-    "dollar",
-    "ftc",
-    "google",
-    "lascia",
-    "miliar",
-    "modali",
-    "pagare",
-    "ricerc",
-    "scuole"
-   ]
-  ],
   [
    "2026-12-17T02:34:54+01:00",
    [
@@ -227,41 +212,24 @@
     "trump",
     "zelens"
    ]
+  ],
+  [
+   "2026-12-17T04:44:22+01:00",
+   [
+    "affron",
+    "avra",
+    "dutert",
+    "filipp",
+    "impatt",
+    "impeac",
+    "presid",
+    "sara",
+    "senato",
+    "voto"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-16T04:34:11+01:00",
-   [
-    "affari",
-    "ammess",
-    "ceo",
-    "donne",
-    "huang",
-    "jensen",
-    "nvidia",
-    "piu",
-    "sesso",
-    "strani"
-   ],
-   "spettacolo_gossip"
-  ],
-  [
-   "2026-12-16T04:34:18+01:00",
-   [
-    "700",
-    "709",
-    "annunc",
-    "conver",
-    "cuba",
-    "natale",
-    "oltre",
-    "perdon",
-    "piu",
-    "prigio"
-   ],
-   "politica"
-  ],
   [
    "2026-12-16T06:44:24+01:00",
    [
@@ -469,6 +437,22 @@
     "zelens"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-17T04:44:11+01:00",
+   [
+    "affron",
+    "avra",
+    "dutert",
+    "filipp",
+    "impatt",
+    "impeac",
+    "presid",
+    "sara",
+    "senato",
+    "voto"
+   ],
+   "politica"
   ]
  ]
 }

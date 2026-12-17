@@ -595,3 +595,4 @@
 17/12 08:14 | giro | fonti 146/147 | in pausa | 20 s
 17/12 08:24 | giro | fonti 145/147 | in pausa | 14 s
 17/12 08:34 | giro | fonti 146/147 | in pausa | 22 s
+17/12 08:35 | giro | fonti 137/147 | in pausa | 15 s

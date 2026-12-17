@@ -251,94 +251,32 @@
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 17,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-17T06:52:23+01:00",
+   "2026-12-17T23:34:24+01:00",
    [
-    "bill",
-    "epstei",
-    "fattur",
-    "file",
-    "minuti",
-    "piu",
-    "rilasc",
-    "scaden",
-    "trump",
-    "vetoes"
-   ]
-  ],
-  [
-   "2026-12-17T08:59:47+01:00",
-   [
-    "alla",
-    "caso",
-    "epstei",
-    "file",
-    "legge",
-    "mette",
-    "nuovi",
-    "pubbli",
-    "trump",
-    "veto"
-   ]
-  ],
-  [
-   "2026-12-17T09:00:11+01:00",
-   [
-    "agli",
-    "austra",
-    "dall",
-    "duggan",
-    "estrad",
-    "formaz",
-    "marine",
-    "pilota",
-    "stati",
-    "uniti"
+    "aver",
+    "due",
+    "giorna",
+    "imprig",
+    "irania",
+    "londra",
+    "mira",
+    "regno",
+    "spiare",
+    "unito"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-16T21:59:21+01:00",
-   [
-    "blu",
-    "caschi",
-    "colpis",
-    "errore",
-    "idf",
-    "israel",
-    "morti",
-    "onu",
-    "postaz",
-    "siria"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-16T22:14:26+01:00",
-   [
-    "appell",
-    "carrol",
-    "caso",
-    "corte",
-    "jean",
-    "sentir",
-    "stati",
-    "suprem",
-    "trump",
-    "verdet"
-   ],
-   "politica"
-  ],
   [
    "2026-12-17T00:24:30+01:00",
    [
@@ -498,6 +436,22 @@
     "veto"
    ],
    "politica"
+  ],
+  [
+   "2026-12-17T23:34:14+01:00",
+   [
+    "aver",
+    "due",
+    "giorna",
+    "imprig",
+    "irania",
+    "londra",
+    "mira",
+    "regno",
+    "spiare",
+    "unito"
+   ],
+   "geopolitica"
   ]
  ]
 }

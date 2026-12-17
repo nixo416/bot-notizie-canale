@@ -2477,5 +2477,60 @@
   "correzioni": [],
   "punteggio": 55.5,
   "testate": 5
+ },
+ {
+  "id": "tg-1797546865-74",
+  "message_id": 74,
+  "tipo": "normale",
+  "quando": "2026-12-17T23:34:25+01:00",
+  "titolo": "Due cittadini iraniani condannati per spionaggio su giornalisti a Londra",
+  "riassunto": "Un tribunale di Old Bailey ha giudicato colpevoli due uomini iraniani di spionaggio a favore della Guardia Rivoluzionaria islamica. Gli imputati avevano sorvegliato giornalisti di un'emittente persiana con sede a Londra.",
+  "fonti": [
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/uk/2026/12/17/two-iranians-jailed-for-spying-in-uk/"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-918596"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/two-iranians-jailed-for-spying-on-journalists-in-uk"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/2-iranian-spies-jailed-in-the-uk-for-targeting-london-based-journalists-101797532326421.html"
+   ]
+  ],
+  "links": [
+   "https://www.thenationalnews.com/news/uk/2026/12/17/two-iranians-jailed-for-spying-in-uk/",
+   "https://www.hindustantimes.com/world-news/us-news/2-iranian-spies-jailed-in-the-uk-for-targeting-london-based-journalists-101797532326421.html",
+   "https://www.straitstimes.com/world/europe/two-iranians-jailed-for-spying-on-journalists-in-uk",
+   "https://www.jpost.com/international/article-918596",
+   "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755"
+  ],
+  "firma": [
+   "aver",
+   "due",
+   "giorna",
+   "imprig",
+   "irania",
+   "londra",
+   "mira",
+   "regno",
+   "spiare",
+   "unito"
+  ],
+  "html": "🌍 GEOPOLITICA 🇬🇧🇮🇷\n\n<b>Due cittadini iraniani condannati per spionaggio su giornalisti a Londra</b>\n\nUn tribunale di Old Bailey ha giudicato colpevoli due uomini iraniani di spionaggio a favore della Guardia Rivoluzionaria islamica. Gli imputati avevano sorvegliato giornalisti di un'emittente persiana con sede a Londra.\n\n📰 <a href=\"https://www.thenationalnews.com/news/uk/2026/12/17/two-iranians-jailed-for-spying-in-uk/\">The National</a> · <a href=\"https://www.jpost.com/international/article-918596\">Jerusalem Post</a> · <a href=\"https://www.straitstimes.com/world/europe/two-iranians-jailed-for-spying-on-journalists-in-uk\">The Straits Times</a> · <a href=\"https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755\">ABC News</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/2-iranian-spies-jailed-in-the-uk-for-targeting-london-based-journalists-101797532326421.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 59.9,
+  "testate": 5
  }
 ]

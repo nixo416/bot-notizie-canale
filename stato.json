@@ -234,16 +234,28 @@
     "natale",
     "pizzab",
     "visita"
+   ],
+   [
+    "annull",
+    "camera",
+    "epstei",
+    "files",
+    "nuovi",
+    "pubbli",
+    "sfida",
+    "stati",
+    "trump",
+    "veto"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -295,38 +307,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-16T19:44:51+01:00",
-   [
-    "15",
-    "blu",
-    "dell",
-    "errore",
-    "feriti",
-    "idf",
-    "morti",
-    "onu",
-    "siria",
-    "spari"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-16T20:04:24+01:00",
-   [
-    "baller",
-    "ballet",
-    "chiama",
-    "claudi",
-    "dottor",
-    "energe",
-    "grande",
-    "ingegn",
-    "messic",
-    "trump"
-   ],
-   "politica"
-  ],
   [
    "2026-12-16T21:59:21+01:00",
    [
@@ -502,6 +482,22 @@
     "visita"
    ],
    "altro"
+  ],
+  [
+   "2026-12-17T20:14:36+01:00",
+   [
+    "annull",
+    "camera",
+    "epstei",
+    "files",
+    "nuovi",
+    "pubbli",
+    "sfida",
+    "stati",
+    "trump",
+    "veto"
+   ],
+   "politica"
   ]
  ]
 }

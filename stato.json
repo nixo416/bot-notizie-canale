@@ -189,30 +189,15 @@
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 6,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 3,
+  "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-17T02:34:54+01:00",
-   [
-    "mediat",
-    "mediaz",
-    "parti",
-    "piu",
-    "prende",
-    "putin",
-    "russia",
-    "sta",
-    "trump",
-    "zelens"
-   ]
-  ],
   [
    "2026-12-17T04:44:22+01:00",
    [
@@ -227,25 +212,24 @@
     "senato",
     "voto"
    ]
+  ],
+  [
+   "2026-12-17T06:52:23+01:00",
+   [
+    "bill",
+    "epstei",
+    "fattur",
+    "file",
+    "minuti",
+    "piu",
+    "rilasc",
+    "scaden",
+    "trump",
+    "vetoes"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-16T06:44:24+01:00",
-   [
-    "16",
-    "2010",
-    "29",
-    "accuse",
-    "affron",
-    "colpos",
-    "nuova",
-    "omicid",
-    "uomo",
-    "zeland"
-   ],
-   "politica"
-  ],
   [
    "2026-12-16T08:54:08+01:00",
    [
@@ -451,6 +435,22 @@
     "sara",
     "senato",
     "voto"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-17T06:51:20+01:00",
+   [
+    "bill",
+    "epstei",
+    "fattur",
+    "file",
+    "minuti",
+    "piu",
+    "rilasc",
+    "scaden",
+    "trump",
+    "vetoes"
    ],
    "politica"
   ]

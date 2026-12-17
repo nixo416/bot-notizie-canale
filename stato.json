@@ -210,12 +210,24 @@
     "notte",
     "paolo",
     "roma"
+   ],
+   [
+    "37enne",
+    "albero",
+    "all",
+    "alt",
+    "carabi",
+    "contro",
+    "insegu",
+    "muore",
+    "sfugge",
+    "udine"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-17",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 12,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
@@ -510,6 +522,22 @@
     "uniti"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-17T09:36:34+01:00",
+   [
+    "37enne",
+    "albero",
+    "all",
+    "alt",
+    "carabi",
+    "contro",
+    "insegu",
+    "muore",
+    "sfugge",
+    "udine"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

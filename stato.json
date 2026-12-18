@@ -201,45 +201,15 @@
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 7,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 4,
+  "openai/gpt-oss-120b": 6,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 6,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-18T01:34:51+01:00",
-   [
-    "concor",
-    "eisenk",
-    "florid",
-    "gadi",
-    "incont",
-    "israel",
-    "minist",
-    "nuovo",
-    "primo",
-    "trump"
-   ]
-  ],
-  [
-   "2026-12-18T01:35:12+01:00",
-   [
-    "22o",
-    "36",
-    "adotta",
-    "alla",
-    "consig",
-    "nuove",
-    "pacche",
-    "russia",
-    "sanzio",
-    "uffici"
-   ]
-  ],
   [
    "2026-12-18T03:44:37+01:00",
    [
@@ -269,25 +239,24 @@
     "uniti",
     "vendit"
    ]
+  ],
+  [
+   "2026-12-18T05:54:20+01:00",
+   [
+    "attacc",
+    "attrav",
+    "avanti",
+    "bersag",
+    "chiave",
+    "crimea",
+    "esplos",
+    "nuovo",
+    "ponte",
+    "ucrain"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-17T04:44:11+01:00",
-   [
-    "affron",
-    "avra",
-    "dutert",
-    "filipp",
-    "impatt",
-    "impeac",
-    "presid",
-    "sara",
-    "senato",
-    "voto"
-   ],
-   "politica"
-  ],
   [
    "2026-12-17T06:51:20+01:00",
    [
@@ -477,6 +446,22 @@
     "trump",
     "uniti",
     "vendit"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-18T05:54:09+01:00",
+   [
+    "attacc",
+    "attrav",
+    "avanti",
+    "bersag",
+    "chiave",
+    "crimea",
+    "esplos",
+    "nuovo",
+    "ponte",
+    "ucrain"
    ],
    "geopolitica"
   ]

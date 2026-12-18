@@ -2633,5 +2633,50 @@
   "correzioni": [],
   "punteggio": 47.7,
   "testate": 5
+ },
+ {
+  "id": "tg-1797569661-77",
+  "message_id": 77,
+  "tipo": "normale",
+  "quando": "2026-12-18T05:54:21+01:00",
+  "titolo": "Forze ucraine avrebbero colpito il ponte della Crimea con esplosioni",
+  "riassunto": "Venerdì 18 dicembre, secondo canali di monitoraggio su Telegram, sono state avvertite esplosioni vicino al ponte della Crimea, attribuite a un attacco delle forze ucraine. L'evento si verifica a poche settimane dal precedente colpo che aveva distrutto una sezione del ponte.",
+  "fonti": [
+   [
+    "Rai News",
+    "https://www.rainews.it/maratona/2026/12/consiglio-ue-zelensky-avanti-coi-negoziati-kiev-ha-fatto-passi-avanti-3c9fd338-9be7-4f62-a3a6-9266e2fd0129.html"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/esteri/2026/12/18/diretta/guerra_ucraina_russia_news_oggi-425805586/"
+   ]
+  ],
+  "links": [
+   "https://www.repubblica.it/esteri/2026/12/18/diretta/guerra_ucraina_russia_news_oggi-425805586/",
+   "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+   "https://www.rainews.it/maratona/2026/12/consiglio-ue-zelensky-avanti-coi-negoziati-kiev-ha-fatto-passi-avanti-3c9fd338-9be7-4f62-a3a6-9266e2fd0129.html"
+  ],
+  "firma": [
+   "attacc",
+   "attrav",
+   "avanti",
+   "bersag",
+   "chiave",
+   "crimea",
+   "esplos",
+   "nuovo",
+   "ponte",
+   "ucrain"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦\n\n<b>Forze ucraine avrebbero colpito il ponte della Crimea con esplosioni</b>\n\nVenerdì 18 dicembre, secondo canali di monitoraggio su Telegram, sono state avvertite esplosioni vicino al ponte della Crimea, attribuite a un attacco delle forze ucraine. L'evento si verifica a poche settimane dal precedente colpo che aveva distrutto una sezione del ponte.\n\n📰 <a href=\"https://www.rainews.it/maratona/2026/12/consiglio-ue-zelensky-avanti-coi-negoziati-kiev-ha-fatto-passi-avanti-3c9fd338-9be7-4f62-a3a6-9266e2fd0129.html\">Rai News</a> · <a href=\"https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/\">Kyiv Independent</a> · <a href=\"https://www.repubblica.it/esteri/2026/12/18/diretta/guerra_ucraina_russia_news_oggi-425805586/\">la Repubblica</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 47.7,
+  "testate": 3
  }
 ]

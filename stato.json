@@ -250,11 +250,11 @@
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 26,
+  "openai/gpt-oss-20b": 29,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 13,
+  "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -317,6 +317,36 @@
     "smesso",
     "ucrain",
     "zelens"
+   ]
+  ],
+  [
+   "2026-12-18T14:44:48+01:00",
+   [
+    "100",
+    "2027",
+    "agli",
+    "austra",
+    "berret",
+    "gomito",
+    "guarit",
+    "infort",
+    "open",
+    "salta"
+   ]
+  ],
+  [
+   "2026-12-18T14:44:57+01:00",
+   [
+    "avvoca",
+    "cellul",
+    "euro",
+    "garlas",
+    "gettat",
+    "interc",
+    "perqui",
+    "sempio",
+    "soldan",
+    "spacca"
    ]
   ]
  ],
@@ -639,6 +669,38 @@
     "pitbul"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-18T14:44:48+01:00",
+   [
+    "100",
+    "2027",
+    "agli",
+    "austra",
+    "berret",
+    "gomito",
+    "guarit",
+    "infort",
+    "open",
+    "salta"
+   ],
+   "sport"
+  ],
+  [
+   "2026-12-18T14:44:55+01:00",
+   [
+    "avvoca",
+    "cellul",
+    "euro",
+    "garlas",
+    "gettat",
+    "interc",
+    "perqui",
+    "sempio",
+    "soldan",
+    "spacca"
+   ],
+   "politica"
   ]
  ]
 }

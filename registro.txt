@@ -1,4 +1,3 @@
-14/12 20:04 | giro | fonti 147/147 | in pausa | 20 s
 14/12 20:14 | giro | fonti 147/147 | in pausa | 25 s
 14/12 20:24 | giro | fonti 146/147 | in pausa | 16 s
 14/12 20:34 | giro | fonti 147/147 | in pausa | 19 s
@@ -598,3 +597,4 @@
 18/12 08:04 | giro | fonti 147/147 | candidate 19 (2 estere) | scartata Cartoon per il 18 dicembre 2026 [riassunto troppo corto o incompleto] | ok Missili e droni attaccano di nuovo il ponte di Cri | ok Epstein: Trump mette il veto alla pubblicazione di | gpt-oss-120b=10 gpt-oss-20b=14 qwen3.8-27b=8 | 47 s
 18/12 08:14 | giro | fonti 147/147 | candidate 18 (2 estere) | scartata Rapina Milano, colpo da 1 milione di euro in una g [argomento: cronaca_locale] | ok In Florida uno scimpanzè riceve un pacemaker, è la | PUBBLICATA «Un team di medici e veterinari impianta il primo pacemaker a uno scimp» | gpt-oss-120b=11 gpt-oss-20b=17 qwen3.8-27b=9 | 32 s
 18/12 08:24 | giro | fonti 147/147 | in pausa | 15 s
+18/12 08:25 | giro | fonti 147/147 | in pausa | 16 s

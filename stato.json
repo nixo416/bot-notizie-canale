@@ -197,49 +197,20 @@
     "trump",
     "veto"
    ]
-  ]
+  ],
+  "2026-12-18-breaking": []
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 14,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 6,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 6,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-18T03:44:37+01:00",
-   [
-    "15",
-    "anni",
-    "arrest",
-    "attacc",
-    "jacky",
-    "liang",
-    "metrop",
-    "ragazz",
-    "rilasc",
-    "york"
-   ]
-  ],
-  [
-   "2026-12-18T03:45:47+01:00",
-   [
-    "15",
-    "anni",
-    "auto",
-    "cinesi",
-    "congre",
-    "passa",
-    "stati",
-    "trump",
-    "uniti",
-    "vendit"
-   ]
-  ],
   [
    "2026-12-18T05:54:20+01:00",
    [
@@ -254,41 +225,54 @@
     "ponte",
     "ucrain"
    ]
-  ]
- ],
- "argomenti": [
-  [
-   "2026-12-17T06:51:20+01:00",
-   [
-    "bill",
-    "epstei",
-    "fattur",
-    "file",
-    "minuti",
-    "piu",
-    "rilasc",
-    "scaden",
-    "trump",
-    "vetoes"
-   ],
-   "politica"
   ],
   [
-   "2026-12-17T07:44:18+01:00",
+   "2026-12-18T08:04:18+01:00",
    [
-    "alla",
+    "18",
+    "2026",
+    "bollet",
+    "briefi",
+    "cartoo",
+    "dicemb",
+    "edicol",
+    "giorno",
+    "mattin",
+    "ultimo"
+   ]
+  ],
+  [
+   "2026-12-18T08:04:26+01:00",
+   [
+    "attacc",
+    "contro",
+    "crimea",
+    "droni",
+    "kerch",
+    "missil",
+    "nottur",
+    "nuovo",
+    "ponte",
+    "ucrain"
+   ]
+  ],
+  [
+   "2026-12-18T08:04:37+01:00",
+   [
+    "boccia",
+    "camera",
     "caso",
+    "congre",
     "epstei",
     "file",
-    "legge",
-    "mette",
     "nuovi",
     "pubbli",
     "trump",
     "veto"
-   ],
-   "politica"
-  ],
+   ]
+  ]
+ ],
+ "argomenti": [
   [
    "2026-12-17T08:44:13+01:00",
    [
@@ -464,6 +448,54 @@
     "ucrain"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-18T08:04:11+01:00",
+   [
+    "18",
+    "2026",
+    "bollet",
+    "briefi",
+    "cartoo",
+    "dicemb",
+    "edicol",
+    "giorno",
+    "mattin",
+    "ultimo"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-18T08:04:18+01:00",
+   [
+    "attacc",
+    "contro",
+    "crimea",
+    "droni",
+    "kerch",
+    "missil",
+    "nottur",
+    "nuovo",
+    "ponte",
+    "ucrain"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-18T08:04:33+01:00",
+   [
+    "boccia",
+    "camera",
+    "caso",
+    "congre",
+    "epstei",
+    "file",
+    "nuovi",
+    "pubbli",
+    "trump",
+    "veto"
+   ],
+   "politica"
   ]
  ]
 }

@@ -250,123 +250,32 @@
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 29,
+  "openai/gpt-oss-20b": 31,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 14,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-18T12:34:35+01:00",
+   "2026-12-18T18:54:23+01:00",
    [
     "accett",
-    "condan",
-    "dice",
-    "dutert",
-    "filipp",
-    "impeac",
-    "ousted",
-    "philip",
-    "presid",
-    "sara"
-   ]
-  ],
-  [
-   "2026-12-18T12:34:46+01:00",
-   [
-    "19",
-    "almeno",
-    "ande",
-    "diapos",
-    "forti",
-    "morti",
-    "person",
-    "peru",
-    "peruvi",
-    "uccide"
-   ]
-  ],
-  [
-   "2026-12-18T12:34:46+01:00",
-   [
-    "33",
-    "freddo",
-    "gaza",
-    "invern",
-    "morta",
-    "muore",
-    "neonat",
-    "quest",
-    "terza",
-    "vittim"
-   ]
-  ],
-  [
-   "2026-12-18T12:34:57+01:00",
-   [
-    "alle",
-    "chiama",
-    "nega",
-    "piu",
-    "politi",
-    "rispon",
-    "rubio",
-    "smesso",
-    "ucrain",
+    "buona",
+    "cessat",
+    "divent",
+    "fuoco",
+    "natale",
+    "opport",
+    "perman",
+    "tregua",
     "zelens"
-   ]
-  ],
-  [
-   "2026-12-18T14:44:48+01:00",
-   [
-    "100",
-    "2027",
-    "agli",
-    "austra",
-    "berret",
-    "gomito",
-    "guarit",
-    "infort",
-    "open",
-    "salta"
-   ]
-  ],
-  [
-   "2026-12-18T14:44:57+01:00",
-   [
-    "avvoca",
-    "cellul",
-    "euro",
-    "garlas",
-    "gettat",
-    "interc",
-    "perqui",
-    "sempio",
-    "soldan",
-    "spacca"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-17T16:13:08+01:00",
-   [
-    "alla",
-    "cardin",
-    "celebr",
-    "entrat",
-    "famigl",
-    "gaza",
-    "messa",
-    "natale",
-    "pizzab",
-    "visita"
-   ],
-   "altro"
-  ],
   [
    "2026-12-17T20:14:36+01:00",
    [
@@ -701,6 +610,22 @@
     "spacca"
    ],
    "politica"
+  ],
+  [
+   "2026-12-18T18:54:20+01:00",
+   [
+    "accett",
+    "buona",
+    "cessat",
+    "divent",
+    "fuoco",
+    "natale",
+    "opport",
+    "perman",
+    "tregua",
+    "zelens"
+   ],
+   "geopolitica"
   ]
  ]
 }

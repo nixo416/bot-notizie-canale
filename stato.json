@@ -209,160 +209,94 @@
     "morti",
     "scogli",
     "urta"
+   ],
+   [
+    "33",
+    "freddo",
+    "gaza",
+    "invern",
+    "morta",
+    "muore",
+    "neonat",
+    "quest",
+    "terza",
+    "vittim"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 18,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-18T05:54:20+01:00",
+   "2026-12-18T12:34:35+01:00",
    [
-    "attacc",
-    "attrav",
-    "avanti",
-    "bersag",
-    "chiave",
-    "crimea",
-    "esplos",
-    "nuovo",
-    "ponte",
-    "ucrain"
+    "accett",
+    "condan",
+    "dice",
+    "dutert",
+    "filipp",
+    "impeac",
+    "ousted",
+    "philip",
+    "presid",
+    "sara"
    ]
   ],
   [
-   "2026-12-18T08:04:18+01:00",
+   "2026-12-18T12:34:46+01:00",
    [
-    "18",
-    "2026",
-    "bollet",
-    "briefi",
-    "cartoo",
-    "dicemb",
-    "edicol",
-    "giorno",
-    "mattin",
-    "ultimo"
+    "19",
+    "almeno",
+    "ande",
+    "diapos",
+    "forti",
+    "morti",
+    "person",
+    "peru",
+    "peruvi",
+    "uccide"
    ]
   ],
   [
-   "2026-12-18T08:04:26+01:00",
+   "2026-12-18T12:34:46+01:00",
    [
-    "attacc",
-    "contro",
-    "crimea",
-    "droni",
-    "kerch",
-    "missil",
-    "nottur",
-    "nuovo",
-    "ponte",
-    "ucrain"
+    "33",
+    "freddo",
+    "gaza",
+    "invern",
+    "morta",
+    "muore",
+    "neonat",
+    "quest",
+    "terza",
+    "vittim"
    ]
   ],
   [
-   "2026-12-18T08:04:37+01:00",
+   "2026-12-18T12:34:57+01:00",
    [
-    "boccia",
-    "camera",
-    "caso",
-    "congre",
-    "epstei",
-    "file",
-    "nuovi",
-    "pubbli",
-    "trump",
-    "veto"
-   ]
-  ],
-  [
-   "2026-12-18T08:14:14+01:00",
-   [
-    "60",
-    "altra",
-    "bandit",
-    "centro",
-    "colpo",
-    "euro",
-    "gioiel",
-    "milano",
-    "milion",
-    "rapina"
-   ]
-  ],
-  [
-   "2026-12-18T08:14:23+01:00",
-   [
-    "batte",
-    "cuore",
-    "florid",
-    "impian",
-    "interv",
-    "mondo",
-    "pacema",
-    "primo",
-    "roger",
-    "scimpa"
+    "alle",
+    "chiama",
+    "nega",
+    "piu",
+    "politi",
+    "rispon",
+    "rubio",
+    "smesso",
+    "ucrain",
+    "zelens"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-17T08:44:13+01:00",
-   [
-    "23",
-    "25",
-    "anni",
-    "due",
-    "giovan",
-    "incide",
-    "morti",
-    "notte",
-    "paolo",
-    "roma"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-17T08:59:54+01:00",
-   [
-    "agli",
-    "austra",
-    "dall",
-    "duggan",
-    "estrad",
-    "formaz",
-    "marine",
-    "pilota",
-    "stati",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-17T09:36:34+01:00",
-   [
-    "37enne",
-    "albero",
-    "all",
-    "alt",
-    "carabi",
-    "contro",
-    "insegu",
-    "muore",
-    "sfugge",
-    "udine"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-17T16:13:08+01:00",
    [
@@ -585,6 +519,70 @@
     "urta"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-18T12:34:26+01:00",
+   [
+    "33",
+    "freddo",
+    "gaza",
+    "invern",
+    "morta",
+    "muore",
+    "neonat",
+    "quest",
+    "terza",
+    "vittim"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-18T12:34:33+01:00",
+   [
+    "accett",
+    "condan",
+    "dice",
+    "dutert",
+    "filipp",
+    "impeac",
+    "ousted",
+    "philip",
+    "presid",
+    "sara"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-18T12:34:46+01:00",
+   [
+    "19",
+    "almeno",
+    "ande",
+    "diapos",
+    "forti",
+    "morti",
+    "person",
+    "peru",
+    "peruvi",
+    "uccide"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-18T12:34:53+01:00",
+   [
+    "alle",
+    "chiama",
+    "nega",
+    "piu",
+    "politi",
+    "rispon",
+    "rubio",
+    "smesso",
+    "ucrain",
+    "zelens"
+   ],
+   "geopolitica"
   ]
  ]
 }

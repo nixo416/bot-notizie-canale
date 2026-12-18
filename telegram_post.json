@@ -2723,5 +2723,50 @@
   "correzioni": [],
   "punteggio": 39.9,
   "testate": 3
+ },
+ {
+  "id": "tg-1797593701-80",
+  "message_id": 80,
+  "tipo": "normale",
+  "quando": "2026-12-18T12:35:01+01:00",
+  "titolo": "L'ufficio del presidente ucraino smentisce che Rubio non risponda a Zelensky",
+  "riassunto": "Un rapporto di Politico, basato su fonti anonime, affermava che Marco Rubio avesse smesso di rispondere alle chiamate di Volodymyr Zelensky dopo le critiche del leader ucraino a Trump. L'Ufficio del Presidente ucraino ha respinto tale affermazione, definendola infondata.",
+  "fonti": [
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/ucraina-politico-rubio-non-risponde-piu-a-telefonate-di-zelensky-la-guerra-in-ucraina-alta-tensione-0f4ee366-0fc8-4e7a-bc11-1510a0822f5f.html"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/18/8068325/"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/"
+   ]
+  ],
+  "links": [
+   "https://www.rainews.it/articoli/2026/12/ucraina-politico-rubio-non-risponde-piu-a-telefonate-di-zelensky-la-guerra-in-ucraina-alta-tensione-0f4ee366-0fc8-4e7a-bc11-1510a0822f5f.html",
+   "https://www.pravda.com.ua/eng/news/2026/12/18/8068325/",
+   "https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/"
+  ],
+  "firma": [
+   "alle",
+   "chiama",
+   "nega",
+   "piu",
+   "politi",
+   "rispon",
+   "rubio",
+   "smesso",
+   "ucrain",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇺🇸\n\n<b>L'ufficio del presidente ucraino smentisce che Rubio non risponda a Zelensky</b>\n\nUn rapporto di Politico, basato su fonti anonime, affermava che Marco Rubio avesse smesso di rispondere alle chiamate di Volodymyr Zelensky dopo le critiche del leader ucraino a Trump. L'Ufficio del Presidente ucraino ha respinto tale affermazione, definendola infondata.\n\n📰 <a href=\"https://www.rainews.it/articoli/2026/12/ucraina-politico-rubio-non-risponde-piu-a-telefonate-di-zelensky-la-guerra-in-ucraina-alta-tensione-0f4ee366-0fc8-4e7a-bc11-1510a0822f5f.html\">Rai News</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/18/8068325/\">Ukrainska Pravda</a> · <a href=\"https://kyivindependent.com/weird-story-ukraine-denies-rubio-has-stopped-taking-zelenskys-calls/\">Kyiv Independent</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.5,
+  "testate": 3
  }
 ]

@@ -1,4 +1,3 @@
-14/12 17:23 | giro | PC acceso: pubblica lui
 14/12 17:34 | giro | PC acceso: pubblica lui
 14/12 17:43 | giro | PC acceso: pubblica lui
 14/12 17:53 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 18/12 05:34 | giro | fonti 147/147 | in pausa | 14 s
 18/12 05:44 | giro | fonti 146/147 | in pausa | 24 s
 18/12 05:54 | giro | fonti 147/147 | candidate 18 (3 estere) | ok Guerra Ucraina - Russia, le news di oggi. “Nuovo a | PUBBLICATA «Forze ucraine avrebbero colpito il ponte della Crimea con esplosioni» | gpt-oss-120b=6 gpt-oss-20b=9 qwen3.8-27b=6 | 28 s
+18/12 06:00 | giro | fonti 147/147 | in pausa | 16 s

@@ -2578,5 +2578,60 @@
   "correzioni": [],
   "punteggio": 54.6,
   "testate": 3
+ },
+ {
+  "id": "tg-1797561948-76",
+  "message_id": 76,
+  "tipo": "normale",
+  "quando": "2026-12-18T03:45:48+01:00",
+  "titolo": "Il Congresso approva il divieto di auto cinesi fino al 2042",
+  "riassunto": "Giovedì 17 dicembre il Congresso degli Stati Uniti ha dato l'approvazione finale a una legge bipartisan che vieta l'importazione, la produzione e la vendita di auto cinesi fino al 2042. La misura, nota come Connected Vehicle Security Act, è stata approvata sia alla Camera con 405 voti a favore sia al Senato per consenso unanime. Il disegno di legge è stato poi inviato al presidente Donald Trump. L'obiettivo dichiarato è tutelare la sicurezza nazionale e preservare i posti di lavoro dell'industria automobilistica americana.",
+  "fonti": [
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/us-congress-passes-bill-to-ban-chinese-car-sales-for-at-least-15-years-101797539642240.html"
+   ],
+   [
+    "New York Times Business",
+    "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+   ],
+   [
+    "Financial Times",
+    "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1"
+   ]
+  ],
+  "links": [
+   "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
+   "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/",
+   "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+   "https://www.hindustantimes.com/world-news/us-news/us-congress-passes-bill-to-ban-chinese-car-sales-for-at-least-15-years-101797539642240.html",
+   "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act"
+  ],
+  "firma": [
+   "15",
+   "anni",
+   "auto",
+   "cinesi",
+   "congre",
+   "passa",
+   "stati",
+   "trump",
+   "uniti",
+   "vendit"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸\n\n<b>Il Congresso approva il divieto di auto cinesi fino al 2042</b>\n\nGiovedì 17 dicembre il Congresso degli Stati Uniti ha dato l'approvazione finale a una legge bipartisan che vieta l'importazione, la produzione e la vendita di auto cinesi fino al 2042. La misura, nota come Connected Vehicle Security Act, è stata approvata sia alla Camera con 405 voti a favore sia al Senato per consenso unanime. Il disegno di legge è stato poi inviato al presidente Donald Trump. L'obiettivo dichiarato è tutelare la sicurezza nazionale e preservare i posti di lavoro dell'industria automobilistica americana.\n\n📰 <a href=\"https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act\">The Guardian US</a> · <a href=\"https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/\">The Hill</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/us-congress-passes-bill-to-ban-chinese-car-sales-for-at-least-15-years-101797539642240.html\">Hindustan Times</a> · <a href=\"https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html\">New York Times Business</a> · <a href=\"https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1\">Financial Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 47.7,
+  "testate": 5
  }
 ]

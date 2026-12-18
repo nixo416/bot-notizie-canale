@@ -201,30 +201,15 @@
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 7,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 3,
+  "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-17T23:34:24+01:00",
-   [
-    "aver",
-    "due",
-    "giorna",
-    "imprig",
-    "irania",
-    "londra",
-    "mira",
-    "regno",
-    "spiare",
-    "unito"
-   ]
-  ],
   [
    "2026-12-18T01:34:51+01:00",
    [
@@ -254,25 +239,39 @@
     "sanzio",
     "uffici"
    ]
+  ],
+  [
+   "2026-12-18T03:44:37+01:00",
+   [
+    "15",
+    "anni",
+    "arrest",
+    "attacc",
+    "jacky",
+    "liang",
+    "metrop",
+    "ragazz",
+    "rilasc",
+    "york"
+   ]
+  ],
+  [
+   "2026-12-18T03:45:47+01:00",
+   [
+    "15",
+    "anni",
+    "auto",
+    "cinesi",
+    "congre",
+    "passa",
+    "stati",
+    "trump",
+    "uniti",
+    "vendit"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-17T02:34:50+01:00",
-   [
-    "mediat",
-    "mediaz",
-    "parti",
-    "piu",
-    "prende",
-    "putin",
-    "russia",
-    "sta",
-    "trump",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-17T04:44:11+01:00",
    [
@@ -446,6 +445,38 @@
     "russia",
     "sanzio",
     "uffici"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-18T03:44:37+01:00",
+   [
+    "15",
+    "anni",
+    "arrest",
+    "attacc",
+    "jacky",
+    "liang",
+    "metrop",
+    "ragazz",
+    "rilasc",
+    "york"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-18T03:44:43+01:00",
+   [
+    "15",
+    "anni",
+    "auto",
+    "cinesi",
+    "congre",
+    "passa",
+    "stati",
+    "trump",
+    "uniti",
+    "vendit"
    ],
    "geopolitica"
   ]

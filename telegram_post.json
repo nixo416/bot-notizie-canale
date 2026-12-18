@@ -2532,5 +2532,51 @@
   "correzioni": [],
   "punteggio": 59.9,
   "testate": 5
+ },
+ {
+  "id": "tg-1797554113-75",
+  "message_id": 75,
+  "tipo": "normale",
+  "quando": "2026-12-18T01:35:13+01:00",
+  "titolo": "Il Consiglio UE adotta nuove sanzioni contro la Russia e le proroga fino al 2029",
+  "riassunto": "Il Consiglio dell'Unione europea ha approvato il 22° pacchetto di sanzioni contro la Russia, includendo restrizioni su atleti e criptovalute. Le sanzioni economiche saranno valide fino a fine dicembre 2029.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/17/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/eu-adopts-new-russia-sanctions-package-targeting-athletes-and-crypto"
+   ],
+   [
+    "ANSA Mondo",
+    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/il-consiglio-ue-adotta-ufficialmente-le-nuove-sanzioni-alla-russia_1ce4f576-f179-46cb-a05e-eecaa42bd79e.html"
+   ]
+  ],
+  "links": [
+   "https://www.trtworld.com/article/d30d27d5792f",
+   "https://www.straitstimes.com/world/europe/eu-adopts-new-russia-sanctions-package-targeting-athletes-and-crypto",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/il-consiglio-ue-adotta-ufficialmente-le-nuove-sanzioni-alla-russia_1ce4f576-f179-46cb-a05e-eecaa42bd79e.html",
+   "https://tg24.sky.it/mondo/2026/12/17/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "22o",
+   "36",
+   "adotta",
+   "alla",
+   "consig",
+   "nuove",
+   "pacche",
+   "russia",
+   "sanzio",
+   "uffici"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺\n\n<b>Il Consiglio UE adotta nuove sanzioni contro la Russia e le proroga fino al 2029</b>\n\nIl Consiglio dell'Unione europea ha approvato il 22° pacchetto di sanzioni contro la Russia, includendo restrizioni su atleti e criptovalute. Le sanzioni economiche saranno valide fino a fine dicembre 2029.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/17/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.straitstimes.com/world/europe/eu-adopts-new-russia-sanctions-package-targeting-athletes-and-crypto\">The Straits Times</a> · <a href=\"https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/il-consiglio-ue-adotta-ufficialmente-le-nuove-sanzioni-alla-russia_1ce4f576-f179-46cb-a05e-eecaa42bd79e.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 54.6,
+  "testate": 3
  }
 ]

@@ -200,7 +200,13 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-18"
+  "giorno": "2026-12-18",
+  "openai/gpt-oss-20b": 4,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 3,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 2,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
@@ -218,25 +224,39 @@
     "spiare",
     "unito"
    ]
+  ],
+  [
+   "2026-12-18T01:34:51+01:00",
+   [
+    "concor",
+    "eisenk",
+    "florid",
+    "gadi",
+    "incont",
+    "israel",
+    "minist",
+    "nuovo",
+    "primo",
+    "trump"
+   ]
+  ],
+  [
+   "2026-12-18T01:35:12+01:00",
+   [
+    "22o",
+    "36",
+    "adotta",
+    "alla",
+    "consig",
+    "nuove",
+    "pacche",
+    "russia",
+    "sanzio",
+    "uffici"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-17T00:24:30+01:00",
-   [
-    "accord",
-    "dollar",
-    "ftc",
-    "google",
-    "lascia",
-    "miliar",
-    "modali",
-    "pagare",
-    "ricerc",
-    "scuole"
-   ],
-   "politica"
-  ],
   [
    "2026-12-17T02:34:50+01:00",
    [
@@ -394,6 +414,38 @@
     "regno",
     "spiare",
     "unito"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-18T01:34:47+01:00",
+   [
+    "concor",
+    "eisenk",
+    "florid",
+    "gadi",
+    "incont",
+    "israel",
+    "minist",
+    "nuovo",
+    "primo",
+    "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-18T01:35:01+01:00",
+   [
+    "22o",
+    "36",
+    "adotta",
+    "alla",
+    "consig",
+    "nuove",
+    "pacche",
+    "russia",
+    "sanzio",
+    "uffici"
    ],
    "geopolitica"
   ]

@@ -198,11 +198,23 @@
     "veto"
    ]
   ],
-  "2026-12-18-breaking": []
+  "2026-12-18-breaking": [
+   [
+    "almeno",
+    "bordo",
+    "contro",
+    "gommon",
+    "lamped",
+    "migran",
+    "morti",
+    "scogli",
+    "urta"
+   ]
+  ]
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 17,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
@@ -558,6 +570,21 @@
     "scimpa"
    ],
    "scienza_tech"
+  ],
+  [
+   "2026-12-18T08:34:16+01:00",
+   [
+    "almeno",
+    "bordo",
+    "contro",
+    "gommon",
+    "lamped",
+    "migran",
+    "morti",
+    "scogli",
+    "urta"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

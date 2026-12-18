@@ -1,4 +1,3 @@
-15/12 10:34 | giro | PC acceso: pubblica lui
 15/12 10:43 | giro | PC acceso: pubblica lui
 15/12 10:53 | giro | PC acceso: pubblica lui
 15/12 11:04 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 18/12 21:04 | giro | fonti 143/147 | candidate 56 (6 estere) | scartata TG2 Italia Europa del 18/12/2026 [riassunto troppo corto o incompleto] | scartata Funeral da tenere per lo chef cinese Liang Jiecai  [argomento: cronaca_locale] | scartata Luigi Mangione da condannare stasera per l'uccisio [argomento: cronaca_locale] | scartata Di fronte alla sentenza di Luigi Mangione, le voci [argomento: cronaca_locale] | scartata Bankitalia conferma: crescita del Pil 2026 all’1%  [il riassunto copia una frase della fonte: riscrivila con parole tue] | ok Zelenskyy dice Ucraina-US-Russia colloqui ad Abu D | PUBBLICATA «Il presidente ucraino Zelensky propone nuovi colloqui a Abu Dhabi dopo» | gpt-oss-120b=20 gpt-oss-20b=38 qwen3.8-27b=14 | 63 s
 18/12 21:06 | giro | fonti 141/147 | in pausa | 14 s
 18/12 21:14 | giro | fonti 144/147 | in pausa | 17 s
+18/12 21:24 | giro | fonti 142/147 | in pausa | 16 s

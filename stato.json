@@ -202,11 +202,11 @@
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 17,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -269,6 +269,36 @@
     "pubbli",
     "trump",
     "veto"
+   ]
+  ],
+  [
+   "2026-12-18T08:14:14+01:00",
+   [
+    "60",
+    "altra",
+    "bandit",
+    "centro",
+    "colpo",
+    "euro",
+    "gioiel",
+    "milano",
+    "milion",
+    "rapina"
+   ]
+  ],
+  [
+   "2026-12-18T08:14:23+01:00",
+   [
+    "batte",
+    "cuore",
+    "florid",
+    "impian",
+    "interv",
+    "mondo",
+    "pacema",
+    "primo",
+    "roger",
+    "scimpa"
    ]
   ]
  ],
@@ -496,6 +526,38 @@
     "veto"
    ],
    "politica"
+  ],
+  [
+   "2026-12-18T08:14:14+01:00",
+   [
+    "60",
+    "altra",
+    "bandit",
+    "centro",
+    "colpo",
+    "euro",
+    "gioiel",
+    "milano",
+    "milion",
+    "rapina"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-18T08:14:21+01:00",
+   [
+    "batte",
+    "cuore",
+    "florid",
+    "impian",
+    "interv",
+    "mondo",
+    "pacema",
+    "primo",
+    "roger",
+    "scimpa"
+   ],
+   "scienza_tech"
   ]
  ]
 }

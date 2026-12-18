@@ -2678,5 +2678,50 @@
   "correzioni": [],
   "punteggio": 47.7,
   "testate": 3
+ },
+ {
+  "id": "tg-1797578068-78",
+  "message_id": 78,
+  "tipo": "normale",
+  "quando": "2026-12-18T08:14:28+01:00",
+  "titolo": "Un team di medici e veterinari impianta il primo pacemaker a uno scimpanzé in Florida",
+  "riassunto": "In Florida, un team di medici e veterinari ha effettuato un intervento mini‑invasivo per impiantare un pacemaker a Roger, un esemplare di 35 anni proveniente da un laboratorio. È la prima volta che un primate riceve questo dispositivo, salvandogli la vita. L’operazione è stata descritta come unica nel suo genere e potrebbe aprire nuove prospettive per il trattamento di patologie cardiache nei primati. Roger vive attualmente in un’oasi faunistica.",
+  "fonti": [
+   [
+    "AGI Estero",
+    "https://www.agi.it/estero/news/2026-12-18/roger-primo-scimpanze-mondo-pacemaker-40486592/"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/il-cuore-di-roger-batte-di-nuovo-in-florida-il-primo-scimpanze-al-mondo-con-un-pacemaker-2f1e0e43-4086-4921-9414-bb7a0441dd2b.html"
+   ],
+   [
+    "ANSA Mondo",
+    "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/in-florida-uno-scimpanze-riceve-un-pacemaker-e-la-prima-volta_5553aa29-1362-4cc4-8d90-c3cb23b29683.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/in-florida-uno-scimpanze-riceve-un-pacemaker-e-la-prima-volta_5553aa29-1362-4cc4-8d90-c3cb23b29683.html",
+   "https://www.rainews.it/articoli/2026/12/il-cuore-di-roger-batte-di-nuovo-in-florida-il-primo-scimpanze-al-mondo-con-un-pacemaker-2f1e0e43-4086-4921-9414-bb7a0441dd2b.html",
+   "https://www.agi.it/estero/news/2026-12-18/roger-primo-scimpanze-mondo-pacemaker-40486592/"
+  ],
+  "firma": [
+   "batte",
+   "cuore",
+   "florid",
+   "impian",
+   "interv",
+   "mondo",
+   "pacema",
+   "primo",
+   "roger",
+   "scimpa"
+  ],
+  "html": "🔬 SCIENZA E TECH\n\n<b>Un team di medici e veterinari impianta il primo pacemaker a uno scimpanzé in Florida</b>\n\nIn Florida, un team di medici e veterinari ha effettuato un intervento mini‑invasivo per impiantare un pacemaker a Roger, un esemplare di 35 anni proveniente da un laboratorio. È la prima volta che un primate riceve questo dispositivo, salvandogli la vita. L’operazione è stata descritta come unica nel suo genere e potrebbe aprire nuove prospettive per il trattamento di patologie cardiache nei primati. Roger vive attualmente in un’oasi faunistica.\n\n📰 <a href=\"https://www.agi.it/estero/news/2026-12-18/roger-primo-scimpanze-mondo-pacemaker-40486592/\">AGI</a> · <a href=\"https://www.rainews.it/articoli/2026/12/il-cuore-di-roger-batte-di-nuovo-in-florida-il-primo-scimpanze-al-mondo-con-un-pacemaker-2f1e0e43-4086-4921-9414-bb7a0441dd2b.html\">Rai News</a> · <a href=\"https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/in-florida-uno-scimpanze-riceve-un-pacemaker-e-la-prima-volta_5553aa29-1362-4cc4-8d90-c3cb23b29683.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "scienza_tech",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 39.9,
+  "testate": 3
  }
 ]

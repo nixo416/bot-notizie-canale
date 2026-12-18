@@ -1,4 +1,3 @@
-15/12 13:14 | giro | PC acceso: pubblica lui
 15/12 13:24 | giro | fonti 147/147 | in pausa | 29 s
 15/12 13:34 | giro | fonti 147/147 | in pausa | 17 s
 15/12 13:36 | giro | fonti 146/147 | in pausa | 21 s
@@ -598,3 +597,4 @@
 18/12 23:13 | giro | fonti 144/147 | candidate 46 (7 estere) | ok Zaluzhnyi si dimette come ambasciatore dell'Ucrain | PUBBLICATA «L'ex comandante dell'esercito ucraino Valerii Zaluzhnyi si dimette da » | gpt-oss-120b=22 gpt-oss-20b=40 qwen3.8-27b=15 | 34 s
 18/12 23:14 | giro | fonti 144/147 | in pausa | 18 s
 18/12 23:24 | giro | fonti 143/147 | in pausa | 16 s
+18/12 23:34 | giro | fonti 143/147 | in pausa | 17 s

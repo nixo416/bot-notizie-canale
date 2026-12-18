@@ -2883,5 +2883,51 @@
   "correzioni": [],
   "punteggio": 52.4,
   "testate": 4
+ },
+ {
+  "id": "tg-1797624292-84",
+  "message_id": 84,
+  "tipo": "normale",
+  "quando": "2026-12-18T21:04:52+01:00",
+  "titolo": "Il presidente ucraino Zelensky propone nuovi colloqui a Abu Dhabi dopo Capodanno",
+  "riassunto": "Il presidente ucraino Volodymyr Zelensky ha dichiarato che Kiev mantiene la proposta di continuare i negoziati con Stati Uniti e Russia nella capitale emiratina di Abu Dhabi. Gli incontri potrebbero svolgersi dopo le festività di Capodanno, a condizione che Washington sia disposto a dialogare con Mosca.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/ucraina-zelensky-possibili-nuovi-colloqui-ad-abu-dhabi-dopo-le-feste/"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/18/8068386/"
+   ]
+  ],
+  "links": [
+   "https://www.pravda.com.ua/eng/news/2026/12/18/8068386/",
+   "https://www.italpress.com/ucraina-zelensky-possibili-nuovi-colloqui-con-usa-e-russia-ad-abu-dhabi-dopo-capodanno/",
+   "https://www.italpress.com/ucraina-zelensky-possibili-nuovi-colloqui-ad-abu-dhabi-dopo-le-feste/",
+   "https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "abu",
+   "capoda",
+   "colloq",
+   "dhabi",
+   "nuovi",
+   "possib",
+   "russia",
+   "ucrain",
+   "usa",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇺🇸\n\n<b>Il presidente ucraino Zelensky propone nuovi colloqui a Abu Dhabi dopo Capodanno</b>\n\nIl presidente ucraino Volodymyr Zelensky ha dichiarato che Kiev mantiene la proposta di continuare i negoziati con Stati Uniti e Russia nella capitale emiratina di Abu Dhabi. Gli incontri potrebbero svolgersi dopo le festività di Capodanno, a condizione che Washington sia disposto a dialogare con Mosca.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/18/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.italpress.com/ucraina-zelensky-possibili-nuovi-colloqui-ad-abu-dhabi-dopo-le-feste/\">Italpress</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/18/8068386/\">Ukrainska Pravda</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 47.0,
+  "testate": 3
  }
 ]

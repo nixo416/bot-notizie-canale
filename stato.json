@@ -250,30 +250,15 @@
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 38,
+  "openai/gpt-oss-20b": 40,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 20,
+  "openai/gpt-oss-120b": 22,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-18T18:54:23+01:00",
-   [
-    "accett",
-    "buona",
-    "cessat",
-    "divent",
-    "fuoco",
-    "natale",
-    "opport",
-    "perman",
-    "tregua",
-    "zelens"
-   ]
-  ],
   [
    "2026-12-18T21:04:15+01:00",
    [
@@ -361,6 +346,21 @@
     "russia",
     "ucrain",
     "usa",
+    "zelens"
+   ]
+  ],
+  [
+   "2026-12-18T23:13:12+01:00",
+   [
+    "ambasc",
+    "consid",
+    "dell",
+    "dimett",
+    "regno",
+    "rivale",
+    "ucrain",
+    "unito",
+    "zaluzh",
     "zelens"
    ]
   ]
@@ -793,6 +793,22 @@
     "russia",
     "ucrain",
     "usa",
+    "zelens"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-18T23:13:03+01:00",
+   [
+    "ambasc",
+    "consid",
+    "dell",
+    "dimett",
+    "regno",
+    "rivale",
+    "ucrain",
+    "unito",
+    "zaluzh",
     "zelens"
    ],
    "geopolitica"

@@ -2929,5 +2929,66 @@
   "correzioni": [],
   "punteggio": 47.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1797631993-85",
+  "message_id": 85,
+  "tipo": "normale",
+  "quando": "2026-12-18T23:13:13+01:00",
+  "titolo": "L'ex comandante dell'esercito ucraino Valerii Zaluzhnyi si dimette da ambasciatore a Londra",
+  "riassunto": "Valerii Zaluzhnyi, ex comandante in capo dell'esercito ucraino, è stato nominato ambasciatore nel Regno Unito a maggio 2024. Ha chiesto di rassegnare le dimissioni dalla carica, ma la sua lettera non è ancora pervenuta all'Ufficio del Presidente. Il presidente Zelenskyy deve valutare e approvare la sua dimissione prima di renderla definitiva.",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/18/8068421/"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
+   ],
+   [
+    "Financial Times",
+    "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/zelensky-rival-steps-down-as-ambassador-to-uk"
+   ]
+  ],
+  "links": [
+   "https://www.pravda.com.ua/eng/news/2026/12/18/8068421/",
+   "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_ef0bfdf7-5c17-407e-aa38-2caa2ad7ad67.html",
+   "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+   "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html",
+   "https://www.straitstimes.com/world/europe/zelensky-rival-steps-down-as-ambassador-to-uk"
+  ],
+  "firma": [
+   "ambasc",
+   "consid",
+   "dell",
+   "dimett",
+   "regno",
+   "rivale",
+   "ucrain",
+   "unito",
+   "zaluzh",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇬🇧\n\n<b>L'ex comandante dell'esercito ucraino Valerii Zaluzhnyi si dimette da ambasciatore a Londra</b>\n\nValerii Zaluzhnyi, ex comandante in capo dell'esercito ucraino, è stato nominato ambasciatore nel Regno Unito a maggio 2024. Ha chiesto di rassegnare le dimissioni dalla carica, ma la sua lettera non è ancora pervenuta all'Ufficio del Presidente. Il presidente Zelenskyy deve valutare e approvare la sua dimissione prima di renderla definitiva.\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html\">ANSA</a> · <a href=\"https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html\">Le Monde</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/18/8068421/\">Ukrainska Pravda</a> · <a href=\"https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/\">Kyiv Independent</a> · <a href=\"https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1\">Financial Times</a> · <a href=\"https://www.straitstimes.com/world/europe/zelensky-rival-steps-down-as-ambassador-to-uk\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 65.0,
+  "testate": 6
  }
 ]

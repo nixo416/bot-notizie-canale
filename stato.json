@@ -221,12 +221,24 @@
     "quest",
     "terza",
     "vittim"
+   ],
+   [
+    "27enne",
+    "accolt",
+    "aggred",
+    "all",
+    "conosc",
+    "milane",
+    "milano",
+    "ragazz",
+    "uccide",
+    "univer"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 25,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
@@ -583,6 +595,22 @@
     "zelens"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-18T13:04:35+01:00",
+   [
+    "27enne",
+    "accolt",
+    "aggred",
+    "all",
+    "conosc",
+    "milane",
+    "milano",
+    "ragazz",
+    "uccide",
+    "univer"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

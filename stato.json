@@ -233,12 +233,24 @@
     "ragazz",
     "uccide",
     "univer"
+   ],
+   [
+    "52",
+    "52enne",
+    "aggred",
+    "anni",
+    "attacc",
+    "donna",
+    "famigl",
+    "latina",
+    "muore",
+    "pitbul"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-18",
-  "openai/gpt-oss-20b": 25,
+  "openai/gpt-oss-20b": 26,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
@@ -609,6 +621,22 @@
     "ragazz",
     "uccide",
     "univer"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-18T14:13:32+01:00",
+   [
+    "52",
+    "52enne",
+    "aggred",
+    "anni",
+    "attacc",
+    "donna",
+    "famigl",
+    "latina",
+    "muore",
+    "pitbul"
    ],
    "cronaca_locale"
   ]

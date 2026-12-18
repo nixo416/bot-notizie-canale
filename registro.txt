@@ -1,4 +1,3 @@
-15/12 01:04 | giro | fonti 147/147 | in pausa | 15 s
 15/12 01:15 | giro | fonti 147/147 | candidate 49 (5 estere) | ok G20, Trump: «India e Usa vicine ad accordo commerc | PUBBLICATA «Trump e Modi firmano un accordo commerciale USA‑India al G20 di Miami» | gpt-oss-120b=1 gpt-oss-20b=2 qwen3.8-27b=2 | 87 s
 15/12 01:24 | giro | fonti 147/147 | in pausa | 16 s
 15/12 01:34 | giro | fonti 146/147 | in pausa | 16 s
@@ -598,3 +597,4 @@
 18/12 12:43 | giro | fonti 146/147 | in pausa | 15 s
 18/12 12:54 | giro | fonti 147/147 | in pausa | 18 s
 18/12 13:04 | giro | fonti 147/147 | ultim'ora scartata [argomento: cronaca_locale] | in pausa | gpt-oss-20b=25 | 16 s
+18/12 13:14 | giro | fonti 147/147 | in pausa | 18 s

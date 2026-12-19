@@ -231,12 +231,24 @@
     "parten",
     "piante",
     "recupe"
+   ],
+   [
+    "albani",
+    "arrest",
+    "arte",
+    "distru",
+    "entra",
+    "opere",
+    "roma",
+    "statue",
+    "torlon",
+    "villa"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 22,
+  "openai/gpt-oss-20b": 23,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
@@ -292,22 +304,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-18T18:54:20+01:00",
-   [
-    "accett",
-    "buona",
-    "cessat",
-    "divent",
-    "fuoco",
-    "natale",
-    "opport",
-    "perman",
-    "tregua",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-18T21:04:08+01:00",
    [
@@ -657,6 +653,22 @@
     "tensio"
    ],
    "politica"
+  ],
+  [
+   "2026-12-19T19:04:20+01:00",
+   [
+    "albani",
+    "arrest",
+    "arte",
+    "distru",
+    "entra",
+    "opere",
+    "roma",
+    "statue",
+    "torlon",
+    "villa"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

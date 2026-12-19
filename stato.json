@@ -175,100 +175,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-19"
+  "giorno": "2026-12-19",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-18T21:04:15+01:00",
-   [
-    "12",
-    "18",
-    "2026",
-    "dicemb",
-    "eat",
-    "econom",
-    "europa",
-    "italia",
-    "parade",
-    "tg2"
-   ]
-  ],
-  [
-   "2026-12-18T21:04:15+01:00",
-   [
-    "chef",
-    "cinese",
-    "fatalm",
-    "funera",
-    "jacky",
-    "liang",
-    "metrop",
-    "picchi",
-    "tenuto",
-    "york"
-   ]
-  ],
-  [
-   "2026-12-18T21:04:22+01:00",
-   [
-    "attesa",
-    "caso",
-    "ceo",
-    "condan",
-    "federa",
-    "luigi",
-    "mangio",
-    "senten",
-    "tribun",
-    "united"
-   ]
-  ],
-  [
-   "2026-12-18T21:04:29+01:00",
-   [
-    "aggior",
-    "alla",
-    "brian",
-    "condan",
-    "dichia",
-    "famigl",
-    "luigi",
-    "mangio",
-    "senten",
-    "thomps"
-   ]
-  ],
-  [
-   "2026-12-18T21:04:43+01:00",
-   [
-    "2026",
-    "2027",
-    "all",
-    "attesa",
-    "bankit",
-    "confer",
-    "cresci",
-    "inflaz",
-    "pil",
-    "stime"
-   ]
-  ],
-  [
-   "2026-12-18T21:04:51+01:00",
-   [
-    "abu",
-    "capoda",
-    "colloq",
-    "dhabi",
-    "nuovi",
-    "possib",
-    "russia",
-    "ucrain",
-    "usa",
-    "zelens"
-   ]
-  ],
   [
    "2026-12-18T23:13:12+01:00",
    [
@@ -283,25 +199,24 @@
     "zaluzh",
     "zelens"
    ]
+  ],
+  [
+   "2026-12-19T01:14:34+01:00",
+   [
+    "anno",
+    "corea",
+    "dice",
+    "incont",
+    "jong",
+    "kim",
+    "nord",
+    "prossi",
+    "sara",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-17T23:34:14+01:00",
-   [
-    "aver",
-    "due",
-    "giorna",
-    "imprig",
-    "irania",
-    "londra",
-    "mira",
-    "regno",
-    "spiare",
-    "unito"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-18T01:34:47+01:00",
    [
@@ -730,6 +645,22 @@
     "unito",
     "zaluzh",
     "zelens"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-19T01:14:31+01:00",
+   [
+    "anno",
+    "corea",
+    "dice",
+    "incont",
+    "jong",
+    "kim",
+    "nord",
+    "prossi",
+    "sara",
+    "trump"
    ],
    "geopolitica"
   ]

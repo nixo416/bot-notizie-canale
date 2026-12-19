@@ -2990,5 +2990,68 @@
   "correzioni": [],
   "punteggio": 65.0,
   "testate": 6
+ },
+ {
+  "id": "tg-1797639278-86",
+  "message_id": 86,
+  "tipo": "normale",
+  "quando": "2026-12-19T01:14:38+01:00",
+  "titolo": "Il presidente Trump annuncia un incontro con Kim Jong-un per il prossimo anno",
+  "riassunto": "Venerdì 18 dicembre, il presidente degli Stati Uniti Donald Trump ha affermato davanti al presidente sudcoreano Lee Jae‑myung che intende organizzare un incontro con Kim Jong‑un nel corso del prossimo anno. Trump ha sottolineato di avere un \"rapporto molto buono\" con il leader nordcoreano e ha definito l'eventuale incontro \"positivo\".",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_d5ec16f3-408f-4a66-9e98-20ac4cda2d99.html"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/trump-anticipates-meeting-with-kim-jong-un-next-year-touts-their-very-good-relationship-101797631670675.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_d5ec16f3-408f-4a66-9e98-20ac4cda2d99.html",
+   "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_ab9fcabf-09ac-4088-bd5e-449351589a1b.html",
+   "https://www.straitstimes.com/world/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year",
+   "https://www.straitstimes.com/world/united-states/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year",
+   "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year",
+   "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+   "https://www.trtworld.com/article/c88abc0b00bf",
+   "https://www.hindustantimes.com/world-news/us-news/trump-anticipates-meeting-with-kim-jong-un-next-year-touts-their-very-good-relationship-101797631670675.html",
+   "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml"
+  ],
+  "firma": [
+   "anno",
+   "corea",
+   "dice",
+   "incont",
+   "jong",
+   "kim",
+   "nord",
+   "prossi",
+   "sara",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇰🇷\n\n<b>Il presidente Trump annuncia un incontro con Kim Jong-un per il prossimo anno</b>\n\nVenerdì 18 dicembre, il presidente degli Stati Uniti Donald Trump ha affermato davanti al presidente sudcoreano Lee Jae‑myung che intende organizzare un incontro con Kim Jong‑un nel corso del prossimo anno. Trump ha sottolineato di avere un \"rapporto molto buono\" con il leader nordcoreano e ha definito l'eventuale incontro \"positivo\".\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_d5ec16f3-408f-4a66-9e98-20ac4cda2d99.html\">ANSA</a> · <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year\">South China Morning Post</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year\">Bloomberg Politics</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/trump-anticipates-meeting-with-kim-jong-un-next-year-touts-their-very-good-relationship-101797631670675.html\">Hindustan Times</a> · <a href=\"https://www.straitstimes.com/world/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 73.7,
+  "testate": 6
  }
 ]

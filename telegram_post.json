@@ -3354,5 +3354,52 @@
   "correzioni": [],
   "punteggio": 59.3,
   "testate": 5
+ },
+ {
+  "id": "tg-1797701075-94",
+  "message_id": 94,
+  "tipo": "normale",
+  "quando": "2026-12-19T18:24:35+01:00",
+  "titolo": "Il ministro dell'Interno francese critica gli organizzatori e denuncia 370 arresti",
+  "riassunto": "A Parigi il corteo contro il carovita è stato vietato; il ministro dell'Interno ha criticato il tono insurrezionale degli organizzatori. In tutta la Francia sono intervenuti 70.000 agenti e sono stati fermati 370 manifestanti, mentre i negozianti proteggono le vetrine con pannelli di legno.",
+  "fonti": [
+   [
+    "Rai News Esteri",
+    "https://www.rainews.it/articoli/2026/12/francia-schierati-70000-agenti-per-evitare-un-nuovo-17-ottobre-a-parigi-corteo-vietato-6c37e752-169f-4cf3-8ba0-7a7462bb5df5.html"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/francia-proteste-gilet-gialli-carovita_120315273-202602k.shtml"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/esteri/francia-tensioni-tra-manifestanti-e-polizia-ai-cortei-contro-il-carovita-sju4mpz7"
+   ]
+  ],
+  "links": [
+   "https://www.quotidiano.net/video/esteri/proteste-contro-carovita-in-francia-schierati-70mila-agenti-ayprdd0l",
+   "https://www.quotidiano.net/video/esteri/in-francia-protesta-contro-il-carovita-tensioni-nelle-piazze-allzl7dd",
+   "https://www.quotidiano.net/video/esteri/francia-tensioni-tra-manifestanti-e-polizia-ai-cortei-contro-il-carovita-sju4mpz7",
+   "https://www.rainews.it/articoli/2026/12/francia-schierati-70000-agenti-per-evitare-un-nuovo-17-ottobre-a-parigi-corteo-vietato-6c37e752-169f-4cf3-8ba0-7a7462bb5df5.html",
+   "https://www.tgcom24.mediaset.it/mondo/francia-proteste-gilet-gialli-carovita_120315273-202602k.shtml"
+  ],
+  "firma": [
+   "370",
+   "agenti",
+   "carovi",
+   "contro",
+   "cortei",
+   "fermat",
+   "franci",
+   "protes",
+   "schier",
+   "tensio"
+  ],
+  "html": "🏛️ POLITICA 🇫🇷\n\n<b>Il ministro dell'Interno francese critica gli organizzatori e denuncia 370 arresti</b>\n\nA Parigi il corteo contro il carovita è stato vietato; il ministro dell'Interno ha criticato il tono insurrezionale degli organizzatori. In tutta la Francia sono intervenuti 70.000 agenti e sono stati fermati 370 manifestanti, mentre i negozianti proteggono le vetrine con pannelli di legno.\n\n📰 <a href=\"https://www.rainews.it/articoli/2026/12/francia-schierati-70000-agenti-per-evitare-un-nuovo-17-ottobre-a-parigi-corteo-vietato-6c37e752-169f-4cf3-8ba0-7a7462bb5df5.html\">Rai News</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/francia-proteste-gilet-gialli-carovita_120315273-202602k.shtml\">TGCom24</a> · <a href=\"https://www.quotidiano.net/video/esteri/francia-tensioni-tra-manifestanti-e-polizia-ai-cortei-contro-il-carovita-sju4mpz7\">QN Quotidiano.net</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.3,
+  "testate": 3
  }
 ]

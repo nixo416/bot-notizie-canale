@@ -236,11 +236,11 @@
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 19,
+  "openai/gpt-oss-20b": 22,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -258,6 +258,36 @@
     "nero",
     "romani",
     "russia"
+   ]
+  ],
+  [
+   "2026-12-19T18:24:19+01:00",
+   [
+    "16enne",
+    "accusa",
+    "banda",
+    "carcer",
+    "compor",
+    "comuni",
+    "minica",
+    "roma",
+    "trasfe",
+    "violen"
+   ]
+  ],
+  [
+   "2026-12-19T18:24:34+01:00",
+   [
+    "370",
+    "agenti",
+    "carovi",
+    "contro",
+    "cortei",
+    "fermat",
+    "franci",
+    "protes",
+    "schier",
+    "tensio"
    ]
   ]
  ],
@@ -595,6 +625,38 @@
     "russia"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-19T18:24:19+01:00",
+   [
+    "16enne",
+    "accusa",
+    "banda",
+    "carcer",
+    "compor",
+    "comuni",
+    "minica",
+    "roma",
+    "trasfe",
+    "violen"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-19T18:24:25+01:00",
+   [
+    "370",
+    "agenti",
+    "carovi",
+    "contro",
+    "cortei",
+    "fermat",
+    "franci",
+    "protes",
+    "schier",
+    "tensio"
+   ],
+   "politica"
   ]
  ]
 }

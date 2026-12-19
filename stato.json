@@ -219,16 +219,28 @@
     "piccol",
     "ucciso",
     "walter"
+   ],
+   [
+    "19",
+    "alfabe",
+    "altri",
+    "annull",
+    "corpi",
+    "lamped",
+    "naufra",
+    "parten",
+    "piante",
+    "recupe"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 17,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 5,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -566,6 +578,22 @@
     "walter"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-19T15:34:16+01:00",
+   [
+    "19",
+    "alfabe",
+    "altri",
+    "annull",
+    "corpi",
+    "lamped",
+    "naufra",
+    "parten",
+    "piante",
+    "recupe"
+   ],
+   "grande_fatto"
   ]
  ]
 }

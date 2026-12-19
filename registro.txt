@@ -1,4 +1,3 @@
-16/12 08:31 | giro | fonti 147/147 | in pausa | 14 s
 16/12 08:34 | giro | fonti 147/147 | in pausa | 15 s
 16/12 08:44 | giro | fonti 147/147 | in pausa | 20 s
 16/12 08:54 | giro | fonti 147/147 | candidate 16 (4 estere) | scartata L'India conferma 18 morti dopo l'esplosione nella  [argomento: cronaca_locale] | ok Burnham per finanziare la BBC con £ 150 tasse per  | PUBBLICATA «Il primo ministro Andy Burnham annuncia tassa annuale di £150 per tutt» | gpt-oss-120b=4 gpt-oss-20b=10 qwen3.8-27b=6 | 30 s
@@ -598,3 +597,4 @@
 19/12 16:44 | giro | fonti 141/147 | in pausa | 15 s
 19/12 16:54 | giro | fonti 143/147 | in pausa | 17 s
 19/12 17:06 | giro | fonti 143/147 | in pausa | 17 s
+19/12 17:14 | giro | fonti 142/147 | in pausa | 23 s

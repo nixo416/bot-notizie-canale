@@ -255,12 +255,24 @@
     "senza",
     "trovat",
     "vita"
+   ],
+   [
+    "alla",
+    "ascolt",
+    "beneve",
+    "casa",
+    "donna",
+    "indaga",
+    "marito",
+    "morta",
+    "omicid",
+    "trovat"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 28,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
@@ -744,6 +756,22 @@
     "studio"
    ],
    "scienza_tech"
+  ],
+  [
+   "2026-12-19T20:54:23+01:00",
+   [
+    "alla",
+    "ascolt",
+    "beneve",
+    "casa",
+    "donna",
+    "indaga",
+    "marito",
+    "morta",
+    "omicid",
+    "trovat"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

@@ -3171,5 +3171,68 @@
   "correzioni": [],
   "punteggio": 70.9,
   "testate": 7
+ },
+ {
+  "id": "tg-1797662680-89",
+  "message_id": 89,
+  "tipo": "normale",
+  "quando": "2026-12-19T07:44:40+01:00",
+  "titolo": "Il Segretario di Stato Rubio avvia le espulsioni dei rifugiati somali senza permesso di soggiorno",
+  "riassunto": "Il Segretario di Stato Marco Rubio ha stabilito che migliaia di rifugiati somali negli USA, privi di green card, possono essere rimossi. La decisione, comunicata dal Dipartimento di Stato, prevede l’avvio di operazioni di deportazione da parte del DHS. Le autorità affermano che questi rifugiati rappresentano una seria minaccia per la sicurezza e per la politica estera americana. Si stima che circa 4.400 persone siano interessate.",
+  "fonti": [
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/esteri/2026/12/19/news/usa_rifugiati_somali_rubio-425809314/"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/somali-refugees-without-permanent-resident-status-face-deportation"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html"
+   ]
+  ],
+  "links": [
+   "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
+   "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
+   "https://www.trtworld.com/article/30dd00868d43",
+   "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+   "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+   "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+   "https://www.middleeasteye.net/live-blog/live-blog-update/somali-refugees-without-permanent-resident-status-face-deportation",
+   "https://www.repubblica.it/esteri/2026/12/19/news/usa_rifugiati_somali_rubio-425809314/",
+   "https://www.repubblica.it/esteri/2026/12/19/news/usa_rifugiati_somali_rubio-425809314/?rss"
+  ],
+  "firma": [
+   "deport",
+   "perman",
+   "reside",
+   "rifugi",
+   "rubio",
+   "senza",
+   "somali",
+   "stati",
+   "status",
+   "uniti"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇸🇴\n\n<b>Il Segretario di Stato Rubio avvia le espulsioni dei rifugiati somali senza permesso di soggiorno</b>\n\nIl Segretario di Stato Marco Rubio ha stabilito che migliaia di rifugiati somali negli USA, privi di green card, possono essere rimossi. La decisione, comunicata dal Dipartimento di Stato, prevede l’avvio di operazioni di deportazione da parte del DHS. Le autorità affermano che questi rifugiati rappresentano una seria minaccia per la sicurezza e per la politica estera americana. Si stima che circa 4.400 persone siano interessate.\n\n📰 <a href=\"https://www.repubblica.it/esteri/2026/12/19/news/usa_rifugiati_somali_rubio-425809314/\">la Repubblica</a> · <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/somali-refugees-without-permanent-resident-status-face-deportation\">Middle East Eye</a> · <a href=\"https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html\">Le Monde</a> · <a href=\"https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us\">The Straits Times</a> · <a href=\"https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/\">CBS News</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 63.0,
+  "testate": 6
  }
 ]

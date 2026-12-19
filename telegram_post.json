@@ -3451,5 +3451,50 @@
   "correzioni": [],
   "punteggio": 54.2,
   "testate": 4
+ },
+ {
+  "id": "tg-1797716166-96",
+  "message_id": 96,
+  "tipo": "normale",
+  "quando": "2026-12-19T22:36:06+01:00",
+  "titolo": "Il Papa Leone XIV incontra in udienza privata il re emerito Juan Carlos I",
+  "riassunto": "Sabato 19 dicembre il Papa Leone XIV ha incontrato in Vaticano il re emerito spagnolo Juan Carlos I. Si tratta del primo colloquio del monarca con un pontefice dalla sua abdicazione nel 2014. L’incontro è durato poco più di un’ora e non è stato inserito nell’agenda pubblica del Vaticano.",
+  "fonti": [
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/19/leone-xiv-riceve-juan-carlos-i-in-vaticano-primo-incontro-con-un-papa-dal-2014"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/esteri/il-papa-incontra-juan-carlos-i-il-mistero-delludienza-privata-al-re-emerito-di-spagna-gc3u6i4o"
+   ],
+   [
+    "El Mundo",
+    "https://www.elmundo.es/espana/2026/12/19/6b26b354e4d4d8657c8b45b4.html"
+   ]
+  ],
+  "links": [
+   "https://it.euronews.com/2026/12/19/leone-xiv-riceve-juan-carlos-i-in-vaticano-primo-incontro-con-un-papa-dal-2014",
+   "https://www.elmundo.es/espana/2026/12/19/6b26b354e4d4d8657c8b45b4.html",
+   "https://www.quotidiano.net/esteri/il-papa-incontra-juan-carlos-i-il-mistero-delludienza-privata-al-re-emerito-di-spagna-gc3u6i4o"
+  ],
+  "firma": [
+   "carlos",
+   "emerit",
+   "incont",
+   "juan",
+   "leone",
+   "papa",
+   "privat",
+   "udienz",
+   "vatica",
+   "xiv"
+  ],
+  "html": "🌍 GEOPOLITICA 🇪🇸\n\n<b>Il Papa Leone XIV incontra in udienza privata il re emerito Juan Carlos I</b>\n\nSabato 19 dicembre il Papa Leone XIV ha incontrato in Vaticano il re emerito spagnolo Juan Carlos I. Si tratta del primo colloquio del monarca con un pontefice dalla sua abdicazione nel 2014. L’incontro è durato poco più di un’ora e non è stato inserito nell’agenda pubblica del Vaticano.\n\n📰 <a href=\"https://it.euronews.com/2026/12/19/leone-xiv-riceve-juan-carlos-i-in-vaticano-primo-incontro-con-un-papa-dal-2014\">Euronews</a> · <a href=\"https://www.quotidiano.net/esteri/il-papa-incontra-juan-carlos-i-il-mistero-delludienza-privata-al-re-emerito-di-spagna-gc3u6i4o\">QN Quotidiano.net</a> · <a href=\"https://www.elmundo.es/espana/2026/12/19/6b26b354e4d4d8657c8b45b4.html\">El Mundo</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.3,
+  "testate": 3
  }
 ]

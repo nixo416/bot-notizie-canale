@@ -195,12 +195,24 @@
     "strasb",
     "tre",
     "vicino"
+   ],
+   [
+    "64",
+    "67",
+    "abitaz",
+    "anni",
+    "appart",
+    "incend",
+    "livorn",
+    "marito",
+    "moglie",
+    "morti"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 100,
@@ -241,86 +253,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-18T12:34:26+01:00",
-   [
-    "33",
-    "freddo",
-    "gaza",
-    "invern",
-    "morta",
-    "muore",
-    "neonat",
-    "quest",
-    "terza",
-    "vittim"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-18T12:34:33+01:00",
-   [
-    "accett",
-    "condan",
-    "dice",
-    "dutert",
-    "filipp",
-    "impeac",
-    "ousted",
-    "philip",
-    "presid",
-    "sara"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-18T12:34:46+01:00",
-   [
-    "19",
-    "almeno",
-    "ande",
-    "diapos",
-    "forti",
-    "morti",
-    "person",
-    "peru",
-    "peruvi",
-    "uccide"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-18T12:34:53+01:00",
-   [
-    "alle",
-    "chiama",
-    "nega",
-    "piu",
-    "politi",
-    "rispon",
-    "rubio",
-    "smesso",
-    "ucrain",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-18T13:04:35+01:00",
-   [
-    "27enne",
-    "accolt",
-    "aggred",
-    "all",
-    "conosc",
-    "milane",
-    "milano",
-    "ragazz",
-    "uccide",
-    "univer"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-18T14:13:32+01:00",
    [
@@ -638,6 +570,22 @@
     "solo"
    ],
    "politica"
+  ],
+  [
+   "2026-12-19T13:24:36+01:00",
+   [
+    "64",
+    "67",
+    "abitaz",
+    "anni",
+    "appart",
+    "incend",
+    "livorn",
+    "marito",
+    "moglie",
+    "morti"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

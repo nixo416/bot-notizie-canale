@@ -3298,5 +3298,61 @@
   "correzioni": [],
   "punteggio": 45.8,
   "testate": 6
+ },
+ {
+  "id": "tg-1797693270-93",
+  "message_id": 93,
+  "tipo": "normale",
+  "quando": "2026-12-19T16:14:30+01:00",
+  "titolo": "Il presidente rumeno accusa la Russia di attacchi con droni a tre navi nel Mar Nero",
+  "riassunto": "Il presidente della Romania, Nicușor Sur, ha dichiarato che la Russia è responsabile di attacchi con droni contro tre navi mercantili nel Mar Nero, avvenuti venerdì. Una delle imbarcazioni è stata colpita al punto di prendere fuoco. L'Unione europea ha condannato fermamente gli episodi, definendoli una grave minaccia alla sicurezza marittima. Il Consiglio europeo, rappresentato dal presidente António Costa, ha anch'esso condannato le azioni ritenute pericolose per la navigazione.",
+  "fonti": [
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/ucraina-romania-accusa-russia-attacchi-droni-mar-nero_1p384DN4w0IvulHbXtjHE0"
+   ],
+   [
+    "France 24 FR",
+    "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne"
+   ],
+   [
+    "Euronews",
+    "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea"
+   ],
+   [
+    "Euractiv",
+    "https://www.rapporteur.com/news/romania-accuses-russia-over-black-sea-drone-attacks-on-ships/"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea"
+   ]
+  ],
+  "links": [
+   "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+   "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea",
+   "https://www.rapporteur.com/news/romania-accuses-russia-over-black-sea-drone-attacks-on-ships/",
+   "https://www.adnkronos.com/internazionale/esteri/ucraina-romania-accusa-russia-attacchi-droni-mar-nero_1p384DN4w0IvulHbXtjHE0",
+   "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+   "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne"
+  ],
+  "firma": [
+   "accusa",
+   "attacc",
+   "condan",
+   "dell",
+   "droni",
+   "incolp",
+   "mar",
+   "nero",
+   "romani",
+   "russia"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺\n\n<b>Il presidente rumeno accusa la Russia di attacchi con droni a tre navi nel Mar Nero</b>\n\nIl presidente della Romania, Nicușor Sur, ha dichiarato che la Russia è responsabile di attacchi con droni contro tre navi mercantili nel Mar Nero, avvenuti venerdì. Una delle imbarcazioni è stata colpita al punto di prendere fuoco. L'Unione europea ha condannato fermamente gli episodi, definendoli una grave minaccia alla sicurezza marittima. Il Consiglio europeo, rappresentato dal presidente António Costa, ha anch'esso condannato le azioni ritenute pericolose per la navigazione.\n\n📰 <a href=\"https://www.adnkronos.com/internazionale/esteri/ucraina-romania-accusa-russia-attacchi-droni-mar-nero_1p384DN4w0IvulHbXtjHE0\">Adnkronos</a> · <a href=\"https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne\">France 24 FR</a> · <a href=\"https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea\">Euronews</a> · <a href=\"https://www.rapporteur.com/news/romania-accuses-russia-over-black-sea-drone-attacks-on-ships/\">Euractiv</a> · <a href=\"https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 59.3,
+  "testate": 5
  }
 ]

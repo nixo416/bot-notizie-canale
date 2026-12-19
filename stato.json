@@ -236,43 +236,28 @@
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 17,
+  "openai/gpt-oss-20b": 19,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-19T12:04:30+01:00",
+   "2026-12-19T16:14:25+01:00",
    [
-    "abiti",
-    "annull",
-    "antepr",
-    "cina",
-    "costum",
-    "dalai",
-    "dune",
-    "ispira",
-    "lama",
-    "parte"
-   ]
-  ],
-  [
-   "2026-12-19T12:04:40+01:00",
-   [
-    "abusi",
-    "altri",
-    "condon",
-    "finser",
-    "meloni",
-    "nessun",
-    "nuovi",
-    "ordine",
-    "sanato",
-    "solo"
+    "accusa",
+    "attacc",
+    "condan",
+    "dell",
+    "droni",
+    "incolp",
+    "mar",
+    "nero",
+    "romani",
+    "russia"
    ]
   ]
  ],
@@ -594,6 +579,22 @@
     "recupe"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-19T16:14:23+01:00",
+   [
+    "accusa",
+    "attacc",
+    "condan",
+    "dell",
+    "droni",
+    "incolp",
+    "mar",
+    "nero",
+    "romani",
+    "russia"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -176,30 +176,15 @@
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 7,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 3,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-19T01:14:34+01:00",
-   [
-    "anno",
-    "corea",
-    "dice",
-    "incont",
-    "jong",
-    "kim",
-    "nord",
-    "prossi",
-    "sara",
-    "trump"
-   ]
-  ],
   [
    "2026-12-19T03:26:40+01:00",
    [
@@ -214,41 +199,39 @@
     "piano",
     "signor"
    ]
+  ],
+  [
+   "2026-12-19T05:34:11+01:00",
+   [
+    "35",
+    "anni",
+    "carcer",
+    "ceo",
+    "condan",
+    "luigi",
+    "mangio",
+    "omicid",
+    "sanita",
+    "united"
+   ]
+  ],
+  [
+   "2026-12-19T05:34:20+01:00",
+   [
+    "47",
+    "aggiun",
+    "aziend",
+    "blackl",
+    "commer",
+    "cui",
+    "megasp",
+    "nvidia",
+    "scanda",
+    "unita"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-18T03:44:37+01:00",
-   [
-    "15",
-    "anni",
-    "arrest",
-    "attacc",
-    "jacky",
-    "liang",
-    "metrop",
-    "ragazz",
-    "rilasc",
-    "york"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-18T03:44:43+01:00",
-   [
-    "15",
-    "anni",
-    "auto",
-    "cinesi",
-    "congre",
-    "passa",
-    "stati",
-    "trump",
-    "uniti",
-    "vendit"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-18T05:54:09+01:00",
    [
@@ -647,6 +630,38 @@
     "signor"
    ],
    "politica"
+  ],
+  [
+   "2026-12-19T05:34:11+01:00",
+   [
+    "35",
+    "anni",
+    "carcer",
+    "ceo",
+    "condan",
+    "luigi",
+    "mangio",
+    "omicid",
+    "sanita",
+    "united"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-19T05:34:18+01:00",
+   [
+    "47",
+    "aggiun",
+    "aziend",
+    "blackl",
+    "commer",
+    "cui",
+    "megasp",
+    "nvidia",
+    "scanda",
+    "unita"
+   ],
+   "geopolitica"
   ]
  ]
 }

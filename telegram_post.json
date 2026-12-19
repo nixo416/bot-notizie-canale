@@ -3108,5 +3108,68 @@
   "correzioni": [],
   "punteggio": 56.7,
   "testate": 5
+ },
+ {
+  "id": "tg-1797654865-88",
+  "message_id": 88,
+  "tipo": "normale",
+  "quando": "2026-12-19T05:34:25+01:00",
+  "titolo": "Il Dipartimento del Commercio USA inserisce Megaspeed Indonesia nella blacklist commerciale",
+  "riassunto": "Venerdì 18 dicembre l'amministrazione Trump, tramite il Dipartimento del Commercio, ha aggiunto 47 entità alla lista delle restrizioni commerciali, tra cui Megaspeed International Indonesia, unità indonesiana della società di cloud singaporiana Megaspeed. L'inclusione è avvenuta per preoccupazioni di sicurezza nazionale e per il rischio di deviazione di chip verso la Cina, legate allo scandalo Nvidia. La decisione fa parte di una più ampia campagna contro lo smuggling di tecnologie avanzate.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436"
+   ],
+   [
+    "New York Times Business",
+    "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-101797617042416.html"
+   ]
+  ],
+  "links": [
+   "https://www.hindustantimes.com/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-101797617042416.html",
+   "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+   "https://www.straitstimes.com/world/united-states/trump-administration-blacklists-megaspeed-unit-in-wake-of-nvidia-chips-scandal",
+   "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
+   "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+   "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436",
+   "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+   "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
+   "https://www.straitstimes.com/world/united-states/us-adds-dozens-of-companies-to-trade-blacklist"
+  ],
+  "firma": [
+   "47",
+   "aggiun",
+   "aziend",
+   "blackl",
+   "commer",
+   "cui",
+   "megasp",
+   "nvidia",
+   "scanda",
+   "unita"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇮🇩\n\n<b>Il Dipartimento del Commercio USA inserisce Megaspeed Indonesia nella blacklist commerciale</b>\n\nVenerdì 18 dicembre l'amministrazione Trump, tramite il Dipartimento del Commercio, ha aggiunto 47 entità alla lista delle restrizioni commerciali, tra cui Megaspeed International Indonesia, unità indonesiana della società di cloud singaporiana Megaspeed. L'inclusione è avvenuta per preoccupazioni di sicurezza nazionale e per il rischio di deviazione di chip verso la Cina, legate allo scandalo Nvidia. La decisione fa parte di una più ampia campagna contro lo smuggling di tecnologie avanzate.\n\n📰 <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit\">South China Morning Post</a> · <a href=\"https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/\">The Hill</a> · <a href=\"https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436\">Channel NewsAsia</a> · <a href=\"https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html\">New York Times Business</a> · <a href=\"https://www.hindustantimes.com/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-101797617042416.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 70.9,
+  "testate": 7
  }
 ]

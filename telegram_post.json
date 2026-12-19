@@ -3053,5 +3053,60 @@
   "correzioni": [],
   "punteggio": 73.7,
   "testate": 6
+ },
+ {
+  "id": "tg-1797647201-87",
+  "message_id": 87,
+  "tipo": "normale",
+  "quando": "2026-12-19T03:26:41+01:00",
+  "titolo": "Il primo ministro Andy Burnham difende il piano di abolire i Lords contro le preoccupazioni del re",
+  "riassunto": "Venerdì 18 dicembre il primo ministro britannico Andy Burnham ha dichiarato che non esiste una rottura con il re Carlo riguardo al suo progetto di riforma costituzionale. Il piano prevede di sopprimere la Camera dei Lord, attualmente non eletta, e di creare un Senato delle Nazioni e Regioni eletto alle prossime elezioni. Burnham ha riconosciuto le preoccupazioni del monarca, definendole legittime, ma ha confermato la volontà di procedere.",
+  "fonti": [
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/2026/1219/1603460-burnham-king-lords/"
+   ],
+   [
+    "Financial Times",
+    "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1"
+   ]
+  ],
+  "links": [
+   "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+   "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446",
+   "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+   "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
+   "https://www.rte.ie/news/2026/1219/1603460-burnham-king-lords/"
+  ],
+  "firma": [
+   "abolir",
+   "andy",
+   "britan",
+   "burnha",
+   "camera",
+   "carlo",
+   "demoli",
+   "lords",
+   "piano",
+   "signor"
+  ],
+  "html": "🏛️ POLITICA 🇬🇧\n\n<b>Il primo ministro Andy Burnham difende il piano di abolire i Lords contro le preoccupazioni del re</b>\n\nVenerdì 18 dicembre il primo ministro britannico Andy Burnham ha dichiarato che non esiste una rottura con il re Carlo riguardo al suo progetto di riforma costituzionale. Il piano prevede di sopprimere la Camera dei Lord, attualmente non eletta, e di creare un Senato delle Nazioni e Regioni eletto alle prossime elezioni. Burnham ha riconosciuto le preoccupazioni del monarca, definendole legittime, ma ha confermato la volontà di procedere.\n\n📰 <a href=\"https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention\">The Guardian</a> · <a href=\"https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords\">South China Morning Post</a> · <a href=\"https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446\">ABC Australia</a> · <a href=\"https://www.rte.ie/news/2026/1219/1603460-burnham-king-lords/\">RTÉ News</a> · <a href=\"https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1\">Financial Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 56.7,
+  "testate": 5
  }
 ]

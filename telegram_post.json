@@ -3401,5 +3401,55 @@
   "correzioni": [],
   "punteggio": 44.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1797708893-95",
+  "message_id": 95,
+  "tipo": "normale",
+  "quando": "2026-12-19T20:34:53+01:00",
+  "titolo": "Lo studio legale Chiomenti subisce un attacco hacker del gruppo 2027 Dataleaks",
+  "riassunto": "Il gruppo di hacker “2027 Dataleaks” ha violato i sistemi informatici dello studio legale Chiomenti, rubando documenti riservati legati a operazioni di acquisizione, valutazioni fiscali e altri file interni. Lo studio ha confermato la violazione e ha attribuito l’incidente a tecniche di ingegneria sociale.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/cronaca/2026/12/19/attacco-hacker-studio-chiomenti"
+   ],
+   [
+    "Open",
+    "https://www.open.online/2026/12/19/attacco-hacker-chiomenti-sottratti-documenti-cosa-succede/"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/economia/attacco-hacker-a-chiomenti-lo-studio-legale-situazione-circoscritta-e-sotto-controllo-ey22dux9"
+   ],
+   [
+    "Il Sole 24 Ore",
+    "https://www.ilsole24ore.com/art/attacco-hacker-gruppo-2027-dataleaks-studio-legale-chiomenti-AJAtGorC"
+   ]
+  ],
+  "links": [
+   "https://www.quotidiano.net/economia/attacco-hacker-a-chiomenti-lo-studio-legale-situazione-circoscritta-e-sotto-controllo-ey22dux9",
+   "https://tg24.sky.it/cronaca/2026/12/19/attacco-hacker-studio-chiomenti",
+   "https://www.open.online/2026/12/19/attacco-hacker-chiomenti-sottratti-documenti-cosa-succede/",
+   "https://www.ilsole24ore.com/art/attacco-hacker-gruppo-2027-dataleaks-studio-legale-chiomenti-AJAtGorC"
+  ],
+  "firma": [
+   "2027",
+   "accord",
+   "allo",
+   "attacc",
+   "bozze",
+   "chiome",
+   "file",
+   "hacker",
+   "legale",
+   "studio"
+  ],
+  "html": "🔬 SCIENZA E TECH\n\n<b>Lo studio legale Chiomenti subisce un attacco hacker del gruppo 2027 Dataleaks</b>\n\nIl gruppo di hacker “2027 Dataleaks” ha violato i sistemi informatici dello studio legale Chiomenti, rubando documenti riservati legati a operazioni di acquisizione, valutazioni fiscali e altri file interni. Lo studio ha confermato la violazione e ha attribuito l’incidente a tecniche di ingegneria sociale.\n\n📰 <a href=\"https://tg24.sky.it/cronaca/2026/12/19/attacco-hacker-studio-chiomenti\">Sky TG24</a> · <a href=\"https://www.open.online/2026/12/19/attacco-hacker-chiomenti-sottratti-documenti-cosa-succede/\">Open</a> · <a href=\"https://www.quotidiano.net/economia/attacco-hacker-a-chiomenti-lo-studio-legale-situazione-circoscritta-e-sotto-controllo-ey22dux9\">QN Quotidiano.net</a> · <a href=\"https://www.ilsole24ore.com/art/attacco-hacker-gruppo-2027-dataleaks-studio-legale-chiomenti-AJAtGorC\">Il Sole 24 Ore</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "scienza_tech",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 54.2,
+  "testate": 4
  }
 ]

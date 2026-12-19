@@ -260,30 +260,15 @@
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 14,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-19T16:14:25+01:00",
-   [
-    "accusa",
-    "attacc",
-    "condan",
-    "dell",
-    "droni",
-    "incolp",
-    "mar",
-    "nero",
-    "romani",
-    "russia"
-   ]
-  ],
   [
    "2026-12-19T18:24:19+01:00",
    [
@@ -312,6 +297,36 @@
     "protes",
     "schier",
     "tensio"
+   ]
+  ],
+  [
+   "2026-12-19T20:34:37+01:00",
+   [
+    "bangla",
+    "dell",
+    "feriti",
+    "forze",
+    "hasina",
+    "leader",
+    "scontr",
+    "sicure",
+    "sosten",
+    "uccisi"
+   ]
+  ],
+  [
+   "2026-12-19T20:34:52+01:00",
+   [
+    "2027",
+    "accord",
+    "allo",
+    "attacc",
+    "bozze",
+    "chiome",
+    "file",
+    "hacker",
+    "legale",
+    "studio"
    ]
   ]
  ],
@@ -697,6 +712,38 @@
     "vita"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-19T20:34:37+01:00",
+   [
+    "bangla",
+    "dell",
+    "feriti",
+    "forze",
+    "hasina",
+    "leader",
+    "scontr",
+    "sicure",
+    "sosten",
+    "uccisi"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-19T20:34:43+01:00",
+   [
+    "2027",
+    "accord",
+    "allo",
+    "attacc",
+    "bozze",
+    "chiome",
+    "file",
+    "hacker",
+    "legale",
+    "studio"
+   ],
+   "scienza_tech"
   ]
  ]
 }

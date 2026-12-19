@@ -172,11 +172,24 @@
     "muore",
     "pitbul"
    ]
+  ],
+  "2026-12-19-breaking": [
+   [
+    "16",
+    "19",
+    "anni",
+    "incide",
+    "morti",
+    "ragazz",
+    "strada",
+    "torine",
+    "tre"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
@@ -232,101 +245,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-18T08:04:11+01:00",
-   [
-    "18",
-    "2026",
-    "bollet",
-    "briefi",
-    "cartoo",
-    "dicemb",
-    "edicol",
-    "giorno",
-    "mattin",
-    "ultimo"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-18T08:04:18+01:00",
-   [
-    "attacc",
-    "contro",
-    "crimea",
-    "droni",
-    "kerch",
-    "missil",
-    "nottur",
-    "nuovo",
-    "ponte",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-18T08:04:33+01:00",
-   [
-    "boccia",
-    "camera",
-    "caso",
-    "congre",
-    "epstei",
-    "file",
-    "nuovi",
-    "pubbli",
-    "trump",
-    "veto"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-18T08:14:14+01:00",
-   [
-    "60",
-    "altra",
-    "bandit",
-    "centro",
-    "colpo",
-    "euro",
-    "gioiel",
-    "milano",
-    "milion",
-    "rapina"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-18T08:14:21+01:00",
-   [
-    "batte",
-    "cuore",
-    "florid",
-    "impian",
-    "interv",
-    "mondo",
-    "pacema",
-    "primo",
-    "roger",
-    "scimpa"
-   ],
-   "scienza_tech"
-  ],
-  [
-   "2026-12-18T08:34:16+01:00",
-   [
-    "almeno",
-    "bordo",
-    "contro",
-    "gommon",
-    "lamped",
-    "migran",
-    "morti",
-    "scogli",
-    "urta"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-18T12:34:26+01:00",
    [
@@ -662,6 +580,21 @@
     "uniti"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-19T08:54:36+01:00",
+   [
+    "16",
+    "19",
+    "anni",
+    "incide",
+    "morti",
+    "ragazz",
+    "strada",
+    "torine",
+    "tre"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

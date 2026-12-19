@@ -243,12 +243,24 @@
     "statue",
     "torlon",
     "villa"
+   ],
+   [
+    "appart",
+    "beneve",
+    "casa",
+    "donna",
+    "indaga",
+    "ipotes",
+    "omicid",
+    "senza",
+    "trovat",
+    "vita"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-19",
-  "openai/gpt-oss-20b": 23,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
@@ -667,6 +679,22 @@
     "statue",
     "torlon",
     "villa"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-19T20:12:14+01:00",
+   [
+    "appart",
+    "beneve",
+    "casa",
+    "donna",
+    "indaga",
+    "ipotes",
+    "omicid",
+    "senza",
+    "trovat",
+    "vita"
    ],
    "cronaca_locale"
   ]

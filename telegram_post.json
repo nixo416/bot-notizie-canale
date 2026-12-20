@@ -3772,5 +3772,55 @@
   "correzioni": [],
   "punteggio": 34.8,
   "testate": 3
+ },
+ {
+  "id": "tg-1797806672-108",
+  "message_id": 108,
+  "tipo": "normale",
+  "quando": "2026-12-20T23:44:32+01:00",
+  "titolo": "Il ministro della Difesa Liberman dà a Hamas tre mesi per disarmarsi",
+  "riassunto": "Il ministro della Difesa israeliano Avigdor Liberman ha dichiarato, durante un incontro a Gerusalemme, che Hamas dovrà disarmarsi entro tre mesi o subirà un'azione militare. Ha sottolineato che la ricostruzione di Gaza avverrà solo dopo il disarmo del gruppo. L'avvertimento è stato pronunciato alla presenza di Tony Blair.",
+  "fonti": [
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-disarmi-board-of-peace_488NctVNBmCx7uyEaiYQja"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/israel-news/article-918819"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/israels-defence-minister-gives-hamas-three-months-to-disarm-or-face-action"
+   ],
+   [
+    "Bloomberg Markets",
+    "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/israel-news/article-918819",
+   "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
+   "https://www.straitstimes.com/world/middle-east/israels-defence-minister-gives-hamas-three-months-to-disarm-or-face-action",
+   "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-disarmi-board-of-peace_488NctVNBmCx7uyEaiYQja"
+  ],
+  "firma": [
+   "action",
+   "affron",
+   "agira",
+   "difesa",
+   "disarm",
+   "hamas",
+   "israel",
+   "mesi",
+   "minist",
+   "tre"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇱\n\n<b>Il ministro della Difesa Liberman dà a Hamas tre mesi per disarmarsi</b>\n\nIl ministro della Difesa israeliano Avigdor Liberman ha dichiarato, durante un incontro a Gerusalemme, che Hamas dovrà disarmarsi entro tre mesi o subirà un'azione militare. Ha sottolineato che la ricostruzione di Gaza avverrà solo dopo il disarmo del gruppo. L'avvertimento è stato pronunciato alla presenza di Tony Blair.\n\n📰 <a href=\"https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-disarmi-board-of-peace_488NctVNBmCx7uyEaiYQja\">Adnkronos</a> · <a href=\"https://www.jpost.com/israel-news/article-918819\">Jerusalem Post</a> · <a href=\"https://www.straitstimes.com/world/middle-east/israels-defence-minister-gives-hamas-three-months-to-disarm-or-face-action\">The Straits Times</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action\">Bloomberg Markets</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 52.9,
+  "testate": 3
  }
 ]

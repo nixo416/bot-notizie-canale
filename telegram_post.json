@@ -3726,5 +3726,51 @@
   "correzioni": [],
   "punteggio": 58.0,
   "testate": 4
+ },
+ {
+  "id": "tg-1797769523-103",
+  "message_id": 103,
+  "tipo": "normale",
+  "quando": "2026-12-20T13:25:23+01:00",
+  "titolo": "I soccorsi sospendono le ricerche dei dispersi a Lampedusa per maltempo",
+  "riassunto": "Il naufragio di Cala Maluk a Lampedusa ha causato la morte di almeno 19 migranti. I soccorsi hanno sospeso le ricerche dei dispersi per il maltempo, mentre i 32 superstiti rimangono nell'hotspot di contrada Imbriacola in attesa di trasferimento.",
+  "fonti": [
+   [
+    "AGI Cronaca",
+    "https://www.agi.it/cronaca/news/2026-12-20/lampedusa-strage-migranti-ricerche-40519492/"
+   ],
+   [
+    "ANSA Cronaca",
+    "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/soccorso-gommone-con-48-migranti-nuovo-sbarco-a-lampedusa_32f6dea8-10de-4ba0-a412-cd9579232952.html"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/cronaca/video/2026/12/20/naufragio-lampedusa-vvf-ricerche-dispersi-sospese-per-maltempo-1148680"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-superstiti-ancora-in-hotspot-ricerche-dispersi-sospese_0b057234-40ef-4702-9553-1344bd0f56da.html",
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/soccorso-gommone-con-48-migranti-nuovo-sbarco-a-lampedusa_32f6dea8-10de-4ba0-a412-cd9579232952.html",
+   "https://www.agi.it/cronaca/news/2026-12-20/lampedusa-strage-migranti-ricerche-40519492/",
+   "https://tg24.sky.it/cronaca/video/2026/12/20/naufragio-lampedusa-vvf-ricerche-dispersi-sospese-per-maltempo-1148680"
+  ],
+  "firma": [
+   "causa",
+   "disper",
+   "hotspo",
+   "lamped",
+   "maltem",
+   "mare",
+   "naufra",
+   "ricerc",
+   "sospes",
+   "supers"
+  ],
+  "html": "⚠️ CRONACA\n\n<b>I soccorsi sospendono le ricerche dei dispersi a Lampedusa per maltempo</b>\n\nIl naufragio di Cala Maluk a Lampedusa ha causato la morte di almeno 19 migranti. I soccorsi hanno sospeso le ricerche dei dispersi per il maltempo, mentre i 32 superstiti rimangono nell'hotspot di contrada Imbriacola in attesa di trasferimento.\n\n📰 <a href=\"https://www.agi.it/cronaca/news/2026-12-20/lampedusa-strage-migranti-ricerche-40519492/\">AGI</a> · <a href=\"https://www.ansa.it/sito/notizie/cronaca/2026/12/20/soccorso-gommone-con-48-migranti-nuovo-sbarco-a-lampedusa_32f6dea8-10de-4ba0-a412-cd9579232952.html\">ANSA</a> · <a href=\"https://tg24.sky.it/cronaca/video/2026/12/20/naufragio-lampedusa-vvf-ricerche-dispersi-sospese-per-maltempo-1148680\">Sky TG24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 34.8,
+  "testate": 3
  }
 ]

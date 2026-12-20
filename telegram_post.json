@@ -3557,5 +3557,50 @@
   "correzioni": [],
   "punteggio": 62.2,
   "testate": 7
+ },
+ {
+  "id": "tg-1797738890-99",
+  "message_id": 99,
+  "tipo": "normale",
+  "quando": "2026-12-20T04:54:50+01:00",
+  "titolo": "La Commissione Bilancio approva l’aumento del ticket d’ingresso a Venezia fino a 20 euro",
+  "riassunto": "La commissione Bilancio della Camera ha dato il via libera all’emendamento proposto da Fratelli d'Italia, che consente al Comune di Venezia di fissare il ticket d’ingresso giornaliero a un massimo di 20 euro. L’aumento potrà essere applicato solo ai turisti che non pernottano in città, con l’offerta di servizi accessori gratuiti per gestire meglio i flussi. Il provvedimento è stato criticato dal Partito Democratico, che teme la trasformazione della città in un parco a pagamento.",
+  "fonti": [
+   [
+    "Open",
+    "https://www.open.online/2026/12/19/venezia-ticket-20-euro-manovra-cosa-cambia/"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/cronaca/il-ticket-per-entrare-a-venezia-fino-a-20-euro-passa-emendamento-alla-manovra-stop-al-turismo-mordi-e-fuggi-bxo8wpqf"
+   ],
+   [
+    "ANSA Politica",
+    "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_ae4c91a7-15a6-455e-9887-77f0995ca4ad.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_ae4c91a7-15a6-455e-9887-77f0995ca4ad.html",
+   "https://www.quotidiano.net/cronaca/il-ticket-per-entrare-a-venezia-fino-a-20-euro-passa-emendamento-alla-manovra-stop-al-turismo-mordi-e-fuggi-bxo8wpqf",
+   "https://www.open.online/2026/12/19/venezia-ticket-20-euro-manovra-cosa-cambia/"
+  ],
+  "firma": [
+   "20",
+   "emenda",
+   "entrar",
+   "euro",
+   "fino",
+   "manovr",
+   "potra",
+   "salire",
+   "ticket",
+   "venezi"
+  ],
+  "html": "🏛️ POLITICA 🇮🇹\n\n<b>La Commissione Bilancio approva l’aumento del ticket d’ingresso a Venezia fino a 20 euro</b>\n\nLa commissione Bilancio della Camera ha dato il via libera all’emendamento proposto da Fratelli d'Italia, che consente al Comune di Venezia di fissare il ticket d’ingresso giornaliero a un massimo di 20 euro. L’aumento potrà essere applicato solo ai turisti che non pernottano in città, con l’offerta di servizi accessori gratuiti per gestire meglio i flussi. Il provvedimento è stato criticato dal Partito Democratico, che teme la trasformazione della città in un parco a pagamento.\n\n📰 <a href=\"https://www.open.online/2026/12/19/venezia-ticket-20-euro-manovra-cosa-cambia/\">Open</a> · <a href=\"https://www.quotidiano.net/cronaca/il-ticket-per-entrare-a-venezia-fino-a-20-euro-passa-emendamento-alla-manovra-stop-al-turismo-mordi-e-fuggi-bxo8wpqf\">QN Quotidiano.net</a> · <a href=\"https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_ae4c91a7-15a6-455e-9887-77f0995ca4ad.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 35.1,
+  "testate": 3
  }
 ]

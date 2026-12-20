@@ -210,11 +210,11 @@
  },
  "quota": {
   "giorno": "2026-12-20",
-  "openai/gpt-oss-20b": 8,
+  "openai/gpt-oss-20b": 14,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -352,6 +352,81 @@
     "serbia",
     "serviz",
     "usa"
+   ]
+  ],
+  [
+   "2026-12-20T04:54:18+01:00",
+   [
+    "colpit",
+    "droni",
+    "mar",
+    "mercan",
+    "navi",
+    "nero",
+    "presid",
+    "romani",
+    "russi",
+    "tre"
+   ]
+  ],
+  [
+   "2026-12-20T04:54:36+01:00",
+   [
+    "30",
+    "64",
+    "alla",
+    "approd",
+    "aula",
+    "bilanc",
+    "commis",
+    "domani",
+    "manovr",
+    "novita"
+   ]
+  ],
+  [
+   "2026-12-20T04:54:36+01:00",
+   [
+    "16enne",
+    "accusa",
+    "banda",
+    "blitz",
+    "carcer",
+    "comuni",
+    "minica",
+    "roma",
+    "trasfe",
+    "violen"
+   ]
+  ],
+  [
+   "2026-12-20T04:54:37+01:00",
+   [
+    "altra",
+    "freddo",
+    "gaza",
+    "media",
+    "morta",
+    "morti",
+    "muore",
+    "neonat",
+    "novemb",
+    "tre"
+   ]
+  ],
+  [
+   "2026-12-20T04:54:46+01:00",
+   [
+    "20",
+    "emenda",
+    "entrar",
+    "euro",
+    "fino",
+    "manovr",
+    "potra",
+    "salire",
+    "ticket",
+    "venezi"
    ]
   ]
  ],
@@ -801,6 +876,70 @@
     "usa"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-20T04:54:16+01:00",
+   [
+    "colpit",
+    "droni",
+    "mar",
+    "mercan",
+    "navi",
+    "nero",
+    "presid",
+    "romani",
+    "russi",
+    "tre"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-20T04:54:29+01:00",
+   [
+    "30",
+    "64",
+    "alla",
+    "approd",
+    "aula",
+    "bilanc",
+    "commis",
+    "domani",
+    "manovr",
+    "novita"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-20T04:54:37+01:00",
+   [
+    "altra",
+    "freddo",
+    "gaza",
+    "media",
+    "morta",
+    "morti",
+    "muore",
+    "neonat",
+    "novemb",
+    "tre"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-20T04:54:43+01:00",
+   [
+    "20",
+    "emenda",
+    "entrar",
+    "euro",
+    "fino",
+    "manovr",
+    "potra",
+    "salire",
+    "ticket",
+    "venezi"
+   ],
+   "politica"
   ]
  ]
 }

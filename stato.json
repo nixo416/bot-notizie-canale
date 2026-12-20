@@ -210,11 +210,11 @@
  },
  "quota": {
   "giorno": "2026-12-20",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 8,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -278,25 +278,84 @@
     "tre",
     "uniti"
    ]
+  ],
+  [
+   "2026-12-20T04:44:18+01:00",
+   [
+    "11",
+    "albani",
+    "arrest",
+    "danni",
+    "euro",
+    "milion",
+    "roma",
+    "statue",
+    "torlon",
+    "villa"
+   ]
+  ],
+  [
+   "2026-12-20T04:44:18+01:00",
+   [
+    "alla",
+    "beneve",
+    "casa",
+    "donna",
+    "indaga",
+    "marito",
+    "morta",
+    "omicid",
+    "testa",
+    "trovat"
+   ]
+  ],
+  [
+   "2026-12-20T04:45:21+01:00",
+   [
+    "16",
+    "abbatt",
+    "alle",
+    "attacc",
+    "drone",
+    "mar",
+    "navi",
+    "nero",
+    "romani",
+    "romeno"
+   ]
+  ],
+  [
+   "2026-12-20T04:47:42+01:00",
+   [
+    "arrest",
+    "attrav",
+    "centin",
+    "corsa",
+    "costo",
+    "dello",
+    "franci",
+    "natale",
+    "person",
+    "protes"
+   ]
+  ],
+  [
+   "2026-12-20T04:47:57+01:00",
+   [
+    "dietro",
+    "esplos",
+    "fabbri",
+    "intell",
+    "nyt",
+    "russi",
+    "russia",
+    "serbia",
+    "serviz",
+    "usa"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-19T03:24:35+01:00",
-   [
-    "abolir",
-    "andy",
-    "britan",
-    "burnha",
-    "camera",
-    "carlo",
-    "demoli",
-    "lords",
-    "piano",
-    "signor"
-   ],
-   "politica"
-  ],
   [
    "2026-12-19T05:34:11+01:00",
    [
@@ -692,6 +751,54 @@
     "stati",
     "tre",
     "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-20T04:44:18+01:00",
+   [
+    "16",
+    "abbatt",
+    "alle",
+    "attacc",
+    "drone",
+    "mar",
+    "navi",
+    "nero",
+    "romani",
+    "romeno"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-20T04:45:21+01:00",
+   [
+    "arrest",
+    "attrav",
+    "centin",
+    "corsa",
+    "costo",
+    "dello",
+    "franci",
+    "natale",
+    "person",
+    "protes"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-20T04:47:49+01:00",
+   [
+    "dietro",
+    "esplos",
+    "fabbri",
+    "intell",
+    "nyt",
+    "russi",
+    "russia",
+    "serbia",
+    "serviz",
+    "usa"
    ],
    "geopolitica"
   ]

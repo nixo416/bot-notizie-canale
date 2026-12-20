@@ -209,149 +209,78 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-20"
+  "giorno": "2026-12-20",
+  "openai/gpt-oss-20b": 4,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 2,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 2,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-19T20:34:37+01:00",
+   "2026-12-20T02:39:46+01:00",
    [
+    "anti",
+    "autost",
+    "blocca",
+    "casa",
+    "golan",
+    "israel",
+    "manife",
+    "polizi",
+    "proiet",
+    "scontr"
+   ]
+  ],
+  [
+   "2026-12-20T02:39:50+01:00",
+   [
+    "albert",
+    "antici",
+    "aurora",
+    "ballan",
+    "bocchi",
+    "finale",
+    "noemi",
+    "ramazz",
+    "second",
+    "stelle"
+   ]
+  ],
+  [
+   "2026-12-20T02:39:50+01:00",
+   [
+    "61",
     "bangla",
     "dell",
-    "feriti",
     "forze",
     "hasina",
-    "leader",
     "scontr",
+    "sheikh",
     "sicure",
     "sosten",
     "uccisi"
    ]
   ],
   [
-   "2026-12-19T20:34:52+01:00",
-   [
-    "2027",
-    "accord",
-    "allo",
-    "attacc",
-    "bozze",
-    "chiome",
-    "file",
-    "hacker",
-    "legale",
-    "studio"
-   ]
-  ],
-  [
-   "2026-12-19T22:34:54+01:00",
+   "2026-12-20T02:40:00+01:00",
    [
     "alla",
-    "beneve",
-    "casa",
-    "donna",
-    "indaga",
-    "marito",
-    "morta",
-    "omicid",
-    "testa",
-    "trovat"
-   ]
-  ],
-  [
-   "2026-12-19T22:34:57+01:00",
-   [
-    "arrest",
-    "centin",
-    "costo",
-    "france",
-    "franci",
-    "natale",
+    "barca",
+    "droga",
+    "pacifi",
     "person",
-    "polizi",
-    "protes",
-    "spazza"
-   ]
-  ],
-  [
-   "2026-12-19T22:35:08+01:00",
-   [
-    "11",
-    "albani",
-    "danni",
-    "euro",
-    "imbrat",
-    "milion",
-    "rompe",
-    "statue",
-    "torlon",
-    "villa"
-   ]
-  ],
-  [
-   "2026-12-19T22:35:18+01:00",
-   [
-    "alle",
-    "ambasc",
-    "dimett",
-    "elezio",
-    "londra",
-    "prepar",
-    "sfidar",
-    "strada",
-    "zaluzh",
-    "zelens"
-   ]
-  ],
-  [
-   "2026-12-19T22:36:05+01:00",
-   [
-    "carlos",
-    "emerit",
-    "incont",
-    "juan",
-    "leone",
-    "papa",
-    "privat",
-    "udienz",
-    "vatica",
-    "xiv"
+    "sciope",
+    "soprav",
+    "stati",
+    "tre",
+    "uniti"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-18T23:13:03+01:00",
-   [
-    "ambasc",
-    "consid",
-    "dell",
-    "dimett",
-    "regno",
-    "rivale",
-    "ucrain",
-    "unito",
-    "zaluzh",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-19T01:14:31+01:00",
-   [
-    "anno",
-    "corea",
-    "dice",
-    "incont",
-    "jong",
-    "kim",
-    "nord",
-    "prossi",
-    "sara",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-19T03:24:35+01:00",
    [
@@ -715,6 +644,54 @@
     "udienz",
     "vatica",
     "xiv"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-20T02:39:43+01:00",
+   [
+    "anti",
+    "autost",
+    "blocca",
+    "casa",
+    "golan",
+    "israel",
+    "manife",
+    "polizi",
+    "proiet",
+    "scontr"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-20T02:39:50+01:00",
+   [
+    "albert",
+    "antici",
+    "aurora",
+    "ballan",
+    "bocchi",
+    "finale",
+    "noemi",
+    "ramazz",
+    "second",
+    "stelle"
+   ],
+   "spettacolo_gossip"
+  ],
+  [
+   "2026-12-20T02:39:56+01:00",
+   [
+    "alla",
+    "barca",
+    "droga",
+    "pacifi",
+    "person",
+    "sciope",
+    "soprav",
+    "stati",
+    "tre",
+    "uniti"
    ],
    "geopolitica"
   ]

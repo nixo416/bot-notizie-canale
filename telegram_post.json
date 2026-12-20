@@ -3496,5 +3496,66 @@
   "correzioni": [],
   "punteggio": 44.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1797730804-98",
+  "message_id": 98,
+  "tipo": "normale",
+  "quando": "2026-12-20T02:40:04+01:00",
+  "titolo": "Il comando sud degli USA colpisce una barca da droga nel Pacifico, tre sopravvissuti",
+  "riassunto": "Sabato 19 dicembre il comando militare statunitense ha effettuato un attacco aereo contro una barca sospettata di traffico di stupefacenti nell'Oceano Pacifico orientale. Tre persone a bordo sono sopravvissute e sono state imbarcate su una nave della Guardia Costiera, dirette verso la Colombia. L'azione rientra nella campagna dell'amministrazione Trump contro i narcotrafficanti in America Latina.",
+  "fonti": [
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/three-rescued-after-surviving-us-strike-on-suspected-drug-boat-in-eastern-pacific-101797711496346.html"
+   ]
+  ],
+  "links": [
+   "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+   "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat",
+   "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says",
+   "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "https://www.hindustantimes.com/world-news/us-news/three-rescued-after-surviving-us-strike-on-suspected-drug-boat-in-eastern-pacific-101797711496346.html",
+   "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
+   "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+  ],
+  "firma": [
+   "alla",
+   "barca",
+   "droga",
+   "pacifi",
+   "person",
+   "sciope",
+   "soprav",
+   "stati",
+   "tre",
+   "uniti"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇴\n\n<b>Il comando sud degli USA colpisce una barca da droga nel Pacifico, tre sopravvissuti</b>\n\nSabato 19 dicembre il comando militare statunitense ha effettuato un attacco aereo contro una barca sospettata di traffico di stupefacenti nell'Oceano Pacifico orientale. Tre persone a bordo sono sopravvissute e sono state imbarcate su una nave della Guardia Costiera, dirette verso la Colombia. L'azione rientra nella campagna dell'amministrazione Trump contro i narcotrafficanti in America Latina.\n\n📰 <a href=\"https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors\">The Guardian US</a> · <a href=\"https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/\">The Hill</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat\">Bloomberg Politics</a> · <a href=\"https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says\">The Straits Times</a> · <a href=\"https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/\">CBS News</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/three-rescued-after-surviving-us-strike-on-suspected-drug-boat-in-eastern-pacific-101797711496346.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 62.2,
+  "testate": 7
  }
 ]

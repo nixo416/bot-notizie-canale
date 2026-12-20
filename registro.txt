@@ -1,4 +1,3 @@
-17/12 16:47 | giro | PC acceso: pubblica lui
 17/12 16:53 | giro | PC acceso: pubblica lui
 17/12 17:04 | giro | PC acceso: pubblica lui
 17/12 17:14 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 20/12 23:34 | giro | fonti 147/147 | in pausa | 16 s
 20/12 23:44 | giro | fonti 147/147 | candidate 38 (5 estere) | scartata I media iraniani sostengono l'assassinio dopo l'"e [argomento: cronaca_locale] | ok Liberman dà a Hamas tre mesi di scadenza per disar | PUBBLICATA «Il ministro della Difesa Liberman dà a Hamas tre mesi per disarmarsi» | gpt-oss-120b=17 gpt-oss-20b=30 qwen3.8-27b=17 | 32 s
 20/12 23:50 | giro | fonti 147/147 | in pausa | 14 s
+20/12 23:54 | giro | fonti 147/147 | in pausa | 17 s

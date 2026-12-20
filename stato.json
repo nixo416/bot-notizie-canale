@@ -210,75 +210,15 @@
  },
  "quota": {
   "giorno": "2026-12-20",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 16,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-20T02:39:46+01:00",
-   [
-    "anti",
-    "autost",
-    "blocca",
-    "casa",
-    "golan",
-    "israel",
-    "manife",
-    "polizi",
-    "proiet",
-    "scontr"
-   ]
-  ],
-  [
-   "2026-12-20T02:39:50+01:00",
-   [
-    "albert",
-    "antici",
-    "aurora",
-    "ballan",
-    "bocchi",
-    "finale",
-    "noemi",
-    "ramazz",
-    "second",
-    "stelle"
-   ]
-  ],
-  [
-   "2026-12-20T02:39:50+01:00",
-   [
-    "61",
-    "bangla",
-    "dell",
-    "forze",
-    "hasina",
-    "scontr",
-    "sheikh",
-    "sicure",
-    "sosten",
-    "uccisi"
-   ]
-  ],
-  [
-   "2026-12-20T02:40:00+01:00",
-   [
-    "alla",
-    "barca",
-    "droga",
-    "pacifi",
-    "person",
-    "sciope",
-    "soprav",
-    "stati",
-    "tre",
-    "uniti"
-   ]
-  ],
   [
    "2026-12-20T04:44:18+01:00",
    [
@@ -428,41 +368,24 @@
     "ticket",
     "venezi"
    ]
+  ],
+  [
+   "2026-12-20T07:04:18+01:00",
+   [
+    "affari",
+    "attacc",
+    "austra",
+    "colpit",
+    "dell",
+    "dipart",
+    "inform",
+    "intern",
+    "online",
+    "serviz"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-19T05:34:11+01:00",
-   [
-    "35",
-    "anni",
-    "carcer",
-    "ceo",
-    "condan",
-    "luigi",
-    "mangio",
-    "omicid",
-    "sanita",
-    "united"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-19T05:34:18+01:00",
-   [
-    "47",
-    "aggiun",
-    "aziend",
-    "blackl",
-    "commer",
-    "cui",
-    "megasp",
-    "nvidia",
-    "scanda",
-    "unita"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-19T07:44:32+01:00",
    [
@@ -940,6 +863,22 @@
     "venezi"
    ],
    "politica"
+  ],
+  [
+   "2026-12-20T07:04:14+01:00",
+   [
+    "affari",
+    "attacc",
+    "austra",
+    "colpit",
+    "dell",
+    "dipart",
+    "inform",
+    "intern",
+    "online",
+    "serviz"
+   ],
+   "geopolitica"
   ]
  ]
 }

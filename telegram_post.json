@@ -3602,5 +3602,67 @@
   "correzioni": [],
   "punteggio": 35.1,
   "testate": 3
+ },
+ {
+  "id": "tg-1797746662-100",
+  "message_id": 100,
+  "tipo": "normale",
+  "quando": "2026-12-20T07:04:22+01:00",
+  "titolo": "Il Dipartimento australiano degli Affari Interni colpito da un cyber‑attacco ai servizi online",
+  "riassunto": "Il Dipartimento australiano degli Affari Interni ha dichiarato di rispondere a un cyber‑attacco che ha interessato una serie di servizi online non‑core. L’attacco ha spinto l’ente a disattivare temporaneamente alcuni moduli e portali per motivi di sicurezza. L’incidente si inserisce in una recente ondata di hack che ha già coinvolto altre amministrazioni e aziende australiane, tra cui Kmart e Aldi. Le autorità stanno indagando sull’accaduto.",
+  "fonti": [
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-918719"
+   ],
+   [
+    "Sky News World",
+    "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/australias-department-of-home-affairs-hit-in-fresh-wave-of-cyberattacks-101797732979059.html"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/international/article-918719",
+   "https://www.hindustantimes.com/world-news/australias-department-of-home-affairs-hit-in-fresh-wave-of-cyberattacks-101797732979059.html",
+   "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+   "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+   "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+  ],
+  "firma": [
+   "affari",
+   "attacc",
+   "austra",
+   "colpit",
+   "dell",
+   "dipart",
+   "inform",
+   "intern",
+   "online",
+   "serviz"
+  ],
+  "html": "🌍 GEOPOLITICA 🇦🇺\n\n<b>Il Dipartimento australiano degli Affari Interni colpito da un cyber‑attacco ai servizi online</b>\n\nIl Dipartimento australiano degli Affari Interni ha dichiarato di rispondere a un cyber‑attacco che ha interessato una serie di servizi online non‑core. L’attacco ha spinto l’ente a disattivare temporaneamente alcuni moduli e portali per motivi di sicurezza. L’incidente si inserisce in una recente ondata di hack che ha già coinvolto altre amministrazioni e aziende australiane, tra cui Kmart e Aldi. Le autorità stanno indagando sull’accaduto.\n\n📰 <a href=\"https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more\">The Guardian</a> · <a href=\"https://www.jpost.com/international/article-918719\">Jerusalem Post</a> · <a href=\"https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974\">Sky News</a> · <a href=\"https://www.hindustantimes.com/world-news/australias-department-of-home-affairs-hit-in-fresh-wave-of-cyberattacks-101797732979059.html\">Hindustan Times</a> · <a href=\"https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296\">ABC Australia</a> · <a href=\"https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676\">Channel NewsAsia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 75.7,
+  "testate": 6
  }
 ]

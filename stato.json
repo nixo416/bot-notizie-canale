@@ -206,11 +206,25 @@
     "omicid",
     "trovat"
    ]
+  ],
+  "2026-12-20-breaking": [
+   [
+    "24",
+    "25",
+    "amiche",
+    "anni",
+    "auto",
+    "crolla",
+    "due",
+    "morte",
+    "muro",
+    "parche"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-20",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 17,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
@@ -386,22 +400,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-19T07:44:32+01:00",
-   [
-    "deport",
-    "perman",
-    "reside",
-    "rifugi",
-    "rubio",
-    "senza",
-    "somali",
-    "stati",
-    "status",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-19T08:54:36+01:00",
    [
@@ -879,6 +877,22 @@
     "serviz"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-20T08:04:26+01:00",
+   [
+    "24",
+    "25",
+    "amiche",
+    "anni",
+    "auto",
+    "crolla",
+    "due",
+    "morte",
+    "muro",
+    "parche"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

@@ -1,4 +1,3 @@
-18/12 14:14 | giro | fonti 147/147 | in pausa | 15 s
 18/12 14:24 | giro | fonti 147/147 | in pausa | 20 s
 18/12 14:34 | giro | fonti 144/147 | in pausa | 18 s
 18/12 14:45 | giro | fonti 146/147 | candidate 36 (4 estere) | scartata Berrettini rinuncia agli Australian Open “Il gomit [argomento: sport] | ok L’ex avvocato di Sempio e il cellulare «spaccato d | PUBBLICATA «L'ex avvocato di Sempio, Federico Soldani, distrugge il cellulare prim» | gpt-oss-120b=14 gpt-oss-20b=29 qwen3.8-27b=12 | 32 s
@@ -598,3 +597,4 @@
 21/12 21:54 | giro | PC acceso: pubblica lui
 21/12 22:00 | giro | PC acceso: pubblica lui
 21/12 22:04 | giro | PC acceso: pubblica lui
+21/12 22:13 | giro | PC acceso: pubblica lui

@@ -1,4 +1,3 @@
-17/12 23:14 | giro | fonti 145/147 | in pausa | 16 s
 17/12 23:15 | giro | fonti 146/147 | in pausa | 18 s
 17/12 23:24 | giro | fonti 147/147 | in pausa | 18 s
 17/12 23:34 | giro | fonti 138/147 | candidate 57 (4 estere) | ok Due iraniani imprigionati per spiare nel Regno Uni | PUBBLICATA «Due cittadini iraniani condannati per spionaggio su giornalisti a Lond» | gpt-oss-120b=13 gpt-oss-20b=17 qwen3.8-27b=11 | 32 s
@@ -598,3 +597,4 @@
 21/12 06:14 | giro | fonti 147/147 | in pausa | 18 s
 21/12 06:24 | giro | fonti 147/147 | in pausa | 18 s
 21/12 06:34 | giro | fonti 147/147 | in pausa | 16 s
+21/12 06:44 | giro | fonti 145/147 | in pausa | 14 s

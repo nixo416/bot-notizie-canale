@@ -186,11 +186,11 @@
  },
  "quota": {
   "giorno": "2026-12-21",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 14,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 6,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 3,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -328,6 +328,36 @@
     "norme",
     "pone",
     "questi"
+   ]
+  ],
+  [
+   "2026-12-21T03:55:50+01:00",
+   [
+    "58enne",
+    "abitaz",
+    "appart",
+    "due",
+    "figli",
+    "gravi",
+    "incend",
+    "moglie",
+    "muore",
+    "prato"
+   ]
+  ],
+  [
+   "2026-12-21T03:56:07+01:00",
+   [
+    "40",
+    "aerei",
+    "avvist",
+    "chiede",
+    "dati",
+    "fronte",
+    "gommon",
+    "lamped",
+    "naufra",
+    "rotta"
    ]
   ]
  ],
@@ -763,6 +793,38 @@
     "questi"
    ],
    "politica"
+  ],
+  [
+   "2026-12-21T03:55:50+01:00",
+   [
+    "58enne",
+    "abitaz",
+    "appart",
+    "due",
+    "figli",
+    "gravi",
+    "incend",
+    "moglie",
+    "muore",
+    "prato"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-21T03:55:57+01:00",
+   [
+    "40",
+    "aerei",
+    "avvist",
+    "chiede",
+    "dati",
+    "fronte",
+    "gommon",
+    "lamped",
+    "naufra",
+    "rotta"
+   ],
+   "grande_fatto"
   ]
  ]
 }

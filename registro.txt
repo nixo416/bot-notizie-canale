@@ -1,4 +1,3 @@
-17/12 20:34 | giro | fonti 146/147 | in pausa | 18 s
 17/12 20:44 | giro | PC acceso: pubblica lui
 17/12 20:54 | giro | PC acceso: pubblica lui
 17/12 20:58 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 21/12 03:34 | giro | fonti 147/147 | in pausa | 18 s
 21/12 03:44 | giro | fonti 147/147 | in pausa | 17 s
 21/12 03:54 | giro | fonti 147/147 | candidate 21 (3 estere) | ok L'Ucraina dice che gli scioperi hanno interrotto i | ok Israele: Eisenkot 'won't arrendersi' dopo violente | scartata Beirut, la più grande protesta antigovernativa di  [argomento: cronaca_locale] | scartata Crolla un muro su un’auto parcheggiata a Valleroto [argomento: cronaca_locale] | scartata Manovra, il governo pone la fiducia alla Camera. I [numero scritto da una sola testata, non confermato: 1 (toglilo); il riassunto co] | gpt-oss-120b=6 gpt-oss-20b=11 qwen3.8-27b=3 | 57 s
+21/12 03:56 | giro | fonti 147/147 | candidate 21 (3 estere) | scartata Incendio in un appartamento a Prato: morto un 58en [argomento: cronaca_locale] | ok Naufragio a Lampedusa, la rotta del gommone era mo | PUBBLICATA «Gli aerei Frontex sorvolano la rotta del gommone naufragato a Lampedus» | gpt-oss-120b=8 gpt-oss-20b=14 qwen3.8-27b=4 | 34 s

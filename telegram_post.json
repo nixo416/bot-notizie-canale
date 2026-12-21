@@ -3867,5 +3867,51 @@
   "correzioni": [],
   "punteggio": 33.5,
   "testate": 3
+ },
+ {
+  "id": "tg-1797821768-110",
+  "message_id": 110,
+  "tipo": "normale",
+  "quando": "2026-12-21T03:56:08+01:00",
+  "titolo": "Gli aerei Frontex sorvolano la rotta del gommone naufragato a Lampedusa",
+  "riassunto": "Domenica 20 dicembre un gommone si è schiantato sugli scogli di Cala Maluk, Lampedusa. L'associazione JL Project ha denunciato che due aerei Frontex hanno sorvolato l'area senza avvistare le imbarcazioni. La procura ha chiesto i dati di sorvolo.",
+  "fonti": [
+   [
+    "la Repubblica Cronaca",
+    "https://www.repubblica.it/cronaca/2026/12/20/news/naufragio_lampedusa_tracciati_rotta_gommone_frontex-425812359/?rss"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/cronaca/migranti-aerei-frontex-sulla-rotta-il-giallo-dei-gommoni-mai-avvistati-in-40-ore-f4q221sp"
+   ],
+   [
+    "ANSA Cronaca",
+    "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/la-rotta-del-gommone-naufragato-sorvolata-da-aerei-frontex-i-pm-chiederanno-dati_512013bb-24e9-4d9b-a382-1d2d23774473.html"
+   ]
+  ],
+  "links": [
+   "https://www.repubblica.it/cronaca/2026/12/20/news/naufragio_lampedusa_tracciati_rotta_gommone_frontex-425812359/?rss",
+   "https://www.quotidiano.net/cronaca/ampedusa-frontex-inchiesta-gommone-sorvolato-jtyg3oe0",
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/la-rotta-del-gommone-naufragato-sorvolata-da-aerei-frontex-i-pm-chiederanno-dati_512013bb-24e9-4d9b-a382-1d2d23774473.html",
+   "https://www.quotidiano.net/cronaca/migranti-aerei-frontex-sulla-rotta-il-giallo-dei-gommoni-mai-avvistati-in-40-ore-f4q221sp"
+  ],
+  "firma": [
+   "40",
+   "aerei",
+   "avvist",
+   "chiede",
+   "dati",
+   "fronte",
+   "gommon",
+   "lamped",
+   "naufra",
+   "rotta"
+  ],
+  "html": "⚠️ CRONACA\n\n<b>Gli aerei Frontex sorvolano la rotta del gommone naufragato a Lampedusa</b>\n\nDomenica 20 dicembre un gommone si è schiantato sugli scogli di Cala Maluk, Lampedusa. L'associazione JL Project ha denunciato che due aerei Frontex hanno sorvolato l'area senza avvistare le imbarcazioni. La procura ha chiesto i dati di sorvolo.\n\n📰 <a href=\"https://www.repubblica.it/cronaca/2026/12/20/news/naufragio_lampedusa_tracciati_rotta_gommone_frontex-425812359/?rss\">la Repubblica</a> · <a href=\"https://www.quotidiano.net/cronaca/migranti-aerei-frontex-sulla-rotta-il-giallo-dei-gommoni-mai-avvistati-in-40-ore-f4q221sp\">QN Quotidiano.net</a> · <a href=\"https://www.ansa.it/sito/notizie/cronaca/2026/12/20/la-rotta-del-gommone-naufragato-sorvolata-da-aerei-frontex-i-pm-chiederanno-dati_512013bb-24e9-4d9b-a382-1d2d23774473.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 32.9,
+  "testate": 3
  }
 ]

@@ -1,4 +1,3 @@
-18/12 01:35 | giro | fonti 145/147 | candidate 50 (9 estere) | ok Trump si aspettava di incontrare il nuovo primo mi | ok L'UE adotta 22o pacchetto di sanzioni contro la Ru | PUBBLICATA «Il Consiglio UE adotta nuove sanzioni contro la Russia e le proroga fi» | gpt-oss-120b=3 gpt-oss-20b=4 qwen3.8-27b=2 | 52 s
 18/12 01:54 | giro | fonti 147/147 | in pausa | 18 s
 18/12 02:04 | giro | fonti 147/147 | in pausa | 18 s
 18/12 02:14 | giro | fonti 147/147 | in pausa | 22 s
@@ -598,3 +597,4 @@
 21/12 09:04 | giro | fonti 147/147 | in pausa | 15 s
 21/12 09:06 | giro | fonti 147/147 | in pausa | 16 s
 21/12 09:14 | giro | fonti 145/147 | in pausa | 15 s
+21/12 09:24 | giro | fonti 147/147 | in pausa | 15 s

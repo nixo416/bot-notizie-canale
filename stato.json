@@ -230,16 +230,40 @@
     "nessun",
     "ponte",
     "scusar"
+   ],
+   [
+    "216",
+    "alla",
+    "camera",
+    "favore",
+    "fiduci",
+    "govern",
+    "incass",
+    "manovr",
+    "via",
+    "voti"
+   ],
+   [
+    "coscie",
+    "interp",
+    "lamped",
+    "limite",
+    "mattar",
+    "senso",
+    "traged",
+    "tutti",
+    "umanit",
+    "valica"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-21",
-  "openai/gpt-oss-20b": 33,
+  "openai/gpt-oss-20b": 37,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 21,
+  "openai/gpt-oss-120b": 24,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -688,6 +712,38 @@
     "scusar"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-21T22:34:26+01:00",
+   [
+    "216",
+    "alla",
+    "camera",
+    "favore",
+    "fiduci",
+    "govern",
+    "incass",
+    "manovr",
+    "via",
+    "voti"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-21T22:34:41+01:00",
+   [
+    "coscie",
+    "interp",
+    "lamped",
+    "limite",
+    "mattar",
+    "senso",
+    "traged",
+    "tutti",
+    "umanit",
+    "valica"
+   ],
+   "politica"
   ]
  ]
 }

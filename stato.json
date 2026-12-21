@@ -224,11 +224,11 @@
  },
  "quota": {
   "giorno": "2026-12-21",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 31,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 15,
+  "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -247,121 +247,54 @@
     "serbo",
     "vucevi"
    ]
+  ],
+  [
+   "2026-12-21T15:05:47+01:00",
+   [
+    "abusi",
+    "agire",
+    "agli",
+    "cardin",
+    "esorta",
+    "leone",
+    "papa",
+    "piu",
+    "soprav",
+    "vatica"
+   ]
+  ],
+  [
+   "2026-12-21T15:05:47+01:00",
+   [
+    "antone",
+    "chigi",
+    "giorgi",
+    "incont",
+    "kimi",
+    "leone",
+    "meloni",
+    "palazz",
+    "papa",
+    "poi"
+   ]
+  ],
+  [
+   "2026-12-21T15:06:03+01:00",
+   [
+    "164",
+    "17",
+    "24",
+    "attacc",
+    "feriti",
+    "morti",
+    "raid",
+    "russi",
+    "ucrain",
+    "zapori"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-20T13:24:32+01:00",
-   [
-    "17",
-    "accolt",
-    "anni",
-    "cassan",
-    "davant",
-    "discot",
-    "grave",
-    "magnag",
-    "ragazz",
-    "vareso"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-20T13:24:39+01:00",
-   [
-    "bambin",
-    "bresci",
-    "camion",
-    "contro",
-    "feriti",
-    "fermo",
-    "furgon",
-    "morti",
-    "nove",
-    "tre"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-20T13:24:45+01:00",
-   [
-    "19enne",
-    "auto",
-    "contro",
-    "feriti",
-    "giovan",
-    "morto",
-    "muore",
-    "quattr",
-    "ravenn",
-    "schian"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-20T13:24:52+01:00",
-   [
-    "17enne",
-    "accolt",
-    "altro",
-    "auto",
-    "davant",
-    "discot",
-    "fuori",
-    "grave",
-    "invest",
-    "varese"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-20T13:24:59+01:00",
-   [
-    "genera",
-    "gottar",
-    "incide",
-    "morto",
-    "muore",
-    "segret",
-    "stefan",
-    "uil",
-    "veneto",
-    "verona"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-20T13:25:05+01:00",
-   [
-    "dell",
-    "donna",
-    "evitat",
-    "italia",
-    "lamped",
-    "migran",
-    "missio",
-    "morta",
-    "pronta",
-    "ruanda"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-20T13:25:15+01:00",
-   [
-    "causa",
-    "disper",
-    "hotspo",
-    "lamped",
-    "maltem",
-    "mare",
-    "naufra",
-    "ricerc",
-    "sospes",
-    "supers"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-20T23:44:18+01:00",
    [
@@ -681,6 +614,54 @@
     "senato"
    ],
    "politica"
+  ],
+  [
+   "2026-12-21T15:05:39+01:00",
+   [
+    "abusi",
+    "agire",
+    "agli",
+    "cardin",
+    "esorta",
+    "leone",
+    "papa",
+    "piu",
+    "soprav",
+    "vatica"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-21T15:05:47+01:00",
+   [
+    "antone",
+    "chigi",
+    "giorgi",
+    "incont",
+    "kimi",
+    "leone",
+    "meloni",
+    "palazz",
+    "papa",
+    "poi"
+   ],
+   "sport"
+  ],
+  [
+   "2026-12-21T15:05:54+01:00",
+   [
+    "164",
+    "17",
+    "24",
+    "attacc",
+    "feriti",
+    "morti",
+    "raid",
+    "russi",
+    "ucrain",
+    "zapori"
+   ],
+   "geopolitica"
   ]
  ]
 }

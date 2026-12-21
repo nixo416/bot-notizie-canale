@@ -4134,5 +4134,50 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 5
+ },
+ {
+  "id": "tg-1797861963-116",
+  "message_id": 116,
+  "tipo": "normale",
+  "quando": "2026-12-21T15:06:03+01:00",
+  "titolo": "Le forze armate russe attaccano Zaporizhzhia causando sei morti e 17 feriti",
+  "riassunto": "Nelle ultime 24 ore le forze armate russe hanno lanciato attacchi contro la regione di Zaporizhzhia, uccidendo sei persone e ferendone diciassette, tra cui un bambino. Gli attacchi hanno colpito il ponte Vantovy e, nella notte, strutture portuali a Chernomorsk e Odessa.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/estero/news/2026-12-21/ucraina-attacco-droni-zaporizhzhia-40525174/"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/21/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/guerra-ucraina-russia-aggiornamenti-lunedi-21-dicembre/"
+   ]
+  ],
+  "links": [
+   "https://www.italpress.com/guerra-ucraina-russia-aggiornamenti-lunedi-21-dicembre/",
+   "https://www.agi.it/estero/news/2026-12-21/ucraina-attacco-droni-zaporizhzhia-40525174/",
+   "https://tg24.sky.it/mondo/2026/12/21/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "164",
+   "17",
+   "24",
+   "attacc",
+   "feriti",
+   "morti",
+   "raid",
+   "russi",
+   "ucrain",
+   "zapori"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺\n\n<b>Le forze armate russe attaccano Zaporizhzhia causando sei morti e 17 feriti</b>\n\nNelle ultime 24 ore le forze armate russe hanno lanciato attacchi contro la regione di Zaporizhzhia, uccidendo sei persone e ferendone diciassette, tra cui un bambino. Gli attacchi hanno colpito il ponte Vantovy e, nella notte, strutture portuali a Chernomorsk e Odessa.\n\n📰 <a href=\"https://www.agi.it/estero/news/2026-12-21/ucraina-attacco-droni-zaporizhzhia-40525174/\">AGI</a> · <a href=\"https://tg24.sky.it/mondo/2026/12/21/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.italpress.com/guerra-ucraina-russia-aggiornamenti-lunedi-21-dicembre/\">Italpress</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 50.7,
+  "testate": 3
  }
 ]

@@ -4079,5 +4079,60 @@
   "correzioni": [],
   "punteggio": 63.5,
   "testate": 5
+ },
+ {
+  "id": "tg-1797854665-115",
+  "message_id": 115,
+  "tipo": "breaking",
+  "quando": "2026-12-21T13:04:25+01:00",
+  "titolo": "L'ex presidente del Senato Carlo Scognamiglio muore a 82 anni",
+  "riassunto": "Carlo Scognamiglio, nato a Varese, è morto all'età di 82 anni. È stato presidente del Senato dal 1994 al 1996 e ministro della Difesa.",
+  "fonti": [
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/politica/carlo_scomgnamiglio_morto_oggi-9964801.html"
+   ],
+   [
+    "Rai News Politica",
+    "https://www.rainews.it/articoli/2026/12/e-morto-leconomista-carlo-scognamiglio-fu-presidente-del-senato-dal-1994-al-1996-18f7d0a0-90cf-4968-80bc-8fc154be4efe.html"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/politica/morto-carlo-scognamiglio-e2qfv3f6"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/politica/2026/12/21/news/carlo_scognamiglio_morto_economista_ex_presidente_senato-425815038/"
+   ],
+   [
+    "TGCom24 Politica",
+    "https://www.tgcom24.mediaset.it/politica/morto-carlo-scognamiglio_120396467-202602k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.quotidiano.net/politica/morto-carlo-scognamiglio-e2qfv3f6",
+   "https://www.repubblica.it/politica/2026/12/21/news/carlo_scognamiglio_morto_economista_ex_presidente_senato-425815038/",
+   "https://www.rainews.it/articoli/2026/12/e-morto-leconomista-carlo-scognamiglio-fu-presidente-del-senato-dal-1994-al-1996-18f7d0a0-90cf-4968-80bc-8fc154be4efe.html",
+   "https://www.tgcom24.mediaset.it/politica/morto-carlo-scognamiglio_120396467-202602k.shtml",
+   "https://www.repubblica.it/politica/2026/12/21/news/carlo_scognamiglio_morto_economista_ex_presidente_senato-425815038/?rss",
+   "https://www.ilmessaggero.it/politica/carlo_scomgnamiglio_morto_oggi-9964801.html"
+  ],
+  "firma": [
+   "1994",
+   "82",
+   "anni",
+   "aveva",
+   "carlo",
+   "econom",
+   "morto",
+   "presid",
+   "scogna",
+   "senato"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA\n\n<b>L'ex presidente del Senato Carlo Scognamiglio muore a 82 anni</b>\n\nCarlo Scognamiglio, nato a Varese, è morto all'età di 82 anni. È stato presidente del Senato dal 1994 al 1996 e ministro della Difesa.\n\n📰 <a href=\"https://www.ilmessaggero.it/politica/carlo_scomgnamiglio_morto_oggi-9964801.html\">Il Messaggero</a> · <a href=\"https://www.rainews.it/articoli/2026/12/e-morto-leconomista-carlo-scognamiglio-fu-presidente-del-senato-dal-1994-al-1996-18f7d0a0-90cf-4968-80bc-8fc154be4efe.html\">Rai News</a> · <a href=\"https://www.quotidiano.net/politica/morto-carlo-scognamiglio-e2qfv3f6\">QN Quotidiano.net</a> · <a href=\"https://www.repubblica.it/politica/2026/12/21/news/carlo_scognamiglio_morto_economista_ex_presidente_senato-425815038/\">la Repubblica</a> · <a href=\"https://www.tgcom24.mediaset.it/politica/morto-carlo-scognamiglio_120396467-202602k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 5
  }
 ]

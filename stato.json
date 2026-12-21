@@ -207,16 +207,28 @@
     "orani",
     "terren",
     "ucciso"
+   ],
+   [
+    "1994",
+    "82",
+    "anni",
+    "aveva",
+    "carlo",
+    "econom",
+    "morto",
+    "presid",
+    "scogna",
+    "senato"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-21",
-  "openai/gpt-oss-20b": 25,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 13,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -651,6 +663,22 @@
     "serbia",
     "serbo",
     "vucevi"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-21T13:04:15+01:00",
+   [
+    "1994",
+    "82",
+    "anni",
+    "aveva",
+    "carlo",
+    "econom",
+    "morto",
+    "presid",
+    "scogna",
+    "senato"
    ],
    "politica"
   ]

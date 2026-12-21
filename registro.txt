@@ -1,4 +1,3 @@
-18/12 08:14 | giro | fonti 147/147 | candidate 18 (2 estere) | scartata Rapina Milano, colpo da 1 milione di euro in una g [argomento: cronaca_locale] | ok In Florida uno scimpanzè riceve un pacemaker, è la | PUBBLICATA «Un team di medici e veterinari impianta il primo pacemaker a uno scimp» | gpt-oss-120b=11 gpt-oss-20b=17 qwen3.8-27b=9 | 32 s
 18/12 08:24 | giro | fonti 147/147 | in pausa | 15 s
 18/12 08:25 | giro | fonti 147/147 | in pausa | 16 s
 18/12 08:34 | giro | fonti 147/147 | ultim'ora scartata [argomento: cronaca_locale] | in pausa | gpt-oss-20b=18 | 17 s
@@ -598,3 +597,4 @@
 21/12 15:54 | giro | fonti 147/147 | in pausa | 19 s
 21/12 15:55 | giro | fonti 147/147 | in pausa | 17 s
 21/12 16:04 | giro | fonti 146/147 | in pausa | 19 s
+21/12 16:14 | giro | fonti 137/147 | in pausa | 23 s

@@ -4179,5 +4179,60 @@
   "correzioni": [],
   "punteggio": 50.7,
   "testate": 3
+ },
+ {
+  "id": "tg-1797863063-117",
+  "message_id": 117,
+  "tipo": "breaking",
+  "quando": "2026-12-21T15:24:23+01:00",
+  "titolo": "Giudici affermano nessuna scusa per la condotta dell'ex AD di Autostrade sul Morandi",
+  "riassunto": "Nelle motivazioni della sentenza di primo grado sul crollo del ponte Morandi a Genova, i giudici hanno sottolineato l'inerzia dell'ex amministratore delegato di Autostrade per l'Italia, Giovanni Castellucci, per non aver promosso le verifiche di sicurezza necessarie. Hanno evidenziato la sua omissione della sorveglianza doverosa del viadotto.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/cronaca/2026/12/21/ponte-morandi-processo-ultime-notizie"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/cronaca/ponte-morandi-i-giudici-nessun-elemento-per-scusare-la-condotta-di-castellucci-yz2ezkuk"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/cronaca/ponte-morandi-motivazioni-giudici-condanna-castellucci_4BzBnw06HMCsc6TuuJizcr"
+   ],
+   [
+    "TGCom24 Cronaca",
+    "https://www.tgcom24.mediaset.it/cronaca/ponte-morandi-motivazioni-sentenza-castellucci_120401376-202602k.shtml"
+   ],
+   [
+    "ANSA Cronaca",
+    "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-per-i-giudici-non-ce-nessun-elemento-per-scusare-la-condotta_bf02a738-cab1-4bbf-8d78-89abfc57bb2e.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/21/ponte-morandi-giudici-nessun-elemento-per-scusare-condotta-castellucci_ad093467-68a5-4a2d-a7fc-176eb730002a.html",
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-giudici-nessun-elemento-per-scusare-condotta-castellucci_2ca58258-cf82-4a58-98f6-75b850bed66c.html",
+   "https://www.adnkronos.com/cronaca/ponte-morandi-motivazioni-giudici-condanna-castellucci_4BzBnw06HMCsc6TuuJizcr",
+   "https://www.quotidiano.net/cronaca/ponte-morandi-i-giudici-nessun-elemento-per-scusare-la-condotta-di-castellucci-yz2ezkuk",
+   "https://tg24.sky.it/cronaca/2026/12/21/ponte-morandi-processo-ultime-notizie",
+   "https://www.tgcom24.mediaset.it/cronaca/ponte-morandi-motivazioni-sentenza-castellucci_120401376-202602k.shtml",
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-per-i-giudici-non-ce-nessun-elemento-per-scusare-la-condotta_bf02a738-cab1-4bbf-8d78-89abfc57bb2e.html"
+  ],
+  "firma": [
+   "castel",
+   "condot",
+   "elemen",
+   "giovan",
+   "giudic",
+   "morand",
+   "nessun",
+   "ponte",
+   "scusar"
+  ],
+  "html": "🔥 ULTIM'ORA · ⚠️ CRONACA 🇮🇹\n\n<b>Giudici affermano nessuna scusa per la condotta dell'ex AD di Autostrade sul Morandi</b>\n\nNelle motivazioni della sentenza di primo grado sul crollo del ponte Morandi a Genova, i giudici hanno sottolineato l'inerzia dell'ex amministratore delegato di Autostrade per l'Italia, Giovanni Castellucci, per non aver promosso le verifiche di sicurezza necessarie. Hanno evidenziato la sua omissione della sorveglianza doverosa del viadotto.\n\n📰 <a href=\"https://tg24.sky.it/cronaca/2026/12/21/ponte-morandi-processo-ultime-notizie\">Sky TG24</a> · <a href=\"https://www.quotidiano.net/cronaca/ponte-morandi-i-giudici-nessun-elemento-per-scusare-la-condotta-di-castellucci-yz2ezkuk\">QN Quotidiano.net</a> · <a href=\"https://www.adnkronos.com/cronaca/ponte-morandi-motivazioni-giudici-condanna-castellucci_4BzBnw06HMCsc6TuuJizcr\">Adnkronos</a> · <a href=\"https://www.tgcom24.mediaset.it/cronaca/ponte-morandi-motivazioni-sentenza-castellucci_120401376-202602k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-per-i-giudici-non-ce-nessun-elemento-per-scusare-la-condotta_bf02a738-cab1-4bbf-8d78-89abfc57bb2e.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 5
  }
 ]

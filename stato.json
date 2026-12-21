@@ -219,16 +219,27 @@
     "presid",
     "scogna",
     "senato"
+   ],
+   [
+    "castel",
+    "condot",
+    "elemen",
+    "giovan",
+    "giudic",
+    "morand",
+    "nessun",
+    "ponte",
+    "scusar"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-21",
-  "openai/gpt-oss-20b": 31,
+  "openai/gpt-oss-20b": 33,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 19,
+  "openai/gpt-oss-120b": 21,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -662,6 +673,21 @@
     "zapori"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-21T15:24:13+01:00",
+   [
+    "castel",
+    "condot",
+    "elemen",
+    "giovan",
+    "giudic",
+    "morand",
+    "nessun",
+    "ponte",
+    "scusar"
+   ],
+   "grande_fatto"
   ]
  ]
 }

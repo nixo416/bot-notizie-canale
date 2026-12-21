@@ -4353,5 +4353,85 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 6
+ },
+ {
+  "id": "tg-1797896742-123",
+  "message_id": 123,
+  "tipo": "normale",
+  "quando": "2026-12-22T00:45:42+01:00",
+  "titolo": "Il Consiglio di Sicurezza dell'ONU nomina Catherine Pollard segretaria generale ad interim",
+  "riassunto": "Lunedì 21 dicembre il Consiglio di Sicurezza delle Nazioni Unite ha raccomandato la nomina di Catherine Pollard, diplomatica guyanese, a capo dell'organizzazione in via provvisoria. La decisione segue un lungo stallo nella scelta del successore di Antonio Guterres. Pollard assumerà la carica dal 1° gennaio al 28 febbraio 2027, ma non potrà concorrere per il ruolo permanente. La sua nomina resta da ratificare all'Assemblea generale.",
+  "fonti": [
+   [
+    "la Repubblica Esteri",
+    "https://www.repubblica.it/esteri/2026/12/21/news/onu_catherine_pollard_segretaria_generale_reggente-425816705/?rss"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/21/burocrata-experiente-esperanca-para-crise-quem-e-catherine-pollard-nova-secretaria-geral-da-onu.ghtml"
+   ],
+   [
+    "France 24 FR",
+    "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/21/6b2979c5e4d4d8dc738b459b.html"
+   ]
+  ],
+  "links": [
+   "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/21/impasse-na-escolha-do-novo-secretario-geral-expoe-a-paralisia-da-onu.ghtml",
+   "https://g1.globo.com/mundo/noticia/2026/12/21/conselho-de-seguranca-da-onu-escolhe-catherine-pollard-como-secretaria-geral-interina-em-meio-a-impasse.ghtml",
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/il-consiglio-di-sicurezza-dice-si-a-pollard-segretaria-generale-onu-ad-interim_1ef50c1b-8267-4034-87f4-e3da2d1bc82d.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-consiglio-di-sicurezza-dice-si-a-pollard-segretaria-generale-onu-ad-interim_75422412-6b19-4f40-ad82-f382c1f63b7c.html",
+   "https://www.elmundo.es/internacional/2026/12/21/6b2979c5e4d4d8dc738b459b.html",
+   "https://www.trtworld.com/article/055d8fd081cf",
+   "https://www.tgcom24.mediaset.it/mondo/catherine-pollard-segretaria-generale-onu_120418879-202602k.shtml",
+   "https://www.repubblica.it/esteri/2026/12/21/news/onu_catherine_pollard_segretaria_generale_reggente-425816705/?rss",
+   "https://www.rainews.it/articoli/2026/12/consiglio-di-sicurezza-onu-pollard-segretaria-generale-ad-interim-nazioni-unite-d62a87e3-ae82-4835-856f-18d459b4b2d0.html",
+   "https://g1.globo.com/mundo/noticia/2026/12/21/burocrata-experiente-esperanca-para-crise-quem-e-catherine-pollard-nova-secretaria-geral-da-onu.ghtml",
+   "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
+   "https://www.quotidiano.net/esteri/pollard-e-la-nuova-segretaria-generale-onu-ad-interim-oig3l5jl",
+   "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+   "https://www.spiegel.de/ausland/uno-sicherheitsrat-nominiert-erstmals-vorlaeufige-generalsekretaerin-a-23ed0b30-39ea-4a7b-bc21-b7b50fd8f078#ref=rss",
+   "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
+   "https://www.bloomberg.com/news/articles/2026-12-21/united-nations-security-council-names-interim-secretary-general",
+   "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+   "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+   "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
+   "https://www.rte.ie/news/world/2026/1221/1603722-pollard-named-un-interim-leader/",
+   "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-[lestitres]",
+   "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+   "https://www.straitstimes.com/world/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock",
+   "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+   "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/"
+  ],
+  "firma": [
+   "cather",
+   "consig",
+   "genera",
+   "interi",
+   "nazion",
+   "onu",
+   "pollar",
+   "segret",
+   "sicure",
+   "unite"
+  ],
+  "html": "🌍 GEOPOLITICA\n\n<b>Il Consiglio di Sicurezza dell'ONU nomina Catherine Pollard segretaria generale ad interim</b>\n\nLunedì 21 dicembre il Consiglio di Sicurezza delle Nazioni Unite ha raccomandato la nomina di Catherine Pollard, diplomatica guyanese, a capo dell'organizzazione in via provvisoria. La decisione segue un lungo stallo nella scelta del successore di Antonio Guterres. Pollard assumerà la carica dal 1° gennaio al 28 febbraio 2027, ma non potrà concorrere per il ruolo permanente. La sua nomina resta da ratificare all'Assemblea generale.\n\n📰 <a href=\"https://www.repubblica.it/esteri/2026/12/21/news/onu_catherine_pollard_segretaria_generale_reggente-425816705/?rss\">la Repubblica</a> · <a href=\"https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/\">The National</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/21/burocrata-experiente-esperanca-para-crise-quem-e-catherine-pollard-nova-secretaria-geral-da-onu.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres\">France 24 FR</a> · <a href=\"https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html\">Tagesschau</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/21/6b2979c5e4d4d8dc738b459b.html\">El Mundo Internacional</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 82.1,
+  "testate": 19
  }
 ]

@@ -1,4 +1,3 @@
-18/12 12:06 | giro | PC acceso: pubblica lui
 18/12 12:14 | giro | PC acceso: pubblica lui
 18/12 12:24 | giro | PC acceso: pubblica lui
 18/12 12:35 | giro | fonti 147/147 | ultim'ora scartata [argomento: cronaca_locale] | candidate 22 (3 estere) | ok Sara Duterte, vice presidente filippino, è condann | scartata Mudslide uccide almeno 19 persone nelle Ande peruv [argomento: cronaca_locale] | scartata Media, neonata muore di freddo a Gaza, la terza vi [argomento: cronaca_locale] | ok Ucraina, Politico: Rubio non risponde più a telefo | PUBBLICATA «L'ufficio del presidente ucraino smentisce che Rubio non risponda a Ze» | gpt-oss-120b=13 gpt-oss-20b=24 qwen3.8-27b=11 | 62 s
@@ -598,3 +597,4 @@
 21/12 19:44 | giro | PC acceso: pubblica lui
 21/12 19:54 | giro | PC acceso: pubblica lui
 21/12 20:03 | giro | PC acceso: pubblica lui
+21/12 20:11 | giro | PC acceso: pubblica lui

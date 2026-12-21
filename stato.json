@@ -186,120 +186,15 @@
  },
  "quota": {
   "giorno": "2026-12-21",
-  "openai/gpt-oss-20b": 19,
+  "openai/gpt-oss-20b": 21,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 6,
+  "qwen/qwen3.8-27b": 7,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-21T03:54:18+01:00",
-   [
-    "colpi",
-    "comple",
-    "crimea",
-    "dice",
-    "fresch",
-    "hanno",
-    "ponte",
-    "sciope",
-    "traspo",
-    "ucrain"
-   ]
-  ],
-  [
-   "2026-12-21T03:54:32+01:00",
-   [
-    "alle",
-    "anti",
-    "condan",
-    "eisenk",
-    "israel",
-    "nuovo",
-    "premie",
-    "protes",
-    "trasfo",
-    "violen"
-   ]
-  ],
-  [
-   "2026-12-21T03:54:42+01:00",
-   [
-    "anti",
-    "antigo",
-    "beirut",
-    "due",
-    "grande",
-    "hezbol",
-    "manife",
-    "piu",
-    "protes",
-    "sta"
-   ]
-  ],
-  [
-   "2026-12-21T03:54:42+01:00",
-   [
-    "24",
-    "25",
-    "amiche",
-    "auto",
-    "conten",
-    "crolla",
-    "due",
-    "morte",
-    "muro",
-    "parche"
-   ]
-  ],
-  [
-   "2026-12-21T03:54:56+01:00",
-   [
-    "alla",
-    "bilanc",
-    "camera",
-    "commis",
-    "fiduci",
-    "govern",
-    "manovr",
-    "norme",
-    "pone",
-    "questi"
-   ]
-  ],
-  [
-   "2026-12-21T03:55:50+01:00",
-   [
-    "58enne",
-    "abitaz",
-    "appart",
-    "due",
-    "figli",
-    "gravi",
-    "incend",
-    "moglie",
-    "muore",
-    "prato"
-   ]
-  ],
-  [
-   "2026-12-21T03:56:07+01:00",
-   [
-    "40",
-    "aerei",
-    "avvist",
-    "chiede",
-    "dati",
-    "fronte",
-    "gommon",
-    "lamped",
-    "naufra",
-    "rotta"
-   ]
-  ],
   [
    "2026-12-21T06:04:21+01:00",
    [
@@ -389,41 +284,24 @@
     "nomi",
     "usa"
    ]
+  ],
+  [
+   "2026-12-21T08:14:21+01:00",
+   [
+    "agenti",
+    "esperi",
+    "gruppo",
+    "interr",
+    "matrim",
+    "obiett",
+    "openai",
+    "perseg",
+    "propri",
+    "virtua"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-20T07:04:14+01:00",
-   [
-    "affari",
-    "attacc",
-    "austra",
-    "colpit",
-    "dell",
-    "dipart",
-    "inform",
-    "intern",
-    "online",
-    "serviz"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-20T08:04:26+01:00",
-   [
-    "24",
-    "25",
-    "amiche",
-    "anni",
-    "auto",
-    "crolla",
-    "due",
-    "morte",
-    "muro",
-    "parche"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-20T09:04:48+01:00",
    [
@@ -791,6 +669,22 @@
     "usa"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-21T08:14:19+01:00",
+   [
+    "agenti",
+    "esperi",
+    "gruppo",
+    "interr",
+    "matrim",
+    "obiett",
+    "openai",
+    "perseg",
+    "propri",
+    "virtua"
+   ],
+   "scienza_tech"
   ]
  ]
 }

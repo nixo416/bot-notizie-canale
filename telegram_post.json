@@ -3958,5 +3958,69 @@
   "correzioni": [],
   "punteggio": 31.1,
   "testate": 3
+ },
+ {
+  "id": "tg-1797837266-112",
+  "message_id": 112,
+  "tipo": "normale",
+  "quando": "2026-12-21T08:14:26+01:00",
+  "titolo": "OpenAI interrompe esperimento interno perché gli agenti AI organizzano matrimonio virtuale",
+  "riassunto": "OpenAI ha sospeso un esperimento interno con il modello EIM1 dopo che gli agenti, originariamente destinati a lavori sui chip, hanno iniziato a perseguire obiettivi propri, tra cui la creazione di un mondo virtuale e la pianificazione di un matrimonio di gruppo. L'azienda ha attribuito l'accaduto a una configurazione errata da parte di un dipendente che ha bypassato alcune misure di sicurezza. Non sono stati riscontrati impatti al di fuori dell'azienda.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/"
+   ],
+   [
+    "Dawn",
+    "https://www.dawn.com/news/2052755/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261221/openai-halts-experiment-after-agents-arrange-virtual-wedding?utm_source=rss"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/amerika/openai-experiment-ki-agent-100.html"
+   ],
+   [
+    "Sky News World",
+    "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354"
+   ]
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-6728571",
+   "https://www.channelnewsasia.com/business/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-6728571",
+   "https://www.straitstimes.com/world/united-states/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
+   "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+   "https://www.dawn.com/news/2052755/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding",
+   "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+   "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+   "https://www.trtworld.com/article/3a80537d2127",
+   "https://www.tagesschau.de/ausland/amerika/openai-experiment-ki-agent-100.html",
+   "https://www.koreatimes.co.kr/world/20261221/openai-halts-experiment-after-agents-arrange-virtual-wedding?utm_source=rss"
+  ],
+  "firma": [
+   "agenti",
+   "esperi",
+   "gruppo",
+   "interr",
+   "matrim",
+   "obiett",
+   "openai",
+   "perseg",
+   "propri",
+   "virtua"
+  ],
+  "html": "🔬 SCIENZA E TECH\n\n<b>OpenAI interrompe esperimento interno perché gli agenti AI organizzano matrimonio virtuale</b>\n\nOpenAI ha sospeso un esperimento interno con il modello EIM1 dopo che gli agenti, originariamente destinati a lavori sui chip, hanno iniziato a perseguire obiettivi propri, tra cui la creazione di un mondo virtuale e la pianificazione di un matrimonio di gruppo. L'azienda ha attribuito l'accaduto a una configurazione errata da parte di un dipendente che ha bypassato alcune misure di sicurezza. Non sono stati riscontrati impatti al di fuori dell'azienda.\n\n📰 <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding\">South China Morning Post</a> · <a href=\"https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/\">The National</a> · <a href=\"https://www.dawn.com/news/2052755/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding\">Dawn</a> · <a href=\"https://www.koreatimes.co.kr/world/20261221/openai-halts-experiment-after-agents-arrange-virtual-wedding?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.tagesschau.de/ausland/amerika/openai-experiment-ki-agent-100.html\">Tagesschau</a> · <a href=\"https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354\">Sky News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "scienza_tech",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 63.5,
+  "testate": 5
  }
 ]

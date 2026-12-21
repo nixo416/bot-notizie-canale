@@ -1,4 +1,3 @@
-18/12 05:15 | giro | fonti 147/147 | in pausa | 15 s
 18/12 05:24 | giro | fonti 144/147 | in pausa | 13 s
 18/12 05:34 | giro | fonti 147/147 | in pausa | 14 s
 18/12 05:44 | giro | fonti 146/147 | in pausa | 24 s
@@ -598,3 +597,4 @@
 21/12 12:54 | giro | fonti 147/147 | in pausa | 17 s
 21/12 13:04 | giro | fonti 147/147 | ultim'ora ok | PUBBLICATA ultim'ora «L'ex presidente del Senato Carlo Scognamiglio muore a 82 anni» | in pausa | gpt-oss-120b=15 gpt-oss-20b=27 qwen3.8-27b=9 | 28 s
 21/12 13:11 | giro | fonti 147/147 | in pausa | 18 s
+21/12 13:14 | giro | fonti 147/147 | in pausa | 17 s

@@ -1,4 +1,3 @@
-18/12 03:14 | giro | fonti 147/147 | in pausa | 17 s
 18/12 03:24 | giro | fonti 138/147 | in pausa | 15 s
 18/12 03:34 | giro | fonti 147/147 | in pausa | 17 s
 18/12 03:45 | giro | fonti 146/147 | candidate 33 (8 estere) | scartata Corte ordina il rilascio di casa per ragazza adole [argomento: cronaca_locale] | ok US passa il conto per vietare le auto cinesi | PUBBLICATA «Il Congresso approva il divieto di auto cinesi fino al 2042» | gpt-oss-120b=4 gpt-oss-20b=7 qwen3.8-27b=4 | 88 s
@@ -598,3 +597,4 @@
 21/12 10:34 | giro | PC acceso: pubblica lui
 21/12 10:44 | giro | PC acceso: pubblica lui
 21/12 10:53 | giro | PC acceso: pubblica lui
+21/12 10:55 | giro | PC acceso: pubblica lui

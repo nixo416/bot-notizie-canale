@@ -1,4 +1,3 @@
-18/12 07:24 | giro | fonti 147/147 | in pausa | 17 s
 18/12 07:34 | giro | fonti 146/147 | in pausa | 20 s
 18/12 07:44 | giro | fonti 147/147 | in pausa | 18 s
 18/12 07:54 | giro | fonti 147/147 | in pausa | 19 s
@@ -598,3 +597,4 @@
 21/12 15:06 | giro | fonti 147/147 | candidate 42 (1 estere) | scartata Papa Leone esorta i cardinali vaticani ad agire co [il riassunto copia una frase della fonte: riscrivila con parole tue] | scartata Kimi Antonelli ricevuto da Papa Leone XIV. Poi inc [argomento: sport] | ok Raid russi in Ucraina, almeno 6 morti e 17 feriti  | PUBBLICATA «Le forze armate russe attaccano Zaporizhzhia causando sei morti e 17 f» | gpt-oss-120b=19 gpt-oss-20b=31 qwen3.8-27b=10 | 44 s
 21/12 15:14 | giro | fonti 147/147 | in pausa | 15 s
 21/12 15:24 | giro | fonti 147/147 | ultim'ora ok | PUBBLICATA ultim'ora «Giudici affermano nessuna scusa per la condotta dell'ex AD di Autostra» | in pausa | gpt-oss-120b=21 gpt-oss-20b=33 qwen3.8-27b=11 | 26 s
+21/12 15:34 | giro | fonti 147/147 | in pausa | 17 s

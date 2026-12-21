@@ -1,4 +1,3 @@
-18/12 07:34 | giro | fonti 146/147 | in pausa | 20 s
 18/12 07:44 | giro | fonti 147/147 | in pausa | 18 s
 18/12 07:54 | giro | fonti 147/147 | in pausa | 19 s
 18/12 08:04 | giro | fonti 147/147 | candidate 19 (2 estere) | scartata Cartoon per il 18 dicembre 2026 [riassunto troppo corto o incompleto] | ok Missili e droni attaccano di nuovo il ponte di Cri | ok Epstein: Trump mette il veto alla pubblicazione di | gpt-oss-120b=10 gpt-oss-20b=14 qwen3.8-27b=8 | 47 s
@@ -598,3 +597,4 @@
 21/12 15:14 | giro | fonti 147/147 | in pausa | 15 s
 21/12 15:24 | giro | fonti 147/147 | ultim'ora ok | PUBBLICATA ultim'ora «Giudici affermano nessuna scusa per la condotta dell'ex AD di Autostra» | in pausa | gpt-oss-120b=21 gpt-oss-20b=33 qwen3.8-27b=11 | 26 s
 21/12 15:34 | giro | fonti 147/147 | in pausa | 17 s
+21/12 15:44 | giro | fonti 147/147 | in pausa | 19 s

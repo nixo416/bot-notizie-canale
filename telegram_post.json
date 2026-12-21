@@ -4022,5 +4022,62 @@
   "correzioni": [],
   "punteggio": 63.5,
   "testate": 5
+ },
+ {
+  "id": "tg-1797852281-114",
+  "message_id": 114,
+  "tipo": "normale",
+  "quando": "2026-12-21T12:24:41+01:00",
+  "titolo": "L'ex premier serbo Miloš Vučević arrestato per indagine su corruzione legata a esproprio di terreno",
+  "riassunto": "La polizia serba ha arrestato l'ex primo ministro Miloš Vučević e otto altri sospetti per presunti reati di corruzione, abuso d'ufficio, traffico di influenza e riciclaggio. L'indagine si concentra su un esproprio di terreno avvenuto quando Vučević era sindaco di Novi Sad, per il quale il Comune avrebbe pagato molto più del valore reale. L'arresto è avvenuto lunedì 21 dicembre a Belgrado.",
+  "fonti": [
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/21/serbia-arrestato-lex-primo-ministro-milos-vucevic-per-un-caso-di-corruzione"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/serbias-former-pm-vucevic-arrested-in-corruption-investigation"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/serbia-vucevic-arrestato_120394197-202602k.shtml"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/serbias-former-pm-arrested-alleged-corruption-6729686"
+   ]
+  ],
+  "links": [
+   "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245",
+   "https://www.straitstimes.com/world/europe/serbias-former-pm-arrested-for-alleged-corruption",
+   "https://www.straitstimes.com/world/europe/serbias-former-pm-vucevic-arrested-in-corruption-investigation",
+   "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say",
+   "https://www.channelnewsasia.com/world/serbias-former-pm-arrested-alleged-corruption-6729686",
+   "https://it.euronews.com/2026/12/21/serbia-arrestato-lex-primo-ministro-milos-vucevic-per-un-caso-di-corruzione",
+   "https://www.tgcom24.mediaset.it/mondo/serbia-vucevic-arrestato_120394197-202602k.shtml"
+  ],
+  "firma": [
+   "arrest",
+   "caso",
+   "corruz",
+   "milos",
+   "minist",
+   "premie",
+   "presun",
+   "serbia",
+   "serbo",
+   "vucevi"
+  ],
+  "html": "🏛️ POLITICA 🇷🇸\n\n<b>L'ex premier serbo Miloš Vučević arrestato per indagine su corruzione legata a esproprio di terreno</b>\n\nLa polizia serba ha arrestato l'ex primo ministro Miloš Vučević e otto altri sospetti per presunti reati di corruzione, abuso d'ufficio, traffico di influenza e riciclaggio. L'indagine si concentra su un esproprio di terreno avvenuto quando Vučević era sindaco di Novi Sad, per il quale il Comune avrebbe pagato molto più del valore reale. L'arresto è avvenuto lunedì 21 dicembre a Belgrado.\n\n📰 <a href=\"https://it.euronews.com/2026/12/21/serbia-arrestato-lex-primo-ministro-milos-vucevic-per-un-caso-di-corruzione\">Euronews</a> · <a href=\"https://www.straitstimes.com/world/europe/serbias-former-pm-vucevic-arrested-in-corruption-investigation\">The Straits Times</a> · <a href=\"https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245\">ABC News</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/serbia-vucevic-arrestato_120394197-202602k.shtml\">TGCom24</a> · <a href=\"https://www.channelnewsasia.com/world/serbias-former-pm-arrested-alleged-corruption-6729686\">Channel NewsAsia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 63.5,
+  "testate": 5
  }
 ]

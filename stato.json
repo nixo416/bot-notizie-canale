@@ -182,142 +182,62 @@
     "ravenn",
     "schian"
    ]
+  ],
+  "2026-12-21-breaking": [
+   [
+    "anzian",
+    "ascens",
+    "badant",
+    "cadono",
+    "dell",
+    "donna",
+    "lui",
+    "muore",
+    "precip",
+    "tromba"
+   ],
+   [
+    "agguat",
+    "alleva",
+    "campag",
+    "colpi",
+    "fredda",
+    "fucile",
+    "nuores",
+    "orani",
+    "terren",
+    "ucciso"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-21",
-  "openai/gpt-oss-20b": 21,
+  "openai/gpt-oss-20b": 25,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-21T06:04:21+01:00",
+   "2026-12-21T12:24:37+01:00",
    [
-    "antigo",
-    "beirut",
-    "contro",
-    "govern",
-    "hezbol",
-    "libane",
-    "massa",
-    "piu",
-    "protes",
-    "sosten"
-   ]
-  ],
-  [
-   "2026-12-21T06:04:21+01:00",
-   [
-    "allegr",
-    "chiama",
-    "confer",
-    "dilett",
-    "lang",
-    "lauren",
-    "leotta",
-    "marin",
-    "poi",
-    "rafa"
-   ]
-  ],
-  [
-   "2026-12-21T06:04:31+01:00",
-   [
-    "alla",
-    "bellar",
-    "famigl",
-    "mattar",
-    "messa",
-    "papa",
-    "parroc",
-    "robert",
-    "sorpre",
-    "visita"
-   ]
-  ],
-  [
-   "2026-12-21T06:04:34+01:00",
-   [
-    "allegr",
-    "atalan",
-    "azzurr",
-    "dea",
-    "due",
-    "finisc",
-    "napoli",
-    "rimont",
-    "ripres",
-    "volte"
-   ]
-  ],
-  [
-   "2026-12-21T06:04:34+01:00",
-   [
-    "allert",
-    "aranci",
-    "frane",
-    "italia",
-    "maltem",
-    "nord",
-    "region",
-    "sferza",
-    "sud",
-    "tre"
-   ]
-  ],
-  [
-   "2026-12-21T06:04:50+01:00",
-   [
-    "altri",
-    "americ",
-    "comuni",
-    "divent",
-    "fanno",
-    "fiano",
-    "italy",
-    "made",
-    "nomi",
-    "usa"
-   ]
-  ],
-  [
-   "2026-12-21T08:14:21+01:00",
-   [
-    "agenti",
-    "esperi",
-    "gruppo",
-    "interr",
-    "matrim",
-    "obiett",
-    "openai",
-    "perseg",
-    "propri",
-    "virtua"
+    "arrest",
+    "caso",
+    "corruz",
+    "milos",
+    "minist",
+    "premie",
+    "presun",
+    "serbia",
+    "serbo",
+    "vucevi"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-20T09:04:48+01:00",
-   [
-    "dice",
-    "gioco",
-    "gta",
-    "iran",
-    "nudita",
-    "nudo",
-    "regola",
-    "scene",
-    "vieta",
-    "violen"
-   ],
-   "politica"
-  ],
   [
    "2026-12-20T13:24:32+01:00",
    [
@@ -685,6 +605,54 @@
     "virtua"
    ],
    "scienza_tech"
+  ],
+  [
+   "2026-12-21T12:24:20+01:00",
+   [
+    "anzian",
+    "ascens",
+    "badant",
+    "cadono",
+    "dell",
+    "donna",
+    "lui",
+    "muore",
+    "precip",
+    "tromba"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-21T12:24:27+01:00",
+   [
+    "agguat",
+    "alleva",
+    "campag",
+    "colpi",
+    "fredda",
+    "fucile",
+    "nuores",
+    "orani",
+    "terren",
+    "ucciso"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-21T12:24:33+01:00",
+   [
+    "arrest",
+    "caso",
+    "corruz",
+    "milos",
+    "minist",
+    "premie",
+    "presun",
+    "serbia",
+    "serbo",
+    "vucevi"
+   ],
+   "politica"
   ]
  ]
 }

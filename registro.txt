@@ -1,4 +1,3 @@
-17/12 21:03 | giro | PC acceso: pubblica lui
 17/12 21:14 | giro | PC acceso: pubblica lui
 17/12 21:24 | giro | PC acceso: pubblica lui
 17/12 21:28 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 21/12 03:59 | giro | fonti 147/147 | in pausa | 13 s
 21/12 04:04 | giro | fonti 146/147 | in pausa | 24 s
 21/12 04:14 | giro | fonti 147/147 | in pausa | 19 s
+21/12 04:24 | giro | fonti 147/147 | in pausa | 16 s

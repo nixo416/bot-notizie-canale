@@ -3822,5 +3822,50 @@
   "correzioni": [],
   "punteggio": 52.9,
   "testate": 3
+ },
+ {
+  "id": "tg-1797813928-109",
+  "message_id": 109,
+  "tipo": "normale",
+  "quando": "2026-12-21T01:45:28+01:00",
+  "titolo": "Il governo pone fiducia alla manovra e riapre il condono edilizio in Campania",
+  "riassunto": "Il governo ha presentato una questione di fiducia per la manovra di bilancio, che sarà votata martedì sera. Prima del voto sono previste sette correzioni tecniche. Contestualmente è stata riaperta la trattativa sul condono edilizio in Campania.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/politica/news/2026-12-20/manovra-governo-fiducia-condono-40523712/"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/economia/manovra-commissione-bilancio-w9k6ynln"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
+   ]
+  ],
+  "links": [
+   "https://www.quotidiano.net/economia/manovra-commissione-bilancio-w9k6ynln",
+   "https://www.agi.it/politica/news/2026-12-20/manovra-governo-fiducia-condono-40523712/",
+   "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
+  ],
+  "firma": [
+   "alle",
+   "aperta",
+   "caso",
+   "condon",
+   "correg",
+   "errori",
+   "fiduci",
+   "govern",
+   "manovr",
+   "pone"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>Il governo pone fiducia alla manovra e riapre il condono edilizio in Campania</b>\n\nIl governo ha presentato una questione di fiducia per la manovra di bilancio, che sarà votata martedì sera. Prima del voto sono previste sette correzioni tecniche. Contestualmente è stata riaperta la trattativa sul condono edilizio in Campania.\n\n📰 <a href=\"https://www.agi.it/politica/news/2026-12-20/manovra-governo-fiducia-condono-40523712/\">AGI</a> · <a href=\"https://www.quotidiano.net/economia/manovra-commissione-bilancio-w9k6ynln\">QN Quotidiano.net</a> · <a href=\"https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN\">Adnkronos</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 33.5,
+  "testate": 3
  }
 ]

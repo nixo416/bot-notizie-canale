@@ -3913,5 +3913,50 @@
   "correzioni": [],
   "punteggio": 32.9,
   "testate": 3
+ },
+ {
+  "id": "tg-1797829491-111",
+  "message_id": 111,
+  "tipo": "normale",
+  "quando": "2026-12-21T06:04:51+01:00",
+  "titolo": "Il Congresso USA approva legge agricola che rende generici i nomi del Made in Italy",
+  "riassunto": "Il nuovo Farm Bill, legge quadro agricola statunitense, non riconosce le indicazioni geografiche europee, trasformando in termini generici prodotti italiani come parmigiano, salumi e vitigni. Le organizzazioni di categoria italiane e il governo chiedono l’intervento dell’Unione europea.",
+  "fonti": [
+   [
+    "la Repubblica Economia",
+    "https://www.repubblica.it/economia/2026/12/20/news/gli_usa_fanno_infuriare_il_made_in_italy_parmigiano_fiano_e_altri_diventeranno_nomi_comuni-425813971/?rss"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/economia/lamerica-si-prende-i-nomi-del-made-in-italy-t62jny8t"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/2026/video/usa-il-made-in-italy-diventa-americano_120369624-02k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.tgcom24.mediaset.it/2026/video/usa-il-made-in-italy-diventa-americano_120369624-02k.shtml",
+   "https://www.quotidiano.net/economia/lamerica-si-prende-i-nomi-del-made-in-italy-t62jny8t",
+   "https://www.repubblica.it/economia/2026/12/20/news/gli_usa_fanno_infuriare_il_made_in_italy_parmigiano_fiano_e_altri_diventeranno_nomi_comuni-425813971/?rss"
+  ],
+  "firma": [
+   "altri",
+   "americ",
+   "comuni",
+   "divent",
+   "fanno",
+   "fiano",
+   "italy",
+   "made",
+   "nomi",
+   "usa"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇮🇹\n\n<b>Il Congresso USA approva legge agricola che rende generici i nomi del Made in Italy</b>\n\nIl nuovo Farm Bill, legge quadro agricola statunitense, non riconosce le indicazioni geografiche europee, trasformando in termini generici prodotti italiani come parmigiano, salumi e vitigni. Le organizzazioni di categoria italiane e il governo chiedono l’intervento dell’Unione europea.\n\n📰 <a href=\"https://www.repubblica.it/economia/2026/12/20/news/gli_usa_fanno_infuriare_il_made_in_italy_parmigiano_fiano_e_altri_diventeranno_nomi_comuni-425813971/?rss\">la Repubblica</a> · <a href=\"https://www.quotidiano.net/economia/lamerica-si-prende-i-nomi-del-made-in-italy-t62jny8t\">QN Quotidiano.net</a> · <a href=\"https://www.tgcom24.mediaset.it/2026/video/usa-il-made-in-italy-diventa-americano_120369624-02k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 31.1,
+  "testate": 3
  }
 ]

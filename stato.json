@@ -243,12 +243,24 @@
     "migran",
     "naufra",
     "recupe"
+   ],
+   [
+    "area",
+    "ariann",
+    "colpos",
+    "crollo",
+    "indaga",
+    "muro",
+    "primo",
+    "ragazz",
+    "ucciso",
+    "valler"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 18,
+  "openai/gpt-oss-20b": 19,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
@@ -602,6 +614,22 @@
     "recupe"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-22T13:54:21+01:00",
+   [
+    "area",
+    "ariann",
+    "colpos",
+    "crollo",
+    "indaga",
+    "muro",
+    "primo",
+    "ragazz",
+    "ucciso",
+    "valler"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

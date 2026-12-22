@@ -210,30 +210,15 @@
  },
  "quota": {
   "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-22T05:05:17+01:00",
-   [
-    "afferm",
-    "airbas",
-    "colpit",
-    "dell",
-    "guardi",
-    "iran",
-    "kuwait",
-    "patrio",
-    "rivolu",
-    "sistem"
-   ]
-  ],
   [
    "2026-12-22T07:14:20+01:00",
    [
@@ -261,25 +246,24 @@
     "papa",
     "xiv"
    ]
+  ],
+  [
+   "2026-12-22T09:24:20+01:00",
+   [
+    "2027",
+    "arsena",
+    "corea",
+    "forze",
+    "jong",
+    "kim",
+    "nord",
+    "nuclea",
+    "promet",
+    "raffor"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-21T08:14:19+01:00",
-   [
-    "agenti",
-    "esperi",
-    "gruppo",
-    "interr",
-    "matrim",
-    "obiett",
-    "openai",
-    "perseg",
-    "propri",
-    "virtua"
-   ],
-   "scienza_tech"
-  ],
   [
    "2026-12-21T12:24:20+01:00",
    [
@@ -580,6 +564,22 @@
     "xiv"
    ],
    "politica"
+  ],
+  [
+   "2026-12-22T09:24:17+01:00",
+   [
+    "2027",
+    "arsena",
+    "corea",
+    "forze",
+    "jong",
+    "kim",
+    "nord",
+    "nuclea",
+    "promet",
+    "raffor"
+   ],
+   "geopolitica"
   ]
  ]
 }

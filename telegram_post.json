@@ -4579,5 +4579,61 @@
   "correzioni": [],
   "punteggio": 39.8,
   "testate": 3
+ },
+ {
+  "id": "tg-1797927864-127",
+  "message_id": 127,
+  "tipo": "normale",
+  "quando": "2026-12-22T09:24:24+01:00",
+  "titolo": "Il leader nordcoreano Kim Jong-un promette di rafforzare le forze nucleari",
+  "riassunto": "Durante la riunione plenaria annuale del partito a Pyongyang, Kim Jong-un ha ribadito che lo status nucleare della Corea del Nord è irreversibile e non negoziabile. Ha annunciato l'adozione di ulteriori misure decisive per intensificare la postura nucleare nazionale. Il portavoce ufficiale KCNA ha definito la prontezza della risposta nucleare del Paese \"molto soddisfacente\". Il discorso è stato pronunciato nella chiusura dell'evento lunedì 21 dicembre.",
+  "fonti": [
+   [
+    "France 24 FR",
+    "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-918957"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+   "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
+   "https://www.trtworld.com/article/6c0adfa4abb5",
+   "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
+   "https://www.jpost.com/international/article-918957",
+   "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560"
+  ],
+  "firma": [
+   "2027",
+   "arsena",
+   "corea",
+   "forze",
+   "jong",
+   "kim",
+   "nord",
+   "nuclea",
+   "promet",
+   "raffor"
+  ],
+  "html": "🌍 GEOPOLITICA 🇰🇵\n\n<b>Il leader nordcoreano Kim Jong-un promette di rafforzare le forze nucleari</b>\n\nDurante la riunione plenaria annuale del partito a Pyongyang, Kim Jong-un ha ribadito che lo status nucleare della Corea del Nord è irreversibile e non negoziabile. Ha annunciato l'adozione di ulteriori misure decisive per intensificare la postura nucleare nazionale. Il portavoce ufficiale KCNA ha definito la prontezza della risposta nucleare del Paese \"molto soddisfacente\". Il discorso è stato pronunciato nella chiusura dell'evento lunedì 21 dicembre.\n\n📰 <a href=\"https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord\">France 24 FR</a> · <a href=\"https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560\">ABC News</a> · <a href=\"https://www.jpost.com/international/article-918957\">Jerusalem Post</a> · <a href=\"https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921\">Channel NewsAsia</a> · <a href=\"https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.1,
+  "testate": 5
  }
 ]

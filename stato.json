@@ -260,123 +260,32 @@
  },
  "quota": {
   "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 19,
+  "openai/gpt-oss-20b": 21,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-22T07:14:20+01:00",
+   "2026-12-22T20:44:20+01:00",
    [
-    "2026",
-    "22",
-    "bollet",
-    "briefi",
-    "carton",
-    "dicemb",
-    "edicol",
-    "mattin"
-   ]
-  ],
-  [
-   "2026-12-22T07:14:36+01:00",
-   [
-    "accolt",
-    "antone",
-    "autogr",
-    "casco",
-    "incont",
-    "kimi",
-    "leone",
-    "meloni",
-    "papa",
-    "xiv"
-   ]
-  ],
-  [
-   "2026-12-22T09:24:20+01:00",
-   [
-    "2027",
-    "arsena",
-    "corea",
-    "forze",
-    "jong",
-    "kim",
-    "nord",
-    "nuclea",
-    "promet",
-    "raffor"
+    "annunc",
+    "bianca",
+    "casa",
+    "croce",
+    "dice",
+    "divent",
+    "edific",
+    "rossa",
+    "sede",
+    "trump"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-21T15:05:39+01:00",
-   [
-    "abusi",
-    "agire",
-    "agli",
-    "cardin",
-    "esorta",
-    "leone",
-    "papa",
-    "piu",
-    "soprav",
-    "vatica"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-21T15:05:47+01:00",
-   [
-    "antone",
-    "chigi",
-    "giorgi",
-    "incont",
-    "kimi",
-    "leone",
-    "meloni",
-    "palazz",
-    "papa",
-    "poi"
-   ],
-   "sport"
-  ],
-  [
-   "2026-12-21T15:05:54+01:00",
-   [
-    "164",
-    "17",
-    "24",
-    "attacc",
-    "feriti",
-    "morti",
-    "raid",
-    "russi",
-    "ucrain",
-    "zapori"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-21T15:24:13+01:00",
-   [
-    "castel",
-    "condot",
-    "elemen",
-    "giovan",
-    "giudic",
-    "morand",
-    "nessun",
-    "ponte",
-    "scusar"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-21T22:34:26+01:00",
    [
@@ -630,6 +539,22 @@
     "valler"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-22T20:44:17+01:00",
+   [
+    "annunc",
+    "bianca",
+    "casa",
+    "croce",
+    "dice",
+    "divent",
+    "edific",
+    "rossa",
+    "sede",
+    "trump"
+   ],
+   "politica"
   ]
  ]
 }

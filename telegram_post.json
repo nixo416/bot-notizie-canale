@@ -4752,5 +4752,72 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 5
+ },
+ {
+  "id": "tg-1797968664-134",
+  "message_id": 134,
+  "tipo": "normale",
+  "quando": "2026-12-22T20:44:24+01:00",
+  "titolo": "Il presidente Trump annuncia la vendita della sede della Croce Rossa per ampliarla alla Casa Bianca",
+  "riassunto": "Il presidente Donald Trump ha dichiarato che l'amministrazione ha concordato di vendere l'edificio storico della Croce Rossa a Washington alla sua fondazione per 25 milioni di dollari. La struttura dovrebbe essere trasformata in uffici annessi alla Casa Bianca. La Croce Rossa ha affermato di non essere stata consultata e sta chiedendo un incontro urgente. I democratici al Congresso hanno promesso di bloccare l'accordo, definendolo un abuso di potere.",
+  "fonti": [
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/22/trump-annuncia-la-vendita-della-sede-storica-della-croce-rossa-a-washington-per-espandere-"
+   ],
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/videos/2026-12-22/trump-says-red-cross-site-will-become-white-house-annex-video"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html"
+   ],
+   [
+    "France Info",
+    "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]"
+   ]
+  ],
+  "links": [
+   "https://www.tagesschau.de/video/video-1705458.html",
+   "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+   "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+   "https://www.hindustantimes.com/world-news/us-news/trump-signs-25-million-deal-to-buy-red-cross-headquarters-for-white-house-expansion-project-101797960706816.html",
+   "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
+   "https://www.bloomberg.com/news/videos/2026-12-22/trump-says-red-cross-site-will-become-white-house-annex-video",
+   "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html",
+   "https://it.euronews.com/2026/12/22/trump-annuncia-la-vendita-della-sede-storica-della-croce-rossa-a-washington-per-espandere-",
+   "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.straitstimes.com/world/united-states/trump-says-red-cross-building-to-become-part-of-white-house-complex",
+   "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]"
+  ],
+  "firma": [
+   "annunc",
+   "bianca",
+   "casa",
+   "croce",
+   "dice",
+   "divent",
+   "edific",
+   "rossa",
+   "sede",
+   "trump"
+  ],
+  "html": "🏛️ POLITICA 🇺🇸\n\n<b>Il presidente Trump annuncia la vendita della sede della Croce Rossa per ampliarla alla Casa Bianca</b>\n\nIl presidente Donald Trump ha dichiarato che l'amministrazione ha concordato di vendere l'edificio storico della Croce Rossa a Washington alla sua fondazione per 25 milioni di dollari. La struttura dovrebbe essere trasformata in uffici annessi alla Casa Bianca. La Croce Rossa ha affermato di non essere stata consultata e sta chiedendo un incontro urgente. I democratici al Congresso hanno promesso di bloccare l'accordo, definendolo un abuso di potere.\n\n📰 <a href=\"https://it.euronews.com/2026/12/22/trump-annuncia-la-vendita-della-sede-storica-della-croce-rossa-a-washington-per-espandere-\">Euronews</a> · <a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">The Guardian US</a> · <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex\">South China Morning Post</a> · <a href=\"https://www.bloomberg.com/news/videos/2026-12-22/trump-says-red-cross-site-will-become-white-house-annex-video\">Bloomberg Politics</a> · <a href=\"https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html\">Le Monde</a> · <a href=\"https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]\">France Info</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 74.3,
+  "testate": 9
  }
 ]

@@ -4481,5 +4481,57 @@
   "correzioni": [],
   "punteggio": 34.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1797912318-125",
+  "message_id": 125,
+  "tipo": "normale",
+  "quando": "2026-12-22T05:05:18+01:00",
+  "titolo": "Il Corpo rivoluzionario islamico iraniano colpisce il sistema Patriot statunitense in Kuwait",
+  "riassunto": "Lunedì 21 dicembre l’IRGC ha dichiarato di aver lanciato missili e droni contro il sistema di difesa Patriot degli Stati Uniti installato alla base aerea Ali Al‑Salem in Kuwait. L’attacco è stato presentato come risposta all’offensiva militare americana nel sud dell’Iran e a una presunta violazione dello spazio aereo iraniano. L’esercito kuwaitiano ha confermato di aver risposto a minacce ostili di missili e droni.",
+  "fonti": [
+   [
+    "la Repubblica Esteri",
+    "https://www.repubblica.it/esteri/2026/12/22/news/kuwait_iran_patriot_usa-425816862/?rss"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase?utm_source=rss"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/kuwaits-army-says-it-is-responding-to-hostile-drone-and-missile-threats"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/middle-east/kuwaits-army-says-it-is-responding-to-hostile-drone-and-missile-threats",
+   "https://news.cgtn.com/news/2026-12-22/news-1T4wYoMT8MU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-says-they-struck-us-patriot-system-at-kuwait-airbase?utm_source=rss",
+   "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+   "https://www.repubblica.it/esteri/2026/12/22/news/kuwait_iran_patriot_usa-425816862/?rss",
+   "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase?utm_source=rss"
+  ],
+  "firma": [
+   "afferm",
+   "airbas",
+   "colpit",
+   "dell",
+   "guardi",
+   "iran",
+   "kuwait",
+   "patrio",
+   "rivolu",
+   "sistem"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇷\n\n<b>Il Corpo rivoluzionario islamico iraniano colpisce il sistema Patriot statunitense in Kuwait</b>\n\nLunedì 21 dicembre l’IRGC ha dichiarato di aver lanciato missili e droni contro il sistema di difesa Patriot degli Stati Uniti installato alla base aerea Ali Al‑Salem in Kuwait. L’attacco è stato presentato come risposta all’offensiva militare americana nel sud dell’Iran e a una presunta violazione dello spazio aereo iraniano. L’esercito kuwaitiano ha confermato di aver risposto a minacce ostili di missili e droni.\n\n📰 <a href=\"https://www.repubblica.it/esteri/2026/12/22/news/kuwait_iran_patriot_usa-425816862/?rss\">la Repubblica</a> · <a href=\"https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system\">South China Morning Post</a> · <a href=\"https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.straitstimes.com/world/middle-east/kuwaits-army-says-it-is-responding-to-hostile-drone-and-missile-threats\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 60.3,
+  "testate": 3
  }
 ]

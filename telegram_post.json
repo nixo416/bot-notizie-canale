@@ -4533,5 +4533,51 @@
   "correzioni": [],
   "punteggio": 60.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1797920077-126",
+  "message_id": 126,
+  "tipo": "normale",
+  "quando": "2026-12-22T07:14:37+01:00",
+  "titolo": "Kimi Antonelli incontra il Papa e il premier a Roma",
+  "riassunto": "Il giovane campione di Formula 1 è stato ricevuto a Roma dal Papa Leone XIV in Vaticano e, poco dopo, dal premier Giorgia Meloni a Palazzo Chigi. Durante gli incontri ha scambiato battute, abbracciato la premier e mostrato un casco firmato.",
+  "fonti": [
+   [
+    "Rai News Cronaca",
+    "https://www.rainews.it/articoli/2026/12/kimi-antonelli-a-palazzo-chigi-da-giorgia-meloni-la-visita-ufficiale-del-campione-del-mondo-7305dc26-167e-4b60-8d11-587ba9e0779f.html"
+   ],
+   [
+    "Euronews",
+    "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/video/2026/12/21/kimi-antonelli-incontri-papa-meloni-1149017"
+   ]
+  ],
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/21/kimi-antonelli-incontri-papa-meloni-1149017",
+   "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title",
+   "https://www.rainews.it/video/2026/12/papa-leone-incontra-kimi-antonelli-in-vaticano-a0146c98-08e1-4665-ae41-afff60675318.html",
+   "https://www.rainews.it/articoli/2026/12/kimi-antonelli-a-palazzo-chigi-da-giorgia-meloni-la-visita-ufficiale-del-campione-del-mondo-7305dc26-167e-4b60-8d11-587ba9e0779f.html"
+  ],
+  "firma": [
+   "accolt",
+   "antone",
+   "autogr",
+   "casco",
+   "incont",
+   "kimi",
+   "leone",
+   "meloni",
+   "papa",
+   "xiv"
+  ],
+  "html": "🏛️ POLITICA 🇮🇹\n\n<b>Kimi Antonelli incontra il Papa e il premier a Roma</b>\n\nIl giovane campione di Formula 1 è stato ricevuto a Roma dal Papa Leone XIV in Vaticano e, poco dopo, dal premier Giorgia Meloni a Palazzo Chigi. Durante gli incontri ha scambiato battute, abbracciato la premier e mostrato un casco firmato.\n\n📰 <a href=\"https://www.rainews.it/articoli/2026/12/kimi-antonelli-a-palazzo-chigi-da-giorgia-meloni-la-visita-ufficiale-del-campione-del-mondo-7305dc26-167e-4b60-8d11-587ba9e0779f.html\">Rai News</a> · <a href=\"https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title\">Euronews</a> · <a href=\"https://tg24.sky.it/mondo/video/2026/12/21/kimi-antonelli-incontri-papa-meloni-1149017\">Sky TG24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 39.8,
+  "testate": 3
  }
 ]

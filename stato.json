@@ -210,90 +210,15 @@
  },
  "quota": {
   "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 8,
+  "openai/gpt-oss-20b": 11,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-22T02:54:17+01:00",
-   [
-    "10",
-    "buffal",
-    "colpev",
-    "condan",
-    "crimin",
-    "neri",
-    "odio",
-    "superm",
-    "uomo",
-    "york"
-   ]
-  ],
-  [
-   "2026-12-22T02:54:31+01:00",
-   [
-    "alle",
-    "alte",
-    "carich",
-    "dello",
-    "discor",
-    "fontan",
-    "lamped",
-    "limiti",
-    "mattar",
-    "meloni"
-   ]
-  ],
-  [
-   "2026-12-22T02:54:31+01:00",
-   [
-    "83enne",
-    "anzian",
-    "casa",
-    "condiz",
-    "fratel",
-    "giallo",
-    "gravi",
-    "morta",
-    "prato",
-    "trovat"
-   ]
-  ],
-  [
-   "2026-12-22T02:55:49+01:00",
-   [
-    "chip",
-    "cina",
-    "comput",
-    "congre",
-    "contro",
-    "esport",
-    "misure",
-    "promet",
-    "stati",
-    "uniti"
-   ]
-  ],
-  [
-   "2026-12-22T02:56:18+01:00",
-   [
-    "all",
-    "alle",
-    "arrivi",
-    "asilo",
-    "bruxel",
-    "caso",
-    "domand",
-    "fonti",
-    "massa",
-    "stop"
-   ]
-  ],
   [
    "2026-12-22T05:05:17+01:00",
    [
@@ -308,57 +233,37 @@
     "rivolu",
     "sistem"
    ]
+  ],
+  [
+   "2026-12-22T07:14:20+01:00",
+   [
+    "2026",
+    "22",
+    "bollet",
+    "briefi",
+    "carton",
+    "dicemb",
+    "edicol",
+    "mattin"
+   ]
+  ],
+  [
+   "2026-12-22T07:14:36+01:00",
+   [
+    "accolt",
+    "antone",
+    "autogr",
+    "casco",
+    "incont",
+    "kimi",
+    "leone",
+    "meloni",
+    "papa",
+    "xiv"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-21T06:04:21+01:00",
-   [
-    "antigo",
-    "beirut",
-    "contro",
-    "govern",
-    "hezbol",
-    "libane",
-    "massa",
-    "piu",
-    "protes",
-    "sosten"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-21T06:04:27+01:00",
-   [
-    "alla",
-    "bellar",
-    "famigl",
-    "mattar",
-    "messa",
-    "papa",
-    "parroc",
-    "robert",
-    "sorpre",
-    "visita"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-21T06:04:41+01:00",
-   [
-    "altri",
-    "americ",
-    "comuni",
-    "divent",
-    "fanno",
-    "fiano",
-    "italy",
-    "made",
-    "nomi",
-    "usa"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-21T08:14:19+01:00",
    [
@@ -645,6 +550,36 @@
     "sistem"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-22T07:14:20+01:00",
+   [
+    "2026",
+    "22",
+    "bollet",
+    "briefi",
+    "carton",
+    "dicemb",
+    "edicol",
+    "mattin"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-22T07:14:27+01:00",
+   [
+    "accolt",
+    "antone",
+    "autogr",
+    "casco",
+    "incont",
+    "kimi",
+    "leone",
+    "meloni",
+    "papa",
+    "xiv"
+   ],
+   "politica"
   ]
  ]
 }

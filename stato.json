@@ -219,16 +219,28 @@
     "pistol",
     "second",
     "ucciso"
+   ],
+   [
+    "battia",
+    "campo",
+    "destra",
+    "grande",
+    "largo",
+    "ora",
+    "politi",
+    "progra",
+    "risult",
+    "schlei"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 16,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -278,54 +290,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-21T12:24:20+01:00",
-   [
-    "anzian",
-    "ascens",
-    "badant",
-    "cadono",
-    "dell",
-    "donna",
-    "lui",
-    "muore",
-    "precip",
-    "tromba"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-21T12:24:27+01:00",
-   [
-    "agguat",
-    "alleva",
-    "campag",
-    "colpi",
-    "fredda",
-    "fucile",
-    "nuores",
-    "orani",
-    "terren",
-    "ucciso"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-21T12:24:33+01:00",
-   [
-    "arrest",
-    "caso",
-    "corruz",
-    "milos",
-    "minist",
-    "premie",
-    "presun",
-    "serbia",
-    "serbo",
-    "vucevi"
-   ],
-   "politica"
-  ],
   [
    "2026-12-21T13:04:15+01:00",
    [
@@ -610,6 +574,22 @@
     "ucciso"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-22T12:34:15+01:00",
+   [
+    "battia",
+    "campo",
+    "destra",
+    "grande",
+    "largo",
+    "ora",
+    "politi",
+    "progra",
+    "risult",
+    "schlei"
+   ],
+   "politica"
   ]
  ]
 }

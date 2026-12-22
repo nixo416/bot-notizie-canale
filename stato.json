@@ -1,101 +1,5 @@
 {
  "provati": {
-  "2026-12-19-breaking": [
-   [
-    "16",
-    "19",
-    "anni",
-    "incide",
-    "morti",
-    "ragazz",
-    "strada",
-    "torine",
-    "tre"
-   ],
-   [
-    "aerosp",
-    "alto",
-    "feriti",
-    "incend",
-    "rischi",
-    "stabil",
-    "strasb",
-    "tre",
-    "vicino"
-   ],
-   [
-    "64",
-    "67",
-    "abitaz",
-    "anni",
-    "appart",
-    "incend",
-    "livorn",
-    "marito",
-    "moglie",
-    "morti"
-   ],
-   [
-    "agropo",
-    "arrest",
-    "avallo",
-    "france",
-    "giorna",
-    "metron",
-    "omicid",
-    "piccol",
-    "ucciso",
-    "walter"
-   ],
-   [
-    "19",
-    "alfabe",
-    "altri",
-    "annull",
-    "corpi",
-    "lamped",
-    "naufra",
-    "parten",
-    "piante",
-    "recupe"
-   ],
-   [
-    "albani",
-    "arrest",
-    "arte",
-    "distru",
-    "entra",
-    "opere",
-    "roma",
-    "statue",
-    "torlon",
-    "villa"
-   ],
-   [
-    "appart",
-    "beneve",
-    "casa",
-    "donna",
-    "indaga",
-    "ipotes",
-    "omicid",
-    "senza",
-    "trovat",
-    "vita"
-   ],
-   [
-    "alla",
-    "ascolt",
-    "beneve",
-    "casa",
-    "donna",
-    "indaga",
-    "marito",
-    "morta",
-    "omicid",
-    "trovat"
-   ]
-  ],
   "2026-12-20-breaking": [
    [
     "24",
@@ -256,84 +160,50 @@
     "ucciso",
     "valler"
    ]
+  ],
+  "2026-12-23-breaking": [
+   [
+    "batte",
+    "doppie",
+    "inter",
+    "isakse",
+    "italia",
+    "lazio",
+    "san",
+    "siro",
+    "superc",
+    "vince"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 21,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 13,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 17,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-22T20:44:20+01:00",
+   "2026-12-23T00:58:19+01:00",
    [
-    "annunc",
-    "bianca",
-    "casa",
-    "croce",
-    "dice",
-    "divent",
-    "edific",
-    "rossa",
-    "sede",
-    "trump"
+    "all",
+    "eisenk",
+    "gaza",
+    "giorno",
+    "incont",
+    "iran",
+    "israel",
+    "ordine",
+    "trump",
+    "volta"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-21T22:34:26+01:00",
-   [
-    "216",
-    "alla",
-    "camera",
-    "favore",
-    "fiduci",
-    "govern",
-    "incass",
-    "manovr",
-    "via",
-    "voti"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-21T22:34:41+01:00",
-   [
-    "coscie",
-    "interp",
-    "lamped",
-    "limite",
-    "mattar",
-    "senso",
-    "traged",
-    "tutti",
-    "umanit",
-    "valica"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-22T00:44:28+01:00",
-   [
-    "cather",
-    "consig",
-    "genera",
-    "interi",
-    "nazion",
-    "onu",
-    "pollar",
-    "segret",
-    "sicure",
-    "unite"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-22T02:54:17+01:00",
    [
@@ -555,6 +425,38 @@
     "trump"
    ],
    "politica"
+  ],
+  [
+   "2026-12-23T00:55:07+01:00",
+   [
+    "batte",
+    "doppie",
+    "inter",
+    "isakse",
+    "italia",
+    "lazio",
+    "san",
+    "siro",
+    "superc",
+    "vince"
+   ],
+   "sport"
+  ],
+  [
+   "2026-12-23T00:55:14+01:00",
+   [
+    "all",
+    "eisenk",
+    "gaza",
+    "giorno",
+    "incont",
+    "iran",
+    "israel",
+    "ordine",
+    "trump",
+    "volta"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -4819,5 +4819,61 @@
   "correzioni": [],
   "punteggio": 74.3,
   "testate": 9
+ },
+ {
+  "id": "tg-1797983900-136",
+  "message_id": 136,
+  "tipo": "normale",
+  "quando": "2026-12-23T00:58:20+01:00",
+  "titolo": "Il primo ministro israeliano Eisenkot incontra Trump in Florida per Iran e Gaza",
+  "riassunto": "Martedì 22 dicembre il nuovo primo ministro di Israele, Gadi Eisenkot, è volato in Florida per il suo primo incontro con il presidente Donald Trump. I due leader hanno discusso del programma di Trump per Gaza, della ricostruzione, della disarmo di Hamas e del programma nucleare iraniano. Sono stati affrontati anche possibili azioni militari e negoziati di sicurezza con Siria e Libano. L'incontro mira a definire la futura cooperazione tra i due paesi nella regione.",
+  "fonti": [
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/us/israel-pm-gadi-eisenkot-lands-in-us-to-meet-trump-for-first-time-since-taking-office-whats-on-agenda-top-developments/articleshow/136956469.cms"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/23/6b2b02bbe9cf4aeb3a8b459b.html"
+   ],
+   [
+    "BBC Middle East",
+    "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+   "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza",
+   "https://timesofindia.indiatimes.com/world/us/israel-pm-gadi-eisenkot-lands-in-us-to-meet-trump-for-first-time-since-taking-office-whats-on-agenda-top-developments/articleshow/136956469.cms",
+   "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "https://www.elmundo.es/internacional/2026/12/23/6b2b02bbe9cf4aeb3a8b459b.html",
+   "https://www.trtworld.com/article/825619735ab9"
+  ],
+  "firma": [
+   "all",
+   "eisenk",
+   "gaza",
+   "giorno",
+   "incont",
+   "iran",
+   "israel",
+   "ordine",
+   "trump",
+   "volta"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇱🇺🇸\n\n<b>Il primo ministro israeliano Eisenkot incontra Trump in Florida per Iran e Gaza</b>\n\nMartedì 22 dicembre il nuovo primo ministro di Israele, Gadi Eisenkot, è volato in Florida per il suo primo incontro con il presidente Donald Trump. I due leader hanno discusso del programma di Trump per Gaza, della ricostruzione, della disarmo di Hamas e del programma nucleare iraniano. Sono stati affrontati anche possibili azioni militari e negoziati di sicurezza con Siria e Libano. L'incontro mira a definire la futura cooperazione tra i due paesi nella regione.\n\n📰 <a href=\"https://timesofindia.indiatimes.com/world/us/israel-pm-gadi-eisenkot-lands-in-us-to-meet-trump-for-first-time-since-taking-office-whats-on-agenda-top-developments/articleshow/136956469.cms\">Times of India</a> · <a href=\"https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza\">Middle East Eye</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/23/6b2b02bbe9cf4aeb3a8b459b.html\">El Mundo Internacional</a> · <a href=\"https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss\">BBC Middle East</a> · <a href=\"https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 69.4,
+  "testate": 5
  }
 ]

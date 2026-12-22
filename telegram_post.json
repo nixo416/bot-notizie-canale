@@ -4433,5 +4433,53 @@
   "correzioni": [],
   "punteggio": 82.1,
   "testate": 19
+ },
+ {
+  "id": "tg-1797904579-124",
+  "message_id": 124,
+  "tipo": "normale",
+  "quando": "2026-12-22T02:56:19+01:00",
+  "titolo": "La presidente della Commissione europea propone lo stop all’asilo in caso di arrivi di massa",
+  "riassunto": "La Commissione europea, guidata da Ursula von der Leyen, sta elaborando un progetto che dovrebbe essere pronto a gennaio. Prevede la sospensione del via libera alle domande di asilo in situazioni di crisi, come arrivi massivi di migranti o attacchi ibridi. Il provvedimento è inteso a proteggere le frontiere dell’Unione europea.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/cronaca/sicilia-ceuta-bruxelles-stop-asilo-jd86wbpz"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/esteri/2026/12/22/news/ue_europa_niente_domande_d_asilo_in_caso_di_arrivi_di_massa-425816656/"
+   ],
+   [
+    "ANSA Europa",
+    "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/21/ansa-focus-stop-allasilo-con-arrivi-di-massa-di-migranti-il-freno-di-emergenza_56cd8667-b8a4-4f5c-94a1-8d060fcb18d5.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/fonti-ue-stop-alle-domande-dasilo-in-caso-di-arrivi-in-massa_f00a95da-40bd-4b21-9e99-bbd6980cc788.html",
+   "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/21/fonti-ue-stop-alle-domande-dasilo-in-caso-di-arrivi-in-massa-2_03e7880b-4d9e-41fb-9828-98a4dbbcd16a.html",
+   "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/21/fonti-ue-stop-alle-domande-dasilo-in-caso-di-arrivi-in-massa_a0a726cc-c175-4da5-873a-23bbbc6acf46.html",
+   "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/21/ansa-focus-stop-allasilo-con-arrivi-di-massa-di-migranti-il-freno-di-emergenza_56cd8667-b8a4-4f5c-94a1-8d060fcb18d5.html",
+   "https://www.quotidiano.net/cronaca/sicilia-ceuta-bruxelles-stop-asilo-jd86wbpz",
+   "https://www.repubblica.it/esteri/2026/12/22/news/ue_europa_niente_domande_d_asilo_in_caso_di_arrivi_di_massa-425816656/"
+  ],
+  "firma": [
+   "all",
+   "alle",
+   "arrivi",
+   "asilo",
+   "bruxel",
+   "caso",
+   "domand",
+   "fonti",
+   "massa",
+   "stop"
+  ],
+  "html": "🌍 GEOPOLITICA\n\n<b>La presidente della Commissione europea propone lo stop all’asilo in caso di arrivi di massa</b>\n\nLa Commissione europea, guidata da Ursula von der Leyen, sta elaborando un progetto che dovrebbe essere pronto a gennaio. Prevede la sospensione del via libera alle domande di asilo in situazioni di crisi, come arrivi massivi di migranti o attacchi ibridi. Il provvedimento è inteso a proteggere le frontiere dell’Unione europea.\n\n📰 <a href=\"https://www.quotidiano.net/cronaca/sicilia-ceuta-bruxelles-stop-asilo-jd86wbpz\">QN Quotidiano.net</a> · <a href=\"https://www.repubblica.it/esteri/2026/12/22/news/ue_europa_niente_domande_d_asilo_in_caso_di_arrivi_di_massa-425816656/\">la Repubblica</a> · <a href=\"https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/21/ansa-focus-stop-allasilo-con-arrivi-di-massa-di-migranti-il-freno-di-emergenza_56cd8667-b8a4-4f5c-94a1-8d060fcb18d5.html\">ANSA Europa</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 34.0,
+  "testate": 3
  }
 ]

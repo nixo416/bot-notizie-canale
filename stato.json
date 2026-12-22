@@ -209,7 +209,13 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-22"
+  "giorno": "2026-12-22",
+  "openai/gpt-oss-20b": 6,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 6,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 6,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
@@ -227,73 +233,84 @@
     "sicure",
     "unite"
    ]
+  ],
+  [
+   "2026-12-22T02:54:17+01:00",
+   [
+    "10",
+    "buffal",
+    "colpev",
+    "condan",
+    "crimin",
+    "neri",
+    "odio",
+    "superm",
+    "uomo",
+    "york"
+   ]
+  ],
+  [
+   "2026-12-22T02:54:31+01:00",
+   [
+    "alle",
+    "alte",
+    "carich",
+    "dello",
+    "discor",
+    "fontan",
+    "lamped",
+    "limiti",
+    "mattar",
+    "meloni"
+   ]
+  ],
+  [
+   "2026-12-22T02:54:31+01:00",
+   [
+    "83enne",
+    "anzian",
+    "casa",
+    "condiz",
+    "fratel",
+    "giallo",
+    "gravi",
+    "morta",
+    "prato",
+    "trovat"
+   ]
+  ],
+  [
+   "2026-12-22T02:55:49+01:00",
+   [
+    "chip",
+    "cina",
+    "comput",
+    "congre",
+    "contro",
+    "esport",
+    "misure",
+    "promet",
+    "stati",
+    "uniti"
+   ]
+  ],
+  [
+   "2026-12-22T02:56:18+01:00",
+   [
+    "all",
+    "alle",
+    "arrivi",
+    "asilo",
+    "bruxel",
+    "caso",
+    "domand",
+    "fonti",
+    "massa",
+    "stop"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-21T01:44:57+01:00",
-   [
-    "allegr",
-    "chiama",
-    "confer",
-    "dilett",
-    "lang",
-    "lauren",
-    "leotta",
-    "marin",
-    "poi",
-    "rafa"
-   ],
-   "sport"
-  ],
-  [
-   "2026-12-21T01:45:04+01:00",
-   [
-    "allegr",
-    "atalan",
-    "azzurr",
-    "dea",
-    "due",
-    "finisc",
-    "napoli",
-    "rimont",
-    "ripres",
-    "volte"
-   ],
-   "sport"
-  ],
-  [
-   "2026-12-21T01:45:11+01:00",
-   [
-    "allert",
-    "aranci",
-    "frane",
-    "italia",
-    "maltem",
-    "nord",
-    "region",
-    "sferza",
-    "sud",
-    "tre"
-   ],
-   "altro"
-  ],
-  [
-   "2026-12-21T01:45:17+01:00",
-   [
-    "alle",
-    "aperta",
-    "caso",
-    "condon",
-    "correg",
-    "errori",
-    "fiduci",
-    "govern",
-    "manovr",
-    "pone"
-   ],
-   "politica"
-  ],
   [
    "2026-12-21T03:54:15+01:00",
    [
@@ -626,6 +643,86 @@
     "segret",
     "sicure",
     "unite"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-22T02:54:17+01:00",
+   [
+    "10",
+    "buffal",
+    "colpev",
+    "condan",
+    "crimin",
+    "neri",
+    "odio",
+    "superm",
+    "uomo",
+    "york"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-22T02:54:23+01:00",
+   [
+    "alle",
+    "alte",
+    "carich",
+    "dello",
+    "discor",
+    "fontan",
+    "lamped",
+    "limiti",
+    "mattar",
+    "meloni"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-22T02:54:31+01:00",
+   [
+    "83enne",
+    "anzian",
+    "casa",
+    "condiz",
+    "fratel",
+    "giallo",
+    "gravi",
+    "morta",
+    "prato",
+    "trovat"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-22T02:54:38+01:00",
+   [
+    "chip",
+    "cina",
+    "comput",
+    "congre",
+    "contro",
+    "esport",
+    "misure",
+    "promet",
+    "stati",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-22T02:55:49+01:00",
+   [
+    "all",
+    "alle",
+    "arrivi",
+    "asilo",
+    "bruxel",
+    "caso",
+    "domand",
+    "fonti",
+    "massa",
+    "stop"
    ],
    "geopolitica"
   ]

@@ -4698,5 +4698,59 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 5
+ },
+ {
+  "id": "tg-1797941663-130",
+  "message_id": 130,
+  "tipo": "breaking",
+  "quando": "2026-12-22T13:14:23+01:00",
+  "titolo": "La guardia costiera recupera il corpo di un bambino a Lampedusa",
+  "riassunto": "Nella notte tra giovedì e venerdì un gommone partito dalla Libia si è schiantato contro gli scogli di Cala Maluk, vicino a Lampedusa. Il naufragio ha causato 20 morti, tra cui un bambino il cui corpo è stato ritrovato da una motovedetta della guardia costiera. Sono sopravvissuti 32 migranti, trasferiti a Porto Empedocle, e rimangono ancora due dispersi.",
+  "fonti": [
+   [
+    "AGI Cronaca",
+    "https://www.agi.it/cronaca/news/2026-12-22/lampedusa-migranti-morti-40560272/"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/another-body-found-off-italys-lampedusa-after-migrant-shipwreck"
+   ],
+   [
+    "Adnkronos Cronaca",
+    "https://www.adnkronos.com/cronaca/naufragio-a-lampedusa-recuperato-corpo-bimbo_6PWz9SjnFo8t3gLBnaN1t3"
+   ],
+   [
+    "la Repubblica",
+    "https://palermo.repubblica.it/cronaca/2026/12/22/news/lampedusa_trovati_altri_due_corpi_di_bambini_si_aggrava_il_bilancio_del_naufragio-425817777/"
+   ],
+   [
+    "ANSA Cronaca",
+    "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html"
+   ]
+  ],
+  "links": [
+   "https://palermo.repubblica.it/cronaca/2026/12/22/news/lampedusa_trovati_altri_due_corpi_di_bambini_si_aggrava_il_bilancio_del_naufragio-425817777/",
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
+   "https://www.agi.it/cronaca/news/2026-12-22/lampedusa-migranti-morti-40560272/",
+   "https://www.straitstimes.com/world/europe/another-body-found-off-italys-lampedusa-after-migrant-shipwreck",
+   "https://www.adnkronos.com/cronaca/naufragio-a-lampedusa-recuperato-corpo-bimbo_6PWz9SjnFo8t3gLBnaN1t3"
+  ],
+  "firma": [
+   "20",
+   "aggrav",
+   "altro",
+   "bambin",
+   "bilanc",
+   "corpo",
+   "lamped",
+   "migran",
+   "naufra",
+   "recupe"
+  ],
+  "html": "🔥 ULTIM'ORA · ⚠️ CRONACA\n\n<b>La guardia costiera recupera il corpo di un bambino a Lampedusa</b>\n\nNella notte tra giovedì e venerdì un gommone partito dalla Libia si è schiantato contro gli scogli di Cala Maluk, vicino a Lampedusa. Il naufragio ha causato 20 morti, tra cui un bambino il cui corpo è stato ritrovato da una motovedetta della guardia costiera. Sono sopravvissuti 32 migranti, trasferiti a Porto Empedocle, e rimangono ancora due dispersi.\n\n📰 <a href=\"https://www.agi.it/cronaca/news/2026-12-22/lampedusa-migranti-morti-40560272/\">AGI</a> · <a href=\"https://www.straitstimes.com/world/europe/another-body-found-off-italys-lampedusa-after-migrant-shipwreck\">The Straits Times</a> · <a href=\"https://www.adnkronos.com/cronaca/naufragio-a-lampedusa-recuperato-corpo-bimbo_6PWz9SjnFo8t3gLBnaN1t3\">Adnkronos</a> · <a href=\"https://palermo.repubblica.it/cronaca/2026/12/22/news/lampedusa_trovati_altri_due_corpi_di_bambini_si_aggrava_il_bilancio_del_naufragio-425817777/\">la Repubblica</a> · <a href=\"https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 5
  }
 ]

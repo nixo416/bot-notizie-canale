@@ -231,16 +231,28 @@
     "progra",
     "risult",
     "schlei"
+   ],
+   [
+    "20",
+    "aggrav",
+    "altro",
+    "bambin",
+    "bilanc",
+    "corpo",
+    "lamped",
+    "migran",
+    "naufra",
+    "recupe"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -290,22 +302,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-21T13:04:15+01:00",
-   [
-    "1994",
-    "82",
-    "anni",
-    "aveva",
-    "carlo",
-    "econom",
-    "morto",
-    "presid",
-    "scogna",
-    "senato"
-   ],
-   "politica"
-  ],
   [
    "2026-12-21T15:05:39+01:00",
    [
@@ -590,6 +586,22 @@
     "schlei"
    ],
    "politica"
+  ],
+  [
+   "2026-12-22T13:14:16+01:00",
+   [
+    "20",
+    "aggrav",
+    "altro",
+    "bambin",
+    "bilanc",
+    "corpo",
+    "lamped",
+    "migran",
+    "naufra",
+    "recupe"
+   ],
+   "grande_fatto"
   ]
  ]
 }

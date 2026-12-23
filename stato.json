@@ -173,11 +173,25 @@
     "siro",
     "superc",
     "vince"
+   ],
+   [
+    "batte",
+    "conqui",
+    "contro",
+    "cos",
+    "finale",
+    "inter",
+    "isakse",
+    "italia",
+    "lazio",
+    "superc"
    ]
   ]
  },
  "quota": {
-  "giorno": "2026-12-23"
+  "giorno": "2026-12-23",
+  "openai/gpt-oss-20b": 1,
+  "limite:openai/gpt-oss-20b": 100
  },
  "avvisi": {},
  "scartate": [
@@ -451,6 +465,22 @@
     "volta"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-23T02:14:16+01:00",
+   [
+    "batte",
+    "conqui",
+    "contro",
+    "cos",
+    "finale",
+    "inter",
+    "isakse",
+    "italia",
+    "lazio",
+    "superc"
+   ],
+   "sport"
   ]
  ]
 }

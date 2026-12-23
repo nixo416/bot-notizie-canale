@@ -1,4 +1,3 @@
-19/12 21:54 | giro | fonti 145/147 | in pausa | 19 s
 19/12 22:04 | giro | fonti 146/147 | in pausa | 18 s
 19/12 22:04 | giro | fonti 146/147 | in pausa | 16 s
 19/12 22:14 | giro | fonti 146/147 | in pausa | 15 s
@@ -598,3 +597,4 @@
 23/12 07:04 | giro | fonti 147/147 | in pausa | 17 s
 23/12 07:15 | giro | fonti 147/147 | candidate 29 (3 estere) | scartata Clint Eastwood, attore e regista nella migliore ca [argomento: spettacolo_gossip] | scartata US Homeland Security dà ai rifugiati somali due me [titolo troppo lungo] | scartata Cartone per il 23 dicembre 2026 [argomento: cronaca_locale] | ok Il Consiglio dei Ministri approva il decreto Mille | PUBBLICATA «Il Consiglio dei Ministri approva il piano di investimenti per l'ex Il» | gpt-oss-120b=7 gpt-oss-20b=9 qwen3.8-27b=4 | 104 s
 23/12 07:15 | giro | fonti 146/147 | in pausa | 15 s
+23/12 07:24 | giro | fonti 137/147 | in pausa | 19 s

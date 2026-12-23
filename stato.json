@@ -262,90 +262,15 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 26,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 21,
+  "openai/gpt-oss-120b": 23,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-23T15:44:25+01:00",
-   [
-    "19",
-    "all",
-    "almeno",
-    "attacc",
-    "natale",
-    "ore",
-    "russi",
-    "tregua",
-    "uccido",
-    "ucrain"
-   ]
-  ],
-  [
-   "2026-12-23T15:44:37+01:00",
-   [
-    "42",
-    "all",
-    "casi",
-    "dichia",
-    "ebola",
-    "epidem",
-    "fine",
-    "giorni",
-    "kenya",
-    "senza"
-   ]
-  ],
-  [
-   "2026-12-23T15:44:44+01:00",
-   [
-    "cambia",
-    "colloq",
-    "discut",
-    "eisenk",
-    "gaza",
-    "iran",
-    "israel",
-    "nei",
-    "siria",
-    "trump"
-   ]
-  ],
-  [
-   "2026-12-23T15:54:50+01:00",
-   [
-    "abbatt",
-    "aereo",
-    "caccia",
-    "drone",
-    "droni",
-    "entrat",
-    "finlan",
-    "nello",
-    "sospet",
-    "spazio"
-   ]
-  ],
-  [
-   "2026-12-23T15:56:06+01:00",
-   [
-    "agen",
-    "bianca",
-    "casa",
-    "cheung",
-    "comuni",
-    "confer",
-    "dirett",
-    "jarrod",
-    "nomina",
-    "trump"
-   ]
-  ],
   [
    "2026-12-23T18:04:30+01:00",
    [
@@ -359,6 +284,21 @@
     "primo",
     "second",
     "turno"
+   ]
+  ],
+  [
+   "2026-12-23T20:14:33+01:00",
+   [
+    "comita",
+    "contro",
+    "croce",
+    "danneg",
+    "intern",
+    "kiev",
+    "raid",
+    "rossa",
+    "russo",
+    "sede"
    ]
   ]
  ],
@@ -682,6 +622,22 @@
     "turno"
    ],
    "politica"
+  ],
+  [
+   "2026-12-23T20:14:22+01:00",
+   [
+    "comita",
+    "contro",
+    "croce",
+    "danneg",
+    "intern",
+    "kiev",
+    "raid",
+    "rossa",
+    "russo",
+    "sede"
+   ],
+   "geopolitica"
   ]
  ]
 }

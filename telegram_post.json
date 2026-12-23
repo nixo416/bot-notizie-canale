@@ -5135,5 +5135,68 @@
   "correzioni": [],
   "punteggio": 65.4,
   "testate": 5
+ },
+ {
+  "id": "tg-1798053277-145",
+  "message_id": 145,
+  "tipo": "normale",
+  "quando": "2026-12-23T20:14:37+01:00",
+  "titolo": "Un drone russo colpisce la sede del Comitato Internazionale della Croce Rossa a Kiev",
+  "riassunto": "Mercoledì 23 dicembre un drone proveniente dalla Russia ha colpito l'edificio del Comitato Internazionale della Croce Rossa a Kiev, innescando un incendio. Il ministro degli Esteri ucraino ha confermato che nessun membro del CICR è rimasto gravemente ferito, ma almeno due persone hanno riportato ferite lievi. L'attacco avviene poche ore prima dell'inizio della tregua natalizia prevista per quella sera.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/23/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-monde-entier-observera-la-maniere-dont-la-russie-respectera-la-treve-de-noel-previent-l-ue_6823647_3210.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/russia-strikes-kyiv-offices-of-international-committee-of-the-red-cross-ukrainian-minister-says"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/23/8069181/"
+   ],
+   [
+    "BBC World",
+    "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+   ]
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-monde-entier-observera-la-maniere-dont-la-russie-respectera-la-treve-de-noel-previent-l-ue_6823647_3210.html",
+   "https://www.straitstimes.com/world/europe/canada-says-russian-drone-strike-damaged-diplomatic-accommodation-in-kyiv",
+   "https://www.pravda.com.ua/eng/news/2026/12/23/8069181/",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/23/kiev-raid-russo-contro-sede-del-comitato-internazionale-della-croce_a7b71fc0-a72f-444e-9da7-24e9569ad7a3.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/kiev-raid-russo-contro-sede-del-comitato-internazionale-della-croce_e33a8d65-95e6-4a6d-b410-391b343390ab.html",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml",
+   "https://tg24.sky.it/mondo/2026/12/23/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.straitstimes.com/world/europe/russia-strikes-kyiv-offices-of-international-committee-of-the-red-cross-ukrainian-minister-says"
+  ],
+  "firma": [
+   "comita",
+   "contro",
+   "croce",
+   "danneg",
+   "intern",
+   "kiev",
+   "raid",
+   "rossa",
+   "russo",
+   "sede"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇷🇺\n\n<b>Un drone russo colpisce la sede del Comitato Internazionale della Croce Rossa a Kiev</b>\n\nMercoledì 23 dicembre un drone proveniente dalla Russia ha colpito l'edificio del Comitato Internazionale della Croce Rossa a Kiev, innescando un incendio. Il ministro degli Esteri ucraino ha confermato che nessun membro del CICR è rimasto gravemente ferito, ma almeno due persone hanno riportato ferite lievi. L'attacco avviene poche ore prima dell'inizio della tregua natalizia prevista per quella sera.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/23/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-monde-entier-observera-la-maniere-dont-la-russie-respectera-la-treve-de-noel-previent-l-ue_6823647_3210.html\">Le Monde</a> · <a href=\"https://www.straitstimes.com/world/europe/russia-strikes-kyiv-offices-of-international-committee-of-the-red-cross-ukrainian-minister-says\">The Straits Times</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml\">TGCom24</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/23/8069181/\">Ukrainska Pravda</a> · <a href=\"https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&amp;at_campaign=rss\">BBC</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 73.1,
+  "testate": 7
  }
 ]

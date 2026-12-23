@@ -190,30 +190,15 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 5,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 4,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-23T03:04:24+01:00",
-   [
-    "2027",
-    "alla",
-    "camera",
-    "libera",
-    "manovr",
-    "montec",
-    "opposi",
-    "promes",
-    "tradit",
-    "via"
-   ]
-  ],
   [
    "2026-12-23T05:04:46+01:00",
    [
@@ -227,6 +212,64 @@
     "ucrain",
     "utiliz",
     "zelens"
+   ]
+  ],
+  [
+   "2026-12-23T07:13:42+01:00",
+   [
+    "96",
+    "addio",
+    "anni",
+    "attore",
+    "aveva",
+    "carrie",
+    "clint",
+    "eastwo",
+    "morto",
+    "regist"
+   ]
+  ],
+  [
+   "2026-12-23T07:13:57+01:00",
+   [
+    "autode",
+    "due",
+    "febbra",
+    "homela",
+    "lascia",
+    "mesi",
+    "rifugi",
+    "securi",
+    "somali",
+    "stati"
+   ]
+  ],
+  [
+   "2026-12-23T07:13:57+01:00",
+   [
+    "2026",
+    "23",
+    "bollet",
+    "carton",
+    "dicemb",
+    "edicol",
+    "mattin",
+    "ultimo"
+   ]
+  ],
+  [
+   "2026-12-23T07:15:06+01:00",
+   [
+    "approv",
+    "area",
+    "cdm",
+    "consig",
+    "ilva",
+    "indust",
+    "invest",
+    "piano",
+    "rilanc",
+    "tarant"
    ]
   ]
  ],
@@ -436,6 +479,54 @@
     "zelens"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-23T07:13:42+01:00",
+   [
+    "96",
+    "addio",
+    "anni",
+    "attore",
+    "aveva",
+    "carrie",
+    "clint",
+    "eastwo",
+    "morto",
+    "regist"
+   ],
+   "spettacolo_gossip"
+  ],
+  [
+   "2026-12-23T07:13:49+01:00",
+   [
+    "autode",
+    "due",
+    "febbra",
+    "homela",
+    "lascia",
+    "mesi",
+    "rifugi",
+    "securi",
+    "somali",
+    "stati"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-23T07:13:57+01:00",
+   [
+    "approv",
+    "area",
+    "cdm",
+    "consig",
+    "ilva",
+    "indust",
+    "invest",
+    "piano",
+    "rilanc",
+    "tarant"
+   ],
+   "economia"
   ]
  ]
 }

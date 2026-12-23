@@ -4976,5 +4976,50 @@
   "correzioni": [],
   "punteggio": 57.2,
   "testate": 5
+ },
+ {
+  "id": "tg-1798006507-139",
+  "message_id": 139,
+  "tipo": "normale",
+  "quando": "2026-12-23T07:15:07+01:00",
+  "titolo": "Il Consiglio dei Ministri approva il piano di investimenti per l'ex Ilva di Taranto",
+  "riassunto": "Il 22 dicembre, martedì, il Consiglio dei Ministri ha approvato il piano di investimenti volto al rilancio industriale dell'area ex Ilva di Taranto. Il provvedimento, inserito nel decreto Milleproroghe, prevede investimenti pubblici e privati per la riconversione e la diversificazione produttiva della città e della provincia.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/economia/investimenti-per-taranto-nel-piano-6cdd9fdf"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/consiglio-dei-ministri-approva-il-decreto-milleproroghe-aggiornamenti-martedi-22-dicembre/"
+   ],
+   [
+    "ANSA Economia",
+    "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html"
+   ]
+  ],
+  "links": [
+   "https://www.italpress.com/consiglio-dei-ministri-approva-il-decreto-milleproroghe-aggiornamenti-martedi-22-dicembre/",
+   "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html",
+   "https://www.quotidiano.net/economia/investimenti-per-taranto-nel-piano-6cdd9fdf"
+  ],
+  "firma": [
+   "approv",
+   "area",
+   "cdm",
+   "consig",
+   "ilva",
+   "indust",
+   "invest",
+   "piano",
+   "rilanc",
+   "tarant"
+  ],
+  "html": "💶 ECONOMIA E FINANZA\n\n<b>Il Consiglio dei Ministri approva il piano di investimenti per l'ex Ilva di Taranto</b>\n\nIl 22 dicembre, martedì, il Consiglio dei Ministri ha approvato il piano di investimenti volto al rilancio industriale dell'area ex Ilva di Taranto. Il provvedimento, inserito nel decreto Milleproroghe, prevede investimenti pubblici e privati per la riconversione e la diversificazione produttiva della città e della provincia.\n\n📰 <a href=\"https://www.quotidiano.net/economia/investimenti-per-taranto-nel-piano-6cdd9fdf\">QN Quotidiano.net</a> · <a href=\"https://www.italpress.com/consiglio-dei-ministri-approva-il-decreto-milleproroghe-aggiornamenti-martedi-22-dicembre/\">Italpress</a> · <a href=\"https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "economia",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 33.4,
+  "testate": 3
  }
 ]

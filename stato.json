@@ -250,86 +250,58 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 19,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 6,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-23T05:04:46+01:00",
+   "2026-12-23T15:44:25+01:00",
    [
-    "balist",
-    "livell",
-    "locale",
-    "missil",
-    "primo",
-    "russia",
-    "russo",
-    "ucrain",
-    "utiliz",
-    "zelens"
+    "19",
+    "all",
+    "almeno",
+    "attacc",
+    "natale",
+    "ore",
+    "russi",
+    "tregua",
+    "uccido",
+    "ucrain"
    ]
   ],
   [
-   "2026-12-23T07:13:42+01:00",
+   "2026-12-23T15:44:37+01:00",
    [
-    "96",
-    "addio",
-    "anni",
-    "attore",
-    "aveva",
-    "carrie",
-    "clint",
-    "eastwo",
-    "morto",
-    "regist"
+    "42",
+    "all",
+    "casi",
+    "dichia",
+    "ebola",
+    "epidem",
+    "fine",
+    "giorni",
+    "kenya",
+    "senza"
    ]
   ],
   [
-   "2026-12-23T07:13:57+01:00",
+   "2026-12-23T15:44:44+01:00",
    [
-    "autode",
-    "due",
-    "febbra",
-    "homela",
-    "lascia",
-    "mesi",
-    "rifugi",
-    "securi",
-    "somali",
-    "stati"
-   ]
-  ],
-  [
-   "2026-12-23T07:13:57+01:00",
-   [
-    "2026",
-    "23",
-    "bollet",
-    "carton",
-    "dicemb",
-    "edicol",
-    "mattin",
-    "ultimo"
-   ]
-  ],
-  [
-   "2026-12-23T07:15:06+01:00",
-   [
-    "approv",
-    "area",
-    "cdm",
-    "consig",
-    "ilva",
-    "indust",
-    "invest",
-    "piano",
-    "rilanc",
-    "tarant"
+    "cambia",
+    "colloq",
+    "discut",
+    "eisenk",
+    "gaza",
+    "iran",
+    "israel",
+    "nei",
+    "siria",
+    "trump"
    ]
   ]
  ],
@@ -555,6 +527,54 @@
     "nello",
     "sospet",
     "spazio"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-23T15:44:15+01:00",
+   [
+    "19",
+    "all",
+    "almeno",
+    "attacc",
+    "natale",
+    "ore",
+    "russi",
+    "tregua",
+    "uccido",
+    "ucrain"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-23T15:44:25+01:00",
+   [
+    "42",
+    "all",
+    "casi",
+    "dichia",
+    "ebola",
+    "epidem",
+    "fine",
+    "giorni",
+    "kenya",
+    "senza"
+   ],
+   "salute"
+  ],
+  [
+   "2026-12-23T15:44:37+01:00",
+   [
+    "cambia",
+    "colloq",
+    "discut",
+    "eisenk",
+    "gaza",
+    "iran",
+    "israel",
+    "nei",
+    "siria",
+    "trump"
    ],
    "geopolitica"
   ]

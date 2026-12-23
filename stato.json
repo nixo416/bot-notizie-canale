@@ -233,16 +233,28 @@
     "poi",
     "spezia",
     "uccide"
+   ],
+   [
+    "abbatt",
+    "aereo",
+    "caccia",
+    "drone",
+    "droni",
+    "entrat",
+    "finlan",
+    "nello",
+    "sospet",
+    "spazio"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 6,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -529,6 +541,22 @@
     "uccide"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-23T14:43:23+01:00",
+   [
+    "abbatt",
+    "aereo",
+    "caccia",
+    "drone",
+    "droni",
+    "entrat",
+    "finlan",
+    "nello",
+    "sospet",
+    "spazio"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -245,12 +245,24 @@
     "nello",
     "sospet",
     "spazio"
+   ],
+   [
+    "bergam",
+    "caccia",
+    "due",
+    "feriti",
+    "italia",
+    "josef",
+    "moritz",
+    "morto",
+    "scialp",
+    "valang"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 21,
+  "openai/gpt-oss-20b": 22,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
@@ -623,6 +635,22 @@
     "trump"
    ],
    "politica"
+  ],
+  [
+   "2026-12-23T17:14:29+01:00",
+   [
+    "bergam",
+    "caccia",
+    "due",
+    "feriti",
+    "italia",
+    "josef",
+    "moritz",
+    "morto",
+    "scialp",
+    "valang"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

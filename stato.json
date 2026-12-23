@@ -250,11 +250,11 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 19,
+  "openai/gpt-oss-20b": 21,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 15,
+  "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -301,6 +301,36 @@
     "israel",
     "nei",
     "siria",
+    "trump"
+   ]
+  ],
+  [
+   "2026-12-23T15:54:50+01:00",
+   [
+    "abbatt",
+    "aereo",
+    "caccia",
+    "drone",
+    "droni",
+    "entrat",
+    "finlan",
+    "nello",
+    "sospet",
+    "spazio"
+   ]
+  ],
+  [
+   "2026-12-23T15:56:06+01:00",
+   [
+    "agen",
+    "bianca",
+    "casa",
+    "cheung",
+    "comuni",
+    "confer",
+    "dirett",
+    "jarrod",
+    "nomina",
     "trump"
    ]
   ]
@@ -577,6 +607,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-23T15:54:51+01:00",
+   [
+    "agen",
+    "bianca",
+    "casa",
+    "cheung",
+    "comuni",
+    "confer",
+    "dirett",
+    "jarrod",
+    "nomina",
+    "trump"
+   ],
+   "politica"
   ]
  ]
 }

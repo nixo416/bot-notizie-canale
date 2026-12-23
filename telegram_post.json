@@ -5021,5 +5021,55 @@
   "correzioni": [],
   "punteggio": 33.4,
   "testate": 3
+ },
+ {
+  "id": "tg-1798037767-143",
+  "message_id": 143,
+  "tipo": "normale",
+  "quando": "2026-12-23T15:56:07+01:00",
+  "titolo": "Il presidente Trump nomina Jarrod Agen direttore della comunicazione alla Casa Bianca",
+  "riassunto": "Il presidente Donald Trump ha confermato la scelta di Jarrod Agen come nuovo direttore della comunicazione della Casa Bianca, in sostituzione di Steven Cheung. Agen è stato capo della comunicazione di Mike Pence e ha esperienza nel settore energetico. L’annuncio è stato fatto martedì 22 dicembre.",
+  "fonti": [
+   [
+    "Lettera43",
+    "https://www.lettera43.it/trump-ha-nominato-nuovo-direttore-comunicazione-casa-bianca/"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/trump-energy-official-jarrod-agen-white-house-communications-director-6733536"
+   ],
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/us/trump-appoints-energy-official-jarrod-agen-as-white-house-communications-director-replacing-steven-cheung/articleshow/136986737.cms"
+   ]
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/world/trump-energy-official-jarrod-agen-white-house-communications-director-6733536",
+   "https://www.lettera43.it/trump-ha-nominato-nuovo-direttore-comunicazione-casa-bianca/",
+   "https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/",
+   "https://timesofindia.indiatimes.com/world/us/trump-appoints-energy-official-jarrod-agen-as-white-house-communications-director-replacing-steven-cheung/articleshow/136986737.cms"
+  ],
+  "firma": [
+   "agen",
+   "bianca",
+   "casa",
+   "cheung",
+   "comuni",
+   "confer",
+   "dirett",
+   "jarrod",
+   "nomina",
+   "trump"
+  ],
+  "html": "🏛️ POLITICA 🇺🇸\n\n<b>Il presidente Trump nomina Jarrod Agen direttore della comunicazione alla Casa Bianca</b>\n\nIl presidente Donald Trump ha confermato la scelta di Jarrod Agen come nuovo direttore della comunicazione della Casa Bianca, in sostituzione di Steven Cheung. Agen è stato capo della comunicazione di Mike Pence e ha esperienza nel settore energetico. L’annuncio è stato fatto martedì 22 dicembre.\n\n📰 <a href=\"https://www.lettera43.it/trump-ha-nominato-nuovo-direttore-comunicazione-casa-bianca/\">Lettera43</a> · <a href=\"https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/\">The Hill</a> · <a href=\"https://www.channelnewsasia.com/world/trump-energy-official-jarrod-agen-white-house-communications-director-6733536\">Channel NewsAsia</a> · <a href=\"https://timesofindia.indiatimes.com/world/us/trump-appoints-energy-official-jarrod-agen-as-white-house-communications-director-replacing-steven-cheung/articleshow/136986737.cms\">Times of India</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 49.6,
+  "testate": 4
  }
 ]

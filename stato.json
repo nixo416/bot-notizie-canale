@@ -257,12 +257,24 @@
     "morto",
     "scialp",
     "valang"
+   ],
+   [
+    "boss",
+    "carcer",
+    "defini",
+    "faccia",
+    "gioia",
+    "milano",
+    "morto",
+    "ndrang",
+    "pino",
+    "piroma"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 28,
+  "openai/gpt-oss-20b": 29,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 24,
   "limite:openai/gpt-oss-120b": 100,
@@ -638,6 +650,22 @@
     "uso"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-23T23:04:15+01:00",
+   [
+    "boss",
+    "carcer",
+    "defini",
+    "faccia",
+    "gioia",
+    "milano",
+    "morto",
+    "ndrang",
+    "pino",
+    "piroma"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

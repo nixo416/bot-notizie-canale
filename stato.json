@@ -221,12 +221,24 @@
     "recupe",
     "ritrov",
     "vittim"
+   ],
+   [
+    "22",
+    "ammazz",
+    "anni",
+    "coltel",
+    "figlia",
+    "moglie",
+    "pescar",
+    "poi",
+    "spezia",
+    "uccide"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 14,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
@@ -501,6 +513,22 @@
     "vittim"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-23T14:34:40+01:00",
+   [
+    "22",
+    "ammazz",
+    "anni",
+    "coltel",
+    "figlia",
+    "moglie",
+    "pescar",
+    "poi",
+    "spezia",
+    "uccide"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

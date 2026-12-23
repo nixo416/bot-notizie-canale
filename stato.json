@@ -250,30 +250,15 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 29,
+  "openai/gpt-oss-20b": 31,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 24,
+  "openai/gpt-oss-120b": 25,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 16,
+  "qwen/qwen3.8-27b": 17,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-23T20:14:33+01:00",
-   [
-    "comita",
-    "contro",
-    "croce",
-    "danneg",
-    "intern",
-    "kiev",
-    "raid",
-    "rossa",
-    "russo",
-    "sede"
-   ]
-  ],
   [
    "2026-12-23T22:24:17+01:00",
    [
@@ -287,6 +272,21 @@
     "starli",
     "ucrain",
     "uso"
+   ]
+  ],
+  [
+   "2026-12-24T00:24:34+01:00",
+   [
+    "busan",
+    "cina",
+    "commer",
+    "concor",
+    "estend",
+    "estens",
+    "mesi",
+    "stati",
+    "tregua",
+    "uniti"
    ]
   ]
  ],
@@ -642,6 +642,22 @@
     "piroma"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-24T00:24:32+01:00",
+   [
+    "busan",
+    "cina",
+    "commer",
+    "concor",
+    "estend",
+    "estens",
+    "mesi",
+    "stati",
+    "tregua",
+    "uniti"
+   ],
+   "geopolitica"
   ]
  ]
 }

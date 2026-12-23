@@ -5264,5 +5264,72 @@
   "correzioni": [],
   "punteggio": 74.6,
   "testate": 6
+ },
+ {
+  "id": "tg-1798068279-147",
+  "message_id": 147,
+  "tipo": "normale",
+  "quando": "2026-12-24T00:24:39+01:00",
+  "titolo": "Il Segretario al Tesoro Scott Bessent annuncia l'estensione di sei mesi del patto commerciale USA‑Cina",
+  "riassunto": "Mercoledì 23 dicembre il Segretario al Tesoro Scott Bessent, insieme al rappresentante commerciale statunitense Jamieson Greer, ha dichiarato che gli Stati Uniti e la Cina hanno concordato di prolungare il Busan trade truce di sei mesi. L'accordo, originariamente previsto per scadere il 10 gennaio 2027, è stato spostato al 10 luglio 2027. La decisione è stata comunicata dal governo Trump per evitare interruzioni economiche e dare più tempo alle negoziazioni su tariffe e restrizioni tecnologiche.",
+  "fonti": [
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says"
+   ],
+   [
+    "New York Times Business",
+    "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/us-china-extend-busan-trade-agreement-by-six-months-until-july-2027-amid-tensions-over-chip-exports-101798062532205.html"
+   ]
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+   "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+   "https://www.channelnewsasia.com/world/us-china-extension-busan-trade-pact-6734941",
+   "https://www.channelnewsasia.com/world/us-and-china-agree-6-month-extension-busan-trade-pact-6734941",
+   "https://www.trtworld.com/article/6d6b402dad1c",
+   "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+   "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
+   "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/",
+   "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+   "https://www.hindustantimes.com/world-news/us-news/us-china-extend-busan-trade-agreement-by-six-months-until-july-2027-amid-tensions-over-chip-exports-101798062532205.html",
+   "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+   "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
+  ],
+  "firma": [
+   "busan",
+   "cina",
+   "commer",
+   "concor",
+   "estend",
+   "estens",
+   "mesi",
+   "stati",
+   "tregua",
+   "uniti"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇳\n\n<b>Il Segretario al Tesoro Scott Bessent annuncia l'estensione di sei mesi del patto commerciale USA‑Cina</b>\n\nMercoledì 23 dicembre il Segretario al Tesoro Scott Bessent, insieme al rappresentante commerciale statunitense Jamieson Greer, ha dichiarato che gli Stati Uniti e la Cina hanno concordato di prolungare il Busan trade truce di sei mesi. L'accordo, originariamente previsto per scadere il 10 gennaio 2027, è stato spostato al 10 luglio 2027. La decisione è stata comunicata dal governo Trump per evitare interruzioni economiche e dare più tempo alle negoziazioni su tariffe e restrizioni tecnologiche.\n\n📰 <a href=\"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce\">The Guardian</a> · <a href=\"https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting\">South China Morning Post</a> · <a href=\"https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/\">The Hill</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says\">Bloomberg Politics</a> · <a href=\"https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html\">New York Times Business</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/us-china-extend-busan-trade-agreement-by-six-months-until-july-2027-amid-tensions-over-chip-exports-101798062532205.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 77.7,
+  "testate": 8
  }
 ]

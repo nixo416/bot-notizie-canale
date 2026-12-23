@@ -177,13 +177,7 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-22",
-  "openai/gpt-oss-20b": 24,
-  "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 15,
-  "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 17,
-  "limite:qwen/qwen3.8-27b": 100
+  "giorno": "2026-12-23"
  },
  "avvisi": {},
  "scartate": [

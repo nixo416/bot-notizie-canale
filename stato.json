@@ -185,12 +185,24 @@
     "italia",
     "lazio",
     "superc"
+   ],
+   [
+    "abitaz",
+    "cabiat",
+    "casa",
+    "cause",
+    "comasc",
+    "due",
+    "feriti",
+    "incend",
+    "morti",
+    "tre"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
@@ -274,36 +286,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-22T07:14:20+01:00",
-   [
-    "2026",
-    "22",
-    "bollet",
-    "briefi",
-    "carton",
-    "dicemb",
-    "edicol",
-    "mattin"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-22T07:14:27+01:00",
-   [
-    "accolt",
-    "antone",
-    "autogr",
-    "casco",
-    "incont",
-    "kimi",
-    "leone",
-    "meloni",
-    "papa",
-    "xiv"
-   ],
-   "politica"
-  ],
   [
    "2026-12-22T09:24:17+01:00",
    [
@@ -527,6 +509,22 @@
     "tarant"
    ],
    "economia"
+  ],
+  [
+   "2026-12-23T07:54:13+01:00",
+   [
+    "abitaz",
+    "cabiat",
+    "casa",
+    "cause",
+    "comasc",
+    "due",
+    "feriti",
+    "incend",
+    "morti",
+    "tre"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

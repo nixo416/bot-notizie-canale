@@ -1,4 +1,3 @@
-20/12 14:14 | giro | PC acceso: pubblica lui
 20/12 14:24 | giro | PC acceso: pubblica lui
 20/12 14:34 | giro | PC acceso: pubblica lui
 20/12 14:44 | giro | fonti 146/147 | in pausa | 21 s
@@ -598,3 +597,4 @@
 24/12 00:23 | giro | fonti 146/147 | in pausa | 14 s
 24/12 00:24 | giro | fonti 146/147 | candidate 45 (5 estere) | ok Stati Uniti e Cina concordano per estendere il com | PUBBLICATA «Il Segretario al Tesoro Scott Bessent annuncia l'estensione di sei mes» | gpt-oss-120b=25 gpt-oss-20b=31 qwen3.8-27b=17 | 26 s
 24/12 00:34 | giro | fonti 146/147 | in pausa | 16 s
+24/12 00:44 | giro | fonti 146/147 | in pausa | 23 s

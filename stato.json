@@ -209,16 +209,28 @@
     "scossa",
     "sismic",
     "terrem"
+   ],
+   [
+    "21",
+    "21esim",
+    "altro",
+    "cadave",
+    "corpo",
+    "lamped",
+    "naufra",
+    "recupe",
+    "ritrov",
+    "vittim"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -298,86 +310,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-22T09:24:17+01:00",
-   [
-    "2027",
-    "arsena",
-    "corea",
-    "forze",
-    "jong",
-    "kim",
-    "nord",
-    "nuclea",
-    "promet",
-    "raffor"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-22T09:44:40+01:00",
-   [
-    "29enne",
-    "agguat",
-    "auto",
-    "casa",
-    "colpi",
-    "napoli",
-    "notte",
-    "pistol",
-    "second",
-    "ucciso"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-22T12:34:15+01:00",
-   [
-    "battia",
-    "campo",
-    "destra",
-    "grande",
-    "largo",
-    "ora",
-    "politi",
-    "progra",
-    "risult",
-    "schlei"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-22T13:14:16+01:00",
-   [
-    "20",
-    "aggrav",
-    "altro",
-    "bambin",
-    "bilanc",
-    "corpo",
-    "lamped",
-    "migran",
-    "naufra",
-    "recupe"
-   ],
-   "grande_fatto"
-  ],
-  [
-   "2026-12-22T13:54:21+01:00",
-   [
-    "area",
-    "ariann",
-    "colpos",
-    "crollo",
-    "indaga",
-    "muro",
-    "primo",
-    "ragazz",
-    "ucciso",
-    "valler"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-22T20:44:17+01:00",
    [
@@ -553,6 +485,22 @@
     "terrem"
    ],
    "altro"
+  ],
+  [
+   "2026-12-23T14:24:29+01:00",
+   [
+    "21",
+    "21esim",
+    "altro",
+    "cadave",
+    "corpo",
+    "lamped",
+    "naufra",
+    "recupe",
+    "ritrov",
+    "vittim"
+   ],
+   "grande_fatto"
   ]
  ]
 }

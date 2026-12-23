@@ -5198,5 +5198,71 @@
   "correzioni": [],
   "punteggio": 73.1,
   "testate": 7
+ },
+ {
+  "id": "tg-1798061061-146",
+  "message_id": 146,
+  "tipo": "normale",
+  "quando": "2026-12-23T22:24:21+01:00",
+  "titolo": "SpaceX rallenta Starlink in Ucraina per uso non autorizzato di droni",
+  "riassunto": "SpaceX ha confermato di aver ridotto la velocità del servizio Starlink in Ucraina a partire da ottobre, dopo aver scoperto che le connessioni fornite sotto contratto con l'Aeronautica americana venivano impiegate per operazioni con droni non autorizzate. La decisione ha suscitato discussioni tra il presidente ucraino, la Casa Bianca e il fondatore Elon Musk. Successivamente l'azienda ha revocato le restrizioni per tutelare i civili.",
+  "fonti": [
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/"
+   ],
+   [
+    "Bloomberg Markets",
+    "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919186"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/spacex-says-widespread-unauthorised-drone-use-led-to-starlink-speed-limits-in-ukraine-report-101798051977765.html"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
+   ]
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/business/spacex-says-unauthorized-drone-use-starlink-in-ukraine-was-extensive-6734581",
+   "https://www.channelnewsasia.com/business/spacex-says-starlink-was-extensively-used-unauthorized-drones-in-ukraine-6734581",
+   "https://www.channelnewsasia.com/business/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-6734581",
+   "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+   "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+   "https://www.hindustantimes.com/world-news/us-news/spacex-says-widespread-unauthorised-drone-use-led-to-starlink-speed-limits-in-ukraine-report-101798051977765.html",
+   "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
+   "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919186",
+   "https://www.straitstimes.com/world/europe/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorised-drone-use",
+   "https://www.hindustantimes.com/world-news/us-news/spacex-confirms-limiting-starlink-starshield-in-ukraine-101798057842204.html",
+   "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/"
+  ],
+  "firma": [
+   "autori",
+   "dice",
+   "drone",
+   "droni",
+   "limita",
+   "rallen",
+   "spacex",
+   "starli",
+   "ucrain",
+   "uso"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇺🇦\n\n<b>SpaceX rallenta Starlink in Ucraina per uso non autorizzato di droni</b>\n\nSpaceX ha confermato di aver ridotto la velocità del servizio Starlink in Ucraina a partire da ottobre, dopo aver scoperto che le connessioni fornite sotto contratto con l'Aeronautica americana venivano impiegate per operazioni con droni non autorizzate. La decisione ha suscitato discussioni tra il presidente ucraino, la Casa Bianca e il fondatore Elon Musk. Successivamente l'azienda ha revocato le restrizioni per tutelare i civili.\n\n📰 <a href=\"https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use\">The Guardian US</a> · <a href=\"https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/\">The Hill</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy\">Bloomberg Markets</a> · <a href=\"https://www.jpost.com/international/internationalrussia-ukraine-war/article-919186\">Jerusalem Post</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/spacex-says-widespread-unauthorised-drone-use-led-to-starlink-speed-limits-in-ukraine-report-101798051977765.html\">Hindustan Times</a> · <a href=\"https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/\">Kyiv Independent</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 74.6,
+  "testate": 6
  }
 ]

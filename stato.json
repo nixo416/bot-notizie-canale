@@ -262,30 +262,15 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 26,
+  "openai/gpt-oss-20b": 28,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 23,
+  "openai/gpt-oss-120b": 24,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 15,
+  "qwen/qwen3.8-27b": 16,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-23T18:04:30+01:00",
-   [
-    "11",
-    "2027",
-    "25",
-    "aprile",
-    "avanza",
-    "elezio",
-    "presid",
-    "primo",
-    "second",
-    "turno"
-   ]
-  ],
   [
    "2026-12-23T20:14:33+01:00",
    [
@@ -300,25 +285,24 @@
     "russo",
     "sede"
    ]
+  ],
+  [
+   "2026-12-23T22:24:17+01:00",
+   [
+    "autori",
+    "dice",
+    "drone",
+    "droni",
+    "limita",
+    "rallen",
+    "spacex",
+    "starli",
+    "ucrain",
+    "uso"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-22T20:44:17+01:00",
-   [
-    "annunc",
-    "bianca",
-    "casa",
-    "croce",
-    "dice",
-    "divent",
-    "edific",
-    "rossa",
-    "sede",
-    "trump"
-   ],
-   "politica"
-  ],
   [
    "2026-12-23T00:55:07+01:00",
    [
@@ -636,6 +620,22 @@
     "rossa",
     "russo",
     "sede"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-23T22:24:13+01:00",
+   [
+    "autori",
+    "dice",
+    "drone",
+    "droni",
+    "limita",
+    "rallen",
+    "spacex",
+    "starli",
+    "ucrain",
+    "uso"
    ],
    "geopolitica"
   ]

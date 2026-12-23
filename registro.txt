@@ -1,4 +1,3 @@
-20/12 13:14 | giro | PC acceso: pubblica lui
 20/12 13:15 | giro | PC acceso: pubblica lui
 20/12 13:25 | giro | fonti 138/147 | candidate 25 (3 estere) | scartata Ragazzo di 17 anni accoltellato davanti a una disc [argomento: cronaca_locale] | scartata Gravissimo incidente sull’A4. Un furgone colpisce  [argomento: cronaca_locale] | scartata Schianto nel Ravennate, 19enne morto e quattro gio [argomento: cronaca_locale] | scartata Un 17enne accoltellato fuori dalla discoteca: «È i [argomento: cronaca_locale] | scartata Nell'incidente a Verona morto il segretario della  [argomento: cronaca_locale] | scartata Migranti, pronta una missione dell’Italia in Ruand [centrale: Le fonti (FONTE 3, TGCom24) specificano che i tecnici saranno in Ruand] | ok Naufragio Lampedusa: superstiti ancora in hotspot, | PUBBLICATA «I soccorsi sospendono le ricerche dei dispersi a Lampedusa per maltemp» | gpt-oss-120b=16 gpt-oss-20b=27 qwen3.8-27b=16 | 79 s
 20/12 13:34 | giro | fonti 146/147 | ultim'ora scartata [argomento: cronaca_locale] | ultim'ora scartata [argomento: cronaca_locale] | in pausa | 16 s
@@ -598,3 +597,4 @@
 23/12 23:14 | giro | fonti 146/147 | in pausa | 16 s
 23/12 23:24 | giro | fonti 146/147 | in pausa | 16 s
 23/12 23:34 | giro | fonti 146/147 | in pausa | 15 s
+23/12 23:44 | giro | fonti 146/147 | in pausa | 16 s

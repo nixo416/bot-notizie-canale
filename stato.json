@@ -190,8 +190,12 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 1,
-  "limite:openai/gpt-oss-20b": 100
+  "openai/gpt-oss-20b": 3,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 2,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
@@ -209,89 +213,24 @@
     "trump",
     "volta"
    ]
+  ],
+  [
+   "2026-12-23T03:04:24+01:00",
+   [
+    "2027",
+    "alla",
+    "camera",
+    "libera",
+    "manovr",
+    "montec",
+    "opposi",
+    "promes",
+    "tradit",
+    "via"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-22T02:54:17+01:00",
-   [
-    "10",
-    "buffal",
-    "colpev",
-    "condan",
-    "crimin",
-    "neri",
-    "odio",
-    "superm",
-    "uomo",
-    "york"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-22T02:54:23+01:00",
-   [
-    "alle",
-    "alte",
-    "carich",
-    "dello",
-    "discor",
-    "fontan",
-    "lamped",
-    "limiti",
-    "mattar",
-    "meloni"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-22T02:54:31+01:00",
-   [
-    "83enne",
-    "anzian",
-    "casa",
-    "condiz",
-    "fratel",
-    "giallo",
-    "gravi",
-    "morta",
-    "prato",
-    "trovat"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-22T02:54:38+01:00",
-   [
-    "chip",
-    "cina",
-    "comput",
-    "congre",
-    "contro",
-    "esport",
-    "misure",
-    "promet",
-    "stati",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-22T02:55:49+01:00",
-   [
-    "all",
-    "alle",
-    "arrivi",
-    "asilo",
-    "bruxel",
-    "caso",
-    "domand",
-    "fonti",
-    "massa",
-    "stop"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-22T05:04:13+01:00",
    [
@@ -481,6 +420,22 @@
     "superc"
    ],
    "sport"
+  ],
+  [
+   "2026-12-23T03:04:15+01:00",
+   [
+    "2027",
+    "alla",
+    "camera",
+    "libera",
+    "manovr",
+    "montec",
+    "opposi",
+    "promes",
+    "tradit",
+    "via"
+   ],
+   "politica"
   ]
  ]
 }

@@ -4875,5 +4875,51 @@
   "correzioni": [],
   "punteggio": 69.4,
   "testate": 5
+ },
+ {
+  "id": "tg-1797991466-137",
+  "message_id": 137,
+  "tipo": "normale",
+  "quando": "2026-12-23T03:04:26+01:00",
+  "titolo": "La Camera dei Deputati approva la manovra 2027",
+  "riassunto": "La Camera ha dato il via libera alla manovra 2027, approvando la nota di variazione al bilancio di previsione e al bilancio pluriennale. Il testo ora sarà esaminato dal Senato. Le opposizioni hanno denunciato promesse tradite dall'esecutivo.",
+  "fonti": [
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/economia/2026/12/22/news/manovra_approvazione_camera_opposizioni-425819455/"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/manovra-via-libera-della-camera-alla-nota-di-variazione/"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/politica/video/2026/12/22/manovra-2027-via-libera-camera-1149227"
+   ]
+  ],
+  "links": [
+   "https://www.italpress.com/manovra-via-libera-della-camera-alla-nota-di-variazione/",
+   "https://www.repubblica.it/economia/2026/12/22/news/manovra_approvazione_camera_opposizioni-425819455/",
+   "https://www.repubblica.it/economia/2026/12/22/news/manovra_approvazione_camera_opposizioni-425819455/?rss",
+   "https://tg24.sky.it/politica/video/2026/12/22/manovra-2027-via-libera-camera-1149227"
+  ],
+  "firma": [
+   "2027",
+   "alla",
+   "camera",
+   "libera",
+   "manovr",
+   "montec",
+   "opposi",
+   "promes",
+   "tradit",
+   "via"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>La Camera dei Deputati approva la manovra 2027</b>\n\nLa Camera ha dato il via libera alla manovra 2027, approvando la nota di variazione al bilancio di previsione e al bilancio pluriennale. Il testo ora sarà esaminato dal Senato. Le opposizioni hanno denunciato promesse tradite dall'esecutivo.\n\n📰 <a href=\"https://www.repubblica.it/economia/2026/12/22/news/manovra_approvazione_camera_opposizioni-425819455/\">la Repubblica</a> · <a href=\"https://www.italpress.com/manovra-via-libera-della-camera-alla-nota-di-variazione/\">Italpress</a> · <a href=\"https://tg24.sky.it/politica/video/2026/12/22/manovra-2027-via-libera-camera-1149227\">Sky TG24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 33.7,
+  "testate": 3
  }
 ]

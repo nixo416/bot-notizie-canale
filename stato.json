@@ -262,11 +262,11 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 22,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 19,
+  "openai/gpt-oss-120b": 21,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 14,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -344,6 +344,21 @@
     "jarrod",
     "nomina",
     "trump"
+   ]
+  ],
+  [
+   "2026-12-23T18:04:30+01:00",
+   [
+    "11",
+    "2027",
+    "25",
+    "aprile",
+    "avanza",
+    "elezio",
+    "presid",
+    "primo",
+    "second",
+    "turno"
    ]
   ]
  ],
@@ -651,6 +666,22 @@
     "valang"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-23T18:04:22+01:00",
+   [
+    "11",
+    "2027",
+    "25",
+    "aprile",
+    "avanza",
+    "elezio",
+    "presid",
+    "primo",
+    "second",
+    "turno"
+   ],
+   "politica"
   ]
  ]
 }

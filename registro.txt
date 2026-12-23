@@ -1,4 +1,3 @@
-20/12 10:04 | giro | PC acceso: pubblica lui
 20/12 10:13 | giro | PC acceso: pubblica lui
 20/12 10:14 | giro | PC acceso: pubblica lui
 20/12 10:23 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 23/12 19:55 | giro | fonti 146/147 | in pausa | 17 s
 23/12 20:04 | giro | fonti 146/147 | in pausa | 18 s
 23/12 20:14 | giro | fonti 146/147 | candidate 48 (2 estere) | ok Lo sciopero russo mortale su Kyiv danneggia edific | PUBBLICATA «Un drone russo colpisce la sede del Comitato Internazionale della Croc» | gpt-oss-120b=23 gpt-oss-20b=26 qwen3.8-27b=15 | 36 s
+23/12 20:24 | giro | fonti 146/147 | in pausa | 17 s

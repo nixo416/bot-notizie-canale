@@ -1,4 +1,3 @@
-19/12 22:36 | giro | fonti 146/147 | candidate 50 (2 estere) | scartata Benevento, donna trovata morta in casa: si indaga  [argomento: cronaca_locale] | ok L'arresto della polizia francese centinaia come le | scartata Villa Albani Torlonia, 24enne decapita le statue:  [argomento: cronaca_locale] | ok Ucraina, Zaluzhny si dimette da ambasciatore a Lon | ok Leone XIV riceve Juan Carlos I in Vaticano, primo  | PUBBLICATA «Il Papa Leone XIV incontra in udienza privata il re emerito Juan Carlo» | gpt-oss-120b=16 gpt-oss-20b=35 qwen3.8-27b=19 | 89 s
 19/12 22:44 | giro | fonti 146/147 | in pausa | 16 s
 19/12 22:54 | giro | fonti 146/147 | in pausa | 17 s
 19/12 23:03 | giro | fonti 146/147 | in pausa | 18 s
@@ -598,3 +597,4 @@
 23/12 07:54 | giro | fonti 146/147 | ultim'ora scartata [argomento: cronaca_locale] | in pausa | gpt-oss-20b=10 | 16 s
 23/12 08:04 | giro | fonti 147/147 | in pausa | 21 s
 23/12 08:14 | giro | fonti 147/147 | in pausa | 19 s
+23/12 08:15 | giro | fonti 146/147 | in pausa | 21 s

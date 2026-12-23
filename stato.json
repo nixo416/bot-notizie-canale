@@ -197,12 +197,24 @@
     "incend",
     "morti",
     "tre"
+   ],
+   [
+    "campi",
+    "flegre",
+    "forte",
+    "magnit",
+    "napole",
+    "nuovo",
+    "sciame",
+    "scossa",
+    "sismic",
+    "terrem"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 10,
+  "openai/gpt-oss-20b": 11,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
@@ -525,6 +537,22 @@
     "tre"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-23T08:54:17+01:00",
+   [
+    "campi",
+    "flegre",
+    "forte",
+    "magnit",
+    "napole",
+    "nuovo",
+    "sciame",
+    "scossa",
+    "sismic",
+    "terrem"
+   ],
+   "altro"
   ]
  ]
 }

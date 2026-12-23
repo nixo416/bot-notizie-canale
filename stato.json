@@ -190,30 +190,15 @@
  },
  "quota": {
   "giorno": "2026-12-23",
-  "openai/gpt-oss-20b": 3,
+  "openai/gpt-oss-20b": 5,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 1,
+  "qwen/qwen3.8-27b": 2,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-23T00:58:19+01:00",
-   [
-    "all",
-    "eisenk",
-    "gaza",
-    "giorno",
-    "incont",
-    "iran",
-    "israel",
-    "ordine",
-    "trump",
-    "volta"
-   ]
-  ],
   [
    "2026-12-23T03:04:24+01:00",
    [
@@ -228,25 +213,24 @@
     "tradit",
     "via"
    ]
+  ],
+  [
+   "2026-12-23T05:04:46+01:00",
+   [
+    "balist",
+    "livell",
+    "locale",
+    "missil",
+    "primo",
+    "russia",
+    "russo",
+    "ucrain",
+    "utiliz",
+    "zelens"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-22T05:04:13+01:00",
-   [
-    "afferm",
-    "airbas",
-    "colpit",
-    "dell",
-    "guardi",
-    "iran",
-    "kuwait",
-    "patrio",
-    "rivolu",
-    "sistem"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-22T07:14:20+01:00",
    [
@@ -436,6 +420,22 @@
     "via"
    ],
    "politica"
+  ],
+  [
+   "2026-12-23T05:04:36+01:00",
+   [
+    "balist",
+    "livell",
+    "locale",
+    "missil",
+    "primo",
+    "russia",
+    "russo",
+    "ucrain",
+    "utiliz",
+    "zelens"
+   ],
+   "geopolitica"
   ]
  ]
 }

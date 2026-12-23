@@ -4921,5 +4921,60 @@
   "correzioni": [],
   "punteggio": 33.7,
   "testate": 3
+ },
+ {
+  "id": "tg-1797998687-138",
+  "message_id": 138,
+  "tipo": "normale",
+  "quando": "2026-12-23T05:04:47+01:00",
+  "titolo": "Il presidente Zelensky annuncia il primo attacco con missile balistico ucraino",
+  "riassunto": "Il 22 dicembre, martedì, il presidente Volodymyr Zelenskyy ha dichiarato che l'Ucraina ha colpito un bersaglio militare russo con un missile balistico di fabbricazione nazionale. Si tratta del primo utilizzo di un missile balistico prodotto internamente in guerra. Il presidente ha definito l'azione un importante traguardo nello sviluppo delle capacità militari ucraine.",
+  "fonti": [
+   [
+    "The Guardian Europe",
+    "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261223/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile?utm_source=rss"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/"
+   ],
+   [
+    "BBC Europe",
+    "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634"
+   ]
+  ],
+  "links": [
+   "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+   "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+   "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+   "https://www.koreatimes.co.kr/world/20261223/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile?utm_source=rss"
+  ],
+  "firma": [
+   "balist",
+   "livell",
+   "locale",
+   "missil",
+   "primo",
+   "russia",
+   "russo",
+   "ucrain",
+   "utiliz",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇷🇺\n\n<b>Il presidente Zelensky annuncia il primo attacco con missile balistico ucraino</b>\n\nIl 22 dicembre, martedì, il presidente Volodymyr Zelenskyy ha dichiarato che l'Ucraina ha colpito un bersaglio militare russo con un missile balistico di fabbricazione nazionale. Si tratta del primo utilizzo di un missile balistico prodotto internamente in guerra. Il presidente ha definito l'azione un importante traguardo nello sviluppo delle capacità militari ucraine.\n\n📰 <a href=\"https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt\">The Guardian Europe</a> · <a href=\"https://www.koreatimes.co.kr/world/20261223/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/\">CBS News</a> · <a href=\"https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss\">BBC Europe</a> · <a href=\"https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634\">ABC Australia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 57.2,
+  "testate": 5
  }
 ]

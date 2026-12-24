@@ -5394,5 +5394,66 @@
   "correzioni": [],
   "punteggio": 63.9,
   "testate": 5
+ },
+ {
+  "id": "tg-1798083865-149",
+  "message_id": 149,
+  "tipo": "normale",
+  "quando": "2026-12-24T04:44:25+01:00",
+  "titolo": "L'ex premier Sheikh Hasina prevede di rientrare in Bangladesh sabato via terra",
+  "riassunto": "Mercoledì 23 dicembre l'assistente politico Abu Obaidha Arin ha riferito che l'ex premier Sheikh Hasina, condannata a morte in contumacia, intende rientrare in Bangladesh sabato. Il ritorno avverrà attraversando il valico terrestre Benapole‑Petrapole dal confine indiano. Nonostante la condanna, Hasina ha espresso determinazione a compiere il viaggio.",
+  "fonti": [
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says"
+   ],
+   [
+    "Dawn",
+    "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-on-saturday-by-land-aide"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/asia/bangladesh-ex-pm-hasina-return-aug-26-after-two-years-exile-6734631"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/sheikh-hasina-s-aide-says-she-will-return-to-bangladesh-on-december-26-via-land-report-101798043607464.html"
+   ],
+   [
+    "BBC Asia",
+    "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+   ]
+  ],
+  "links": [
+   "https://www.hindustantimes.com/world-news/sheikh-hasina-s-aide-says-she-will-return-to-bangladesh-on-december-26-via-land-report-101798043607464.html",
+   "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-on-saturday-by-land-aide",
+   "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+   "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+   "https://www.channelnewsasia.com/asia/bangladesh-ex-pm-hasina-return-dec-26-after-two-years-exile-6734631",
+   "https://www.channelnewsasia.com/asia/bangladesh-ex-pm-hasina-return-aug-26-after-two-years-exile-6734631",
+   "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+  ],
+  "firma": [
+   "26",
+   "aiutan",
+   "anni",
+   "bangla",
+   "casa",
+   "dice",
+   "hasina",
+   "sabato",
+   "sheikh",
+   "tornar"
+  ],
+  "html": "🏛️ POLITICA 🇧🇩🇮🇳\n\n<b>L'ex premier Sheikh Hasina prevede di rientrare in Bangladesh sabato via terra</b>\n\nMercoledì 23 dicembre l'assistente politico Abu Obaidha Arin ha riferito che l'ex premier Sheikh Hasina, condannata a morte in contumacia, intende rientrare in Bangladesh sabato. Il ritorno avverrà attraversando il valico terrestre Benapole‑Petrapole dal confine indiano. Nonostante la condanna, Hasina ha espresso determinazione a compiere il viaggio.\n\n📰 <a href=\"https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home\">The Guardian</a> · <a href=\"https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says\">South China Morning Post</a> · <a href=\"https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-on-saturday-by-land-aide\">Dawn</a> · <a href=\"https://www.channelnewsasia.com/asia/bangladesh-ex-pm-hasina-return-aug-26-after-two-years-exile-6734631\">Channel NewsAsia</a> · <a href=\"https://www.hindustantimes.com/world-news/sheikh-hasina-s-aide-says-she-will-return-to-bangladesh-on-december-26-via-land-report-101798043607464.html\">Hindustan Times</a> · <a href=\"https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&amp;at_campaign=rss\">BBC Asia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 50.1,
+  "testate": 5
  }
 ]

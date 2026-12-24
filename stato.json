@@ -262,30 +262,15 @@
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 3,
+  "openai/gpt-oss-20b": 5,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 2,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 1,
+  "qwen/qwen3.8-27b": 2,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-24T00:24:34+01:00",
-   [
-    "busan",
-    "cina",
-    "commer",
-    "concor",
-    "estend",
-    "estens",
-    "mesi",
-    "stati",
-    "tregua",
-    "uniti"
-   ]
-  ],
   [
    "2026-12-24T02:34:19+01:00",
    [
@@ -300,25 +285,24 @@
     "pollar",
     "segret"
    ]
+  ],
+  [
+   "2026-12-24T04:44:21+01:00",
+   [
+    "26",
+    "aiutan",
+    "anni",
+    "bangla",
+    "casa",
+    "dice",
+    "hasina",
+    "sabato",
+    "sheikh",
+    "tornar"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T03:04:15+01:00",
-   [
-    "2027",
-    "alla",
-    "camera",
-    "libera",
-    "manovr",
-    "montec",
-    "opposi",
-    "promes",
-    "tradit",
-    "via"
-   ],
-   "politica"
-  ],
   [
    "2026-12-23T05:04:36+01:00",
    [
@@ -652,6 +636,22 @@
     "onu",
     "pollar",
     "segret"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-24T04:44:18+01:00",
+   [
+    "26",
+    "aiutan",
+    "anni",
+    "bangla",
+    "casa",
+    "dice",
+    "hasina",
+    "sabato",
+    "sheikh",
+    "tornar"
    ],
    "politica"
   ]

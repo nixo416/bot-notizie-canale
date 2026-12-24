@@ -245,11 +245,25 @@
     "ndrang",
     "pino",
     "piroma"
+   ],
+   [
+    "81",
+    "anni",
+    "aveva",
+    "boss",
+    "carcer",
+    "detto",
+    "morto",
+    "ndrang",
+    "pino",
+    "piroma"
    ]
   ]
  },
  "quota": {
-  "giorno": "2026-12-24"
+  "giorno": "2026-12-24",
+  "openai/gpt-oss-20b": 1,
+  "limite:openai/gpt-oss-20b": 100
  },
  "avvisi": {},
  "scartate": [
@@ -285,38 +299,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T00:55:07+01:00",
-   [
-    "batte",
-    "doppie",
-    "inter",
-    "isakse",
-    "italia",
-    "lazio",
-    "san",
-    "siro",
-    "superc",
-    "vince"
-   ],
-   "sport"
-  ],
-  [
-   "2026-12-23T00:55:14+01:00",
-   [
-    "all",
-    "eisenk",
-    "gaza",
-    "giorno",
-    "incont",
-    "iran",
-    "israel",
-    "ordine",
-    "trump",
-    "volta"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-23T02:14:16+01:00",
    [
@@ -652,6 +634,22 @@
     "uniti"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-24T02:04:19+01:00",
+   [
+    "81",
+    "anni",
+    "aveva",
+    "boss",
+    "carcer",
+    "detto",
+    "morto",
+    "ndrang",
+    "pino",
+    "piroma"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

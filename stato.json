@@ -286,198 +286,32 @@
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 23,
+  "openai/gpt-oss-20b": 25,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 16,
+  "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-24T09:04:20+01:00",
+   "2026-12-24T18:34:27+01:00",
    [
-    "2026",
-    "24",
-    "bollet",
-    "briefi",
-    "cartoo",
-    "dicemb",
-    "edicol",
-    "giorno",
-    "mattin"
-   ]
-  ],
-  [
-   "2026-12-24T09:04:27+01:00",
-   [
-    "capann",
-    "collas",
-    "costru",
-    "crolla",
-    "feriti",
-    "magazz",
-    "morti",
-    "person",
-    "texas",
-    "tre"
-   ]
-  ],
-  [
-   "2026-12-24T09:04:44+01:00",
-   [
-    "500",
-    "acquis",
-    "americ",
-    "canade",
-    "essilo",
-    "group",
-    "gruppo",
-    "look",
-    "negozi",
-    "vision"
-   ]
-  ],
-  [
-   "2026-12-24T09:04:44+01:00",
-   [
-    "2026",
-    "24",
-    "auguri",
-    "buona",
-    "frasi",
-    "immagi",
-    "inviar",
-    "natale",
-    "piu",
-    "vigili"
-   ]
-  ],
-  [
-   "2026-12-24T09:04:51+01:00",
-   [
-    "corpo",
-    "dicemb",
-    "docent",
-    "dora",
-    "marco",
-    "morto",
-    "pantal",
-    "scompa",
-    "torino",
-    "trovat"
-   ]
-  ],
-  [
-   "2026-12-24T09:05:05+01:00",
-   [
-    "10",
-    "2027",
-    "cina",
-    "commer",
-    "dazi",
-    "fino",
-    "luglio",
-    "prorog",
-    "tregua",
-    "usa"
-   ]
-  ],
-  [
-   "2026-12-24T09:05:19+01:00",
-   [
-    "americ",
-    "ammini",
-    "blocca",
-    "deport",
-    "federa",
-    "giudic",
-    "rifugi",
-    "sforzo",
-    "somali",
-    "trump"
-   ]
-  ],
-  [
-   "2026-12-24T11:14:27+01:00",
-   [
+    "accusa",
     "cessat",
-    "chiede",
-    "due",
     "fuoco",
+    "inizia",
     "natale",
-    "russi",
     "russia",
-    "sciope",
-    "settim",
-    "ucrain"
-   ]
-  ],
-  [
-   "2026-12-24T11:14:37+01:00",
-   [
-    "13",
-    "almeno",
-    "attacc",
-    "durant",
-    "feriti",
-    "funebr",
-    "khyber",
-    "morti",
-    "preghi",
-    "suicid"
-   ]
-  ],
-  [
-   "2026-12-24T11:14:50+01:00",
-   [
-    "africa",
-    "cape",
-    "capo",
-    "case",
-    "centin",
-    "citta",
-    "distru",
-    "fuoco",
-    "insedi",
-    "sud"
+    "tregua",
+    "ucrain",
+    "vacanz",
+    "violaz"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T17:14:29+01:00",
-   [
-    "bergam",
-    "caccia",
-    "due",
-    "feriti",
-    "italia",
-    "josef",
-    "moritz",
-    "morto",
-    "scialp",
-    "valang"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-23T18:04:22+01:00",
-   [
-    "11",
-    "2027",
-    "25",
-    "aprile",
-    "avanza",
-    "elezio",
-    "presid",
-    "primo",
-    "second",
-    "turno"
-   ],
-   "politica"
-  ],
   [
    "2026-12-23T20:14:22+01:00",
    [
@@ -796,6 +630,22 @@
     "trenti"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-24T18:34:25+01:00",
+   [
+    "accusa",
+    "cessat",
+    "fuoco",
+    "inizia",
+    "natale",
+    "russia",
+    "tregua",
+    "ucrain",
+    "vacanz",
+    "violaz"
+   ],
+   "geopolitica"
   ]
  ]
 }

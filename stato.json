@@ -262,30 +262,15 @@
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 20,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-24T06:54:19+01:00",
-   [
-    "abbatt",
-    "aereo",
-    "dello",
-    "entrat",
-    "finlan",
-    "identi",
-    "nello",
-    "oggett",
-    "russia",
-    "spazio"
-   ]
-  ],
   [
    "2026-12-24T09:04:20+01:00",
    [
@@ -388,6 +373,51 @@
     "sforzo",
     "somali",
     "trump"
+   ]
+  ],
+  [
+   "2026-12-24T11:14:27+01:00",
+   [
+    "cessat",
+    "chiede",
+    "due",
+    "fuoco",
+    "natale",
+    "russi",
+    "russia",
+    "sciope",
+    "settim",
+    "ucrain"
+   ]
+  ],
+  [
+   "2026-12-24T11:14:37+01:00",
+   [
+    "13",
+    "almeno",
+    "attacc",
+    "durant",
+    "feriti",
+    "funebr",
+    "khyber",
+    "morti",
+    "preghi",
+    "suicid"
+   ]
+  ],
+  [
+   "2026-12-24T11:14:50+01:00",
+   [
+    "africa",
+    "cape",
+    "capo",
+    "case",
+    "centin",
+    "citta",
+    "distru",
+    "fuoco",
+    "insedi",
+    "sud"
    ]
   ]
  ],
@@ -774,6 +804,54 @@
     "trump"
    ],
    "politica"
+  ],
+  [
+   "2026-12-24T11:14:18+01:00",
+   [
+    "cessat",
+    "chiede",
+    "due",
+    "fuoco",
+    "natale",
+    "russi",
+    "russia",
+    "sciope",
+    "settim",
+    "ucrain"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-24T11:14:35+01:00",
+   [
+    "13",
+    "almeno",
+    "attacc",
+    "durant",
+    "feriti",
+    "funebr",
+    "khyber",
+    "morti",
+    "preghi",
+    "suicid"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-24T11:14:41+01:00",
+   [
+    "africa",
+    "cape",
+    "capo",
+    "case",
+    "centin",
+    "citta",
+    "distru",
+    "fuoco",
+    "insedi",
+    "sud"
+   ],
+   "grande_fatto"
   ]
  ]
 }

@@ -5562,5 +5562,60 @@
   "correzioni": [],
   "punteggio": 64.1,
   "testate": 5
+ },
+ {
+  "id": "tg-1798107291-152",
+  "message_id": 152,
+  "tipo": "normale",
+  "quando": "2026-12-24T11:14:51+01:00",
+  "titolo": "Incendio distrugge centinaia di case in insediamento di Cape Town",
+  "riassunto": "Nella notte di mercoledì 23 dicembre un grande incendio ha colpito l'insediamento informale Joe Slovo, nel quartiere Langa di Cape Town, in Sudafrica. Il fuoco, alimentato da forti venti, ha bruciato centinaia di abitazioni, rendendo senza casa decine di famiglie proprio alla vigilia di Natale.",
+  "fonti": [
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/24/incendio-destroi-centenas-de-casas-em-assentamento-da-cidade-do-cabo-na-africa-do-sul.ghtml"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/fire-destroys-several-hundred-homes-in-cape-town-settlement"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/massive-fire-destroys-hundreds-of-homes-in-south-africas-cape-town-101798099239511.html"
+   ],
+   [
+    "Africanews",
+    "http://www.africanews.com/2026/12/24/hundreds-left-homeless-following-fire-at-cape-town-informal-settlement/"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/24/6b2cdfbde85ece102a8b456d.html"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/fire-destroys-several-hundred-homes-in-cape-town-settlement",
+   "https://g1.globo.com/mundo/noticia/2026/12/24/incendio-destroi-centenas-de-casas-em-assentamento-da-cidade-do-cabo-na-africa-do-sul.ghtml",
+   "https://www.hindustantimes.com/world-news/massive-fire-destroys-hundreds-of-homes-in-south-africas-cape-town-101798099239511.html",
+   "https://www.elmundo.es/internacional/2026/12/24/6b2cdfbde85ece102a8b456d.html",
+   "http://www.africanews.com/2026/12/24/hundreds-left-homeless-following-fire-at-cape-town-informal-settlement/"
+  ],
+  "firma": [
+   "africa",
+   "cape",
+   "capo",
+   "case",
+   "centin",
+   "citta",
+   "distru",
+   "fuoco",
+   "insedi",
+   "sud"
+  ],
+  "html": "⚠️ CRONACA 🇿🇦\n\n<b>Incendio distrugge centinaia di case in insediamento di Cape Town</b>\n\nNella notte di mercoledì 23 dicembre un grande incendio ha colpito l'insediamento informale Joe Slovo, nel quartiere Langa di Cape Town, in Sudafrica. Il fuoco, alimentato da forti venti, ha bruciato centinaia di abitazioni, rendendo senza casa decine di famiglie proprio alla vigilia di Natale.\n\n📰 <a href=\"https://g1.globo.com/mundo/noticia/2026/12/24/incendio-destroi-centenas-de-casas-em-assentamento-da-cidade-do-cabo-na-africa-do-sul.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.straitstimes.com/world/fire-destroys-several-hundred-homes-in-cape-town-settlement\">The Straits Times</a> · <a href=\"https://www.hindustantimes.com/world-news/massive-fire-destroys-hundreds-of-homes-in-south-africas-cape-town-101798099239511.html\">Hindustan Times</a> · <a href=\"http://www.africanews.com/2026/12/24/hundreds-left-homeless-following-fire-at-cape-town-informal-settlement/\">Africanews</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/24/6b2cdfbde85ece102a8b456d.html\">El Mundo Internacional</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 51.0,
+  "testate": 5
  }
 ]

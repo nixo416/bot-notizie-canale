@@ -5331,5 +5331,68 @@
   "correzioni": [],
   "punteggio": 77.7,
   "testate": 8
+ },
+ {
+  "id": "tg-1798076063-148",
+  "message_id": 148,
+  "tipo": "normale",
+  "quando": "2026-12-24T02:34:23+01:00",
+  "titolo": "Catherine Pollard giura a capo della ONU ad interim",
+  "riassunto": "Mercoledì 23 dicembre la diplomatica guyanese Catherine Pollard è stata giurata segretario generale ad interim delle Nazioni Unite. L’Assemblea Generale ha approvato la sua nomina, che durerà dal 1 gennaio al 28 febbraio. La nomina è intervenuta dopo che le principali potenze non sono riuscite a concordare un nuovo segretario permanente, creando un blocco al Consiglio di Sicurezza.",
+  "fonti": [
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/2026/12/23/catherine-pollard-sworn-in-as-uns-interim-secretary-leader/"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss"
+   ],
+   [
+    "DW",
+    "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/catherine-pollard-becomes-first-woman-to-lead-un-as-caretaker-chief-after-security-council-deadlock-101798065887727.html"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.hindustantimes.com/world-news/un-set-to-give-final-approval-to-catherine-pollard-as-caretaker-secretarygeneral-101798053557881.html",
+   "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+   "https://www.trtworld.com/article/03a677333f61",
+   "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss",
+   "https://www.thenationalnews.com/news/2026/12/23/catherine-pollard-sworn-in-as-uns-interim-secretary-leader/",
+   "https://www.hindustantimes.com/world-news/catherine-pollard-becomes-first-woman-to-lead-un-as-caretaker-chief-after-security-council-deadlock-101798065887727.html",
+   "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+   "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+  ],
+  "firma": [
+   "approv",
+   "blocco",
+   "capo",
+   "cather",
+   "custod",
+   "genera",
+   "giurat",
+   "onu",
+   "pollar",
+   "segret"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>Catherine Pollard giura a capo della ONU ad interim</b>\n\nMercoledì 23 dicembre la diplomatica guyanese Catherine Pollard è stata giurata segretario generale ad interim delle Nazioni Unite. L’Assemblea Generale ha approvato la sua nomina, che durerà dal 1 gennaio al 28 febbraio. La nomina è intervenuta dopo che le principali potenze non sono riuscite a concordare un nuovo segretario permanente, creando un blocco al Consiglio di Sicurezza.\n\n📰 <a href=\"https://www.thenationalnews.com/news/2026/12/23/catherine-pollard-sworn-in-as-uns-interim-secretary-leader/\">The National</a> · <a href=\"https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general\">France 24</a> · <a href=\"https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss\">Der Spiegel</a> · <a href=\"https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf\">DW</a> · <a href=\"https://www.hindustantimes.com/world-news/catherine-pollard-becomes-first-woman-to-lead-un-as-caretaker-chief-after-security-council-deadlock-101798065887727.html\">Hindustan Times</a> · <a href=\"https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 63.9,
+  "testate": 5
  }
 ]

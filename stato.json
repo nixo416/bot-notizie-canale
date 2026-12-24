@@ -262,26 +262,15 @@
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 1,
-  "limite:openai/gpt-oss-20b": 100
+  "openai/gpt-oss-20b": 3,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-23T22:24:17+01:00",
-   [
-    "autori",
-    "dice",
-    "drone",
-    "droni",
-    "limita",
-    "rallen",
-    "spacex",
-    "starli",
-    "ucrain",
-    "uso"
-   ]
-  ],
   [
    "2026-12-24T00:24:34+01:00",
    [
@@ -296,25 +285,24 @@
     "tregua",
     "uniti"
    ]
+  ],
+  [
+   "2026-12-24T02:34:19+01:00",
+   [
+    "approv",
+    "blocco",
+    "capo",
+    "cather",
+    "custod",
+    "genera",
+    "giurat",
+    "onu",
+    "pollar",
+    "segret"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T02:14:16+01:00",
-   [
-    "batte",
-    "conqui",
-    "contro",
-    "cos",
-    "finale",
-    "inter",
-    "isakse",
-    "italia",
-    "lazio",
-    "superc"
-   ],
-   "sport"
-  ],
   [
    "2026-12-23T03:04:15+01:00",
    [
@@ -650,6 +638,22 @@
     "piroma"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-24T02:34:16+01:00",
+   [
+    "approv",
+    "blocco",
+    "capo",
+    "cather",
+    "custod",
+    "genera",
+    "giurat",
+    "onu",
+    "pollar",
+    "segret"
+   ],
+   "politica"
   ]
  ]
 }

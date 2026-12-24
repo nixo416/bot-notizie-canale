@@ -5500,5 +5500,67 @@
   "correzioni": [],
   "punteggio": 46.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1798099520-151",
+  "message_id": 151,
+  "tipo": "normale",
+  "quando": "2026-12-24T09:05:20+01:00",
+  "titolo": "Il giudice Myong Joun ferma la deportazione dei rifugiati somali",
+  "riassunto": "Il 23 dicembre 2026 il giudice federale Myong Joun, con sede a Boston, ha emesso un provvedimento di sospensione contro la decisione dell'amministrazione Trump di espellere oltre 4.400 somali entrati negli Stati Uniti come rifugiati. L'ordine è stato richiesto da tre gruppi di difesa dei diritti, che hanno contestato la misura per violazione del giusto processo e della parità di trattamento. La sospensione è temporanea, in attesa di ulteriori valutazioni giudiziarie.",
+  "fonti": [
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261224/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees?utm_source=rss"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-919187"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/international/article-919187",
+   "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees",
+   "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+   "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+   "https://www.trtworld.com/article/c5994e2acb9f",
+   "https://www.koreatimes.co.kr/world/20261224/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees?utm_source=rss"
+  ],
+  "firma": [
+   "americ",
+   "ammini",
+   "blocca",
+   "deport",
+   "federa",
+   "giudic",
+   "rifugi",
+   "sforzo",
+   "somali",
+   "trump"
+  ],
+  "html": "🏛️ POLITICA 🇺🇸\n\n<b>Il giudice Myong Joun ferma la deportazione dei rifugiati somali</b>\n\nIl 23 dicembre 2026 il giudice federale Myong Joun, con sede a Boston, ha emesso un provvedimento di sospensione contro la decisione dell'amministrazione Trump di espellere oltre 4.400 somali entrati negli Stati Uniti come rifugiati. L'ordine è stato richiesto da tre gruppi di difesa dei diritti, che hanno contestato la misura per violazione del giusto processo e della parità di trattamento. La sospensione è temporanea, in attesa di ulteriori valutazioni giudiziarie.\n\n📰 <a href=\"https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest\">The Guardian US</a> · <a href=\"https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees\">Middle East Eye</a> · <a href=\"https://www.koreatimes.co.kr/world/20261224/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html\">Le Monde</a> · <a href=\"https://www.jpost.com/international/article-919187\">Jerusalem Post</a> · <a href=\"https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 64.1,
+  "testate": 5
  }
 ]

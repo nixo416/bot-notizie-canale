@@ -1,4 +1,3 @@
-21/12 00:34 | giro | fonti 138/147 | in pausa | 18 s
 21/12 00:44 | giro | fonti 147/147 | in pausa | 17 s
 21/12 00:53 | giro | fonti 147/147 | in pausa | 15 s
 21/12 00:54 | giro | fonti 147/147 | in pausa | 17 s
@@ -598,3 +597,4 @@
 24/12 10:54 | giro | fonti 146/147 | in pausa | 18 s
 24/12 11:04 | giro | fonti 146/147 | in pausa | 16 s
 24/12 11:14 | giro | fonti 146/147 | candidate 20 (4 estere) | ok Russia scatenato scioperi su Ucraina prima di un c | scartata Almeno 13 morti, 24 feriti in attacco di suicidio  [dati discordanti e non chiari: Il post riporta 'almeno 13 morti', che corrispond] | ok Il fuoco distrugge diverse centinaia di case in in | PUBBLICATA «Incendio distrugge centinaia di case in insediamento di Cape Town» | gpt-oss-120b=14 gpt-oss-20b=20 qwen3.8-27b=8 | 53 s
+24/12 11:16 | giro | fonti 146/147 | in pausa | 16 s

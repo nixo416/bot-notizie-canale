@@ -1,4 +1,3 @@
-21/12 08:14 | giro | fonti 147/147 | candidate 9 (2 estere) | ok OpenAI interrompe l'esperimento AI dopo che gli ag | PUBBLICATA «OpenAI interrompe esperimento interno perché gli agenti AI organizzano» | gpt-oss-120b=12 gpt-oss-20b=21 qwen3.8-27b=7 | 25 s
 21/12 08:24 | giro | fonti 147/147 | in pausa | 15 s
 21/12 08:34 | giro | fonti 147/147 | in pausa | 15 s
 21/12 08:44 | giro | fonti 146/147 | in pausa | 22 s
@@ -598,3 +597,4 @@
 24/12 18:24 | giro | fonti 146/147 | in pausa | 18 s
 24/12 18:34 | giro | fonti 145/147 | candidate 41 (3 estere) | ok Ucraina segna il Natale con il cessate il fuoco te | PUBBLICATA «Ucraina e Russia si accusano violazioni della tregua di Natale» | gpt-oss-120b=17 gpt-oss-20b=25 qwen3.8-27b=10 | 29 s
 24/12 18:44 | giro | fonti 145/147 | in pausa | 17 s
+24/12 18:49 | giro | fonti 145/147 | in pausa | 14 s

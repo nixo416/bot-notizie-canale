@@ -1,4 +1,3 @@
-21/12 14:04 | giro | fonti 138/147 | in pausa | 17 s
 21/12 14:05 | giro | fonti 147/147 | in pausa | 14 s
 21/12 14:14 | giro | fonti 147/147 | in pausa | 20 s
 21/12 14:24 | giro | fonti 147/147 | in pausa | 19 s
@@ -598,3 +597,4 @@
 24/12 23:34 | giro | fonti 146/147 | in pausa | 16 s
 24/12 23:54 | giro | fonti 146/147 | in pausa | 17 s
 24/12 23:57 | giro | fonti 145/147 | in pausa | 16 s
+25/12 00:04 | giro | fonti 145/147 | ultim'ora scartata [argomento: altro] | in pausa | gpt-oss-20b=30 | 15 s

@@ -1,78 +1,5 @@
 {
  "provati": {
-  "2026-12-21-breaking": [
-   [
-    "anzian",
-    "ascens",
-    "badant",
-    "cadono",
-    "dell",
-    "donna",
-    "lui",
-    "muore",
-    "precip",
-    "tromba"
-   ],
-   [
-    "agguat",
-    "alleva",
-    "campag",
-    "colpi",
-    "fredda",
-    "fucile",
-    "nuores",
-    "orani",
-    "terren",
-    "ucciso"
-   ],
-   [
-    "1994",
-    "82",
-    "anni",
-    "aveva",
-    "carlo",
-    "econom",
-    "morto",
-    "presid",
-    "scogna",
-    "senato"
-   ],
-   [
-    "castel",
-    "condot",
-    "elemen",
-    "giovan",
-    "giudic",
-    "morand",
-    "nessun",
-    "ponte",
-    "scusar"
-   ],
-   [
-    "216",
-    "alla",
-    "camera",
-    "favore",
-    "fiduci",
-    "govern",
-    "incass",
-    "manovr",
-    "via",
-    "voti"
-   ],
-   [
-    "coscie",
-    "interp",
-    "lamped",
-    "limite",
-    "mattar",
-    "senso",
-    "traged",
-    "tutti",
-    "umanit",
-    "valica"
-   ]
-  ],
   "2026-12-22-breaking": [
    [
     "29enne",
@@ -282,11 +209,25 @@
     "muore",
     "trenti"
    ]
+  ],
+  "2026-12-25-breaking": [
+   [
+    "diffon",
+    "ferita",
+    "leone",
+    "mondo",
+    "natale",
+    "pace",
+    "papa",
+    "servir",
+    "umanit",
+    "umilia"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 29,
+  "openai/gpt-oss-20b": 30,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
@@ -327,22 +268,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T23:04:15+01:00",
-   [
-    "boss",
-    "carcer",
-    "defini",
-    "faccia",
-    "gioia",
-    "milano",
-    "morto",
-    "ndrang",
-    "pino",
-    "piroma"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-24T00:24:32+01:00",
    [
@@ -661,6 +586,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-25T00:04:13+01:00",
+   [
+    "diffon",
+    "ferita",
+    "leone",
+    "mondo",
+    "natale",
+    "pace",
+    "papa",
+    "servir",
+    "umanit",
+    "umilia"
+   ],
+   "altro"
   ]
  ]
 }

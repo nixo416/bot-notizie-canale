@@ -257,16 +257,40 @@
     "ndrang",
     "pino",
     "piroma"
+   ],
+   [
+    "bosnia",
+    "costo",
+    "difend",
+    "forza",
+    "italia",
+    "meloni",
+    "milita",
+    "pace",
+    "sempre",
+    "visita"
+   ],
+   [
+    "adige",
+    "alto",
+    "base",
+    "brento",
+    "ingles",
+    "jumper",
+    "lancio",
+    "monte",
+    "muore",
+    "trenti"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 23,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 14,
+  "openai/gpt-oss-120b": 16,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -422,118 +446,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T14:24:29+01:00",
-   [
-    "21",
-    "21esim",
-    "altro",
-    "cadave",
-    "corpo",
-    "lamped",
-    "naufra",
-    "recupe",
-    "ritrov",
-    "vittim"
-   ],
-   "grande_fatto"
-  ],
-  [
-   "2026-12-23T14:34:40+01:00",
-   [
-    "22",
-    "ammazz",
-    "anni",
-    "coltel",
-    "figlia",
-    "moglie",
-    "pescar",
-    "poi",
-    "spezia",
-    "uccide"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-23T14:43:23+01:00",
-   [
-    "abbatt",
-    "aereo",
-    "caccia",
-    "drone",
-    "droni",
-    "entrat",
-    "finlan",
-    "nello",
-    "sospet",
-    "spazio"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-23T15:44:15+01:00",
-   [
-    "19",
-    "all",
-    "almeno",
-    "attacc",
-    "natale",
-    "ore",
-    "russi",
-    "tregua",
-    "uccido",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-23T15:44:25+01:00",
-   [
-    "42",
-    "all",
-    "casi",
-    "dichia",
-    "ebola",
-    "epidem",
-    "fine",
-    "giorni",
-    "kenya",
-    "senza"
-   ],
-   "salute"
-  ],
-  [
-   "2026-12-23T15:44:37+01:00",
-   [
-    "cambia",
-    "colloq",
-    "discut",
-    "eisenk",
-    "gaza",
-    "iran",
-    "israel",
-    "nei",
-    "siria",
-    "trump"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-23T15:54:51+01:00",
-   [
-    "agen",
-    "bianca",
-    "casa",
-    "cheung",
-    "comuni",
-    "confer",
-    "dirett",
-    "jarrod",
-    "nomina",
-    "trump"
-   ],
-   "politica"
-  ],
   [
    "2026-12-23T17:14:29+01:00",
    [
@@ -852,6 +764,38 @@
     "sud"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-24T16:24:41+01:00",
+   [
+    "bosnia",
+    "costo",
+    "difend",
+    "forza",
+    "italia",
+    "meloni",
+    "milita",
+    "pace",
+    "sempre",
+    "visita"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-24T16:24:56+01:00",
+   [
+    "adige",
+    "alto",
+    "base",
+    "brento",
+    "ingles",
+    "jumper",
+    "lancio",
+    "monte",
+    "muore",
+    "trenti"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

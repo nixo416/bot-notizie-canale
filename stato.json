@@ -286,30 +286,15 @@
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 29,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 18,
+  "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-24T18:34:27+01:00",
-   [
-    "accusa",
-    "cessat",
-    "fuoco",
-    "inizia",
-    "natale",
-    "russia",
-    "tregua",
-    "ucrain",
-    "vacanz",
-    "violaz"
-   ]
-  ],
   [
    "2026-12-24T20:45:28+01:00",
    [
@@ -324,25 +309,24 @@
     "riscop",
     "sempli"
    ]
+  ],
+  [
+   "2026-12-24T22:54:21+01:00",
+   [
+    "contro",
+    "cuba",
+    "decide",
+    "dice",
+    "interv",
+    "milita",
+    "possib",
+    "prossi",
+    "settim",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T22:24:13+01:00",
-   [
-    "autori",
-    "dice",
-    "drone",
-    "droni",
-    "limita",
-    "rallen",
-    "spacex",
-    "starli",
-    "ucrain",
-    "uso"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-23T23:04:15+01:00",
    [
@@ -661,6 +645,22 @@
     "sempli"
    ],
    "politica"
+  ],
+  [
+   "2026-12-24T22:54:17+01:00",
+   [
+    "contro",
+    "cuba",
+    "decide",
+    "dice",
+    "interv",
+    "milita",
+    "possib",
+    "prossi",
+    "settim",
+    "trump"
+   ],
+   "geopolitica"
   ]
  ]
 }

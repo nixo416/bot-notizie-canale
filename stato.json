@@ -262,30 +262,15 @@
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 5,
+  "openai/gpt-oss-20b": 7,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 3,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 3,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-24T02:34:19+01:00",
-   [
-    "approv",
-    "blocco",
-    "capo",
-    "cather",
-    "custod",
-    "genera",
-    "giurat",
-    "onu",
-    "pollar",
-    "segret"
-   ]
-  ],
   [
    "2026-12-24T04:44:21+01:00",
    [
@@ -300,25 +285,24 @@
     "sheikh",
     "tornar"
    ]
+  ],
+  [
+   "2026-12-24T06:54:19+01:00",
+   [
+    "abbatt",
+    "aereo",
+    "dello",
+    "entrat",
+    "finlan",
+    "identi",
+    "nello",
+    "oggett",
+    "russia",
+    "spazio"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T05:04:36+01:00",
-   [
-    "balist",
-    "livell",
-    "locale",
-    "missil",
-    "primo",
-    "russia",
-    "russo",
-    "ucrain",
-    "utiliz",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-23T07:13:42+01:00",
    [
@@ -654,6 +638,22 @@
     "tornar"
    ],
    "politica"
+  ],
+  [
+   "2026-12-24T06:54:17+01:00",
+   [
+    "abbatt",
+    "aereo",
+    "dello",
+    "entrat",
+    "finlan",
+    "identi",
+    "nello",
+    "oggett",
+    "russia",
+    "spazio"
+   ],
+   "geopolitica"
   ]
  ]
 }

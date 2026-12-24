@@ -5455,5 +5455,50 @@
   "correzioni": [],
   "punteggio": 50.1,
   "testate": 5
+ },
+ {
+  "id": "tg-1798091664-150",
+  "message_id": 150,
+  "tipo": "normale",
+  "quando": "2026-12-24T06:54:24+01:00",
+  "titolo": "L'Aeronautica militare finlandese abbatte un velivolo non identificato nello spazio aereo",
+  "riassunto": "Il 23 dicembre, mercoledì, l'Aeronautica militare finlandese ha intercettato e abbattuto un oggetto volante non identificato, ritenuto provenire dalla Russia, che aveva violato lo spazio aereo nazionale. Il capo dell'Aeronautica, Timo Herranen, ha dichiarato che non è stato possibile confermare se si trattasse di un drone o di un missile. Le autorità hanno avviato un'indagine sulla presunta violazione territoriale.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/24/finlandia-velivolo-russia-cosa-e-successo"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+   "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+   "https://tg24.sky.it/mondo/2026/12/24/finlandia-velivolo-russia-cosa-e-successo"
+  ],
+  "firma": [
+   "abbatt",
+   "aereo",
+   "dello",
+   "entrat",
+   "finlan",
+   "identi",
+   "nello",
+   "oggett",
+   "russia",
+   "spazio"
+  ],
+  "html": "🌍 GEOPOLITICA 🇫🇮\n\n<b>L'Aeronautica militare finlandese abbatte un velivolo non identificato nello spazio aereo</b>\n\nIl 23 dicembre, mercoledì, l'Aeronautica militare finlandese ha intercettato e abbattuto un oggetto volante non identificato, ritenuto provenire dalla Russia, che aveva violato lo spazio aereo nazionale. Il capo dell'Aeronautica, Timo Herranen, ha dichiarato che non è stato possibile confermare se si trattasse di un drone o di un missile. Le autorità hanno avviato un'indagine sulla presunta violazione territoriale.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/24/finlandia-velivolo-russia-cosa-e-successo\">Sky TG24</a> · <a href=\"https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/\">Kyiv Independent</a> · <a href=\"https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 46.0,
+  "testate": 3
  }
 ]

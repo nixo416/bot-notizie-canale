@@ -286,11 +286,11 @@
  },
  "quota": {
   "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 25,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 17,
+  "openai/gpt-oss-120b": 18,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -309,25 +309,24 @@
     "vacanz",
     "violaz"
    ]
+  ],
+  [
+   "2026-12-24T20:45:28+01:00",
+   [
+    "agli",
+    "auguri",
+    "cose",
+    "famigl",
+    "giorgi",
+    "meloni",
+    "natale",
+    "premie",
+    "riscop",
+    "sempli"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-23T20:14:22+01:00",
-   [
-    "comita",
-    "contro",
-    "croce",
-    "danneg",
-    "intern",
-    "kiev",
-    "raid",
-    "rossa",
-    "russo",
-    "sede"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-23T22:24:13+01:00",
    [
@@ -646,6 +645,22 @@
     "violaz"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-24T20:44:24+01:00",
+   [
+    "agli",
+    "auguri",
+    "cose",
+    "famigl",
+    "giorgi",
+    "meloni",
+    "natale",
+    "premie",
+    "riscop",
+    "sempli"
+   ],
+   "politica"
   ]
  ]
 }

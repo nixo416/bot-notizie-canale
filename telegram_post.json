@@ -5755,5 +5755,51 @@
   "correzioni": [],
   "punteggio": 56.7,
   "testate": 7
+ },
+ {
+  "id": "tg-1798141529-157",
+  "message_id": 157,
+  "tipo": "normale",
+  "quando": "2026-12-24T20:45:29+01:00",
+  "titolo": "La premier Giorgia Meloni invia un video di auguri di Natale",
+  "riassunto": "A poche ore dalla vigilia di Natale la presidente del Consiglio Giorgia Meloni ha diffuso sui social un breve video di auguri. Nel messaggio ha esortato gli italiani a trascorrere il periodo con serenità, a riscoprire la famiglia e le cose semplici, e ha rivolto un pensiero speciale a chi è solo, in difficoltà o impegnato a garantire i servizi essenziali.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/politica/news/2026-12-24/giorgia-meloni-video-auguri-natale-40610640/"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/politica/video/2026/12/24/giorgia-meloni-auguri-natale-1149505"
+   ],
+   [
+    "La Verità",
+    "https://www.laverita.info/video/meloni-auguri-natale-italiani"
+   ]
+  ],
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/24/auguri-natale-premier-meloni-1149498",
+   "https://tg24.sky.it/politica/video/2026/12/24/giorgia-meloni-auguri-natale-1149505",
+   "https://www.agi.it/politica/news/2026-12-24/giorgia-meloni-video-auguri-natale-40610640/",
+   "https://www.laverita.info/video/meloni-auguri-natale-italiani"
+  ],
+  "firma": [
+   "agli",
+   "auguri",
+   "cose",
+   "famigl",
+   "giorgi",
+   "meloni",
+   "natale",
+   "premie",
+   "riscop",
+   "sempli"
+  ],
+  "html": "🏛️ POLITICA 🇮🇹\n\n<b>La premier Giorgia Meloni invia un video di auguri di Natale</b>\n\nA poche ore dalla vigilia di Natale la presidente del Consiglio Giorgia Meloni ha diffuso sui social un breve video di auguri. Nel messaggio ha esortato gli italiani a trascorrere il periodo con serenità, a riscoprire la famiglia e le cose semplici, e ha rivolto un pensiero speciale a chi è solo, in difficoltà o impegnato a garantire i servizi essenziali.\n\n📰 <a href=\"https://www.agi.it/politica/news/2026-12-24/giorgia-meloni-video-auguri-natale-40610640/\">AGI</a> · <a href=\"https://tg24.sky.it/politica/video/2026/12/24/giorgia-meloni-auguri-natale-1149505\">Sky TG24</a> · <a href=\"https://www.laverita.info/video/meloni-auguri-natale-italiani\">La Verità</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 51.1,
+  "testate": 3
  }
 ]

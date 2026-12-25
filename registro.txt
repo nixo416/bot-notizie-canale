@@ -1,4 +1,3 @@
-22/12 12:04 | giro | PC acceso: pubblica lui
 22/12 12:14 | giro | PC acceso: pubblica lui
 22/12 12:24 | giro | fonti 147/147 | in pausa | 22 s
 22/12 12:34 | giro | fonti 147/147 | ultim'ora ok | PUBBLICATA ultim'ora «Elly Schlein annuncia l’accordo del Campo largo e promette di battere » | in pausa | gpt-oss-120b=11 gpt-oss-20b=16 qwen3.8-27b=11 | 25 s
@@ -598,3 +597,4 @@
 25/12 21:54 | giro | fonti 145/147 | candidate 38 (2 estere) | ok Il Sudan dice che l'esercito batte con i combatten | PUBBLICATA «L'esercito sudanese respinge attacchi della RSF da territorio etiope» | gpt-oss-120b=33 gpt-oss-20b=47 qwen3.8-27b=35 | 23 s
 25/12 22:02 | giro | fonti 144/147 | in pausa | 15 s
 25/12 22:04 | giro | fonti 145/147 | in pausa | 17 s
+25/12 22:14 | giro | fonti 145/147 | in pausa | 17 s

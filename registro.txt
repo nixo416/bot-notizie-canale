@@ -1,4 +1,3 @@
-21/12 21:04 | giro | PC acceso: pubblica lui
 21/12 21:14 | giro | PC acceso: pubblica lui
 21/12 21:22 | giro | PC acceso: pubblica lui
 21/12 21:24 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 25/12 07:04 | giro | fonti 137/147 | in pausa | 16 s
 25/12 07:14 | giro | fonti 145/147 | in pausa | 17 s
 25/12 07:24 | giro | fonti 146/147 | candidate 10 (2 estere) | scartata Guerra Ucraina - Russia, le news di oggi. Trump: “ [italiano: Il titolo contiene un errore grammaticale evidente: 'Il ex presidente'] | ok Astronauti passeggino per fissare l'attrezzatura d | PUBBLICATA «Gli astronauti della NASA e dell'CSA riparano il raffreddamento della » | gpt-oss-120b=8 gpt-oss-20b=9 qwen3.8-27b=9 | 42 s
+25/12 07:34 | giro | fonti 137/147 | in pausa | 19 s

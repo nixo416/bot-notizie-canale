@@ -6141,5 +6141,49 @@
   "correzioni": [],
   "punteggio": 55.7,
   "testate": 5
+ },
+ {
+  "id": "tg-1798201466-164",
+  "message_id": 164,
+  "tipo": "normale",
+  "quando": "2026-12-25T13:24:26+01:00",
+  "titolo": "Il presidente USA Trump afferma di aver parlato con Putin e Zelensky sulla tregua",
+  "riassunto": "Donald Trump ha riferito di aver tenuto colloqui sia con il presidente russo Vladimir Putin sia con il presidente ucraino Volodymyr Zelensky. Il presidente USA ha espresso fiducia sulla tenuta del cessate il fuoco in corso, definendolo un risultato positivo.",
+  "fonti": [
+   [
+    "La Verità",
+    "https://www.laverita.info/video/mondo-video/trump-putin-zelensky-tregua"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/esteri/trump-ho-parlato-con-putin-e-zelensky-speriamo-che-laccordo-regga-bn72u0ft"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_4d620401-7e5c-4ba4-aaf8-46ccdfc9332e.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html",
+   "https://www.quotidiano.net/video/esteri/trump-ho-parlato-con-putin-e-zelensky-speriamo-che-laccordo-regga-bn72u0ft",
+   "https://www.laverita.info/video/mondo-video/trump-putin-zelensky-tregua"
+  ],
+  "firma": [
+   "accord",
+   "parlat",
+   "putin",
+   "regga",
+   "speria",
+   "tregua",
+   "trump",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇷🇺\n\n<b>Il presidente USA Trump afferma di aver parlato con Putin e Zelensky sulla tregua</b>\n\nDonald Trump ha riferito di aver tenuto colloqui sia con il presidente russo Vladimir Putin sia con il presidente ucraino Volodymyr Zelensky. Il presidente USA ha espresso fiducia sulla tenuta del cessate il fuoco in corso, definendolo un risultato positivo.\n\n📰 <a href=\"https://www.laverita.info/video/mondo-video/trump-putin-zelensky-tregua\">La Verità</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html\">ANSA</a> · <a href=\"https://www.quotidiano.net/video/esteri/trump-ho-parlato-con-putin-e-zelensky-speriamo-che-laccordo-regga-bn72u0ft\">QN Quotidiano.net</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 45.9,
+  "testate": 3
  }
 ]

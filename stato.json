@@ -263,11 +263,11 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 36,
+  "openai/gpt-oss-20b": 37,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 26,
+  "openai/gpt-oss-120b": 27,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 29,
+  "qwen/qwen3.8-27b": 30,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -420,6 +420,19 @@
     "relazi",
     "trump",
     "usa"
+   ]
+  ],
+  [
+   "2026-12-25T13:24:25+01:00",
+   [
+    "accord",
+    "parlat",
+    "putin",
+    "regga",
+    "speria",
+    "tregua",
+    "trump",
+    "zelens"
    ]
   ]
  ],

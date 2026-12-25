@@ -6415,5 +6415,61 @@
   "correzioni": [],
   "punteggio": 63.6,
   "testate": 5
+ },
+ {
+  "id": "tg-1798239935-169",
+  "message_id": 169,
+  "tipo": "normale",
+  "quando": "2026-12-26T00:05:35+01:00",
+  "titolo": "Il Ministero dell'Informazione pakistano chiude l'ufficio di Al Jazeera a Islamabad",
+  "riassunto": "Il Ministero dell'Informazione del Pakistan ha ordinato la chiusura dell'ufficio di Al Jazeera a Islamabad, chiedendo scuse e correzioni sulla copertura di un attacco militante. La decisione è stata motivata da violazioni regolamentari relative ai permessi di informazione fuori dalle grandi città. Le autorità hanno effettuato la chiusura con la presenza di funzionari di sicurezza.",
+  "fonti": [
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+   ],
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms"
+   ]
+  ],
+  "links": [
+   "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html",
+   "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
+   "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
+   "https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms"
+  ],
+  "firma": [
+   "attacc",
+   "chiude",
+   "condan",
+   "copert",
+   "dell",
+   "diq",
+   "islama",
+   "jazeer",
+   "pakist",
+   "uffici"
+  ],
+  "html": "🌍 GEOPOLITICA 🇵🇰\n\n<b>Il Ministero dell'Informazione pakistano chiude l'ufficio di Al Jazeera a Islamabad</b>\n\nIl Ministero dell'Informazione del Pakistan ha ordinato la chiusura dell'ufficio di Al Jazeera a Islamabad, chiedendo scuse e correzioni sulla copertura di un attacco militante. La decisione è stata motivata da violazioni regolamentari relative ai permessi di informazione fuori dalle grandi città. Le autorità hanno effettuato la chiusura con la presenza di funzionari di sicurezza.\n\n📰 <a href=\"https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html\">Le Monde</a> · <a href=\"https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html\">Hindustan Times</a> · <a href=\"https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776\">ABC News</a> · <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms\">Times of India</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 54.5,
+  "testate": 5
  }
 ]

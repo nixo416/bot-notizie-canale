@@ -1,55 +1,5 @@
 {
  "provati": {
-  "2026-12-22-breaking": [
-   [
-    "29enne",
-    "agguat",
-    "auto",
-    "casa",
-    "colpi",
-    "napoli",
-    "notte",
-    "pistol",
-    "second",
-    "ucciso"
-   ],
-   [
-    "battia",
-    "campo",
-    "destra",
-    "grande",
-    "largo",
-    "ora",
-    "politi",
-    "progra",
-    "risult",
-    "schlei"
-   ],
-   [
-    "20",
-    "aggrav",
-    "altro",
-    "bambin",
-    "bilanc",
-    "corpo",
-    "lamped",
-    "migran",
-    "naufra",
-    "recupe"
-   ],
-   [
-    "area",
-    "ariann",
-    "colpos",
-    "crollo",
-    "indaga",
-    "muro",
-    "primo",
-    "ragazz",
-    "ucciso",
-    "valler"
-   ]
-  ],
   "2026-12-23-breaking": [
    [
     "batte",
@@ -271,34 +221,33 @@
     "moritz",
     "saint"
    ]
+  ],
+  "2026-12-26-breaking": [
+   [
+    "alcuni",
+    "caldo",
+    "cede",
+    "divers",
+    "feriti",
+    "ghiacc",
+    "italia",
+    "lago",
+    "moritz",
+    "saint"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 48,
+  "openai/gpt-oss-20b": 51,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 33,
+  "openai/gpt-oss-120b": 36,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 35,
+  "qwen/qwen3.8-27b": 39,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T19:44:19+01:00",
-   [
-    "carlo",
-    "deve",
-    "ecliss",
-    "iii",
-    "luce",
-    "messag",
-    "natale",
-    "nostra",
-    "tecnol",
-    "umanit"
-   ]
-  ],
   [
    "2026-12-25T21:54:30+01:00",
    [
@@ -313,25 +262,39 @@
     "rsf",
     "sudan"
    ]
+  ],
+  [
+   "2026-12-26T00:05:27+01:00",
+   [
+    "aereo",
+    "ambasc",
+    "dello",
+    "eccezi",
+    "evoca",
+    "finlan",
+    "parte",
+    "russo",
+    "spazio",
+    "violaz"
+   ]
+  ],
+  [
+   "2026-12-26T00:05:34+01:00",
+   [
+    "attacc",
+    "chiude",
+    "condan",
+    "copert",
+    "dell",
+    "diq",
+    "islama",
+    "jazeer",
+    "pakist",
+    "uffici"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T00:04:13+01:00",
-   [
-    "diffon",
-    "ferita",
-    "leone",
-    "mondo",
-    "natale",
-    "pace",
-    "papa",
-    "servir",
-    "umanit",
-    "umilia"
-   ],
-   "altro"
-  ],
   [
    "2026-12-25T01:00:33+01:00",
    [
@@ -731,6 +694,38 @@
     "saint"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-26T00:04:18+01:00",
+   [
+    "aereo",
+    "ambasc",
+    "dello",
+    "eccezi",
+    "evoca",
+    "finlan",
+    "parte",
+    "russo",
+    "spazio",
+    "violaz"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T00:05:28+01:00",
+   [
+    "attacc",
+    "chiude",
+    "condan",
+    "copert",
+    "dell",
+    "diq",
+    "islama",
+    "jazeer",
+    "pakist",
+    "uffici"
+   ],
+   "geopolitica"
   ]
  ]
 }

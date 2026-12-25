@@ -234,16 +234,28 @@
     "russia",
     "tregua",
     "violaz"
+   ],
+   [
+    "115",
+    "12",
+    "almeno",
+    "congo",
+    "crolli",
+    "democr",
+    "disper",
+    "inonda",
+    "kinsha",
+    "morti"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 16,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 15,
+  "qwen/qwen3.8-27b": 16,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -594,6 +606,22 @@
     "kinsha",
     "person",
     "piogge"
+   ],
+   "grande_fatto"
+  ],
+  [
+   "2026-12-25T10:44:17+01:00",
+   [
+    "115",
+    "12",
+    "almeno",
+    "congo",
+    "crolli",
+    "democr",
+    "disper",
+    "inonda",
+    "kinsha",
+    "morti"
    ],
    "grande_fatto"
   ]

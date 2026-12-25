@@ -227,30 +227,15 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 6,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 4,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T03:04:21+01:00",
-   [
-    "atti",
-    "basta",
-    "contro",
-    "franci",
-    "hormuz",
-    "iran",
-    "macron",
-    "ostili",
-    "pezesh",
-    "riapri"
-   ]
-  ],
   [
    "2026-12-25T05:15:19+01:00",
    [
@@ -265,25 +250,39 @@
     "limita",
     "trump"
    ]
+  ],
+  [
+   "2026-12-25T07:24:26+01:00",
+   [
+    "accord",
+    "guerra",
+    "kiev",
+    "mosca",
+    "parlat",
+    "putin",
+    "regga",
+    "speria",
+    "trump",
+    "zelens"
+   ]
+  ],
+  [
+   "2026-12-25T07:24:39+01:00",
+   [
+    "astron",
+    "conduc",
+    "guasto",
+    "intern",
+    "passeg",
+    "raffre",
+    "ripara",
+    "sistem",
+    "spazia",
+    "stazio"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T06:54:17+01:00",
-   [
-    "abbatt",
-    "aereo",
-    "dello",
-    "entrat",
-    "finlan",
-    "identi",
-    "nello",
-    "oggett",
-    "russia",
-    "spazio"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-24T09:04:20+01:00",
    [
@@ -586,6 +585,38 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-25T07:24:16+01:00",
+   [
+    "accord",
+    "guerra",
+    "kiev",
+    "mosca",
+    "parlat",
+    "putin",
+    "regga",
+    "speria",
+    "trump",
+    "zelens"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T07:24:26+01:00",
+   [
+    "astron",
+    "conduc",
+    "guasto",
+    "intern",
+    "passeg",
+    "raffre",
+    "ripara",
+    "sistem",
+    "spazia",
+    "stazio"
+   ],
+   "scienza_tech"
   ]
  ]
 }

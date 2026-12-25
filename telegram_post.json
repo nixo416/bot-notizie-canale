@@ -6023,5 +6023,68 @@
   "correzioni": [],
   "punteggio": 71.7,
   "testate": 8
+ },
+ {
+  "id": "tg-1798179880-162",
+  "message_id": 162,
+  "tipo": "normale",
+  "quando": "2026-12-25T07:24:40+01:00",
+  "titolo": "Gli astronauti della NASA e dell'CSA riparano il raffreddamento della ISS",
+  "riassunto": "Giovedì 24 dicembre gli astronauti Anil Menon (USA) e Joshua Kutryk (Canada) hanno svolto una passeggiata extraveicolare di oltre sei ore fuori dalla Stazione Spaziale Internazionale. L’intervento mirava a rimuovere una pompa difettosa che alimenta uno dei due circuiti di raffreddamento. Durante l’operazione hanno incontrato difficoltà nel scollegare un connettore di ammoniaca, ma hanno comunque avviato le riparazioni.",
+  "fonti": [
+   [
+    "La Verità",
+    "https://www.laverita.info/video/iss-guasto-sistema-raffreddamento"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system"
+   ],
+   [
+    "Washington Post World",
+    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/stazione-spaziale-internazionale-attivita-esterna-per-riparare-guasto-al-sistema-di-raffreddamento-f6e4b352-ae93-4c07-b622-cd3e01ffa707.html"
+   ],
+   [
+    "BBC Science & Environment",
+    "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+   "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+   "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
+   "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+   "https://www.rainews.it/articoli/2026/12/stazione-spaziale-internazionale-attivita-esterna-per-riparare-guasto-al-sistema-di-raffreddamento-f6e4b352-ae93-4c07-b622-cd3e01ffa707.html",
+   "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "https://www.quotidiano.net/video/esteri/guasto-sulla-iss-passeggiata-spaziale-per-riparare-il-sistema-di-raffreddamento-hpgp8u2m",
+   "https://www.laverita.info/video/iss-guasto-sistema-raffreddamento"
+  ],
+  "firma": [
+   "astron",
+   "conduc",
+   "guasto",
+   "intern",
+   "passeg",
+   "raffre",
+   "ripara",
+   "sistem",
+   "spazia",
+   "stazio"
+  ],
+  "html": "🔬 SCIENZA E TECH 🇺🇸🇨🇦\n\n<b>Gli astronauti della NASA e dell'CSA riparano il raffreddamento della ISS</b>\n\nGiovedì 24 dicembre gli astronauti Anil Menon (USA) e Joshua Kutryk (Canada) hanno svolto una passeggiata extraveicolare di oltre sei ore fuori dalla Stazione Spaziale Internazionale. L’intervento mirava a rimuovere una pompa difettosa che alimenta uno dei due circuiti di raffreddamento. Durante l’operazione hanno incontrato difficoltà nel scollegare un connettore di ammoniaca, ma hanno comunque avviato le riparazioni.\n\n📰 <a href=\"https://www.laverita.info/video/iss-guasto-sistema-raffreddamento\">La Verità</a> · <a href=\"https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system\">The Straits Times</a> · <a href=\"https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/\">Washington Post</a> · <a href=\"https://www.rainews.it/articoli/2026/12/stazione-spaziale-internazionale-attivita-esterna-per-riparare-guasto-al-sistema-di-raffreddamento-f6e4b352-ae93-4c07-b622-cd3e01ffa707.html\">Rai News</a> · <a href=\"https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&amp;at_campaign=rss\">BBC Science &amp; Environment</a> · <a href=\"https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "scienza_tech",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 67.0,
+  "testate": 7
  }
 ]

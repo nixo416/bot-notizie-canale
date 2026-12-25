@@ -227,30 +227,15 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 4,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 3,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 3,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-24T22:54:21+01:00",
-   [
-    "contro",
-    "cuba",
-    "decide",
-    "dice",
-    "interv",
-    "milita",
-    "possib",
-    "prossi",
-    "settim",
-    "trump"
-   ]
-  ],
   [
    "2026-12-25T01:00:33+01:00",
    [
@@ -280,41 +265,24 @@
     "papa",
     "xiv"
    ]
+  ],
+  [
+   "2026-12-25T03:04:21+01:00",
+   [
+    "atti",
+    "basta",
+    "contro",
+    "franci",
+    "hormuz",
+    "iran",
+    "macron",
+    "ostili",
+    "pezesh",
+    "riapri"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T02:04:19+01:00",
-   [
-    "81",
-    "anni",
-    "aveva",
-    "boss",
-    "carcer",
-    "detto",
-    "morto",
-    "ndrang",
-    "pino",
-    "piroma"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-24T02:34:16+01:00",
-   [
-    "approv",
-    "blocco",
-    "capo",
-    "cather",
-    "custod",
-    "genera",
-    "giurat",
-    "onu",
-    "pollar",
-    "segret"
-   ],
-   "politica"
-  ],
   [
    "2026-12-24T04:44:18+01:00",
    [
@@ -617,6 +585,22 @@
     "xiv"
    ],
    "politica"
+  ],
+  [
+   "2026-12-25T03:04:12+01:00",
+   [
+    "atti",
+    "basta",
+    "contro",
+    "franci",
+    "hormuz",
+    "iran",
+    "macron",
+    "ostili",
+    "pezesh",
+    "riapri"
+   ],
+   "geopolitica"
   ]
  ]
 }

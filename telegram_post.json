@@ -5910,5 +5910,51 @@
   "correzioni": [],
   "punteggio": 44.6,
   "testate": 3
+ },
+ {
+  "id": "tg-1798164262-160",
+  "message_id": 160,
+  "tipo": "normale",
+  "quando": "2026-12-25T03:04:22+01:00",
+  "titolo": "Macron chiede a Pezeshkian di fermare gli atti ostili contro la Francia",
+  "riassunto": "Il presidente Emmanuel Macron ha invitato il suo omologo iraniano Masoud Pezeshkian a cessare gli atti ostili, citando i recenti cyber‑attacchi a catene di supermercati in Francia. Pezeshkian ha negato il coinvolgimento di Teheran. L’appello è avvenuto durante un colloquio tra i due leader.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/24/guerra-iran-usa-trump-news-diretta"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/emmanuel-macron-urges-iran-to-stop-hostile-acts-against-france-after-supermarket-cyberattacks-101798159775982.html"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_be2a8c51-6e59-4029-b02f-8ea74c7f5ffb.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_be2a8c51-6e59-4029-b02f-8ea74c7f5ffb.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_a579b52b-2156-4d44-ad9a-a45a380b7fad.html",
+   "https://tg24.sky.it/mondo/2026/12/24/guerra-iran-usa-trump-news-diretta",
+   "https://www.hindustantimes.com/world-news/emmanuel-macron-urges-iran-to-stop-hostile-acts-against-france-after-supermarket-cyberattacks-101798159775982.html"
+  ],
+  "firma": [
+   "atti",
+   "basta",
+   "contro",
+   "franci",
+   "hormuz",
+   "iran",
+   "macron",
+   "ostili",
+   "pezesh",
+   "riapri"
+  ],
+  "html": "🌍 GEOPOLITICA 🇫🇷🇮🇷\n\n<b>Macron chiede a Pezeshkian di fermare gli atti ostili contro la Francia</b>\n\nIl presidente Emmanuel Macron ha invitato il suo omologo iraniano Masoud Pezeshkian a cessare gli atti ostili, citando i recenti cyber‑attacchi a catene di supermercati in Francia. Pezeshkian ha negato il coinvolgimento di Teheran. L’appello è avvenuto durante un colloquio tra i due leader.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/24/guerra-iran-usa-trump-news-diretta\">Sky TG24</a> · <a href=\"https://www.hindustantimes.com/world-news/emmanuel-macron-urges-iran-to-stop-hostile-acts-against-france-after-supermarket-cyberattacks-101798159775982.html\">Hindustan Times</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_be2a8c51-6e59-4029-b02f-8ea74c7f5ffb.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 50.8,
+  "testate": 3
  }
 ]

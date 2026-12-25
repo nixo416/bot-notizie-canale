@@ -1,4 +1,3 @@
-22/12 09:53 | giro | PC acceso: pubblica lui
 22/12 10:04 | giro | PC acceso: pubblica lui
 22/12 10:14 | giro | PC acceso: pubblica lui
 22/12 10:24 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 25/12 19:44 | giro | fonti 145/147 | candidate 35 (3 estere) | ok Re Carlo III, 'le nuove tecnologie non devono ecli | PUBBLICATA «Il re Carlo III avverte che l'IA non deve oscurare l'umanità» | gpt-oss-120b=32 gpt-oss-20b=45 qwen3.8-27b=34 | 26 s
 25/12 19:54 | giro | fonti 145/147 | in pausa | 17 s
 25/12 20:04 | giro | fonti 145/147 | in pausa | 17 s
+25/12 20:14 | giro | fonti 144/147 | in pausa | 19 s

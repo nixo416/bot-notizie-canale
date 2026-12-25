@@ -226,31 +226,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-24",
-  "openai/gpt-oss-20b": 30,
+  "giorno": "2026-12-25",
+  "openai/gpt-oss-20b": 2,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 19,
+  "openai/gpt-oss-120b": 1,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 3,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-24T20:45:28+01:00",
-   [
-    "agli",
-    "auguri",
-    "cose",
-    "famigl",
-    "giorgi",
-    "meloni",
-    "natale",
-    "premie",
-    "riscop",
-    "sempli"
-   ]
-  ],
   [
    "2026-12-24T22:54:21+01:00",
    [
@@ -265,25 +250,39 @@
     "settim",
     "trump"
    ]
+  ],
+  [
+   "2026-12-25T01:00:33+01:00",
+   [
+    "diffon",
+    "ferita",
+    "leone",
+    "mondo",
+    "natale",
+    "pace",
+    "papa",
+    "servir",
+    "tutto",
+    "umanit"
+   ]
+  ],
+  [
+   "2026-12-25T01:02:37+01:00",
+   [
+    "accogl",
+    "destin",
+    "diffon",
+    "dono",
+    "guerra",
+    "leone",
+    "natale",
+    "pace",
+    "papa",
+    "xiv"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T00:24:32+01:00",
-   [
-    "busan",
-    "cina",
-    "commer",
-    "concor",
-    "estend",
-    "estens",
-    "mesi",
-    "stati",
-    "tregua",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-24T02:04:19+01:00",
    [
@@ -602,6 +601,22 @@
     "umilia"
    ],
    "altro"
+  ],
+  [
+   "2026-12-25T01:00:33+01:00",
+   [
+    "accogl",
+    "destin",
+    "diffon",
+    "dono",
+    "guerra",
+    "leone",
+    "natale",
+    "pace",
+    "papa",
+    "xiv"
+   ],
+   "politica"
   ]
  ]
 }

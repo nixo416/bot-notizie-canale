@@ -5865,5 +5865,50 @@
   "correzioni": [],
   "punteggio": 77.8,
   "testate": 6
+ },
+ {
+  "id": "tg-1798156959-159",
+  "message_id": 159,
+  "tipo": "normale",
+  "quando": "2026-12-25T01:02:39+01:00",
+  "titolo": "Il Papa Leone XIV celebra la messa di Natale a San Pietro e invoca la pace",
+  "riassunto": "Giovedì 24 dicembre, nella notte di Natale, il Papa Leone XIV ha presieduto la celebrazione nella Basilica di San Pietro, accogliendo circa diecimila fedeli in piazza e all'interno del luogo sacro. Prima della messa, è sceso a sorpresa sul sagrato per salutare i presenti. Durante l'omelia ha sottolineato che la guerra non è un destino inevitabile e ha invitato a diffondere la pace. Il suo discorso ha evidenziato la speranza che le ingiustizie e le sofferenze possano essere superate.",
+  "fonti": [
+   [
+    "AGI Cronaca",
+    "https://www.agi.it/cronaca/news/2026-12-24/natale-leone-xiv-fedeli-40619731/"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/cronaca/messa-di-natale-di-papa-leone-xiv-folla-di-fedeli-in-piazza-san-pietro-nh9rs2xr"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/cronaca/papa-leone-xiv-omelia-messa-natale-san-pietro-roma_120508321-202602k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.quotidiano.net/cronaca/messa-di-natale-di-papa-leone-xiv-folla-di-fedeli-in-piazza-san-pietro-nh9rs2xr",
+   "https://www.tgcom24.mediaset.it/cronaca/papa-leone-xiv-omelia-messa-natale-san-pietro-roma_120508321-202602k.shtml",
+   "https://www.agi.it/cronaca/news/2026-12-24/natale-leone-xiv-fedeli-40619731/"
+  ],
+  "firma": [
+   "accogl",
+   "destin",
+   "diffon",
+   "dono",
+   "guerra",
+   "leone",
+   "natale",
+   "pace",
+   "papa",
+   "xiv"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>Il Papa Leone XIV celebra la messa di Natale a San Pietro e invoca la pace</b>\n\nGiovedì 24 dicembre, nella notte di Natale, il Papa Leone XIV ha presieduto la celebrazione nella Basilica di San Pietro, accogliendo circa diecimila fedeli in piazza e all'interno del luogo sacro. Prima della messa, è sceso a sorpresa sul sagrato per salutare i presenti. Durante l'omelia ha sottolineato che la guerra non è un destino inevitabile e ha invitato a diffondere la pace. Il suo discorso ha evidenziato la speranza che le ingiustizie e le sofferenze possano essere superate.\n\n📰 <a href=\"https://www.agi.it/cronaca/news/2026-12-24/natale-leone-xiv-fedeli-40619731/\">AGI</a> · <a href=\"https://www.quotidiano.net/cronaca/messa-di-natale-di-papa-leone-xiv-folla-di-fedeli-in-piazza-san-pietro-nh9rs2xr\">QN Quotidiano.net</a> · <a href=\"https://www.tgcom24.mediaset.it/cronaca/papa-leone-xiv-omelia-messa-natale-san-pietro-roma_120508321-202602k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.6,
+  "testate": 3
  }
 ]

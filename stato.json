@@ -263,60 +263,15 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 45,
+  "openai/gpt-oss-20b": 47,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 32,
+  "openai/gpt-oss-120b": 33,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 34,
+  "qwen/qwen3.8-27b": 35,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T17:34:04+01:00",
-   [
-    "000",
-    "3mila",
-    "cessat",
-    "fuoco",
-    "kiev",
-    "mosca",
-    "oltre",
-    "parte",
-    "ucrain",
-    "violaz"
-   ]
-  ],
-  [
-   "2026-12-25T17:34:11+01:00",
-   [
-    "abusiv",
-    "attacc",
-    "carte",
-    "codici",
-    "dati",
-    "inform",
-    "nexi",
-    "pagame",
-    "rubati",
-    "sicure"
-   ]
-  ],
-  [
-   "2026-12-25T17:34:20+01:00",
-   [
-    "abbatt",
-    "ambasc",
-    "confer",
-    "drone",
-    "ennesi",
-    "finlan",
-    "incide",
-    "nato",
-    "perico",
-    "russo"
-   ]
-  ],
   [
    "2026-12-25T19:44:19+01:00",
    [
@@ -331,25 +286,24 @@
     "tecnol",
     "umanit"
    ]
+  ],
+  [
+   "2026-12-25T21:54:30+01:00",
+   [
+    "accusa",
+    "attacc",
+    "dall",
+    "dice",
+    "eserci",
+    "etiopi",
+    "hanno",
+    "lancia",
+    "rsf",
+    "sudan"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T20:44:24+01:00",
-   [
-    "agli",
-    "auguri",
-    "cose",
-    "famigl",
-    "giorgi",
-    "meloni",
-    "natale",
-    "premie",
-    "riscop",
-    "sempli"
-   ],
-   "politica"
-  ],
   [
    "2026-12-24T22:54:17+01:00",
    [
@@ -749,6 +703,22 @@
     "umanit"
    ],
    "scienza_tech"
+  ],
+  [
+   "2026-12-25T21:54:28+01:00",
+   [
+    "accusa",
+    "attacc",
+    "dall",
+    "dice",
+    "eserci",
+    "etiopi",
+    "hanno",
+    "lancia",
+    "rsf",
+    "sudan"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -1,4 +1,3 @@
-22/12 11:43 | giro | PC acceso: pubblica lui
 22/12 11:54 | giro | PC acceso: pubblica lui
 22/12 11:59 | giro | PC acceso: pubblica lui
 22/12 12:04 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 25/12 21:28 | giro | fonti 145/147 | in pausa | 15 s
 25/12 21:34 | giro | fonti 145/147 | in pausa | 16 s
 25/12 21:44 | giro | fonti 145/147 | in pausa | 16 s
+25/12 21:54 | giro | fonti 145/147 | candidate 38 (2 estere) | ok Il Sudan dice che l'esercito batte con i combatten | PUBBLICATA «L'esercito sudanese respinge attacchi della RSF da territorio etiope» | gpt-oss-120b=33 gpt-oss-20b=47 qwen3.8-27b=35 | 23 s

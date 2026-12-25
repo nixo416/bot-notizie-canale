@@ -6359,5 +6359,61 @@
   "correzioni": [],
   "punteggio": 68.8,
   "testate": 10
+ },
+ {
+  "id": "tg-1798232075-168",
+  "message_id": 168,
+  "tipo": "normale",
+  "quando": "2026-12-25T21:54:35+01:00",
+  "titolo": "L'esercito sudanese respinge attacchi della RSF da territorio etiope",
+  "riassunto": "Il governo etiope ha avvertito la RSF di non lanciare operazioni dal suo suolo, ma l'esercito sudanese ha riferito di aver respinto un'incursione della milizia attraverso il confine etiope. L'attacco ha provocato tre morti a Gedaref, dove droni hanno colpito le posizioni della RSF. Khartoum ha chiesto riunioni regionali d'emergenza per contenere il rischio di espansione della guerra.",
+  "fonti": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html"
+   ],
+   [
+    "DW",
+    "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf"
+   ],
+   [
+    "Africanews",
+    "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil",
+   "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
+   "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf",
+   "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/"
+  ],
+  "firma": [
+   "accusa",
+   "attacc",
+   "dall",
+   "dice",
+   "eserci",
+   "etiopi",
+   "hanno",
+   "lancia",
+   "rsf",
+   "sudan"
+  ],
+  "html": "🌍 GEOPOLITICA 🇸🇩\n\n<b>L'esercito sudanese respinge attacchi della RSF da territorio etiope</b>\n\nIl governo etiope ha avvertito la RSF di non lanciare operazioni dal suo suolo, ma l'esercito sudanese ha riferito di aver respinto un'incursione della milizia attraverso il confine etiope. L'attacco ha provocato tre morti a Gedaref, dove droni hanno colpito le posizioni della RSF. Khartoum ha chiesto riunioni regionali d'emergenza per contenere il rischio di espansione della guerra.\n\n📰 <a href=\"https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil\">Middle East Eye</a> · <a href=\"https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html\">Le Monde</a> · <a href=\"https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf\">DW</a> · <a href=\"http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/\">Africanews</a> · <a href=\"https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 63.6,
+  "testate": 5
  }
 ]

@@ -5956,5 +5956,72 @@
   "correzioni": [],
   "punteggio": 50.8,
   "testate": 3
+ },
+ {
+  "id": "tg-1798172119-161",
+  "message_id": 161,
+  "tipo": "normale",
+  "quando": "2026-12-25T05:15:19+01:00",
+  "titolo": "Il presidente Trump annuncia la firma di una legge che limita i chip AI alla Cina",
+  "riassunto": "Giovedì 24 dicembre il presidente statunitense Donald Trump ha affermato, in un’intervista a NBC News, che firmerà il disegno di legge che inasprisce le restrizioni all'esportazione di chip AI verso la Cina. La decisione arriva un giorno dopo l'estensione di sei mesi dell'accordo commerciale tra Washington e Pechino. Pechino ha già avvertito di possibili contromisure. Trump ha precisato che non intende porre il veto al provvedimento.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation?utm_source=rss"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures"
+   ],
+   [
+    "Bloomberg Politics",
+    "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports"
+   ]
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+   "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+   "https://www.hindustantimes.com/world-news/us-news/trump-to-sign-bill-tightening-export-restrictions-on-advanced-american-chips-101798140368721.html",
+   "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news",
+   "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures",
+   "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+   "https://www.trtworld.com/article/2b28235314fe",
+   "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+   "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+   "https://www.koreatimes.co.kr/world/20261225/trump-says-he-plans-to-read-chip-export-bill-and-sign-it-into-law?utm_source=rss",
+   "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation?utm_source=rss",
+   "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
+   "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports?utm_source=rss"
+  ],
+  "firma": [
+   "access",
+   "chip",
+   "cina",
+   "contro",
+   "dice",
+   "firmar",
+   "firmer",
+   "legge",
+   "limita",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇳\n\n<b>Il presidente Trump annuncia la firma di una legge che limita i chip AI alla Cina</b>\n\nGiovedì 24 dicembre il presidente statunitense Donald Trump ha affermato, in un’intervista a NBC News, che firmerà il disegno di legge che inasprisce le restrizioni all'esportazione di chip AI verso la Cina. La decisione arriva un giorno dopo l'estensione di sei mesi dell'accordo commerciale tra Washington e Pechino. Pechino ha già avvertito di possibili contromisure. Trump ha precisato che non intende porre il veto al provvedimento.\n\n📰 <a href=\"https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures\">South China Morning Post</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation?utm_source=rss\">The Korea Times</a> · <a href=\"https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/\">The Hill</a> · <a href=\"https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures\">The Straits Times</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports\">Bloomberg Politics</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 71.7,
+  "testate": 8
  }
 ]

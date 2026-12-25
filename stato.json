@@ -227,45 +227,15 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 6,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 3,
+  "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 7,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T01:00:33+01:00",
-   [
-    "diffon",
-    "ferita",
-    "leone",
-    "mondo",
-    "natale",
-    "pace",
-    "papa",
-    "servir",
-    "tutto",
-    "umanit"
-   ]
-  ],
-  [
-   "2026-12-25T01:02:37+01:00",
-   [
-    "accogl",
-    "destin",
-    "diffon",
-    "dono",
-    "guerra",
-    "leone",
-    "natale",
-    "pace",
-    "papa",
-    "xiv"
-   ]
-  ],
   [
    "2026-12-25T03:04:21+01:00",
    [
@@ -280,25 +250,24 @@
     "pezesh",
     "riapri"
    ]
+  ],
+  [
+   "2026-12-25T05:15:19+01:00",
+   [
+    "access",
+    "chip",
+    "cina",
+    "contro",
+    "dice",
+    "firmar",
+    "firmer",
+    "legge",
+    "limita",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T04:44:18+01:00",
-   [
-    "26",
-    "aiutan",
-    "anni",
-    "bangla",
-    "casa",
-    "dice",
-    "hasina",
-    "sabato",
-    "sheikh",
-    "tornar"
-   ],
-   "politica"
-  ],
   [
    "2026-12-24T06:54:17+01:00",
    [
@@ -599,6 +568,22 @@
     "ostili",
     "pezesh",
     "riapri"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T05:14:16+01:00",
+   [
+    "access",
+    "chip",
+    "cina",
+    "contro",
+    "dice",
+    "firmar",
+    "firmer",
+    "legge",
+    "limita",
+    "trump"
    ],
    "geopolitica"
   ]

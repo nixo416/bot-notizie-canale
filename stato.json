@@ -263,30 +263,15 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 43,
+  "openai/gpt-oss-20b": 45,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 31,
+  "openai/gpt-oss-120b": 32,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 33,
+  "qwen/qwen3.8-27b": 34,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T15:32:18+01:00",
-   [
-    "crimea",
-    "dice",
-    "limita",
-    "ponte",
-    "riapre",
-    "ripren",
-    "russia",
-    "strada",
-    "tempor",
-    "traffi"
-   ]
-  ],
   [
    "2026-12-25T17:34:04+01:00",
    [
@@ -331,25 +316,24 @@
     "perico",
     "russo"
    ]
+  ],
+  [
+   "2026-12-25T19:44:19+01:00",
+   [
+    "carlo",
+    "deve",
+    "ecliss",
+    "iii",
+    "luce",
+    "messag",
+    "natale",
+    "nostra",
+    "tecnol",
+    "umanit"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T18:34:25+01:00",
-   [
-    "accusa",
-    "cessat",
-    "fuoco",
-    "inizia",
-    "natale",
-    "russia",
-    "tregua",
-    "ucrain",
-    "vacanz",
-    "violaz"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-24T20:44:24+01:00",
    [
@@ -749,6 +733,22 @@
     "russo"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-25T19:44:17+01:00",
+   [
+    "carlo",
+    "deve",
+    "ecliss",
+    "iii",
+    "luce",
+    "messag",
+    "natale",
+    "nostra",
+    "tecnol",
+    "umanit"
+   ],
+   "scienza_tech"
   ]
  ]
 }

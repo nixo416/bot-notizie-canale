@@ -222,16 +222,28 @@
     "servir",
     "umanit",
     "umilia"
+   ],
+   [
+    "accuse",
+    "kiev",
+    "mosca",
+    "puntia",
+    "putin",
+    "recipr",
+    "regge",
+    "russia",
+    "tregua",
+    "violaz"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -617,6 +629,22 @@
     "stazio"
    ],
    "scienza_tech"
+  ],
+  [
+   "2026-12-25T08:44:20+01:00",
+   [
+    "accuse",
+    "kiev",
+    "mosca",
+    "puntia",
+    "putin",
+    "recipr",
+    "regge",
+    "russia",
+    "tregua",
+    "violaz"
+   ],
+   "geopolitica"
   ]
  ]
 }

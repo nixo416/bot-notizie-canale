@@ -6185,5 +6185,61 @@
   "correzioni": [],
   "punteggio": 45.9,
   "testate": 3
+ },
+ {
+  "id": "tg-1798209143-165",
+  "message_id": 165,
+  "tipo": "normale",
+  "quando": "2026-12-25T15:32:23+01:00",
+  "titolo": "Le autorità russe riaprono al traffico limitato il ponte di Crimea",
+  "riassunto": "Venerdì 25 dicembre le autorità russe hanno annunciato la ripresa del traffico automobilistico sul ponte di Crimea, operante sotto un regime temporaneo. Sono stati autorizzati auto, motocicli e minibus passeggeri, previa verifica di sicurezza. I camion e i veicoli elettrici o ibridi rimangono ancora vietati. Il ponte era stato danneggiato da recenti attacchi ucraini.",
+  "fonti": [
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261225/limited-traffic-resumes-on-crimea-bridge-russia-says?utm_source=rss"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/limited-traffic-resumes-on-crimea-bridge-russia-says"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/25/8069378/"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/road-traffic-resumes-on-crimean-bridge-after-month-long-closure-due-to-ukranian-attacks-101798185291037.html"
+   ],
+   [
+    "Bloomberg Markets",
+    "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan"
+   ]
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+   "https://www.straitstimes.com/world/europe/crimea-bridge-reopens-after-ukraine-strikes-damage-russian-authorities",
+   "https://www.straitstimes.com/world/europe/limited-traffic-resumes-on-crimea-bridge-russia-says",
+   "https://www.pravda.com.ua/eng/news/2026/12/25/8069378/",
+   "https://www.hindustantimes.com/world-news/road-traffic-resumes-on-crimean-bridge-after-month-long-closure-due-to-ukranian-attacks-101798185291037.html",
+   "https://www.koreatimes.co.kr/world/20261225/limited-traffic-resumes-on-crimea-bridge-russia-says?utm_source=rss"
+  ],
+  "firma": [
+   "crimea",
+   "dice",
+   "limita",
+   "ponte",
+   "riapre",
+   "ripren",
+   "russia",
+   "strada",
+   "tempor",
+   "traffi"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺\n\n<b>Le autorità russe riaprono al traffico limitato il ponte di Crimea</b>\n\nVenerdì 25 dicembre le autorità russe hanno annunciato la ripresa del traffico automobilistico sul ponte di Crimea, operante sotto un regime temporaneo. Sono stati autorizzati auto, motocicli e minibus passeggeri, previa verifica di sicurezza. I camion e i veicoli elettrici o ibridi rimangono ancora vietati. Il ponte era stato danneggiato da recenti attacchi ucraini.\n\n📰 <a href=\"https://www.koreatimes.co.kr/world/20261225/limited-traffic-resumes-on-crimea-bridge-russia-says?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.straitstimes.com/world/europe/limited-traffic-resumes-on-crimea-bridge-russia-says\">The Straits Times</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/25/8069378/\">Ukrainska Pravda</a> · <a href=\"https://www.hindustantimes.com/world-news/road-traffic-resumes-on-crimean-bridge-after-month-long-closure-due-to-ukranian-attacks-101798185291037.html\">Hindustan Times</a> · <a href=\"https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan\">Bloomberg Markets</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 59.7,
+  "testate": 5
  }
 ]

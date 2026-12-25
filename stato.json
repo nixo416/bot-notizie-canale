@@ -263,11 +263,11 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 37,
+  "openai/gpt-oss-20b": 39,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 27,
+  "openai/gpt-oss-120b": 28,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 30,
+  "qwen/qwen3.8-27b": 31,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -433,6 +433,21 @@
     "tregua",
     "trump",
     "zelens"
+   ]
+  ],
+  [
+   "2026-12-25T15:32:18+01:00",
+   [
+    "crimea",
+    "dice",
+    "limita",
+    "ponte",
+    "riapre",
+    "ripren",
+    "russia",
+    "strada",
+    "tempor",
+    "traffi"
    ]
   ]
  ],
@@ -834,6 +849,22 @@
     "relazi",
     "trump",
     "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T15:32:16+01:00",
+   [
+    "crimea",
+    "dice",
+    "limita",
+    "ponte",
+    "riapre",
+    "ripren",
+    "russia",
+    "strada",
+    "tempor",
+    "traffi"
    ],
    "geopolitica"
   ]

@@ -246,50 +246,32 @@
     "inonda",
     "kinsha",
     "morti"
+   ],
+   [
+    "dignit",
+    "dispre",
+    "guerre",
+    "ingius",
+    "messa",
+    "nascon",
+    "papa",
+    "tecnol",
+    "umano",
+    "volto"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 23,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 14,
+  "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 16,
+  "qwen/qwen3.8-27b": 22,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T07:24:26+01:00",
-   [
-    "accord",
-    "guerra",
-    "kiev",
-    "mosca",
-    "parlat",
-    "putin",
-    "regga",
-    "speria",
-    "trump",
-    "zelens"
-   ]
-  ],
-  [
-   "2026-12-25T07:24:39+01:00",
-   [
-    "astron",
-    "conduc",
-    "guasto",
-    "intern",
-    "passeg",
-    "raffre",
-    "ripara",
-    "sistem",
-    "spazia",
-    "stazio"
-   ]
-  ],
   [
    "2026-12-25T09:34:20+01:00",
    [
@@ -334,57 +316,54 @@
     "person",
     "piogge"
    ]
+  ],
+  [
+   "2026-12-25T12:33:46+01:00",
+   [
+    "23",
+    "abbatt",
+    "colpit",
+    "crocie",
+    "dice",
+    "dicemb",
+    "drone",
+    "finlan",
+    "missil",
+    "russo"
+   ]
+  ],
+  [
+   "2026-12-25T12:34:01+01:00",
+   [
+    "000",
+    "accuse",
+    "cessat",
+    "fuoco",
+    "mosca",
+    "natale",
+    "oltre",
+    "parte",
+    "ucrain",
+    "violaz"
+   ]
+  ],
+  [
+   "2026-12-25T12:34:09+01:00",
+   [
+    "dignit",
+    "dispre",
+    "guerre",
+    "ingius",
+    "messa",
+    "nascon",
+    "papa",
+    "tecnol",
+    "umano",
+    "volto"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T11:14:18+01:00",
-   [
-    "cessat",
-    "chiede",
-    "due",
-    "fuoco",
-    "natale",
-    "russi",
-    "russia",
-    "sciope",
-    "settim",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-24T11:14:35+01:00",
-   [
-    "13",
-    "almeno",
-    "attacc",
-    "durant",
-    "feriti",
-    "funebr",
-    "khyber",
-    "morti",
-    "preghi",
-    "suicid"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-24T11:14:41+01:00",
-   [
-    "africa",
-    "cape",
-    "capo",
-    "case",
-    "centin",
-    "citta",
-    "distru",
-    "fuoco",
-    "insedi",
-    "sud"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-24T16:24:41+01:00",
    [
@@ -624,6 +603,54 @@
     "morti"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-25T12:32:10+01:00",
+   [
+    "dignit",
+    "dispre",
+    "guerre",
+    "ingius",
+    "messa",
+    "nascon",
+    "papa",
+    "tecnol",
+    "umano",
+    "volto"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T12:33:20+01:00",
+   [
+    "23",
+    "abbatt",
+    "colpit",
+    "crocie",
+    "dice",
+    "dicemb",
+    "drone",
+    "finlan",
+    "missil",
+    "russo"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T12:33:53+01:00",
+   [
+    "000",
+    "accuse",
+    "cessat",
+    "fuoco",
+    "mosca",
+    "natale",
+    "oltre",
+    "parte",
+    "ucrain",
+    "violaz"
+   ],
+   "geopolitica"
   ]
  ]
 }

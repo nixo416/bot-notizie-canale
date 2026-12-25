@@ -263,60 +263,15 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 23,
+  "openai/gpt-oss-20b": 30,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 19,
+  "openai/gpt-oss-120b": 23,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 22,
+  "qwen/qwen3.8-27b": 26,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T09:34:20+01:00",
-   [
-    "accuse",
-    "kiev",
-    "mosca",
-    "puntia",
-    "putin",
-    "recipr",
-    "regge",
-    "russia",
-    "tregua",
-    "violaz"
-   ]
-  ],
-  [
-   "2026-12-25T09:34:29+01:00",
-   [
-    "cessar",
-    "cina",
-    "contro",
-    "cuba",
-    "dice",
-    "dovreb",
-    "forza",
-    "minacc",
-    "stati",
-    "uniti"
-   ]
-  ],
-  [
-   "2026-12-25T09:35:22+01:00",
-   [
-    "115",
-    "600",
-    "almeno",
-    "capita",
-    "causat",
-    "congo",
-    "inonda",
-    "kinsha",
-    "person",
-    "piogge"
-   ]
-  ],
   [
    "2026-12-25T12:33:46+01:00",
    [
@@ -360,6 +315,66 @@
     "tecnol",
     "umano",
     "volto"
+   ]
+  ],
+  [
+   "2026-12-25T13:07:25+01:00",
+   [
+    "americ",
+    "chip",
+    "cina",
+    "contro",
+    "dazi",
+    "decise",
+    "export",
+    "minacc",
+    "ritors",
+    "usa"
+   ]
+  ],
+  [
+   "2026-12-25T13:07:38+01:00",
+   [
+    "albero",
+    "all",
+    "augura",
+    "auguri",
+    "cambia",
+    "davant",
+    "meloni",
+    "natale",
+    "politi",
+    "schlei"
+   ]
+  ],
+  [
+   "2026-12-25T13:07:50+01:00",
+   [
+    "auto",
+    "automo",
+    "due",
+    "feriti",
+    "fronta",
+    "morti",
+    "provin",
+    "schian",
+    "scontr",
+    "trevig"
+   ]
+  ],
+  [
+   "2026-12-25T13:08:05+01:00",
+   [
+    "avvolt",
+    "bambin",
+    "benedi",
+    "buio",
+    "cita",
+    "dispre",
+    "freddo",
+    "gaza",
+    "papa",
+    "ucrain"
    ]
   ]
  ],
@@ -649,6 +664,70 @@
     "parte",
     "ucrain",
     "violaz"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T13:07:23+01:00",
+   [
+    "americ",
+    "chip",
+    "cina",
+    "contro",
+    "dazi",
+    "decise",
+    "export",
+    "minacc",
+    "ritors",
+    "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T13:07:37+01:00",
+   [
+    "albero",
+    "all",
+    "augura",
+    "auguri",
+    "cambia",
+    "davant",
+    "meloni",
+    "natale",
+    "politi",
+    "schlei"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-25T13:07:50+01:00",
+   [
+    "auto",
+    "automo",
+    "due",
+    "feriti",
+    "fronta",
+    "morti",
+    "provin",
+    "schian",
+    "scontr",
+    "trevig"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-25T13:07:57+01:00",
+   [
+    "avvolt",
+    "bambin",
+    "benedi",
+    "buio",
+    "cita",
+    "dispre",
+    "freddo",
+    "gaza",
+    "papa",
+    "ucrain"
    ],
    "geopolitica"
   ]

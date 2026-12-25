@@ -6086,5 +6086,60 @@
   "correzioni": [],
   "punteggio": 67.0,
   "testate": 7
+ },
+ {
+  "id": "tg-1798187723-163",
+  "message_id": 163,
+  "tipo": "normale",
+  "quando": "2026-12-25T09:35:23+01:00",
+  "titolo": "Le autorità congolesi denunciano 115 morti per inondazioni a Kinshasa",
+  "riassunto": "Le autorità della Repubblica Democratica del Congo hanno confermato che le forti piogge hanno provocato l'esondazione del fiume Ndjili a Kinshasa, causando almeno 115 vittime. Sono state colpite circa 5.600 famiglie e 12 persone risultano disperse. Il fenomeno è stato aggravato da un sistema di drenaggio urbano inefficiente.",
+  "fonti": [
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/at-least-115-killed-as-torrential-rains-trigger-floods-landslides-in-congo-101798144834237.html"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+   ],
+   [
+    "BBC Africa",
+    "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+   "https://www.hindustantimes.com/world-news/at-least-115-killed-as-torrential-rains-trigger-floods-landslides-in-congo-101798144834237.html",
+   "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+   "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html"
+  ],
+  "firma": [
+   "115",
+   "600",
+   "almeno",
+   "capita",
+   "causat",
+   "congo",
+   "inonda",
+   "kinsha",
+   "person",
+   "piogge"
+  ],
+  "html": "⚠️ CRONACA 🇨🇩\n\n<b>Le autorità congolesi denunciano 115 morti per inondazioni a Kinshasa</b>\n\nLe autorità della Repubblica Democratica del Congo hanno confermato che le forti piogge hanno provocato l'esondazione del fiume Ndjili a Kinshasa, causando almeno 115 vittime. Sono state colpite circa 5.600 famiglie e 12 persone risultano disperse. Il fenomeno è stato aggravato da un sistema di drenaggio urbano inefficiente.\n\n📰 <a href=\"https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html\">Le Monde</a> · <a href=\"https://www.hindustantimes.com/world-news/at-least-115-killed-as-torrential-rains-trigger-floods-landslides-in-congo-101798144834237.html\">Hindustan Times</a> · <a href=\"https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422\">ABC Australia</a> · <a href=\"https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss\">BBC Africa</a> · <a href=\"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.7,
+  "testate": 5
  }
 ]

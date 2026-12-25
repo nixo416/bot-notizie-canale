@@ -239,30 +239,15 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 10,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T05:15:19+01:00",
-   [
-    "access",
-    "chip",
-    "cina",
-    "contro",
-    "dice",
-    "firmar",
-    "firmer",
-    "legge",
-    "limita",
-    "trump"
-   ]
-  ],
   [
    "2026-12-25T07:24:26+01:00",
    [
@@ -292,120 +277,54 @@
     "spazia",
     "stazio"
    ]
+  ],
+  [
+   "2026-12-25T09:34:20+01:00",
+   [
+    "accuse",
+    "kiev",
+    "mosca",
+    "puntia",
+    "putin",
+    "recipr",
+    "regge",
+    "russia",
+    "tregua",
+    "violaz"
+   ]
+  ],
+  [
+   "2026-12-25T09:34:29+01:00",
+   [
+    "cessar",
+    "cina",
+    "contro",
+    "cuba",
+    "dice",
+    "dovreb",
+    "forza",
+    "minacc",
+    "stati",
+    "uniti"
+   ]
+  ],
+  [
+   "2026-12-25T09:35:22+01:00",
+   [
+    "115",
+    "600",
+    "almeno",
+    "capita",
+    "causat",
+    "congo",
+    "inonda",
+    "kinsha",
+    "person",
+    "piogge"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T09:04:20+01:00",
-   [
-    "2026",
-    "24",
-    "bollet",
-    "briefi",
-    "cartoo",
-    "dicemb",
-    "edicol",
-    "giorno",
-    "mattin"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-24T09:04:27+01:00",
-   [
-    "capann",
-    "collas",
-    "costru",
-    "crolla",
-    "feriti",
-    "magazz",
-    "morti",
-    "person",
-    "texas",
-    "tre"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-24T09:04:33+01:00",
-   [
-    "500",
-    "acquis",
-    "americ",
-    "canade",
-    "essilo",
-    "group",
-    "gruppo",
-    "look",
-    "negozi",
-    "vision"
-   ],
-   "economia"
-  ],
-  [
-   "2026-12-24T09:04:44+01:00",
-   [
-    "2026",
-    "24",
-    "auguri",
-    "buona",
-    "frasi",
-    "immagi",
-    "inviar",
-    "natale",
-    "piu",
-    "vigili"
-   ],
-   "altro"
-  ],
-  [
-   "2026-12-24T09:04:51+01:00",
-   [
-    "corpo",
-    "dicemb",
-    "docent",
-    "dora",
-    "marco",
-    "morto",
-    "pantal",
-    "scompa",
-    "torino",
-    "trovat"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-24T09:04:57+01:00",
-   [
-    "10",
-    "2027",
-    "cina",
-    "commer",
-    "dazi",
-    "fino",
-    "luglio",
-    "prorog",
-    "tregua",
-    "usa"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-24T09:05:05+01:00",
-   [
-    "americ",
-    "ammini",
-    "blocca",
-    "deport",
-    "federa",
-    "giudic",
-    "rifugi",
-    "sforzo",
-    "somali",
-    "trump"
-   ],
-   "politica"
-  ],
   [
    "2026-12-24T11:14:18+01:00",
    [
@@ -645,6 +564,38 @@
     "violaz"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-25T09:34:27+01:00",
+   [
+    "cessar",
+    "cina",
+    "contro",
+    "cuba",
+    "dice",
+    "dovreb",
+    "forza",
+    "minacc",
+    "stati",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T09:34:40+01:00",
+   [
+    "115",
+    "600",
+    "almeno",
+    "capita",
+    "causat",
+    "congo",
+    "inonda",
+    "kinsha",
+    "person",
+    "piogge"
+   ],
+   "grande_fatto"
   ]
  ]
 }

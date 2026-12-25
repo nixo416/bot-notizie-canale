@@ -6241,5 +6241,51 @@
   "correzioni": [],
   "punteggio": 59.7,
   "testate": 5
+ },
+ {
+  "id": "tg-1798216465-166",
+  "message_id": 166,
+  "tipo": "normale",
+  "quando": "2026-12-25T17:34:25+01:00",
+  "titolo": "Il ministero degli Esteri finlandese convoca l'ambasciatore russo dopo l'abbattimento di un drone",
+  "riassunto": "La Finlandia ha abbattuto un drone russo, suscitando l'intervento del suo ministero degli Esteri, che ha convocato l'ambasciatore di Mosca per chiedere chiarimenti. Il segretario generale della NATO ha definito l'evento un pericoloso incidente e ha invitato a rafforzare la frontiera orientale.",
+  "fonti": [
+   [
+    "Rai News",
+    "https://www.rainews.it/maratona/2026/12/tregua-di-natale-putin-esclude-proroga-f84e9134-a718-403c-9c1f-3778c7fce3e5.html"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-25-dicembre_120509456-202602k.shtml"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_331c1061-c806-439c-bbb4-12e1a282ef70.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_e92a5e8f-653a-4ad8-a129-184547f0b376.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_331c1061-c806-439c-bbb4-12e1a282ef70.html",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-25-dicembre_120509456-202602k.shtml",
+   "https://www.rainews.it/maratona/2026/12/tregua-di-natale-putin-esclude-proroga-f84e9134-a718-403c-9c1f-3778c7fce3e5.html"
+  ],
+  "firma": [
+   "abbatt",
+   "ambasc",
+   "confer",
+   "drone",
+   "ennesi",
+   "finlan",
+   "incide",
+   "nato",
+   "perico",
+   "russo"
+  ],
+  "html": "🌍 GEOPOLITICA 🇫🇮🇷🇺\n\n<b>Il ministero degli Esteri finlandese convoca l'ambasciatore russo dopo l'abbattimento di un drone</b>\n\nLa Finlandia ha abbattuto un drone russo, suscitando l'intervento del suo ministero degli Esteri, che ha convocato l'ambasciatore di Mosca per chiedere chiarimenti. Il segretario generale della NATO ha definito l'evento un pericoloso incidente e ha invitato a rafforzare la frontiera orientale.\n\n📰 <a href=\"https://www.rainews.it/maratona/2026/12/tregua-di-natale-putin-esclude-proroga-f84e9134-a718-403c-9c1f-3778c7fce3e5.html\">Rai News</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-25-dicembre_120509456-202602k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_331c1061-c806-439c-bbb4-12e1a282ef70.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 46.7,
+  "testate": 3
  }
 ]

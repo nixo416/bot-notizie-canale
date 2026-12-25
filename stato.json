@@ -263,11 +263,11 @@
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 30,
+  "openai/gpt-oss-20b": 36,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 23,
+  "openai/gpt-oss-120b": 26,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 26,
+  "qwen/qwen3.8-27b": 29,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -375,6 +375,51 @@
     "gaza",
     "papa",
     "ucrain"
+   ]
+  ],
+  [
+   "2026-12-25T13:14:16+01:00",
+   [
+    "benedi",
+    "coscie",
+    "dell",
+    "distur",
+    "esige",
+    "orbi",
+    "papa",
+    "risveg",
+    "umanit",
+    "urbi"
+   ]
+  ],
+  [
+   "2026-12-25T13:14:30+01:00",
+   [
+    "agli",
+    "alla",
+    "cessi",
+    "contro",
+    "cuba",
+    "forza",
+    "minacc",
+    "pechin",
+    "ricors",
+    "usa"
+   ]
+  ],
+  [
+   "2026-12-25T13:14:43+01:00",
+   [
+    "caso",
+    "chip",
+    "danneg",
+    "firmer",
+    "legge",
+    "nostre",
+    "pechin",
+    "relazi",
+    "trump",
+    "usa"
    ]
   ]
  ],
@@ -728,6 +773,54 @@
     "gaza",
     "papa",
     "ucrain"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T13:14:14+01:00",
+   [
+    "benedi",
+    "coscie",
+    "dell",
+    "distur",
+    "esige",
+    "orbi",
+    "papa",
+    "risveg",
+    "umanit",
+    "urbi"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T13:14:28+01:00",
+   [
+    "agli",
+    "alla",
+    "cessi",
+    "contro",
+    "cuba",
+    "forza",
+    "minacc",
+    "pechin",
+    "ricors",
+    "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-25T13:14:41+01:00",
+   [
+    "caso",
+    "chip",
+    "danneg",
+    "firmer",
+    "legge",
+    "nostre",
+    "pechin",
+    "relazi",
+    "trump",
+    "usa"
    ],
    "geopolitica"
   ]

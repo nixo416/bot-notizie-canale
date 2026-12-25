@@ -258,12 +258,24 @@
     "tecnol",
     "umano",
     "volto"
+   ],
+   [
+    "alcuni",
+    "caldo",
+    "cede",
+    "divers",
+    "feriti",
+    "ghiacc",
+    "italia",
+    "lago",
+    "moritz",
+    "saint"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-25",
-  "openai/gpt-oss-20b": 47,
+  "openai/gpt-oss-20b": 48,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 33,
   "limite:openai/gpt-oss-120b": 100,
@@ -304,22 +316,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-24T22:54:17+01:00",
-   [
-    "contro",
-    "cuba",
-    "decide",
-    "dice",
-    "interv",
-    "milita",
-    "possib",
-    "prossi",
-    "settim",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-25T00:04:13+01:00",
    [
@@ -719,6 +715,22 @@
     "sudan"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-25T23:54:18+01:00",
+   [
+    "alcuni",
+    "caldo",
+    "cede",
+    "divers",
+    "feriti",
+    "ghiacc",
+    "italia",
+    "lago",
+    "moritz",
+    "saint"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

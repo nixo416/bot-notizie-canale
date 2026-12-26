@@ -330,12 +330,24 @@
     "ragazz",
     "vareso",
     "volo"
+   ],
+   [
+    "accani",
+    "colpit",
+    "duplic",
+    "fatiha",
+    "femmin",
+    "gip",
+    "haouzi",
+    "padre",
+    "premed",
+    "uccisa"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 31,
+  "openai/gpt-oss-20b": 32,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
@@ -727,6 +739,22 @@
     "ultima"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-26T21:34:33+01:00",
+   [
+    "accani",
+    "colpit",
+    "duplic",
+    "fatiha",
+    "femmin",
+    "gip",
+    "haouzi",
+    "padre",
+    "premed",
+    "uccisa"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

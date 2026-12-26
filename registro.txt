@@ -1,4 +1,3 @@
-23/12 00:33 | giro | PC acceso: pubblica lui
 23/12 00:44 | giro | PC acceso: pubblica lui
 23/12 00:51 | giro | PC acceso: pubblica lui
 23/12 00:58 | giro | fonti 146/147 | ultim'ora scartata [argomento: sport] | candidate 57 (4 estere) | ok Morti attacchi israeliani su Gaza, come Eisenkot h | PUBBLICATA «Il primo ministro israeliano Eisenkot incontra Trump in Florida per Ir» | gpt-oss-120b=15 gpt-oss-20b=24 | 236 s
@@ -598,3 +597,4 @@
 26/12 10:06 | giro | fonti 145/147 | in pausa | 16 s
 26/12 10:13 | giro | PC acceso: pubblica lui
 26/12 10:24 | giro | fonti 145/147 | ultim'ora ok | in pausa | gpt-oss-120b=10 gpt-oss-20b=18 qwen3.8-27b=12 | 24 s
+26/12 10:34 | giro | PC acceso: pubblica lui

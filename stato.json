@@ -318,12 +318,24 @@
     "quante",
     "volte",
     "vuole"
+   ],
+   [
+    "24",
+    "24enne",
+    "anni",
+    "durant",
+    "morta",
+    "parape",
+    "precip",
+    "ragazz",
+    "vareso",
+    "volo"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 26,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
@@ -715,6 +727,22 @@
     "yemen"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-26T16:44:23+01:00",
+   [
+    "24",
+    "24enne",
+    "anni",
+    "durant",
+    "morta",
+    "parape",
+    "precip",
+    "ragazz",
+    "vareso",
+    "volo"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

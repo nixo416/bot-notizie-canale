@@ -1,4 +1,3 @@
-23/12 00:04 | giro | PC acceso: pubblica lui
 23/12 00:14 | giro | PC acceso: pubblica lui
 23/12 00:15 | giro | PC acceso: pubblica lui
 23/12 00:24 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 26/12 09:34 | giro | fonti 145/147 | in pausa | 18 s
 26/12 09:44 | giro | fonti 145/147 | candidate 18 (4 estere) | ok L'attacco di Boko Haram uccide 56 soldati ciadiani | PUBBLICATA «Boko Haram uccide 56 soldati ciadiani in un attacco nella zona del Lag» | gpt-oss-120b=9 gpt-oss-20b=16 qwen3.8-27b=11 | 26 s
 26/12 09:54 | giro | fonti 145/147 | in pausa | 18 s
+26/12 10:04 | giro | fonti 145/147 | in pausa | 19 s

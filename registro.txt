@@ -1,4 +1,3 @@
-23/12 04:14 | giro | fonti 147/147 | in pausa | 15 s
 23/12 04:24 | giro | fonti 147/147 | in pausa | 15 s
 23/12 04:34 | giro | fonti 147/147 | in pausa | 16 s
 23/12 04:44 | giro | fonti 147/147 | in pausa | 16 s
@@ -598,3 +597,4 @@
 26/12 13:34 | giro | PC acceso: pubblica lui
 26/12 13:43 | giro | PC acceso: pubblica lui
 26/12 13:54 | giro | fonti 144/147 | ultim'ora scartata [argomento: cronaca_locale] | ultim'ora scartata [argomento: cronaca_locale] | candidate 26 (1 estere) | ok Il pedaggio di morte di Ebola della RDC supera 7.0 | PUBBLICATA «Il governo congolese registra oltre 7.000 vittime per l'epidemia di eb» | gpt-oss-120b=12 gpt-oss-20b=22 qwen3.8-27b=13 | 43 s
+26/12 14:05 | giro | fonti 145/147 | ultim'ora ok | PUBBLICATA ultim'ora «Il Papa Leone XIV denuncia l'ipocrisia di chi chiede pace ma vuole gue» | in pausa | gpt-oss-120b=13 gpt-oss-20b=24 qwen3.8-27b=15 | 80 s

@@ -306,16 +306,28 @@
     "haouzi",
     "mohame",
     "pescar"
+   ],
+   [
+    "all",
+    "angelu",
+    "chiede",
+    "guerra",
+    "leone",
+    "pace",
+    "papa",
+    "quante",
+    "volte",
+    "vuole"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 22,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -672,6 +684,22 @@
     "supera"
    ],
    "salute"
+  ],
+  [
+   "2026-12-26T14:04:20+01:00",
+   [
+    "all",
+    "angelu",
+    "chiede",
+    "guerra",
+    "leone",
+    "pace",
+    "papa",
+    "quante",
+    "volte",
+    "vuole"
+   ],
+   "politica"
   ]
  ]
 }

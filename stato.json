@@ -258,12 +258,24 @@
     "russia",
     "tregua",
     "ucrain"
+   ],
+   [
+    "abitaz",
+    "anni",
+    "caglia",
+    "figlio",
+    "incend",
+    "intoss",
+    "madre",
+    "morti",
+    "muoion",
+    "padre"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 14,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
@@ -334,22 +346,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T08:44:20+01:00",
-   [
-    "accuse",
-    "kiev",
-    "mosca",
-    "puntia",
-    "putin",
-    "recipr",
-    "regge",
-    "russia",
-    "tregua",
-    "violaz"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-25T09:34:27+01:00",
    [
@@ -797,6 +793,22 @@
     "ucrain"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-26T08:54:15+01:00",
+   [
+    "abitaz",
+    "anni",
+    "caglia",
+    "figlio",
+    "incend",
+    "intoss",
+    "madre",
+    "morti",
+    "muoion",
+    "padre"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

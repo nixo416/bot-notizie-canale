@@ -237,45 +237,15 @@
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 34,
+  "openai/gpt-oss-20b": 40,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 18,
+  "openai/gpt-oss-120b": 21,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 21,
+  "qwen/qwen3.8-27b": 23,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-26T20:24:20+01:00",
-   [
-    "3mila",
-    "almeno",
-    "anno",
-    "avvert",
-    "colpis",
-    "edific",
-    "kiev",
-    "riscal",
-    "senza",
-    "zelens"
-   ]
-  ],
-  [
-   "2026-12-26T20:24:31+01:00",
-   [
-    "15",
-    "aprile",
-    "disarm",
-    "entro",
-    "fissa",
-    "guerra",
-    "hamas",
-    "hezbol",
-    "israel",
-    "ultima"
-   ]
-  ],
   [
    "2026-12-26T22:27:05+01:00",
    [
@@ -290,57 +260,84 @@
     "tusk",
     "violat"
    ]
+  ],
+  [
+   "2026-12-27T00:34:21+01:00",
+   [
+    "23",
+    "alice",
+    "avvele",
+    "cucina",
+    "dicemb",
+    "figlia",
+    "maggio",
+    "morte",
+    "ricina",
+    "tg1"
+   ]
+  ],
+  [
+   "2026-12-27T00:34:36+01:00",
+   [
+    "appell",
+    "aviv",
+    "benyam",
+    "contro",
+    "eisenk",
+    "govern",
+    "manife",
+    "netany",
+    "nuova",
+    "tel"
+   ]
+  ],
+  [
+   "2026-12-27T00:34:37+01:00",
+   [
+    "bambin",
+    "coltel",
+    "donna",
+    "famigl",
+    "famili",
+    "florid",
+    "grave",
+    "strage",
+    "tre",
+    "uccisi"
+   ]
+  ],
+  [
+   "2026-12-27T00:34:44+01:00",
+   [
+    "30",
+    "30enne",
+    "altri",
+    "anni",
+    "cercan",
+    "incide",
+    "laguna",
+    "muore",
+    "nautic",
+    "venezi"
+   ]
+  ],
+  [
+   "2026-12-27T00:34:53+01:00",
+   [
+    "14",
+    "almeno",
+    "brasil",
+    "casa",
+    "fuoco",
+    "giorno",
+    "incend",
+    "natale",
+    "riposo",
+    "uccide"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T23:54:18+01:00",
-   [
-    "alcuni",
-    "caldo",
-    "cede",
-    "divers",
-    "feriti",
-    "ghiacc",
-    "italia",
-    "lago",
-    "moritz",
-    "saint"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-26T00:04:18+01:00",
-   [
-    "aereo",
-    "ambasc",
-    "dello",
-    "eccezi",
-    "evoca",
-    "finlan",
-    "parte",
-    "russo",
-    "spazio",
-    "violaz"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-26T00:05:28+01:00",
-   [
-    "attacc",
-    "chiude",
-    "condan",
-    "copert",
-    "dell",
-    "diq",
-    "islama",
-    "jazeer",
-    "pakist",
-    "uffici"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-26T02:14:17+01:00",
    [
@@ -660,6 +657,86 @@
     "violat"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-27T00:34:21+01:00",
+   [
+    "23",
+    "alice",
+    "avvele",
+    "cucina",
+    "dicemb",
+    "figlia",
+    "maggio",
+    "morte",
+    "ricina",
+    "tg1"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-27T00:34:27+01:00",
+   [
+    "appell",
+    "aviv",
+    "benyam",
+    "contro",
+    "eisenk",
+    "govern",
+    "manife",
+    "netany",
+    "nuova",
+    "tel"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-27T00:34:37+01:00",
+   [
+    "bambin",
+    "coltel",
+    "donna",
+    "famigl",
+    "famili",
+    "florid",
+    "grave",
+    "strage",
+    "tre",
+    "uccisi"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-27T00:34:44+01:00",
+   [
+    "30",
+    "30enne",
+    "altri",
+    "anni",
+    "cercan",
+    "incide",
+    "laguna",
+    "muore",
+    "nautic",
+    "venezi"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-27T00:34:50+01:00",
+   [
+    "14",
+    "almeno",
+    "brasil",
+    "casa",
+    "fuoco",
+    "giorno",
+    "incend",
+    "natale",
+    "riposo",
+    "uccide"
+   ],
+   "grande_fatto"
   ]
  ]
 }

@@ -7048,5 +7048,68 @@
   "correzioni": [],
   "punteggio": 56.1,
   "testate": 4
+ },
+ {
+  "id": "tg-1798328098-182",
+  "message_id": 182,
+  "tipo": "normale",
+  "quando": "2026-12-27T00:34:58+01:00",
+  "titolo": "I vigili del fuoco di Porto Belo spengono l’incendio in una casa di riposo, 14 morti",
+  "riassunto": "Sabato 26 dicembre un incendio ha colpito la casa di riposo Lírios do Campo a Porto Belo, nello stato di Santa Catarina, nel sud del Brasile. Le fiamme hanno ucciso almeno 14 persone. I vigili del fuoco hanno domato il rogo e hanno evacuato sette residenti, portandoli in ospedale. Le autorità stanno indagando sulle cause dell’incendio.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/esteri/brasile-incendio-in-una-casa-di-riposo-uccide-14-persone-le-immagini-allinterno-e-lintervento-dei-pompieri-ppddn9wc"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people"
+   ],
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms"
+   ],
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/26/brasile-incendio-in-una-casa-di-riposo-a-porto-belo-almeno-14-morti-a-natale"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-919399"
+   ]
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "https://www.jpost.com/international/article-919399",
+   "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms",
+   "https://it.euronews.com/2026/12/26/brasile-incendio-in-una-casa-di-riposo-a-porto-belo-almeno-14-morti-a-natale",
+   "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393",
+   "https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721",
+   "https://www.quotidiano.net/video/esteri/brasile-incendio-in-una-casa-di-riposo-uccide-14-persone-le-immagini-allinterno-e-lintervento-dei-pompieri-ppddn9wc",
+   "https://www.tgcom24.mediaset.it/mondo/brasile-incendio-casa-di-riposo-morti_120563249-202602k.shtml"
+  ],
+  "firma": [
+   "14",
+   "almeno",
+   "brasil",
+   "casa",
+   "fuoco",
+   "giorno",
+   "incend",
+   "natale",
+   "riposo",
+   "uccide"
+  ],
+  "html": "⚠️ CRONACA 🇧🇷\n\n<b>I vigili del fuoco di Porto Belo spengono l’incendio in una casa di riposo, 14 morti</b>\n\nSabato 26 dicembre un incendio ha colpito la casa di riposo Lírios do Campo a Porto Belo, nello stato di Santa Catarina, nel sud del Brasile. Le fiamme hanno ucciso almeno 14 persone. I vigili del fuoco hanno domato il rogo e hanno evacuato sette residenti, portandoli in ospedale. Le autorità stanno indagando sulle cause dell’incendio.\n\n📰 <a href=\"https://www.quotidiano.net/video/esteri/brasile-incendio-in-una-casa-di-riposo-uccide-14-persone-le-immagini-allinterno-e-lintervento-dei-pompieri-ppddn9wc\">QN Quotidiano.net</a> · <a href=\"https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people\">South China Morning Post</a> · <a href=\"https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms\">Times of India</a> · <a href=\"https://it.euronews.com/2026/12/26/brasile-incendio-in-una-casa-di-riposo-a-porto-belo-almeno-14-morti-a-natale\">Euronews</a> · <a href=\"https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721\">Channel NewsAsia</a> · <a href=\"https://www.jpost.com/international/article-919399\">Jerusalem Post</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 77.1,
+  "testate": 7
  }
 ]

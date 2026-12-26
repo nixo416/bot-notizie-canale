@@ -1,4 +1,3 @@
-23/12 15:56 | giro | fonti 146/147 | candidate 35 (2 estere) | scartata Media, Finlandia abbatte un drone sospetto nel suo [il riassunto copia una frase della fonte: riscrivila con parole tue] | ok Trump nomina il funzionario dell'energia Jarrod Ag | PUBBLICATA «Il presidente Trump nomina Jarrod Agen direttore della comunicazione a» | gpt-oss-120b=19 gpt-oss-20b=21 qwen3.8-27b=13 | 102 s
 23/12 16:04 | giro | fonti 145/147 | in pausa | 17 s
 23/12 16:14 | giro | fonti 145/147 | in pausa | 16 s
 23/12 16:18 | giro | fonti 145/147 | in pausa | 18 s
@@ -598,3 +597,4 @@
 27/12 00:14 | giro | fonti 144/147 | in pausa | 19 s
 27/12 00:22 | giro | fonti 144/147 | in pausa | 16 s
 27/12 00:24 | giro | fonti 144/147 | in pausa | 15 s
+27/12 00:34 | giro | fonti 144/147 | candidate 37 (2 estere) | scartata Madre e figlia avvelenate con la ricina, il raccon [argomento: cronaca_locale] | scartata Israele: Nuova manifestazione a Tel Aviv contro il [dati discordanti e non chiari: Il post riporta '13 feriti' e 'almeno tre arresti] | scartata Tre bambini e una donna uccisi a coltellate in Flo [argomento: cronaca_locale] | scartata Incidente nautico in laguna Venezia, muore un tren [argomento: cronaca_locale] | ok Almeno 14 persone anziane uccise nel fuoco casa di | PUBBLICATA «I vigili del fuoco di Porto Belo spengono l’incendio in una casa di ri» | gpt-oss-120b=21 gpt-oss-20b=40 qwen3.8-27b=23 | 55 s

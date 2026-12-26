@@ -270,16 +270,28 @@
     "morti",
     "muoion",
     "padre"
+   ],
+   [
+    "13",
+    "almeno",
+    "attacc",
+    "feriti",
+    "kiev",
+    "morto",
+    "natale",
+    "raid",
+    "russia",
+    "tregua"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -748,6 +760,22 @@
     "uccide"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-26T10:24:14+01:00",
+   [
+    "13",
+    "almeno",
+    "attacc",
+    "feriti",
+    "kiev",
+    "morto",
+    "natale",
+    "raid",
+    "russia",
+    "tregua"
+   ],
+   "geopolitica"
   ]
  ]
 }

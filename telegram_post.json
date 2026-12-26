@@ -6777,5 +6777,68 @@
   "correzioni": [],
   "punteggio": 71.8,
   "testate": 6
+ },
+ {
+  "id": "tg-1798289681-176",
+  "message_id": 176,
+  "tipo": "normale",
+  "quando": "2026-12-26T13:54:41+01:00",
+  "titolo": "Il governo congolese registra oltre 7.000 vittime per l'epidemia di ebola",
+  "riassunto": "Il governo della Repubblica Democratica del Congo ha pubblicato dati che indicano un bilancio di oltre 7.000 decessi per l'epidemia di ebola, la più grave nella storia del Paese. L'emergenza era stata dichiarata a maggio dall'Organizzazione mondiale della sanità. Le autorità segnalano che i combattimenti nella regione orientale ostacolano le operazioni di contenimento.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/26/congo-ebola-news"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+   ],
+   [
+    "DW",
+    "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
+   "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+   "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+   "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+   "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+   "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+   "https://tg24.sky.it/mondo/2026/12/26/congo-ebola-news",
+   "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml"
+  ],
+  "firma": [
+   "000",
+   "congo",
+   "dati",
+   "ebola",
+   "epidem",
+   "govern",
+   "morte",
+   "morti",
+   "pedagg",
+   "supera"
+  ],
+  "html": "🩺 SALUTE 🇨🇩\n\n<b>Il governo congolese registra oltre 7.000 vittime per l'epidemia di ebola</b>\n\nIl governo della Repubblica Democratica del Congo ha pubblicato dati che indicano un bilancio di oltre 7.000 decessi per l'epidemia di ebola, la più grave nella storia del Paese. L'emergenza era stata dichiarata a maggio dall'Organizzazione mondiale della sanità. Le autorità segnalano che i combattimenti nella regione orientale ostacolano le operazioni di contenimento.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/26/congo-ebola-news\">Sky TG24</a> · <a href=\"https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows\">France 24</a> · <a href=\"https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296\">ABC Australia</a> · <a href=\"https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf\">DW</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "salute",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 67.3,
+  "testate": 7
  }
 ]

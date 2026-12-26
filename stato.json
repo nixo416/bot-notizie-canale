@@ -239,30 +239,15 @@
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-26T02:14:21+01:00",
-   [
-    "allarm",
-    "esplos",
-    "fine",
-    "kiev",
-    "missil",
-    "natali",
-    "poco",
-    "puntan",
-    "russi",
-    "tregua"
-   ]
-  ],
   [
    "2026-12-26T04:24:18+01:00",
    [
@@ -277,25 +262,54 @@
     "ulteri",
     "violaz"
    ]
+  ],
+  [
+   "2026-12-26T06:33:15+01:00",
+   [
+    "cessat",
+    "citta",
+    "colpit",
+    "dice",
+    "fuoco",
+    "kiev",
+    "missil",
+    "natale",
+    "russia",
+    "sindac"
+   ]
+  ],
+  [
+   "2026-12-26T06:33:22+01:00",
+   [
+    "17",
+    "almeno",
+    "dell",
+    "ecuado",
+    "forti",
+    "frane",
+    "innesc",
+    "inonda",
+    "morti",
+    "piogge"
+   ]
+  ],
+  [
+   "2026-12-26T06:33:38+01:00",
+   [
+    "abbatt",
+    "crocie",
+    "dice",
+    "finlan",
+    "fosse",
+    "missil",
+    "oggett",
+    "probab",
+    "russo",
+    "sparat"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T05:14:16+01:00",
-   [
-    "access",
-    "chip",
-    "cina",
-    "contro",
-    "dice",
-    "firmar",
-    "firmer",
-    "legge",
-    "limita",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-25T07:24:16+01:00",
    [
@@ -709,6 +723,54 @@
     "spazio",
     "ulteri",
     "violaz"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T06:32:12+01:00",
+   [
+    "cessat",
+    "citta",
+    "colpit",
+    "dice",
+    "fuoco",
+    "kiev",
+    "missil",
+    "natale",
+    "russia",
+    "sindac"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T06:33:22+01:00",
+   [
+    "17",
+    "almeno",
+    "dell",
+    "ecuado",
+    "forti",
+    "frane",
+    "innesc",
+    "inonda",
+    "morti",
+    "piogge"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-26T06:33:29+01:00",
+   [
+    "abbatt",
+    "crocie",
+    "dice",
+    "finlan",
+    "fosse",
+    "missil",
+    "oggett",
+    "probab",
+    "russo",
+    "sparat"
    ],
    "geopolitica"
   ]

@@ -6589,5 +6589,71 @@
   "correzioni": [],
   "punteggio": 44.9,
   "testate": 5
+ },
+ {
+  "id": "tg-1798263219-172",
+  "message_id": 172,
+  "tipo": "normale",
+  "quando": "2026-12-26T06:33:39+01:00",
+  "titolo": "L'aeronautica finlandese abbatti un probabile missile da crociera russo",
+  "riassunto": "Venerdì 25 dicembre la Finlandia ha intercettato e distrutto un oggetto considerato un missile da crociera russo che aveva violato il suo spazio aereo. Il presidente Alexander Stubb ha definito l'incidente \"molto grave ed eccezionale\" e ha convocato l'ambasciatore russo, escludendo un attacco deliberato. La NATO ha dichiarato che rafforzerà le difese sul suo fianco orientale. Le autorità finlandesi hanno sottolineato il rischio di escalation involontaria.",
+  "fonti": [
+   [
+    "AGI Estero",
+    "https://www.agi.it/estero/news/2026-12-25/finlandia-missile-russo--40628120/"
+   ],
+   [
+    "The Guardian Europe",
+    "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile?utm_source=rss"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/finland-says-object-it-shot-down-was-likely-have-been-russian-cruise-missile-6736951"
+   ],
+   [
+    "New York Times World",
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+   ]
+  ],
+  "links": [
+   "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+   "https://www.channelnewsasia.com/world/finland-shoots-down-likely-russian-cruise-missile-6736951",
+   "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+   "https://www.channelnewsasia.com/world/finland-says-object-it-shot-down-was-likely-have-been-russian-cruise-missile-6736951",
+   "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+   "https://timesofindia.indiatimes.com/world/europe/finland-shoots-down-suspected-russian-cruise-missile-in-first-such-interception-since-ukraine-war/articleshow/137051214.cms",
+   "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+   "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile?utm_source=rss",
+   "https://www.rainews.it/video/2026/12/finlandia-abbattuto-un-missile-russo-si-pensava-fosse-un-drone-6d708ad2-f482-4432-bb59-dde83db1a438.html",
+   "https://www.agi.it/estero/news/2026-12-25/finlandia-missile-russo--40628120/",
+   "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+  ],
+  "firma": [
+   "abbatt",
+   "crocie",
+   "dice",
+   "finlan",
+   "fosse",
+   "missil",
+   "oggett",
+   "probab",
+   "russo",
+   "sparat"
+  ],
+  "html": "🌍 GEOPOLITICA 🇫🇮🇷🇺\n\n<b>L'aeronautica finlandese abbatti un probabile missile da crociera russo</b>\n\nVenerdì 25 dicembre la Finlandia ha intercettato e distrutto un oggetto considerato un missile da crociera russo che aveva violato il suo spazio aereo. Il presidente Alexander Stubb ha definito l'incidente \"molto grave ed eccezionale\" e ha convocato l'ambasciatore russo, escludendo un attacco deliberato. La NATO ha dichiarato che rafforzerà le difese sul suo fianco orientale. Le autorità finlandesi hanno sottolineato il rischio di escalation involontaria.\n\n📰 <a href=\"https://www.agi.it/estero/news/2026-12-25/finlandia-missile-russo--40628120/\">AGI</a> · <a href=\"https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland\">The Guardian Europe</a> · <a href=\"https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html\">Tagesschau</a> · <a href=\"https://www.channelnewsasia.com/world/finland-says-object-it-shot-down-was-likely-have-been-russian-cruise-missile-6736951\">Channel NewsAsia</a> · <a href=\"https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html\">New York Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 72.9,
+  "testate": 7
  }
 ]

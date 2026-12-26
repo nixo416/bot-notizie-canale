@@ -275,109 +275,32 @@
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 16,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-26T04:24:18+01:00",
+   "2026-12-26T09:44:17+01:00",
    [
-    "aereo",
-    "dello",
-    "finlan",
-    "parte",
-    "presun",
-    "riferi",
-    "russia",
-    "spazio",
-    "ulteri",
-    "violaz"
-   ]
-  ],
-  [
-   "2026-12-26T06:33:15+01:00",
-   [
-    "cessat",
-    "citta",
-    "colpit",
-    "dice",
-    "fuoco",
-    "kiev",
-    "missil",
-    "natale",
-    "russia",
-    "sindac"
-   ]
-  ],
-  [
-   "2026-12-26T06:33:22+01:00",
-   [
-    "17",
-    "almeno",
-    "dell",
-    "ecuado",
-    "forti",
-    "frane",
-    "innesc",
-    "inonda",
-    "morti",
-    "piogge"
-   ]
-  ],
-  [
-   "2026-12-26T06:33:38+01:00",
-   [
-    "abbatt",
-    "crocie",
-    "dice",
-    "finlan",
-    "fosse",
-    "missil",
-    "oggett",
-    "probab",
-    "russo",
-    "sparat"
+    "56",
+    "attacc",
+    "boko",
+    "ciadia",
+    "confin",
+    "eserci",
+    "haram",
+    "niger",
+    "soldat",
+    "uccide"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T09:34:27+01:00",
-   [
-    "cessar",
-    "cina",
-    "contro",
-    "cuba",
-    "dice",
-    "dovreb",
-    "forza",
-    "minacc",
-    "stati",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-25T09:34:40+01:00",
-   [
-    "115",
-    "600",
-    "almeno",
-    "capita",
-    "causat",
-    "congo",
-    "inonda",
-    "kinsha",
-    "person",
-    "piogge"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-25T10:44:17+01:00",
    [
@@ -809,6 +732,22 @@
     "padre"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-26T09:44:14+01:00",
+   [
+    "56",
+    "attacc",
+    "boko",
+    "ciadia",
+    "confin",
+    "eserci",
+    "haram",
+    "niger",
+    "soldat",
+    "uccide"
+   ],
+   "grande_fatto"
   ]
  ]
 }

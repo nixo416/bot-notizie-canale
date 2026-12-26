@@ -6717,5 +6717,65 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 8
+ },
+ {
+  "id": "tg-1798274662-174",
+  "message_id": 174,
+  "tipo": "normale",
+  "quando": "2026-12-26T09:44:22+01:00",
+  "titolo": "Boko Haram uccide 56 soldati ciadiani in un attacco nella zona del Lago Ciad",
+  "riassunto": "Un attacco dei miliziani di Boko Haram ha colpito una pattuglia dell'esercito ciadiano nella regione del Lago Ciad, provocando 56 morti e 145 feriti, tra cui un comandante regionale. L'esercito ciadiano ha dichiarato di aver ucciso più di 200 combattenti del gruppo durante gli scontri. L'azione è avvenuta vicino al confine con il Niger, in un contesto di crescente violenza jihadista nella zona. Le autorità hanno confermato che i combattimenti sono durati diverse ore.",
+  "fonti": [
+   [
+    "The Guardian World",
+    "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360#ref=rss"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-919391"
+   ],
+   [
+    "BBC World",
+    "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+   "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+   "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "https://www.jpost.com/international/article-919391",
+   "https://www.spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360#ref=rss",
+   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+  ],
+  "firma": [
+   "56",
+   "attacc",
+   "boko",
+   "ciadia",
+   "confin",
+   "eserci",
+   "haram",
+   "niger",
+   "soldat",
+   "uccide"
+  ],
+  "html": "⚠️ CRONACA\n\n<b>Boko Haram uccide 56 soldati ciadiani in un attacco nella zona del Lago Ciad</b>\n\nUn attacco dei miliziani di Boko Haram ha colpito una pattuglia dell'esercito ciadiano nella regione del Lago Ciad, provocando 56 morti e 145 feriti, tra cui un comandante regionale. L'esercito ciadiano ha dichiarato di aver ucciso più di 200 combattenti del gruppo durante gli scontri. L'azione è avvenuta vicino al confine con il Niger, in un contesto di crescente violenza jihadista nella zona. Le autorità hanno confermato che i combattimenti sono durati diverse ore.\n\n📰 <a href=\"https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military\">The Guardian</a> · <a href=\"https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers\">France 24</a> · <a href=\"https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says\">The Straits Times</a> · <a href=\"https://www.spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360#ref=rss\">Der Spiegel</a> · <a href=\"https://www.jpost.com/international/article-919391\">Jerusalem Post</a> · <a href=\"https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 71.8,
+  "testate": 6
  }
 ]

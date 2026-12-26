@@ -1,4 +1,3 @@
-23/12 08:44 | giro | fonti 147/147 | in pausa | 18 s
 23/12 08:54 | giro | fonti 147/147 | ultim'ora scartata [argomento: altro] | in pausa | gpt-oss-20b=11 | 16 s
 23/12 09:04 | giro | fonti 147/147 | in pausa | 16 s
 23/12 09:13 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 26/12 17:44 | giro | fonti 143/147 | in pausa | 19 s
 26/12 17:52 | giro | fonti 144/147 | in pausa | 17 s
 26/12 17:54 | giro | fonti 144/147 | in pausa | 13 s
+26/12 18:04 | giro | fonti 144/147 | in pausa | 16 s

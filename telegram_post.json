@@ -6655,5 +6655,67 @@
   "correzioni": [],
   "punteggio": 72.9,
   "testate": 7
+ },
+ {
+  "id": "tg-1798267054-173",
+  "message_id": 173,
+  "tipo": "breaking",
+  "quando": "2026-12-26T07:37:34+01:00",
+  "titolo": "Una nave da guerra statunitense avvistata a 12 km dalle coste di Cuba",
+  "riassunto": "Il 24 dicembre, passeggeri di una nave da crociera hanno filmato la USS Hershel “Woody” Williams a 12 km da Playa Covarrubias, al largo di Cuba. Il video, verificato da Reuters, mostra anche elicotteri a bordo. I dati di tracciamento navale confermano che la nave ha transito accanto alla crociera. L’avvistamento alimenta timori di un possibile intervento militare statunitense nell’isola.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/estero/news/2026-12-26/cuba-nave-guerra-usa-trump-40639585/"
+   ],
+   [
+    "Dawn",
+    "https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/esteri/nave-da-guerra-usa-cuba-wvgzhl9q"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/nave-da-guerra-usa-avvistamento-cuba-uss-williams_120534913-202602k.shtml"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/cuba-on-edge-after-us-warship-spotted-off-coast-rocket-launchers-set-up-snipers-deployed-101798256802580.html"
+   ]
+  ],
+  "links": [
+   "https://www.trtworld.com/article/19bcfc633f86",
+   "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+   "https://www.hindustantimes.com/world-news/cuba-on-edge-after-us-warship-spotted-off-coast-rocket-launchers-set-up-snipers-deployed-101798256802580.html",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "https://www.tgcom24.mediaset.it/mondo/nave-da-guerra-usa-avvistamento-cuba-uss-williams_120534913-202602k.shtml",
+   "https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+   "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
+   "https://www.quotidiano.net/esteri/nave-da-guerra-usa-cuba-wvgzhl9q",
+   "https://www.agi.it/estero/news/2026-12-26/cuba-nave-guerra-usa-trump-40639585/"
+  ],
+  "firma": [
+   "avvist",
+   "coste",
+   "cuba",
+   "guerra",
+   "largo",
+   "milita",
+   "nave",
+   "stati",
+   "uniti",
+   "usa"
+  ],
+  "html": "🔥 ULTIM'ORA · 🌍 GEOPOLITICA 🇨🇺\n\n<b>Una nave da guerra statunitense avvistata a 12 km dalle coste di Cuba</b>\n\nIl 24 dicembre, passeggeri di una nave da crociera hanno filmato la USS Hershel “Woody” Williams a 12 km da Playa Covarrubias, al largo di Cuba. Il video, verificato da Reuters, mostra anche elicotteri a bordo. I dati di tracciamento navale confermano che la nave ha transito accanto alla crociera. L’avvistamento alimenta timori di un possibile intervento militare statunitense nell’isola.\n\n📰 <a href=\"https://www.agi.it/estero/news/2026-12-26/cuba-nave-guerra-usa-trump-40639585/\">AGI</a> · <a href=\"https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount\">Dawn</a> · <a href=\"https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/\">The Hill</a> · <a href=\"https://www.quotidiano.net/esteri/nave-da-guerra-usa-cuba-wvgzhl9q\">QN Quotidiano.net</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/nave-da-guerra-usa-avvistamento-cuba-uss-williams_120534913-202602k.shtml\">TGCom24</a> · <a href=\"https://www.hindustantimes.com/world-news/cuba-on-edge-after-us-warship-spotted-off-coast-rocket-launchers-set-up-snipers-deployed-101798256802580.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 8
  }
 ]

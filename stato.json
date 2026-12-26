@@ -234,16 +234,28 @@
     "lago",
     "moritz",
     "saint"
+   ],
+   [
+    "avvist",
+    "coste",
+    "cuba",
+    "guerra",
+    "largo",
+    "milita",
+    "nave",
+    "stati",
+    "uniti",
+    "usa"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 11,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 5,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -310,38 +322,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T07:24:16+01:00",
-   [
-    "accord",
-    "guerra",
-    "kiev",
-    "mosca",
-    "parlat",
-    "putin",
-    "regga",
-    "speria",
-    "trump",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-25T07:24:26+01:00",
-   [
-    "astron",
-    "conduc",
-    "guasto",
-    "intern",
-    "passeg",
-    "raffre",
-    "ripara",
-    "sistem",
-    "spazia",
-    "stazio"
-   ],
-   "scienza_tech"
-  ],
   [
    "2026-12-25T08:44:20+01:00",
    [
@@ -771,6 +751,22 @@
     "probab",
     "russo",
     "sparat"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T07:34:28+01:00",
+   [
+    "avvist",
+    "coste",
+    "cuba",
+    "guerra",
+    "largo",
+    "milita",
+    "nave",
+    "stati",
+    "uniti",
+    "usa"
    ],
    "geopolitica"
   ]

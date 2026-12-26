@@ -239,45 +239,15 @@
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 4,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 2,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 1,
+  "qwen/qwen3.8-27b": 2,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-26T00:05:27+01:00",
-   [
-    "aereo",
-    "ambasc",
-    "dello",
-    "eccezi",
-    "evoca",
-    "finlan",
-    "parte",
-    "russo",
-    "spazio",
-    "violaz"
-   ]
-  ],
-  [
-   "2026-12-26T00:05:34+01:00",
-   [
-    "attacc",
-    "chiude",
-    "condan",
-    "copert",
-    "dell",
-    "diq",
-    "islama",
-    "jazeer",
-    "pakist",
-    "uffici"
-   ]
-  ],
   [
    "2026-12-26T02:14:21+01:00",
    [
@@ -292,25 +262,24 @@
     "russi",
     "tregua"
    ]
+  ],
+  [
+   "2026-12-26T04:24:18+01:00",
+   [
+    "aereo",
+    "dello",
+    "finlan",
+    "parte",
+    "presun",
+    "riferi",
+    "russia",
+    "spazio",
+    "ulteri",
+    "violaz"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T03:04:12+01:00",
-   [
-    "atti",
-    "basta",
-    "contro",
-    "franci",
-    "hormuz",
-    "iran",
-    "macron",
-    "ostili",
-    "pezesh",
-    "riapri"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-25T05:14:16+01:00",
    [
@@ -724,6 +693,22 @@
     "puntan",
     "russi",
     "tregua"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T04:24:15+01:00",
+   [
+    "aereo",
+    "dello",
+    "finlan",
+    "parte",
+    "presun",
+    "riferi",
+    "russia",
+    "spazio",
+    "ulteri",
+    "violaz"
    ],
    "geopolitica"
   ]

@@ -6533,5 +6533,61 @@
   "correzioni": [],
   "punteggio": 63.8,
   "testate": 5
+ },
+ {
+  "id": "tg-1798255463-171",
+  "message_id": 171,
+  "tipo": "normale",
+  "quando": "2026-12-26T04:24:23+01:00",
+  "titolo": "La Forza Aerea finlandese denuncia una violazione russa del suo spazio aereo",
+  "riassunto": "Venerdì 25 dicembre la Forza Aerea finlandese ha rilevato l'ingresso di un aereo militare russo nello spazio aereo finlandese, nella zona del Golfo di Finlandia vicino a Porvoo. L'incidente segue, due giorni prima, l'intercettazione e l'abbattimento di un presunto missile da crociera russo. Il Ministero della Difesa finlandese ha avviato un'indagine immediata. Le autorità russe non hanno ancora commentato l'accaduto.",
+  "fonti": [
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html"
+   ]
+  ],
+  "links": [
+   "https://www.tagesschau.de/tagesschau_20_uhr/video-1706878.html",
+   "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
+   "https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html",
+   "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
+   "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+  ],
+  "firma": [
+   "aereo",
+   "dello",
+   "finlan",
+   "parte",
+   "presun",
+   "riferi",
+   "russia",
+   "spazio",
+   "ulteri",
+   "violaz"
+  ],
+  "html": "🌍 GEOPOLITICA 🇫🇮🇷🇺\n\n<b>La Forza Aerea finlandese denuncia una violazione russa del suo spazio aereo</b>\n\nVenerdì 25 dicembre la Forza Aerea finlandese ha rilevato l'ingresso di un aereo militare russo nello spazio aereo finlandese, nella zona del Golfo di Finlandia vicino a Porvoo. L'incidente segue, due giorni prima, l'intercettazione e l'abbattimento di un presunto missile da crociera russo. Il Ministero della Difesa finlandese ha avviato un'indagine immediata. Le autorità russe non hanno ancora commentato l'accaduto.\n\n📰 <a href=\"https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html\">Tagesschau</a> · <a href=\"https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss\">Der Spiegel</a> · <a href=\"https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html\">Hindustan Times</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html\">El Mundo Internacional</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.9,
+  "testate": 5
  }
 ]

@@ -1,4 +1,3 @@
-23/12 13:43 | giro | PC acceso: pubblica lui
 23/12 13:54 | giro | PC acceso: pubblica lui
 23/12 14:04 | giro | PC acceso: pubblica lui
 23/12 14:14 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 26/12 22:24 | giro | fonti 144/147 | in pausa | 15 s
 26/12 22:27 | giro | fonti 135/147 | candidate 51 (3 estere) | ok Tusk, 'violato il nostro spazio aereo da un drone  | PUBBLICATA «Il premier polacco Tusk denuncia violazione dello spazio aereo da dron» | gpt-oss-120b=18 gpt-oss-20b=34 qwen3.8-27b=21 | 141 s
 26/12 22:34 | giro | fonti 135/147 | in pausa | 17 s
+26/12 22:44 | giro | fonti 144/147 | in pausa | 14 s

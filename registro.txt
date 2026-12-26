@@ -1,4 +1,3 @@
-23/12 06:54 | giro | fonti 147/147 | in pausa | 16 s
 23/12 07:04 | giro | fonti 147/147 | in pausa | 17 s
 23/12 07:15 | giro | fonti 147/147 | candidate 29 (3 estere) | scartata Clint Eastwood, attore e regista nella migliore ca [argomento: spettacolo_gossip] | scartata US Homeland Security dà ai rifugiati somali due me [titolo troppo lungo] | scartata Cartone per il 23 dicembre 2026 [argomento: cronaca_locale] | ok Il Consiglio dei Ministri approva il decreto Mille | PUBBLICATA «Il Consiglio dei Ministri approva il piano di investimenti per l'ex Il» | gpt-oss-120b=7 gpt-oss-20b=9 qwen3.8-27b=4 | 104 s
 23/12 07:15 | giro | fonti 146/147 | in pausa | 15 s
@@ -598,3 +597,4 @@
 26/12 16:04 | giro | fonti 144/147 | in pausa | 14 s
 26/12 16:14 | giro | fonti 144/147 | candidate 36 (2 estere) | ok Houthis di Yemen dicono di aver preso di mira due  | PUBBLICATA «I ribelli Houthi colpiscono con drone una scuola a Taiz, 7 morti e 60 » | gpt-oss-120b=14 gpt-oss-20b=26 qwen3.8-27b=16 | 26 s
 26/12 16:17 | giro | fonti 135/147 | in pausa | 17 s
+26/12 16:24 | giro | fonti 144/147 | in pausa | 16 s

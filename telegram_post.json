@@ -6894,5 +6894,63 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 5
+ },
+ {
+  "id": "tg-1798298062-178",
+  "message_id": 178,
+  "tipo": "normale",
+  "quando": "2026-12-26T16:14:22+01:00",
+  "titolo": "I ribelli Houthi colpiscono con drone una scuola a Taiz, 7 morti e 60 feriti",
+  "riassunto": "Un attacco con drone dei ribelli Houthi ha colpito una scuola di Taiz, nella zona centrale dello Yemen, dove erano rifugiati. Sono morte sette persone civili e sessanta sono rimaste ferite, secondo i medici. Il portavoce militare del governo yemenita ha attribuito l'azione al gruppo estremista. L'evento si inserisce nel più ampio conflitto tra gli Houthi e il governo sostenuto dall'Arabia Saudita.",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_77b8f0ae-5e2e-476e-a7a2-c252623446cd.html"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/middle-east/article-919401"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/middle-east/article-919401",
+   "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html",
+   "https://www.aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823",
+   "https://www.trtworld.com/article/d0ee7e9a1af0",
+   "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_f02aeab0-b933-4150-bccd-cca6abccb6fd.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_77b8f0ae-5e2e-476e-a7a2-c252623446cd.html",
+   "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml"
+  ],
+  "firma": [
+   "60",
+   "dello",
+   "eserci",
+   "feriti",
+   "houthi",
+   "morti",
+   "sciope",
+   "scuola",
+   "taiz",
+   "yemen"
+  ],
+  "html": "🌍 GEOPOLITICA 🇾🇪\n\n<b>I ribelli Houthi colpiscono con drone una scuola a Taiz, 7 morti e 60 feriti</b>\n\nUn attacco con drone dei ribelli Houthi ha colpito una scuola di Taiz, nella zona centrale dello Yemen, dove erano rifugiati. Sono morte sette persone civili e sessanta sono rimaste ferite, secondo i medici. Il portavoce militare del governo yemenita ha attribuito l'azione al gruppo estremista. L'evento si inserisce nel più ampio conflitto tra gli Houthi e il governo sostenuto dall'Arabia Saudita.\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_77b8f0ae-5e2e-476e-a7a2-c252623446cd.html\">ANSA</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.jpost.com/middle-east/article-919401\">Jerusalem Post</a> · <a href=\"https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says\">The Straits Times</a> · <a href=\"https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 69.6,
+  "testate": 5
  }
 ]

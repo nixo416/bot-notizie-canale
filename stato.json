@@ -323,11 +323,11 @@
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 26,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 13,
+  "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 15,
+  "qwen/qwen3.8-27b": 16,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -346,25 +346,24 @@
     "pedagg",
     "supera"
    ]
+  ],
+  [
+   "2026-12-26T16:14:18+01:00",
+   [
+    "60",
+    "dello",
+    "eserci",
+    "feriti",
+    "houthi",
+    "morti",
+    "sciope",
+    "scuola",
+    "taiz",
+    "yemen"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T15:32:16+01:00",
-   [
-    "crimea",
-    "dice",
-    "limita",
-    "ponte",
-    "riapre",
-    "ripren",
-    "russia",
-    "strada",
-    "tempor",
-    "traffi"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-25T17:34:11+01:00",
    [
@@ -700,6 +699,22 @@
     "vuole"
    ],
    "politica"
+  ],
+  [
+   "2026-12-26T16:14:15+01:00",
+   [
+    "60",
+    "dello",
+    "eserci",
+    "feriti",
+    "houthi",
+    "morti",
+    "sciope",
+    "scuola",
+    "taiz",
+    "yemen"
+   ],
+   "geopolitica"
   ]
  ]
 }

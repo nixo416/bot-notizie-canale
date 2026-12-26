@@ -246,16 +246,28 @@
     "stati",
     "uniti",
     "usa"
+   ],
+   [
+    "11",
+    "acqua",
+    "almeno",
+    "attacc",
+    "citta",
+    "feriti",
+    "kiev",
+    "russia",
+    "tregua",
+    "ucrain"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -767,6 +779,22 @@
     "stati",
     "uniti",
     "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T08:04:18+01:00",
+   [
+    "11",
+    "acqua",
+    "almeno",
+    "attacc",
+    "citta",
+    "feriti",
+    "kiev",
+    "russia",
+    "tregua",
+    "ucrain"
    ],
    "geopolitica"
   ]

@@ -238,25 +238,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-26"
+  "giorno": "2026-12-26",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-25T21:54:30+01:00",
-   [
-    "accusa",
-    "attacc",
-    "dall",
-    "dice",
-    "eserci",
-    "etiopi",
-    "hanno",
-    "lancia",
-    "rsf",
-    "sudan"
-   ]
-  ],
   [
    "2026-12-26T00:05:27+01:00",
    [
@@ -286,25 +277,24 @@
     "pakist",
     "uffici"
    ]
+  ],
+  [
+   "2026-12-26T02:14:21+01:00",
+   [
+    "allarm",
+    "esplos",
+    "fine",
+    "kiev",
+    "missil",
+    "natali",
+    "poco",
+    "puntan",
+    "russi",
+    "tregua"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T01:00:33+01:00",
-   [
-    "accogl",
-    "destin",
-    "diffon",
-    "dono",
-    "guerra",
-    "leone",
-    "natale",
-    "pace",
-    "papa",
-    "xiv"
-   ],
-   "politica"
-  ],
   [
    "2026-12-25T03:04:12+01:00",
    [
@@ -718,6 +708,22 @@
     "jazeer",
     "pakist",
     "uffici"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T02:14:17+01:00",
+   [
+    "allarm",
+    "esplos",
+    "fine",
+    "kiev",
+    "missil",
+    "natali",
+    "poco",
+    "puntan",
+    "russi",
+    "tregua"
    ],
    "geopolitica"
   ]

@@ -6471,5 +6471,67 @@
   "correzioni": [],
   "punteggio": 54.5,
   "testate": 5
+ },
+ {
+  "id": "tg-1798247665-170",
+  "message_id": 170,
+  "tipo": "normale",
+  "quando": "2026-12-26T02:14:25+01:00",
+  "titolo": "Le forze russe colpiscono Kiev con missili subito dopo la fine della tregua di Natale",
+  "riassunto": "Dopo la scadenza a mezzanotte della tregua di Natale di 48 ore, la città di Kiev è stata colpita da missili russi, con almeno due esplosioni segnalate. Il sindaco Vitali Klitschko ha confermato l'attacco, avvenuto pochi minuti dopo la fine del cessate‑fuoco.",
+  "fonti": [
+   [
+    "Rai News",
+    "https://www.rainews.it/maratona/2026/12/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua-aabd013b-295e-4b09-8ebb-155350b13a3a.html"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_4974950c-f318-4ce8-91fa-6eabcc12893b.html"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/esteri/2026/12/26/diretta/guerra_ucraina_russia_news_oggi-425826150/"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_4974950c-f318-4ce8-91fa-6eabcc12893b.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_2ba0399e-39e9-4191-be40-14b6d9917f0e.html",
+   "https://www.hindustantimes.com/world-news/us-news/russian-missiles-target-kyiv-after-christmas-truce-ends-101798239118870.html",
+   "https://www.repubblica.it/esteri/2026/12/26/diretta/guerra_ucraina_russia_news_oggi-425826150/",
+   "https://www.straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends",
+   "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+   "https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/",
+   "https://www.rainews.it/maratona/2026/12/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua-aabd013b-295e-4b09-8ebb-155350b13a3a.html"
+  ],
+  "firma": [
+   "allarm",
+   "esplos",
+   "fine",
+   "kiev",
+   "missil",
+   "natali",
+   "poco",
+   "puntan",
+   "russi",
+   "tregua"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇺🇦\n\n<b>Le forze russe colpiscono Kiev con missili subito dopo la fine della tregua di Natale</b>\n\nDopo la scadenza a mezzanotte della tregua di Natale di 48 ore, la città di Kiev è stata colpita da missili russi, con almeno due esplosioni segnalate. Il sindaco Vitali Klitschko ha confermato l'attacco, avvenuto pochi minuti dopo la fine del cessate‑fuoco.\n\n📰 <a href=\"https://www.rainews.it/maratona/2026/12/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua-aabd013b-295e-4b09-8ebb-155350b13a3a.html\">Rai News</a> · <a href=\"https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/\">RTÉ News</a> · <a href=\"https://www.straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends\">The Straits Times</a> · <a href=\"https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251\">Channel NewsAsia</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_4974950c-f318-4ce8-91fa-6eabcc12893b.html\">ANSA</a> · <a href=\"https://www.repubblica.it/esteri/2026/12/26/diretta/guerra_ucraina_russia_news_oggi-425826150/\">la Repubblica</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 63.8,
+  "testate": 5
  }
 ]

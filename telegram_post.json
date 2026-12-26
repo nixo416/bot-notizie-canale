@@ -6952,5 +6952,50 @@
   "correzioni": [],
   "punteggio": 69.6,
   "testate": 5
+ },
+ {
+  "id": "tg-1798313075-180",
+  "message_id": 180,
+  "tipo": "normale",
+  "quando": "2026-12-26T20:24:35+01:00",
+  "titolo": "Le forze di difesa israeliane fissano il 15 aprile come scadenza per il disarmo di Hamas",
+  "riassunto": "Israele ha stabilito che Hamas deve disarmarsi entro il 15 aprile, data indicata come mercoledì. Le autorità hanno avvertito che, in caso di mancato rispetto, le forze di difesa israeliane riprenderanno le operazioni di combattimento nella Striscia di Gaza.",
+  "fonti": [
+   [
+    "La Verità",
+    "https://www.laverita.info/mondo/ultimatum-israele-hamas"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml"
+   ],
+   [
+    "ANSA Mondo",
+    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+   ]
+  ],
+  "links": [
+   "https://www.laverita.info/mondo/ultimatum-israele-hamas",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+  ],
+  "firma": [
+   "15",
+   "aprile",
+   "disarm",
+   "entro",
+   "fissa",
+   "guerra",
+   "hamas",
+   "hezbol",
+   "israel",
+   "ultima"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇱🇵🇸\n\n<b>Le forze di difesa israeliane fissano il 15 aprile come scadenza per il disarmo di Hamas</b>\n\nIsraele ha stabilito che Hamas deve disarmarsi entro il 15 aprile, data indicata come mercoledì. Le autorità hanno avvertito che, in caso di mancato rispetto, le forze di difesa israeliane riprenderanno le operazioni di combattimento nella Striscia di Gaza.\n\n📰 <a href=\"https://www.laverita.info/mondo/ultimatum-israele-hamas\">La Verità</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.6,
+  "testate": 3
  }
 ]

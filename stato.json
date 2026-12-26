@@ -335,95 +335,47 @@
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 31,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 14,
+  "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 16,
+  "qwen/qwen3.8-27b": 18,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-26T13:54:40+01:00",
+   "2026-12-26T20:24:20+01:00",
    [
-    "000",
-    "congo",
-    "dati",
-    "ebola",
-    "epidem",
-    "govern",
-    "morte",
-    "morti",
-    "pedagg",
-    "supera"
+    "3mila",
+    "almeno",
+    "anno",
+    "avvert",
+    "colpis",
+    "edific",
+    "kiev",
+    "riscal",
+    "senza",
+    "zelens"
    ]
   ],
   [
-   "2026-12-26T16:14:18+01:00",
+   "2026-12-26T20:24:31+01:00",
    [
-    "60",
-    "dello",
-    "eserci",
-    "feriti",
-    "houthi",
-    "morti",
-    "sciope",
-    "scuola",
-    "taiz",
-    "yemen"
+    "15",
+    "aprile",
+    "disarm",
+    "entro",
+    "fissa",
+    "guerra",
+    "hamas",
+    "hezbol",
+    "israel",
+    "ultima"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T17:34:11+01:00",
-   [
-    "abusiv",
-    "attacc",
-    "carte",
-    "codici",
-    "dati",
-    "inform",
-    "nexi",
-    "pagame",
-    "rubati",
-    "sicure"
-   ],
-   "altro"
-  ],
-  [
-   "2026-12-25T17:34:18+01:00",
-   [
-    "abbatt",
-    "ambasc",
-    "confer",
-    "drone",
-    "ennesi",
-    "finlan",
-    "incide",
-    "nato",
-    "perico",
-    "russo"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-25T19:44:17+01:00",
-   [
-    "carlo",
-    "deve",
-    "ecliss",
-    "iii",
-    "luce",
-    "messag",
-    "natale",
-    "nostra",
-    "tecnol",
-    "umanit"
-   ],
-   "scienza_tech"
-  ],
   [
    "2026-12-25T21:54:28+01:00",
    [
@@ -743,6 +695,38 @@
     "volo"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-26T20:24:11+01:00",
+   [
+    "3mila",
+    "almeno",
+    "anno",
+    "avvert",
+    "colpis",
+    "edific",
+    "kiev",
+    "riscal",
+    "senza",
+    "zelens"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-26T20:24:27+01:00",
+   [
+    "15",
+    "aprile",
+    "disarm",
+    "entro",
+    "fissa",
+    "guerra",
+    "hamas",
+    "hezbol",
+    "israel",
+    "ultima"
+   ],
+   "geopolitica"
   ]
  ]
 }

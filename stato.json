@@ -347,11 +347,11 @@
  },
  "quota": {
   "giorno": "2026-12-26",
-  "openai/gpt-oss-20b": 32,
+  "openai/gpt-oss-20b": 34,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 17,
+  "openai/gpt-oss-120b": 18,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 18,
+  "qwen/qwen3.8-27b": 21,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -385,25 +385,24 @@
     "israel",
     "ultima"
    ]
+  ],
+  [
+   "2026-12-26T22:27:05+01:00",
+   [
+    "aereo",
+    "drone",
+    "nostro",
+    "poloni",
+    "probab",
+    "russia",
+    "russo",
+    "spazio",
+    "tusk",
+    "violat"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-25T21:54:28+01:00",
-   [
-    "accusa",
-    "attacc",
-    "dall",
-    "dice",
-    "eserci",
-    "etiopi",
-    "hanno",
-    "lancia",
-    "rsf",
-    "sudan"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-25T23:54:18+01:00",
    [
@@ -755,6 +754,22 @@
     "uccisa"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-26T22:25:01+01:00",
+   [
+    "aereo",
+    "drone",
+    "nostro",
+    "poloni",
+    "probab",
+    "russia",
+    "russo",
+    "spazio",
+    "tusk",
+    "violat"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -6997,5 +6997,56 @@
   "correzioni": [],
   "punteggio": 44.6,
   "testate": 3
+ },
+ {
+  "id": "tg-1798320426-181",
+  "message_id": 181,
+  "tipo": "normale",
+  "quando": "2026-12-26T22:27:06+01:00",
+  "titolo": "Il premier polacco Tusk denuncia violazione dello spazio aereo da drone russo",
+  "riassunto": "Il premier Donald Tusk ha affermato che un drone, ritenuto di origine russa, ha violato lo spazio aereo polacco vicino a Hrubieszów. Nella stessa giornata il presidente ucraino Zelensky ha denunciato nuovi attacchi russi prima e dopo la tregua di Natale. Le autorità competenti sono intervenute sul posto.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-26-dicembre_120534942-202602k.shtml"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_f89b0698-4cf7-4e0e-9126-e3b433bd99bc.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/polands-army-says-airspace-breached-by-russian-drone"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_f89b0698-4cf7-4e0e-9126-e3b433bd99bc.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_80b99bd7-1807-4bb7-90f6-8e0be0294845.html",
+   "https://www.straitstimes.com/world/europe/polands-army-says-airspace-breached-by-russian-drone",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-26-dicembre_120534942-202602k.shtml",
+   "https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "aereo",
+   "drone",
+   "nostro",
+   "poloni",
+   "probab",
+   "russia",
+   "russo",
+   "spazio",
+   "tusk",
+   "violat"
+  ],
+  "html": "🌍 GEOPOLITICA 🇵🇱🇺🇦\n\n<b>Il premier polacco Tusk denuncia violazione dello spazio aereo da drone russo</b>\n\nIl premier Donald Tusk ha affermato che un drone, ritenuto di origine russa, ha violato lo spazio aereo polacco vicino a Hrubieszów. Nella stessa giornata il presidente ucraino Zelensky ha denunciato nuovi attacchi russi prima e dopo la tregua di Natale. Le autorità competenti sono intervenute sul posto.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-26-dicembre_120534942-202602k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_f89b0698-4cf7-4e0e-9126-e3b433bd99bc.html\">ANSA</a> · <a href=\"https://www.straitstimes.com/world/europe/polands-army-says-airspace-breached-by-russian-drone\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 56.1,
+  "testate": 4
  }
 ]

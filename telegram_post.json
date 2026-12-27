@@ -7271,5 +7271,67 @@
   "correzioni": [],
   "punteggio": 61.5,
   "testate": 4
+ },
+ {
+  "id": "tg-1798358671-186",
+  "message_id": 186,
+  "tipo": "normale",
+  "quando": "2026-12-27T09:04:31+01:00",
+  "titolo": "Gli elettori serbi votano alla presidenza sotto l'ombra delle esplosioni",
+  "riassunto": "Domenica 27 dicembre gli elettori serbi si sono recati alle urne per eleggere il nuovo presidente. Il movimento studentesco, già al potere dal ottobre, è considerato il favorito. La campagna è stata interrotta dalle esplosioni di una fabbrica di armamenti a Baric, avvenute il 12 dicembre, che hanno ucciso almeno 20 persone e lasciato centinaia di senzatetto. Le autorità stanno indagando sull'accaduto.",
+  "fonti": [
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+   ],
+   [
+    "France Info Monde",
+    "https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html#xtor=RSS-3-%5Bmonde%5D"
+   ],
+   [
+    "NPR News",
+    "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/",
+   "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+   "https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml",
+   "https://www.channelnewsasia.com/world/serbia-votes-president-in-shadow-deadly-factory-blast-6738146",
+   "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+  ],
+  "firma": [
+   "alle",
+   "dell",
+   "elezio",
+   "esplos",
+   "fabbri",
+   "mortal",
+   "ombra",
+   "presid",
+   "serbia",
+   "vota"
+  ],
+  "html": "🏛️ POLITICA 🇷🇸\n\n<b>Gli elettori serbi votano alla presidenza sotto l'ombra delle esplosioni</b>\n\nDomenica 27 dicembre gli elettori serbi si sono recati alle urne per eleggere il nuovo presidente. Il movimento studentesco, già al potere dal ottobre, è considerato il favorito. La campagna è stata interrotta dalle esplosioni di una fabbrica di armamenti a Baric, avvenute il 12 dicembre, che hanno ucciso almeno 20 persone e lasciato centinaia di senzatetto. Le autorità stanno indagando sull'accaduto.\n\n📰 <a href=\"https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign\">France 24</a> · <a href=\"https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html#xtor=RSS-3-%5Bmonde%5D\">France Info Monde</a> · <a href=\"https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts\">NPR News</a> · <a href=\"https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/\">RTÉ News</a> · <a href=\"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 72.0,
+  "testate": 6
  }
 ]

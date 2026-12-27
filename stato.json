@@ -237,30 +237,15 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 7,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 7,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 6,
+  "qwen/qwen3.8-27b": 7,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-27T04:54:29+01:00",
-   [
-    "13",
-    "29",
-    "agenti",
-    "aviv",
-    "feriti",
-    "israel",
-    "manife",
-    "polizi",
-    "scontr",
-    "tel"
-   ]
-  ],
   [
    "2026-12-27T06:58:22+01:00",
    [
@@ -275,57 +260,24 @@
     "uccide",
     "ucciso"
    ]
+  ],
+  [
+   "2026-12-27T09:04:30+01:00",
+   [
+    "alle",
+    "dell",
+    "elezio",
+    "esplos",
+    "fabbri",
+    "mortal",
+    "ombra",
+    "presid",
+    "serbia",
+    "vota"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T07:34:28+01:00",
-   [
-    "avvist",
-    "coste",
-    "cuba",
-    "guerra",
-    "largo",
-    "milita",
-    "nave",
-    "stati",
-    "uniti",
-    "usa"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-26T08:04:18+01:00",
-   [
-    "11",
-    "acqua",
-    "almeno",
-    "attacc",
-    "citta",
-    "feriti",
-    "kiev",
-    "russia",
-    "tregua",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-26T08:54:15+01:00",
-   [
-    "abitaz",
-    "anni",
-    "caglia",
-    "figlio",
-    "incend",
-    "intoss",
-    "madre",
-    "morti",
-    "muoion",
-    "padre"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-26T09:44:14+01:00",
    [
@@ -661,6 +613,22 @@
     "ucciso"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-27T09:04:20+01:00",
+   [
+    "alle",
+    "dell",
+    "elezio",
+    "esplos",
+    "fabbri",
+    "mortal",
+    "ombra",
+    "presid",
+    "serbia",
+    "vota"
+   ],
+   "politica"
   ]
  ]
 }

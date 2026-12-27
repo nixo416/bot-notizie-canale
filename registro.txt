@@ -1,4 +1,3 @@
-24/12 13:43 | giro | PC acceso: pubblica lui
 24/12 13:53 | giro | PC acceso: pubblica lui
 24/12 14:04 | giro | PC acceso: pubblica lui
 24/12 14:14 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 27/12 21:14 | giro | fonti 144/147 | in pausa | 16 s
 27/12 21:24 | giro | fonti 144/147 | in pausa | 17 s
 27/12 21:34 | giro | fonti 144/147 | candidate 45 (3 estere) | ok Speculazione sulla possibile azione militare degli | PUBBLICATA «I legislatori americani avvertono Trump contro un attacco a Cuba» | gpt-oss-120b=20 gpt-oss-20b=26 qwen3.8-27b=14 | 23 s
+27/12 21:44 | giro | fonti 144/147 | in pausa | 15 s

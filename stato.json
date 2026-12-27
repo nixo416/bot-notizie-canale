@@ -258,12 +258,24 @@
     "martig",
     "piazza",
     "stefan"
+   ],
+   [
+    "60enne",
+    "casa",
+    "donna",
+    "femmin",
+    "indaga",
+    "indagi",
+    "morta",
+    "sospet",
+    "torino",
+    "trovat"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 26,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 20,
   "limite:openai/gpt-oss-120b": 100,
@@ -319,22 +331,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T21:34:33+01:00",
-   [
-    "accani",
-    "colpit",
-    "duplic",
-    "fatiha",
-    "femmin",
-    "gip",
-    "haouzi",
-    "padre",
-    "premed",
-    "uccisa"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-26T22:25:01+01:00",
    [
@@ -699,6 +695,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-27T22:18:04+01:00",
+   [
+    "60enne",
+    "casa",
+    "donna",
+    "femmin",
+    "indaga",
+    "indagi",
+    "morta",
+    "sospet",
+    "torino",
+    "trovat"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

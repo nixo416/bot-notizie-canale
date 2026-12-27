@@ -7484,5 +7484,66 @@
   "correzioni": [],
   "punteggio": 59.8,
   "testate": 6
+ },
+ {
+  "id": "tg-1798403657-192",
+  "message_id": 192,
+  "tipo": "normale",
+  "quando": "2026-12-27T21:34:17+01:00",
+  "titolo": "I legislatori americani avvertono Trump contro un attacco a Cuba",
+  "riassunto": "Democratici e alcuni repubblicani hanno espresso preoccupazione per l'eventualità che il presidente Donald Trump lanci un'azione militare contro Cuba. L'allarme è stato sollevato in risposta alla presenza di una nave da guerra statunitense al largo dell'isola e al dispiegamento di aerei militari in Florida. I parlamentari hanno sottolineato il rischio di azioni incostituzionali senza l'approvazione del Congresso.",
+  "fonti": [
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba"
+   ],
+   [
+    "NBC News World",
+    "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
+   ],
+   [
+    "Tagesschau",
+    "https://www.tagesschau.de/tagesschau_20_uhr/video-1707392.html"
+   ]
+  ],
+  "links": [
+   "https://www.tagesschau.de/video/video-1707192.html",
+   "https://www.tagesschau.de/video/video-1707246.html",
+   "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
+   "https://www.spiegel.de/ausland/kuba-us-politiker-warnen-vor-moeglichem-militaereinsatz-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
+   "https://www.tagesschau.de/tagesschau_20_uhr/video-1707392.html",
+   "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+   "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+   "https://www.aa.com.tr/en/americas/us-lawmakers-warn-trump-against-unauthorized-military-action-in-cuba/4172676",
+   "https://www.straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action",
+   "https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+   "https://www.trtworld.com/article/d6dbfa8eabf0"
+  ],
+  "firma": [
+   "attacc",
+   "avvert",
+   "azione",
+   "contro",
+   "cuba",
+   "legisl",
+   "milita",
+   "possib",
+   "statun",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>I legislatori americani avvertono Trump contro un attacco a Cuba</b>\n\nDemocratici e alcuni repubblicani hanno espresso preoccupazione per l'eventualità che il presidente Donald Trump lanci un'azione militare contro Cuba. L'allarme è stato sollevato in risposta alla presenza di una nave da guerra statunitense al largo dell'isola e al dispiegamento di aerei militari in Florida. I parlamentari hanno sottolineato il rischio di azioni incostituzionali senza l'approvazione del Congresso.\n\n📰 <a href=\"https://www.straitstimes.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba\">The Straits Times</a> · <a href=\"https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569\">NBC News</a> · <a href=\"https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss\">Der Spiegel</a> · <a href=\"https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://www.tagesschau.de/tagesschau_20_uhr/video-1707392.html\">Tagesschau</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 58.7,
+  "testate": 5
  }
 ]

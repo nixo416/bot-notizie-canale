@@ -263,30 +263,15 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 26,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 19,
+  "openai/gpt-oss-120b": 20,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 14,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-27T17:27:43+01:00",
-   [
-    "campo",
-    "centro",
-    "fare",
-    "govern",
-    "minist",
-    "pregli",
-    "pronto",
-    "salute",
-    "schlei",
-    "serve"
-   ]
-  ],
   [
    "2026-12-27T19:28:54+01:00",
    [
@@ -316,41 +301,24 @@
     "volta",
     "zelens"
    ]
+  ],
+  [
+   "2026-12-27T21:34:12+01:00",
+   [
+    "attacc",
+    "avvert",
+    "azione",
+    "contro",
+    "cuba",
+    "legisl",
+    "milita",
+    "possib",
+    "statun",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T20:24:11+01:00",
-   [
-    "3mila",
-    "almeno",
-    "anno",
-    "avvert",
-    "colpis",
-    "edific",
-    "kiev",
-    "riscal",
-    "senza",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-26T20:24:27+01:00",
-   [
-    "15",
-    "aprile",
-    "disarm",
-    "entro",
-    "fissa",
-    "guerra",
-    "hamas",
-    "hezbol",
-    "israel",
-    "ultima"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-26T21:34:33+01:00",
    [
@@ -713,6 +681,22 @@
     "ucrain",
     "volta",
     "zelens"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-27T21:34:10+01:00",
+   [
+    "attacc",
+    "avvert",
+    "azione",
+    "contro",
+    "cuba",
+    "legisl",
+    "milita",
+    "possib",
+    "statun",
+    "trump"
    ],
    "geopolitica"
   ]

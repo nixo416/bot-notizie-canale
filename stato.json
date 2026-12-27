@@ -263,11 +263,11 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 19,
+  "openai/gpt-oss-20b": 21,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 16,
+  "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -373,41 +373,24 @@
     "presid",
     "serbia"
    ]
+  ],
+  [
+   "2026-12-27T17:27:43+01:00",
+   [
+    "campo",
+    "centro",
+    "fare",
+    "govern",
+    "minist",
+    "pregli",
+    "pronto",
+    "salute",
+    "schlei",
+    "serve"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T16:14:15+01:00",
-   [
-    "60",
-    "dello",
-    "eserci",
-    "feriti",
-    "houthi",
-    "morti",
-    "sciope",
-    "scuola",
-    "taiz",
-    "yemen"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-26T16:44:23+01:00",
-   [
-    "24",
-    "24enne",
-    "anni",
-    "durant",
-    "morta",
-    "parape",
-    "precip",
-    "ragazz",
-    "vareso",
-    "volo"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-26T20:24:11+01:00",
    [
@@ -754,6 +737,22 @@
     "elezio",
     "presid",
     "serbia"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-27T17:27:40+01:00",
+   [
+    "campo",
+    "centro",
+    "fare",
+    "govern",
+    "minist",
+    "pregli",
+    "pronto",
+    "salute",
+    "schlei",
+    "serve"
    ],
    "politica"
   ]

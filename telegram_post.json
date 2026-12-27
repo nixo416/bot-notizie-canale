@@ -7378,5 +7378,50 @@
   "correzioni": [],
   "punteggio": 39.6,
   "testate": 3
+ },
+ {
+  "id": "tg-1798388868-190",
+  "message_id": 190,
+  "tipo": "normale",
+  "quando": "2026-12-27T17:27:48+01:00",
+  "titolo": "Il professor Pregliasco pronto a diventare ministro della Salute in governo Schlein",
+  "riassunto": "Il professor Pregliasco, virologo e docente della Statale di Milano, ha dichiarato di essere disponibile a ricoprire la carica di ministro della Salute in un eventuale governo guidato da Elly Schlein. Ha criticato il centrodestra, accusandolo di aver smantellato la sanità pubblica, e ha sottolineato l’urgenza di una svolta netta e immediata per il welfare.",
+  "fonti": [
+   [
+    "Open",
+    "https://www.open.online/2026/12/27/fabrizio-pregliasco-endorsement-elly-schlein-ministro-sanita-elezioni-2027/"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/politica/2026/12/27/pregliasco-ministro-salute-governo-schlein"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/politica/pregliasco-centrosinistra-governo-schlein-ministro_mo8sgPsziJ5EZmOfrynid"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/politica/pregliasco-centrosinistra-governo-schlein-ministro_mo8sgPsziJ5EZmOfrynid",
+   "https://tg24.sky.it/politica/2026/12/27/pregliasco-ministro-salute-governo-schlein",
+   "https://www.open.online/2026/12/27/fabrizio-pregliasco-endorsement-elly-schlein-ministro-sanita-elezioni-2027/"
+  ],
+  "firma": [
+   "campo",
+   "centro",
+   "fare",
+   "govern",
+   "minist",
+   "pregli",
+   "pronto",
+   "salute",
+   "schlei",
+   "serve"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>Il professor Pregliasco pronto a diventare ministro della Salute in governo Schlein</b>\n\nIl professor Pregliasco, virologo e docente della Statale di Milano, ha dichiarato di essere disponibile a ricoprire la carica di ministro della Salute in un eventuale governo guidato da Elly Schlein. Ha criticato il centrodestra, accusandolo di aver smantellato la sanità pubblica, e ha sottolineato l’urgenza di una svolta netta e immediata per il welfare.\n\n📰 <a href=\"https://www.open.online/2026/12/27/fabrizio-pregliasco-endorsement-elly-schlein-ministro-sanita-elezioni-2027/\">Open</a> · <a href=\"https://tg24.sky.it/politica/2026/12/27/pregliasco-ministro-salute-governo-schlein\">Sky TG24</a> · <a href=\"https://www.adnkronos.com/politica/pregliasco-centrosinistra-governo-schlein-ministro_mo8sgPsziJ5EZmOfrynid\">Adnkronos</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 39.2,
+  "testate": 3
  }
 ]

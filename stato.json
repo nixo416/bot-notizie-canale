@@ -236,25 +236,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-27"
+  "giorno": "2026-12-27",
+  "openai/gpt-oss-20b": 3,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 3,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 3,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-26T22:27:05+01:00",
-   [
-    "aereo",
-    "drone",
-    "nostro",
-    "poloni",
-    "probab",
-    "russia",
-    "russo",
-    "spazio",
-    "tusk",
-    "violat"
-   ]
-  ],
   [
    "2026-12-27T00:34:21+01:00",
    [
@@ -329,25 +320,39 @@
     "riposo",
     "uccide"
    ]
+  ],
+  [
+   "2026-12-27T02:45:21+01:00",
+   [
+    "11",
+    "bambin",
+    "cui",
+    "forze",
+    "gaza",
+    "hamas",
+    "israel",
+    "nove",
+    "sciope",
+    "uccido"
+   ]
+  ],
+  [
+   "2026-12-27T02:45:32+01:00",
+   [
+    "acque",
+    "aerei",
+    "baltic",
+    "caccia",
+    "interc",
+    "intern",
+    "mar",
+    "polacc",
+    "ricogn",
+    "russi"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T02:14:17+01:00",
-   [
-    "allarm",
-    "esplos",
-    "fine",
-    "kiev",
-    "missil",
-    "natali",
-    "poco",
-    "puntan",
-    "russi",
-    "tregua"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-26T04:24:15+01:00",
    [
@@ -731,6 +736,38 @@
     "uccide"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-27T02:44:16+01:00",
+   [
+    "11",
+    "bambin",
+    "cui",
+    "forze",
+    "gaza",
+    "hamas",
+    "israel",
+    "nove",
+    "sciope",
+    "uccido"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-27T02:45:21+01:00",
+   [
+    "acque",
+    "aerei",
+    "baltic",
+    "caccia",
+    "interc",
+    "intern",
+    "mar",
+    "polacc",
+    "ricogn",
+    "russi"
+   ],
+   "geopolitica"
   ]
  ]
 }

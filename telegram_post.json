@@ -7111,5 +7111,61 @@
   "correzioni": [],
   "punteggio": 77.1,
   "testate": 7
+ },
+ {
+  "id": "tg-1798335933-183",
+  "message_id": 183,
+  "tipo": "normale",
+  "quando": "2026-12-27T02:45:33+01:00",
+  "titolo": "La Forza Aerea polacca intercetta un aereo da ricognizione russo in acque internazionali del Baltico",
+  "riassunto": "Sabato 26 dicembre la Forza Aerea polacca ha inviato due caccia da Malbork per intercettare un aereo russo Il‑20 sopra il Mar Baltico. L’intercettazione è avvenuta in acque internazionali, senza violazione dello spazio aereo polacco. Secondo le autorità polacche, l’aeromobile russo volava senza transponder attivo né piano di volo. L’evento è stato definito una provocazione dal ministro della Difesa.",
+  "fonti": [
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/mondo/scramble_caccia_polonia_russa_mar_baltico_cosa_e_successo-9971902.html"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/polen-faengt-russischen-aufklaerungsflieger-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/26/8069532/"
+   ],
+   [
+    "El Mundo Internacional",
+    "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html"
+   ]
+  ],
+  "links": [
+   "https://www.pravda.com.ua/eng/news/2026/12/26/8069532/",
+   "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
+   "https://www.spiegel.de/ausland/polen-faengt-russischen-aufklaerungsflieger-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss",
+   "https://www.spiegel.de/ausland/polen-faengt-aufklaerungsflieger-russlands-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
+   "https://www.ilmessaggero.it/mondo/scramble_caccia_polonia_russa_mar_baltico_cosa_e_successo-9971902.html"
+  ],
+  "firma": [
+   "acque",
+   "aerei",
+   "baltic",
+   "caccia",
+   "interc",
+   "intern",
+   "mar",
+   "polacc",
+   "ricogn",
+   "russi"
+  ],
+  "html": "🌍 GEOPOLITICA 🇵🇱🇷🇺\n\n<b>La Forza Aerea polacca intercetta un aereo da ricognizione russo in acque internazionali del Baltico</b>\n\nSabato 26 dicembre la Forza Aerea polacca ha inviato due caccia da Malbork per intercettare un aereo russo Il‑20 sopra il Mar Baltico. L’intercettazione è avvenuta in acque internazionali, senza violazione dello spazio aereo polacco. Secondo le autorità polacche, l’aeromobile russo volava senza transponder attivo né piano di volo. L’evento è stato definito una provocazione dal ministro della Difesa.\n\n📰 <a href=\"https://www.ilmessaggero.it/mondo/scramble_caccia_polonia_russa_mar_baltico_cosa_e_successo-9971902.html\">Il Messaggero</a> · <a href=\"https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/\">Kyiv Independent</a> · <a href=\"https://www.spiegel.de/ausland/polen-faengt-russischen-aufklaerungsflieger-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss\">Der Spiegel</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/26/8069532/\">Ukrainska Pravda</a> · <a href=\"https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html\">El Mundo Internacional</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 58.4,
+  "testate": 5
  }
 ]

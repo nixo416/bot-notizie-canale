@@ -7216,5 +7216,60 @@
   "correzioni": [],
   "punteggio": 39.7,
   "testate": 3
+ },
+ {
+  "id": "tg-1798351103-185",
+  "message_id": 185,
+  "tipo": "normale",
+  "quando": "2026-12-27T06:58:23+01:00",
+  "titolo": "L'esercito israeliano uccide il comandante di Hezbollah a sud di Beirut",
+  "riassunto": "Sabato 26 dicembre l'esercito israeliano ha colpito un obiettivo a sud di Beirut, nella regione del Mount Lebanon, uccidendo il comandante militare di Hezbollah, Mohammad Ali Sharaf, noto anche come Hajj Abu Issa. Il gruppo ha confermato l'uccisione, definendola il primo attacco contro una figura di alto rango da quando Gadi Eisenkot è diventato premier. L'azione è stata descritta come un attacco aereo israeliano.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/27/guerra-iran-usa-trump-news-diretta"
+   ],
+   [
+    "Dawn",
+    "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml"
+   ],
+   [
+    "BBC Middle East",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member",
+   "https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml",
+   "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says",
+   "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "https://tg24.sky.it/mondo/2026/12/27/guerra-iran-usa-trump-news-diretta"
+  ],
+  "firma": [
+   "123",
+   "attacc",
+   "comand",
+   "dice",
+   "eserci",
+   "gruppo",
+   "hezbol",
+   "israel",
+   "uccide",
+   "ucciso"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇱🇱🇧\n\n<b>L'esercito israeliano uccide il comandante di Hezbollah a sud di Beirut</b>\n\nSabato 26 dicembre l'esercito israeliano ha colpito un obiettivo a sud di Beirut, nella regione del Mount Lebanon, uccidendo il comandante militare di Hezbollah, Mohammad Ali Sharaf, noto anche come Hajj Abu Issa. Il gruppo ha confermato l'uccisione, definendola il primo attacco contro una figura di alto rango da quando Gadi Eisenkot è diventato premier. L'azione è stata descritta come un attacco aereo israeliano.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/27/guerra-iran-usa-trump-news-diretta\">Sky TG24</a> · <a href=\"https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says\">Dawn</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss\">BBC Middle East</a> · <a href=\"https://www.straitstimes.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 61.5,
+  "testate": 4
  }
 ]

@@ -237,45 +237,15 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 5,
+  "openai/gpt-oss-20b": 7,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 5,
+  "openai/gpt-oss-120b": 7,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 6,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-27T02:45:21+01:00",
-   [
-    "11",
-    "bambin",
-    "cui",
-    "forze",
-    "gaza",
-    "hamas",
-    "israel",
-    "nove",
-    "sciope",
-    "uccido"
-   ]
-  ],
-  [
-   "2026-12-27T02:45:32+01:00",
-   [
-    "acque",
-    "aerei",
-    "baltic",
-    "caccia",
-    "interc",
-    "intern",
-    "mar",
-    "polacc",
-    "ricogn",
-    "russi"
-   ]
-  ],
   [
    "2026-12-27T04:54:29+01:00",
    [
@@ -290,57 +260,24 @@
     "scontr",
     "tel"
    ]
+  ],
+  [
+   "2026-12-27T06:58:22+01:00",
+   [
+    "123",
+    "attacc",
+    "comand",
+    "dice",
+    "eserci",
+    "gruppo",
+    "hezbol",
+    "israel",
+    "uccide",
+    "ucciso"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T06:32:12+01:00",
-   [
-    "cessat",
-    "citta",
-    "colpit",
-    "dice",
-    "fuoco",
-    "kiev",
-    "missil",
-    "natale",
-    "russia",
-    "sindac"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-26T06:33:22+01:00",
-   [
-    "17",
-    "almeno",
-    "dell",
-    "ecuado",
-    "forti",
-    "frane",
-    "innesc",
-    "inonda",
-    "morti",
-    "piogge"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-26T06:33:29+01:00",
-   [
-    "abbatt",
-    "crocie",
-    "dice",
-    "finlan",
-    "fosse",
-    "missil",
-    "oggett",
-    "probab",
-    "russo",
-    "sparat"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-26T07:34:28+01:00",
    [
@@ -708,6 +645,22 @@
     "tel"
    ],
    "politica"
+  ],
+  [
+   "2026-12-27T06:57:12+01:00",
+   [
+    "123",
+    "attacc",
+    "comand",
+    "dice",
+    "eserci",
+    "gruppo",
+    "hezbol",
+    "israel",
+    "uccide",
+    "ucciso"
+   ],
+   "geopolitica"
   ]
  ]
 }

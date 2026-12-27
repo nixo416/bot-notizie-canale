@@ -234,12 +234,24 @@
     "sospet",
     "torino",
     "trovat"
+   ],
+   [
+    "acque",
+    "creta",
+    "dell",
+    "forte",
+    "grecia",
+    "isola",
+    "largo",
+    "magnit",
+    "scossa",
+    "terrem"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 29,
+  "openai/gpt-oss-20b": 30,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 22,
   "limite:openai/gpt-oss-120b": 100,
@@ -660,6 +672,22 @@
     "taiwan"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-28T00:34:16+01:00",
+   [
+    "acque",
+    "creta",
+    "dell",
+    "forte",
+    "grecia",
+    "isola",
+    "largo",
+    "magnit",
+    "scossa",
+    "terrem"
+   ],
+   "altro"
   ]
  ]
 }

@@ -275,45 +275,15 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 29,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 20,
+  "openai/gpt-oss-120b": 22,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 18,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-27T19:28:54+01:00",
-   [
-    "10",
-    "12",
-    "attacc",
-    "crash",
-    "drone",
-    "incurs",
-    "riferi",
-    "russi",
-    "uccido",
-    "ucrain"
-   ]
-  ],
-  [
-   "2026-12-27T19:29:02+01:00",
-   [
-    "balist",
-    "colpis",
-    "colpit",
-    "fabbri",
-    "missil",
-    "nazion",
-    "russia",
-    "ucrain",
-    "volta",
-    "zelens"
-   ]
-  ],
   [
    "2026-12-27T21:34:12+01:00",
    [
@@ -328,25 +298,24 @@
     "statun",
     "trump"
    ]
+  ],
+  [
+   "2026-12-27T23:47:38+01:00",
+   [
+    "attacc",
+    "bianca",
+    "casa",
+    "chip",
+    "cina",
+    "export",
+    "inevit",
+    "rappor",
+    "strett",
+    "taiwan"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T22:25:01+01:00",
-   [
-    "aereo",
-    "drone",
-    "nostro",
-    "poloni",
-    "probab",
-    "russia",
-    "russo",
-    "spazio",
-    "tusk",
-    "violat"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-27T00:34:21+01:00",
    [
@@ -711,6 +680,22 @@
     "trovat"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-27T23:44:33+01:00",
+   [
+    "attacc",
+    "bianca",
+    "casa",
+    "chip",
+    "cina",
+    "export",
+    "inevit",
+    "rappor",
+    "strett",
+    "taiwan"
+   ],
+   "geopolitica"
   ]
  ]
 }

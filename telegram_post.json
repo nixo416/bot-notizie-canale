@@ -7545,5 +7545,57 @@
   "correzioni": [],
   "punteggio": 58.7,
   "testate": 5
+ },
+ {
+  "id": "tg-1798411659-193",
+  "message_id": 193,
+  "tipo": "normale",
+  "quando": "2026-12-27T23:47:39+01:00",
+  "titolo": "La Casa Bianca avverte che la stretta alle esportazioni di chip rende inevitabile un attacco cinese a Taiwan",
+  "riassunto": "La Casa Bianca ha inviato messaggi ai repubblicani del Congresso, segnalando che le recenti restrizioni all'esportazione di chip verso la Cina potrebbero provocare un attacco cinese a Taiwan. Il presidente Trump ha inoltre chiesto una riunione d'emergenza con i membri di Camera e Senato.",
+  "fonti": [
+   [
+    "Il Sole 24 Ore Mondo",
+    "https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/trump-still-lobbying-against-bill-restricting-china-chip-exports-says-taiwan-attack-now-inevitable-report-101798402930230.html"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_f175daef-2d98-4ca0-b17c-de089383afd9.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_f175daef-2d98-4ca0-b17c-de089383afd9.html",
+   "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_97f7b8ba-ca84-44cc-95dd-058fb2339cad.html",
+   "https://www.aa.com.tr/en/asia-pacific/chip-bill-makes-chinese-attack-on-taiwan-inevitable-white-house-tells-republicans-report/4172706",
+   "https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC",
+   "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+   "https://www.hindustantimes.com/world-news/us-news/trump-still-lobbying-against-bill-restricting-china-chip-exports-says-taiwan-attack-now-inevitable-report-101798402930230.html"
+  ],
+  "firma": [
+   "attacc",
+   "bianca",
+   "casa",
+   "chip",
+   "cina",
+   "export",
+   "inevit",
+   "rappor",
+   "strett",
+   "taiwan"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇳\n\n<b>La Casa Bianca avverte che la stretta alle esportazioni di chip rende inevitabile un attacco cinese a Taiwan</b>\n\nLa Casa Bianca ha inviato messaggi ai repubblicani del Congresso, segnalando che le recenti restrizioni all'esportazione di chip verso la Cina potrebbero provocare un attacco cinese a Taiwan. Il presidente Trump ha inoltre chiesto una riunione d'emergenza con i membri di Camera e Senato.\n\n📰 <a href=\"https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC\">Il Sole 24 Ore</a> · <a href=\"https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/\">The Hill</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/trump-still-lobbying-against-bill-restricting-china-chip-exports-says-taiwan-attack-now-inevitable-report-101798402930230.html\">Hindustan Times</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_f175daef-2d98-4ca0-b17c-de089383afd9.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 59.3,
+  "testate": 4
  }
 ]

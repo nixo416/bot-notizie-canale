@@ -237,90 +237,15 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 3,
+  "openai/gpt-oss-20b": 5,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 3,
+  "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 3,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-27T00:34:21+01:00",
-   [
-    "23",
-    "alice",
-    "avvele",
-    "cucina",
-    "dicemb",
-    "figlia",
-    "maggio",
-    "morte",
-    "ricina",
-    "tg1"
-   ]
-  ],
-  [
-   "2026-12-27T00:34:36+01:00",
-   [
-    "appell",
-    "aviv",
-    "benyam",
-    "contro",
-    "eisenk",
-    "govern",
-    "manife",
-    "netany",
-    "nuova",
-    "tel"
-   ]
-  ],
-  [
-   "2026-12-27T00:34:37+01:00",
-   [
-    "bambin",
-    "coltel",
-    "donna",
-    "famigl",
-    "famili",
-    "florid",
-    "grave",
-    "strage",
-    "tre",
-    "uccisi"
-   ]
-  ],
-  [
-   "2026-12-27T00:34:44+01:00",
-   [
-    "30",
-    "30enne",
-    "altri",
-    "anni",
-    "cercan",
-    "incide",
-    "laguna",
-    "muore",
-    "nautic",
-    "venezi"
-   ]
-  ],
-  [
-   "2026-12-27T00:34:53+01:00",
-   [
-    "14",
-    "almeno",
-    "brasil",
-    "casa",
-    "fuoco",
-    "giorno",
-    "incend",
-    "natale",
-    "riposo",
-    "uccide"
-   ]
-  ],
   [
    "2026-12-27T02:45:21+01:00",
    [
@@ -350,25 +275,24 @@
     "ricogn",
     "russi"
    ]
+  ],
+  [
+   "2026-12-27T04:54:29+01:00",
+   [
+    "13",
+    "29",
+    "agenti",
+    "aviv",
+    "feriti",
+    "israel",
+    "manife",
+    "polizi",
+    "scontr",
+    "tel"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T04:24:15+01:00",
-   [
-    "aereo",
-    "dello",
-    "finlan",
-    "parte",
-    "presun",
-    "riferi",
-    "russia",
-    "spazio",
-    "ulteri",
-    "violaz"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-26T06:32:12+01:00",
    [
@@ -768,6 +692,22 @@
     "russi"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-27T04:54:19+01:00",
+   [
+    "13",
+    "29",
+    "agenti",
+    "aviv",
+    "feriti",
+    "israel",
+    "manife",
+    "polizi",
+    "scontr",
+    "tel"
+   ],
+   "politica"
   ]
  ]
 }

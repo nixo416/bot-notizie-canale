@@ -7167,5 +7167,54 @@
   "correzioni": [],
   "punteggio": 58.4,
   "testate": 5
+ },
+ {
+  "id": "tg-1798343670-184",
+  "message_id": 184,
+  "tipo": "normale",
+  "quando": "2026-12-27T04:54:30+01:00",
+  "titolo": "La polizia di Tel Aviv carica contro i manifestanti durante le proteste",
+  "riassunto": "Nella notte di domenica 27 dicembre a Tel Aviv si sono verificati scontri tra manifestanti antigovernativi e la polizia, che ha caricato a cavallo. Sono stati effettuati numerosi arresti e diversi agenti sono rimasti feriti. Le proteste si sono svolte in un contesto di tensione nella capitale israeliana.",
+  "fonti": [
+   [
+    "Rai News Esteri",
+    "https://www.rainews.it/video/2026/12/caos-a-tel-aviv-scontri-e-tensione-alle-proteste-carica-la-polizia-a-cavallo-7b9802e0-80c3-4b25-bca6-56ce9e49769c.html"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
+   ],
+   [
+    "ANSA Mondo",
+    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_bb4dc41e-884e-43d9-9497-b53ed0b15895.html",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
+   "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+   "https://www.rainews.it/video/2026/12/caos-a-tel-aviv-scontri-e-tensione-alle-proteste-carica-la-polizia-a-cavallo-7b9802e0-80c3-4b25-bca6-56ce9e49769c.html"
+  ],
+  "firma": [
+   "13",
+   "29",
+   "agenti",
+   "aviv",
+   "feriti",
+   "israel",
+   "manife",
+   "polizi",
+   "scontr",
+   "tel"
+  ],
+  "html": "🏛️ POLITICA 🇮🇱\n\n<b>La polizia di Tel Aviv carica contro i manifestanti durante le proteste</b>\n\nNella notte di domenica 27 dicembre a Tel Aviv si sono verificati scontri tra manifestanti antigovernativi e la polizia, che ha caricato a cavallo. Sono stati effettuati numerosi arresti e diversi agenti sono rimasti feriti. Le proteste si sono svolte in un contesto di tensione nella capitale israeliana.\n\n📰 <a href=\"https://www.rainews.it/video/2026/12/caos-a-tel-aviv-scontri-e-tensione-alle-proteste-carica-la-polizia-a-cavallo-7b9802e0-80c3-4b25-bca6-56ce9e49769c.html\">Rai News</a> · <a href=\"https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874\">ABC Australia</a> · <a href=\"https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 39.7,
+  "testate": 3
  }
 ]

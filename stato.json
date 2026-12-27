@@ -233,11 +233,25 @@
     "premed",
     "uccisa"
    ]
+  ],
+  "2026-12-27-breaking": [
+   [
+    "allarm",
+    "alpi",
+    "bolzan",
+    "morto",
+    "muore",
+    "scialp",
+    "travol",
+    "ultimo",
+    "val",
+    "valang"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
@@ -278,22 +292,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T09:44:14+01:00",
-   [
-    "56",
-    "attacc",
-    "boko",
-    "ciadia",
-    "confin",
-    "eserci",
-    "haram",
-    "niger",
-    "soldat",
-    "uccide"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-26T10:24:14+01:00",
    [
@@ -629,6 +627,22 @@
     "vota"
    ],
    "politica"
+  ],
+  [
+   "2026-12-27T10:00:35+01:00",
+   [
+    "allarm",
+    "alpi",
+    "bolzan",
+    "morto",
+    "muore",
+    "scialp",
+    "travol",
+    "ultimo",
+    "val",
+    "valang"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

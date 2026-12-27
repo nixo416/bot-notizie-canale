@@ -263,111 +263,89 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 16,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-27T06:58:22+01:00",
+   "2026-12-27T15:24:34+01:00",
    [
-    "123",
-    "attacc",
-    "comand",
-    "dice",
-    "eserci",
-    "gruppo",
-    "hezbol",
-    "israel",
-    "uccide",
-    "ucciso"
+    "23enne",
+    "accolt",
+    "cremon",
+    "giovan",
+    "gravis",
+    "lite",
+    "martig",
+    "piazza",
+    "santo",
+    "stefan"
    ]
   ],
   [
-   "2026-12-27T09:04:30+01:00",
+   "2026-12-27T15:24:35+01:00",
    [
-    "alle",
-    "dell",
+    "blacko",
+    "fido",
+    "morti",
+    "nuovi",
+    "pace",
+    "putin",
+    "raid",
+    "russi",
+    "spero",
+    "ucrain"
+   ]
+  ],
+  [
+   "2026-12-27T15:24:49+01:00",
+   [
+    "2026",
+    "candid",
+    "dimiss",
+    "elegge",
     "elezio",
-    "esplos",
-    "fabbri",
-    "mortal",
-    "ombra",
+    "nuovo",
+    "orari",
     "presid",
     "serbia",
-    "vota"
+    "vucic"
+   ]
+  ],
+  [
+   "2026-12-27T15:24:56+01:00",
+   [
+    "19enne",
+    "21enne",
+    "accolt",
+    "alla",
+    "fermat",
+    "palest",
+    "roma",
+    "stazio",
+    "studen",
+    "termin"
+   ]
+  ],
+  [
+   "2026-12-27T15:25:10+01:00",
+   [
+    "2026",
+    "27",
+    "almana",
+    "buone",
+    "dicemb",
+    "edicol",
+    "storia"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T13:54:18+01:00",
-   [
-    "aveva",
-    "bartol",
-    "detto",
-    "fantin",
-    "jonata",
-    "morto",
-    "palio",
-    "scompi",
-    "siena",
-    "trovat"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-26T13:54:25+01:00",
-   [
-    "49enne",
-    "alle",
-    "arrest",
-    "aveva",
-    "conval",
-    "duplic",
-    "femmin",
-    "haouzi",
-    "mohame",
-    "pescar"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-26T13:54:32+01:00",
-   [
-    "000",
-    "congo",
-    "dati",
-    "ebola",
-    "epidem",
-    "govern",
-    "morte",
-    "morti",
-    "pedagg",
-    "supera"
-   ],
-   "salute"
-  ],
-  [
-   "2026-12-26T14:04:20+01:00",
-   [
-    "all",
-    "angelu",
-    "chiede",
-    "guerra",
-    "leone",
-    "pace",
-    "papa",
-    "quante",
-    "volte",
-    "vuole"
-   ],
-   "politica"
-  ],
   [
    "2026-12-26T16:14:15+01:00",
    [
@@ -655,6 +633,67 @@
     "stefan"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-27T15:24:34+01:00",
+   [
+    "blacko",
+    "fido",
+    "morti",
+    "nuovi",
+    "pace",
+    "putin",
+    "raid",
+    "russi",
+    "spero",
+    "ucrain"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-27T15:24:40+01:00",
+   [
+    "2026",
+    "candid",
+    "dimiss",
+    "elegge",
+    "elezio",
+    "nuovo",
+    "orari",
+    "presid",
+    "serbia",
+    "vucic"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-27T15:24:56+01:00",
+   [
+    "19enne",
+    "21enne",
+    "accolt",
+    "alla",
+    "fermat",
+    "palest",
+    "roma",
+    "stazio",
+    "studen",
+    "termin"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-27T15:25:03+01:00",
+   [
+    "2026",
+    "27",
+    "almana",
+    "buone",
+    "dicemb",
+    "edicol",
+    "storia"
+   ],
+   "politica"
   ]
  ]
 }

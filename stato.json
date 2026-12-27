@@ -246,12 +246,24 @@
     "ultimo",
     "val",
     "valang"
+   ],
+   [
+    "23enne",
+    "accolt",
+    "condiz",
+    "cremon",
+    "giovan",
+    "gravis",
+    "lite",
+    "martig",
+    "piazza",
+    "stefan"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 10,
+  "openai/gpt-oss-20b": 11,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
@@ -292,22 +304,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-26T10:24:14+01:00",
-   [
-    "13",
-    "almeno",
-    "attacc",
-    "feriti",
-    "kiev",
-    "morto",
-    "natale",
-    "raid",
-    "russia",
-    "tregua"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-26T13:54:18+01:00",
    [
@@ -641,6 +637,22 @@
     "ultimo",
     "val",
     "valang"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-27T13:54:11+01:00",
+   [
+    "23enne",
+    "accolt",
+    "condiz",
+    "cremon",
+    "giovan",
+    "gravis",
+    "lite",
+    "martig",
+    "piazza",
+    "stefan"
    ],
    "cronaca_locale"
   ]

@@ -263,117 +263,15 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 21,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 17,
+  "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-27T15:24:34+01:00",
-   [
-    "23enne",
-    "accolt",
-    "cremon",
-    "giovan",
-    "gravis",
-    "lite",
-    "martig",
-    "piazza",
-    "santo",
-    "stefan"
-   ]
-  ],
-  [
-   "2026-12-27T15:24:35+01:00",
-   [
-    "blacko",
-    "fido",
-    "morti",
-    "nuovi",
-    "pace",
-    "putin",
-    "raid",
-    "russi",
-    "spero",
-    "ucrain"
-   ]
-  ],
-  [
-   "2026-12-27T15:24:49+01:00",
-   [
-    "2026",
-    "candid",
-    "dimiss",
-    "elegge",
-    "elezio",
-    "nuovo",
-    "orari",
-    "presid",
-    "serbia",
-    "vucic"
-   ]
-  ],
-  [
-   "2026-12-27T15:24:56+01:00",
-   [
-    "19enne",
-    "21enne",
-    "accolt",
-    "alla",
-    "fermat",
-    "palest",
-    "roma",
-    "stazio",
-    "studen",
-    "termin"
-   ]
-  ],
-  [
-   "2026-12-27T15:25:10+01:00",
-   [
-    "2026",
-    "27",
-    "almana",
-    "buone",
-    "dicemb",
-    "edicol",
-    "storia"
-   ]
-  ],
-  [
-   "2026-12-27T15:26:17+01:00",
-   [
-    "29",
-    "760",
-    "anni",
-    "fronte",
-    "guerra",
-    "morto",
-    "ostaco",
-    "solian",
-    "ucrain",
-    "viktor"
-   ]
-  ],
-  [
-   "2026-12-27T15:26:32+01:00",
-   [
-    "12",
-    "2026",
-    "32",
-    "afflue",
-    "alle",
-    "candid",
-    "crollo",
-    "elezio",
-    "presid",
-    "serbia"
-   ]
-  ],
   [
    "2026-12-27T17:27:43+01:00",
    [
@@ -387,6 +285,36 @@
     "salute",
     "schlei",
     "serve"
+   ]
+  ],
+  [
+   "2026-12-27T19:28:54+01:00",
+   [
+    "10",
+    "12",
+    "attacc",
+    "crash",
+    "drone",
+    "incurs",
+    "riferi",
+    "russi",
+    "uccido",
+    "ucrain"
+   ]
+  ],
+  [
+   "2026-12-27T19:29:02+01:00",
+   [
+    "balist",
+    "colpis",
+    "colpit",
+    "fabbri",
+    "missil",
+    "nazion",
+    "russia",
+    "ucrain",
+    "volta",
+    "zelens"
    ]
   ]
  ],
@@ -755,6 +683,38 @@
     "serve"
    ],
    "politica"
+  ],
+  [
+   "2026-12-27T19:28:51+01:00",
+   [
+    "10",
+    "12",
+    "attacc",
+    "crash",
+    "drone",
+    "incurs",
+    "riferi",
+    "russi",
+    "uccido",
+    "ucrain"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-27T19:28:58+01:00",
+   [
+    "balist",
+    "colpis",
+    "colpit",
+    "fabbri",
+    "missil",
+    "nazion",
+    "russia",
+    "ucrain",
+    "volta",
+    "zelens"
+   ],
+   "geopolitica"
   ]
  ]
 }

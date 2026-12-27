@@ -7423,5 +7423,66 @@
   "correzioni": [],
   "punteggio": 39.2,
   "testate": 3
+ },
+ {
+  "id": "tg-1798396146-191",
+  "message_id": 191,
+  "tipo": "normale",
+  "quando": "2026-12-27T19:29:06+01:00",
+  "titolo": "Il presidente ucraino Zelensky annuncia il primo attacco con missili domestici contro la Russia",
+  "riassunto": "Il presidente Volodymyr Zelensky ha riferito che, nella notte di domenica 27 dicembre, le forze ucraine hanno colpito l'impianto Elektrodetal nella oblast di Bryansk, in Russia. L'attacco è stato effettuato con quattro tipologie di missili, inclusi missili balistici, tutti sviluppati e prodotti in Ucraina. Zelensky ha definito l'operazione la prima del genere nella guerra di quasi cinque anni.",
+  "fonti": [
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451"
+   ],
+   [
+    "DW",
+    "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
+   ],
+   [
+    "Ukrainska Pravda",
+    "https://www.pravda.com.ua/eng/news/2026/12/27/8069607/"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss"
+   ],
+   [
+    "France Info Monde",
+    "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-%5Bmonde%5D"
+   ]
+  ],
+  "links": [
+   "https://www.pravda.com.ua/eng/news/2026/12/27/8069607/",
+   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]",
+   "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says",
+   "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss",
+   "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451",
+   "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
+  ],
+  "firma": [
+   "balist",
+   "colpis",
+   "colpit",
+   "fabbri",
+   "missil",
+   "nazion",
+   "russia",
+   "ucrain",
+   "volta",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇷🇺\n\n<b>Il presidente ucraino Zelensky annuncia il primo attacco con missili domestici contro la Russia</b>\n\nIl presidente Volodymyr Zelensky ha riferito che, nella notte di domenica 27 dicembre, le forze ucraine hanno colpito l'impianto Elektrodetal nella oblast di Bryansk, in Russia. L'attacco è stato effettuato con quattro tipologie di missili, inclusi missili balistici, tutti sviluppati e prodotti in Ucraina. Zelensky ha definito l'operazione la prima del genere nella guerra di quasi cinque anni.\n\n📰 <a href=\"https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says\">The Straits Times</a> · <a href=\"https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451\">Channel NewsAsia</a> · <a href=\"https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf\">DW</a> · <a href=\"https://www.pravda.com.ua/eng/news/2026/12/27/8069607/\">Ukrainska Pravda</a> · <a href=\"https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss\">Der Spiegel</a> · <a href=\"https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-%5Bmonde%5D\">France Info Monde</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 59.8,
+  "testate": 6
  }
 ]

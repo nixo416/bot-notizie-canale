@@ -7333,5 +7333,50 @@
   "correzioni": [],
   "punteggio": 72.0,
   "testate": 6
+ },
+ {
+  "id": "tg-1798381593-189",
+  "message_id": 189,
+  "tipo": "normale",
+  "quando": "2026-12-27T15:26:33+01:00",
+  "titolo": "Gli elettori serbi votano alle 12 con affluenza del 12,32%",
+  "riassunto": "Il dato è molto inferiore al 34,55% registrato alla stessa ora alle elezioni parlamentari dello scorso ottobre.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026"
+   ],
+   [
+    "Il Sole 24 Ore Mondo",
+    "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/la-serbia-torna-alle-urne-per-le-elezioni-presidenziali-nuovo-test-per-il-movimento-degli-studenti-2/"
+   ]
+  ],
+  "links": [
+   "https://www.italpress.com/la-serbia-torna-alle-urne-per-le-elezioni-presidenziali-nuovo-test-per-il-movimento-degli-studenti-2/",
+   "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC",
+   "https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026"
+  ],
+  "firma": [
+   "12",
+   "2026",
+   "32",
+   "afflue",
+   "alle",
+   "candid",
+   "crollo",
+   "elezio",
+   "presid",
+   "serbia"
+  ],
+  "html": "🏛️ POLITICA 🇷🇸\n\n<b>Gli elettori serbi votano alle 12 con affluenza del 12,32%</b>\n\nIl dato è molto inferiore al 34,55% registrato alla stessa ora alle elezioni parlamentari dello scorso ottobre.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026\">Sky TG24</a> · <a href=\"https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC\">Il Sole 24 Ore</a> · <a href=\"https://www.italpress.com/la-serbia-torna-alle-urne-per-le-elezioni-presidenziali-nuovo-test-per-il-movimento-degli-studenti-2/\">Italpress</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 39.6,
+  "testate": 3
  }
 ]

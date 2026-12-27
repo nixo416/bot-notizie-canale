@@ -263,11 +263,11 @@
  },
  "quota": {
   "giorno": "2026-12-27",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 19,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 14,
+  "openai/gpt-oss-120b": 16,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -342,6 +342,36 @@
     "dicemb",
     "edicol",
     "storia"
+   ]
+  ],
+  [
+   "2026-12-27T15:26:17+01:00",
+   [
+    "29",
+    "760",
+    "anni",
+    "fronte",
+    "guerra",
+    "morto",
+    "ostaco",
+    "solian",
+    "ucrain",
+    "viktor"
+   ]
+  ],
+  [
+   "2026-12-27T15:26:32+01:00",
+   [
+    "12",
+    "2026",
+    "32",
+    "afflue",
+    "alle",
+    "candid",
+    "crollo",
+    "elezio",
+    "presid",
+    "serbia"
    ]
   ]
  ],
@@ -692,6 +722,38 @@
     "dicemb",
     "edicol",
     "storia"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-27T15:26:17+01:00",
+   [
+    "29",
+    "760",
+    "anni",
+    "fronte",
+    "guerra",
+    "morto",
+    "ostaco",
+    "solian",
+    "ucrain",
+    "viktor"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-27T15:26:24+01:00",
+   [
+    "12",
+    "2026",
+    "32",
+    "afflue",
+    "alle",
+    "candid",
+    "crollo",
+    "elezio",
+    "presid",
+    "serbia"
    ],
    "politica"
   ]

@@ -7698,5 +7698,68 @@
   "correzioni": [],
   "punteggio": 64.4,
   "testate": 4
+ },
+ {
+  "id": "tg-1798435005-196",
+  "message_id": 196,
+  "tipo": "normale",
+  "quando": "2026-12-28T06:16:45+01:00",
+  "titolo": "Il blocco caribico CARICOM offre mediazione tra USA e Cuba",
+  "riassunto": "Il blocco caribico CARICOM, composto da quindici paesi, ha proposto di mediare tra Cuba e gli Stati Uniti a fronte dell’aumento delle pressioni americane sull’isola. La proposta mira a prevenire un eventuale intervento militare e a promuovere una normalizzazione diplomatica ed economica. Le tensioni sono cresciute negli ultimi mesi, con la Trump administration che ha intensificato la sua presenza militare nella regione.",
+  "fonti": [
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261228/what-to-know-about-rising-tensions-between-us-and-cuba?utm_source=rss"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/2026/1227/1604139-us-cuba/"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/was-die-usa-auf-kuba-erreichen-wollen-a-652876ca-66ab-4683-bd94-46caae55a20d#ref=rss"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/caribbean-bloc-offers-to-facilitate-dialogue-amid-escalating-tensions-between-us-and-cuba-101798411596402.html"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/united-states/caribbean-bloc-offers-to-mediate-as-tensions-between-us-and-cuba-escalate",
+   "https://www.hindustantimes.com/world-news/us-news/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-the-us-and-cuba-escalate-101798396686090.html",
+   "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+   "https://www.rte.ie/news/2026/1227/1604139-us-cuba/",
+   "https://www.hindustantimes.com/world-news/caribbean-bloc-offers-to-facilitate-dialogue-amid-escalating-tensions-between-us-and-cuba-101798411596402.html",
+   "https://www.straitstimes.com/world/united-states/explainer-what-to-know-about-rising-tensions-between-the-us-and-cuba",
+   "https://www.koreatimes.co.kr/world/20261228/what-to-know-about-rising-tensions-between-us-and-cuba?utm_source=rss",
+   "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+   "https://www.spiegel.de/ausland/was-die-usa-auf-kuba-erreichen-wollen-a-652876ca-66ab-4683-bd94-46caae55a20d#ref=rss"
+  ],
+  "firma": [
+   "blocco",
+   "caraib",
+   "cresce",
+   "cuba",
+   "escala",
+   "mediar",
+   "offre",
+   "stati",
+   "tensio",
+   "uniti"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>Il blocco caribico CARICOM offre mediazione tra USA e Cuba</b>\n\nIl blocco caribico CARICOM, composto da quindici paesi, ha proposto di mediare tra Cuba e gli Stati Uniti a fronte dell’aumento delle pressioni americane sull’isola. La proposta mira a prevenire un eventuale intervento militare e a promuovere una normalizzazione diplomatica ed economica. Le tensioni sono cresciute negli ultimi mesi, con la Trump administration che ha intensificato la sua presenza militare nella regione.\n\n📰 <a href=\"https://www.koreatimes.co.kr/world/20261228/what-to-know-about-rising-tensions-between-us-and-cuba?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.rte.ie/news/2026/1227/1604139-us-cuba/\">RTÉ News</a> · <a href=\"https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html\">Tagesschau</a> · <a href=\"https://www.spiegel.de/ausland/was-die-usa-auf-kuba-erreichen-wollen-a-652876ca-66ab-4683-bd94-46caae55a20d#ref=rss\">Der Spiegel</a> · <a href=\"https://www.hindustantimes.com/world-news/caribbean-bloc-offers-to-facilitate-dialogue-amid-escalating-tensions-between-us-and-cuba-101798411596402.html\">Hindustan Times</a> · <a href=\"https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 63.1,
+  "testate": 6
  }
 ]

@@ -306,16 +306,28 @@
     "milita",
     "trump",
     "usa"
+   ],
+   [
+    "attacc",
+    "avana",
+    "contro",
+    "cuba",
+    "droni",
+    "elimin",
+    "missil",
+    "precis",
+    "trump",
+    "usa"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 22,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 15,
+  "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 16,
+  "qwen/qwen3.8-27b": 18,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -807,6 +819,22 @@
     "distru",
     "droni",
     "milita",
+    "trump",
+    "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T09:54:19+01:00",
+   [
+    "attacc",
+    "avana",
+    "contro",
+    "cuba",
+    "droni",
+    "elimin",
+    "missil",
+    "precis",
     "trump",
     "usa"
    ],

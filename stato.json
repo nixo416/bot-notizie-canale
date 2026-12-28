@@ -347,11 +347,11 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 33,
+  "openai/gpt-oss-20b": 35,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 25,
+  "openai/gpt-oss-120b": 27,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 30,
+  "qwen/qwen3.8-27b": 31,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -429,6 +429,21 @@
     "dello",
     "immagi",
     "usa"
+   ]
+  ],
+  [
+   "2026-12-28T17:24:47+01:00",
+   [
+    "finlan",
+    "malfun",
+    "missil",
+    "putin",
+    "ricono",
+    "sente",
+    "stubb",
+    "tecnic",
+    "telefo",
+    "violaz"
    ]
   ]
  ],
@@ -878,6 +893,22 @@
     "dello",
     "immagi",
     "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T17:24:36+01:00",
+   [
+    "finlan",
+    "malfun",
+    "missil",
+    "putin",
+    "ricono",
+    "sente",
+    "stubb",
+    "tecnic",
+    "telefo",
+    "violaz"
    ],
    "geopolitica"
   ]

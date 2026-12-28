@@ -7960,5 +7960,61 @@
   "correzioni": [],
   "punteggio": 60.7,
   "testate": 5
+ },
+ {
+  "id": "tg-1798475088-202",
+  "message_id": 202,
+  "tipo": "normale",
+  "quando": "2026-12-28T17:24:48+01:00",
+  "titolo": "Il presidente finlandese Stubb telefona a Putin sulla violazione dello spazio aereo",
+  "riassunto": "Il presidente finlandese Alexander Stubb ha parlato al telefono con Vladimir Putin dopo che un missile da crociera russo ha attraversato lo spazio aereo della Finlandia. Putin ha riconosciuto che il missile era di fabbricazione russa e ha spiegato l'incidente con un malfunzionamento tecnico. Stubb ha chiesto a Mosca un resoconto completo e la collaborazione nelle indagini. Il presidente ucraino Zelensky ha avvertito che Mosca potrebbe lanciare un nuovo attacco massiccio contro le infrastrutture ucraine.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/mondo/putin_telefona_stubb_missile_finlandia_cosa_e_successo-9974928.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/putin-blames-technical-malfunction-for-missile-entering-finland-stubb"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/finlandia-putin-stubb-missile-confine_6pnThdMX6LmexbrbAY4axY"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_43aac6b2-ea03-40ba-aac8-594510dd1c94.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_43aac6b2-ea03-40ba-aac8-594510dd1c94.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_daf576e1-294b-4c62-85cf-5c8f5892dfcb.html",
+   "https://www.straitstimes.com/world/europe/putin-blames-technical-malfunction-for-missile-entering-finland-stubb",
+   "https://www.adnkronos.com/internazionale/esteri/finlandia-putin-stubb-missile-confine_6pnThdMX6LmexbrbAY4axY",
+   "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.ilmessaggero.it/mondo/putin_telefona_stubb_missile_finlandia_cosa_e_successo-9974928.html"
+  ],
+  "firma": [
+   "finlan",
+   "malfun",
+   "missil",
+   "putin",
+   "ricono",
+   "sente",
+   "stubb",
+   "tecnic",
+   "telefo",
+   "violaz"
+  ],
+  "html": "🌍 GEOPOLITICA 🇫🇮🇷🇺\n\n<b>Il presidente finlandese Stubb telefona a Putin sulla violazione dello spazio aereo</b>\n\nIl presidente finlandese Alexander Stubb ha parlato al telefono con Vladimir Putin dopo che un missile da crociera russo ha attraversato lo spazio aereo della Finlandia. Putin ha riconosciuto che il missile era di fabbricazione russa e ha spiegato l'incidente con un malfunzionamento tecnico. Stubb ha chiesto a Mosca un resoconto completo e la collaborazione nelle indagini. Il presidente ucraino Zelensky ha avvertito che Mosca potrebbe lanciare un nuovo attacco massiccio contro le infrastrutture ucraine.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.ilmessaggero.it/mondo/putin_telefona_stubb_missile_finlandia_cosa_e_successo-9974928.html\">Il Messaggero</a> · <a href=\"https://www.straitstimes.com/world/europe/putin-blames-technical-malfunction-for-missile-entering-finland-stubb\">The Straits Times</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/finlandia-putin-stubb-missile-confine_6pnThdMX6LmexbrbAY4axY\">Adnkronos</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_43aac6b2-ea03-40ba-aac8-594510dd1c94.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 59.3,
+  "testate": 5
  }
 ]

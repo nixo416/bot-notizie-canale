@@ -8062,5 +8062,66 @@
   "correzioni": [],
   "punteggio": 46.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1798491389-204",
+  "message_id": 204,
+  "tipo": "normale",
+  "quando": "2026-12-28T21:56:29+01:00",
+  "titolo": "Il presidente russo Putin ammette l'incursione involontaria di un missile in Finlandia",
+  "riassunto": "Il presidente Vladimir Putin ha dichiarato, dopo una telefonata con il presidente finlandese Alexander Stubb, che un missile da crociera russo ha attraversato lo spazio aereo della Finlandia per un errore tecnico. Ha promesso un’indagine da parte di Mosca e ha assicurato che la Russia farà il possibile per evitare simili incidenti in futuro. La Finlandia ha informato l'Ucraina sull'accaduto, segnalando il primo abbattimento di un missile russo da parte di un Paese NATO europeo da quando è iniziata la guerra in Ucraina.",
+  "fonti": [
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261229/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident?utm_source=rss"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident"
+   ],
+   [
+    "DW",
+    "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+   ],
+   [
+    "Sky News World",
+    "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/europe/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident",
+   "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+   "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+   "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+   "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+   "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+   "https://www.koreatimes.co.kr/world/20261229/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident?utm_source=rss"
+  ],
+  "firma": [
+   "attrav",
+   "chiama",
+   "confer",
+   "finlan",
+   "incide",
+   "incurs",
+   "missil",
+   "putin",
+   "russo",
+   "ucrain"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇫🇮\n\n<b>Il presidente russo Putin ammette l'incursione involontaria di un missile in Finlandia</b>\n\nIl presidente Vladimir Putin ha dichiarato, dopo una telefonata con il presidente finlandese Alexander Stubb, che un missile da crociera russo ha attraversato lo spazio aereo della Finlandia per un errore tecnico. Ha promesso un’indagine da parte di Mosca e ha assicurato che la Russia farà il possibile per evitare simili incidenti in futuro. La Finlandia ha informato l'Ucraina sull'accaduto, segnalando il primo abbattimento di un missile russo da parte di un Paese NATO europeo da quando è iniziata la guerra in Ucraina.\n\n📰 <a href=\"https://www.koreatimes.co.kr/world/20261229/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident?utm_source=rss\">The Korea Times</a> · <a href=\"https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/\">Kyiv Independent</a> · <a href=\"https://www.straitstimes.com/world/europe/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident\">The Straits Times</a> · <a href=\"https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf\">DW</a> · <a href=\"https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188\">Sky News</a> · <a href=\"https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 69.4,
+  "testate": 7
  }
 ]

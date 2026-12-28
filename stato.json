@@ -371,75 +371,15 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 50,
+  "openai/gpt-oss-20b": 52,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 36,
+  "openai/gpt-oss-120b": 37,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 40,
+  "qwen/qwen3.8-27b": 43,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-28T17:15:53+01:00",
-   [
-    "americ",
-    "avana",
-    "celebr",
-    "cuba",
-    "cubani",
-    "diaspo",
-    "miami",
-    "sciope",
-    "statun",
-    "trump"
-   ]
-  ],
-  [
-   "2026-12-28T17:16:15+01:00",
-   [
-    "64",
-    "75",
-    "attacc",
-    "cuba",
-    "euro",
-    "gas",
-    "gira",
-    "petrol",
-    "rialzo",
-    "usa"
-   ]
-  ],
-  [
-   "2026-12-28T17:16:59+01:00",
-   [
-    "americ",
-    "bombar",
-    "caso",
-    "colpit",
-    "contro",
-    "cuba",
-    "dagli",
-    "dello",
-    "immagi",
-    "usa"
-   ]
-  ],
-  [
-   "2026-12-28T17:24:47+01:00",
-   [
-    "finlan",
-    "malfun",
-    "missil",
-    "putin",
-    "ricono",
-    "sente",
-    "stubb",
-    "tecnic",
-    "telefo",
-    "violaz"
-   ]
-  ],
   [
    "2026-12-28T19:34:21+01:00",
    [
@@ -544,25 +484,24 @@
     "siluri",
     "trump"
    ]
+  ],
+  [
+   "2026-12-28T21:56:28+01:00",
+   [
+    "attrav",
+    "chiama",
+    "confer",
+    "finlan",
+    "incide",
+    "incurs",
+    "missil",
+    "putin",
+    "russo",
+    "ucrain"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T21:34:10+01:00",
-   [
-    "attacc",
-    "avvert",
-    "azione",
-    "contro",
-    "cuba",
-    "legisl",
-    "milita",
-    "possib",
-    "statun",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-27T22:18:04+01:00",
    [
@@ -1104,6 +1043,22 @@
     "devast",
     "reagir",
     "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T21:54:24+01:00",
+   [
+    "attrav",
+    "chiama",
+    "confer",
+    "finlan",
+    "incide",
+    "incurs",
+    "missil",
+    "putin",
+    "russo",
+    "ucrain"
    ],
    "geopolitica"
   ]

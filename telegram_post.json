@@ -7648,5 +7648,55 @@
   "correzioni": [],
   "punteggio": 48.9,
   "testate": 4
+ },
+ {
+  "id": "tg-1798427209-195",
+  "message_id": 195,
+  "tipo": "normale",
+  "quando": "2026-12-28T04:06:49+01:00",
+  "titolo": "Il presidente ucraino Zelenskyy denuncia almeno 13 morti per gli attacchi russi",
+  "riassunto": "Domenica 27 dicembre, gli attacchi russi con droni e bombe guidate hanno provocato almeno tredici vittime civili in diverse zone dell'Ucraina, secondo il presidente Volodymyr Zelenskyy. Zelenskyy ha riferito che la Russia ha intensificato gli attacchi aerei nella scorsa settimana.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-almeno-13-i-morti-negli-attacchi-russi-1150000"
+   ],
+   [
+    "Tagesschau Ausland",
+    "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+   "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+   "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-almeno-13-i-morti-negli-attacchi-russi-1150000"
+  ],
+  "firma": [
+   "10",
+   "13",
+   "almeno",
+   "altra",
+   "attacc",
+   "morte",
+   "morti",
+   "russi",
+   "uccido",
+   "ucrain"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇷🇺\n\n<b>Il presidente ucraino Zelenskyy denuncia almeno 13 morti per gli attacchi russi</b>\n\nDomenica 27 dicembre, gli attacchi russi con droni e bombe guidate hanno provocato almeno tredici vittime civili in diverse zone dell'Ucraina, secondo il presidente Volodymyr Zelenskyy. Zelenskyy ha riferito che la Russia ha intensificato gli attacchi aerei nella scorsa settimana.\n\n📰 <a href=\"https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-almeno-13-i-morti-negli-attacchi-russi-1150000\">Sky TG24</a> · <a href=\"https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html\">Tagesschau</a> · <a href=\"https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/\">CBS News</a> · <a href=\"https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 64.4,
+  "testate": 4
  }
 ]

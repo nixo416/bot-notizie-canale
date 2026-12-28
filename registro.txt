@@ -1,4 +1,3 @@
-25/12 15:14 | giro | fonti 145/147 | in pausa | 18 s
 25/12 15:24 | giro | fonti 145/147 | in pausa | 16 s
 25/12 15:32 | giro | fonti 145/147 | candidate 24 (2 estere) | ok Russia riapre il ponte di Crimea per autovetture p | PUBBLICATA «Le autorità russe riaprono al traffico limitato il ponte di Crimea» | gpt-oss-120b=28 gpt-oss-20b=39 qwen3.8-27b=31 | 25 s
 25/12 15:34 | giro | fonti 145/147 | in pausa | 16 s
@@ -598,3 +597,4 @@
 28/12 22:34 | giro | fonti 136/147 | in pausa | 18 s
 28/12 22:42 | giro | fonti 145/147 | in pausa | 16 s
 28/12 22:44 | giro | fonti 145/147 | in pausa | 19 s
+28/12 22:54 | giro | fonti 136/147 | in pausa | 19 s

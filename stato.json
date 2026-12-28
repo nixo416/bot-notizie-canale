@@ -371,120 +371,15 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 52,
+  "openai/gpt-oss-20b": 55,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 37,
+  "openai/gpt-oss-120b": 40,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 43,
+  "qwen/qwen3.8-27b": 46,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-28T19:34:21+01:00",
-   [
-    "andare",
-    "cuba",
-    "dice",
-    "fino",
-    "fondo",
-    "leader",
-    "puo",
-    "stati",
-    "trump",
-    "uniti"
-   ]
-  ],
-  [
-   "2026-12-28T19:34:28+01:00",
-   [
-    "americ",
-    "capo",
-    "chiede",
-    "condan",
-    "cuba",
-    "escala",
-    "esorta",
-    "nazion",
-    "sciope",
-    "statun"
-   ]
-  ],
-  [
-   "2026-12-28T19:34:40+01:00",
-   [
-    "americ",
-    "cuba",
-    "finora",
-    "milita",
-    "quello",
-    "sapere",
-    "sappia",
-    "sciope",
-    "statun",
-    "sugli"
-   ]
-  ],
-  [
-   "2026-12-28T19:44:28+01:00",
-   [
-    "arsena",
-    "cubani",
-    "distru",
-    "droni",
-    "essere",
-    "hanno",
-    "minacc",
-    "missil",
-    "stati",
-    "uniti"
-   ]
-  ],
-  [
-   "2026-12-28T19:44:40+01:00",
-   [
-    "12",
-    "2026",
-    "28",
-    "33",
-    "costum",
-    "econom",
-    "medici",
-    "societ",
-    "sport",
-    "tg2"
-   ]
-  ],
-  [
-   "2026-12-28T19:44:52+01:00",
-   [
-    "13",
-    "60",
-    "arrest",
-    "banda",
-    "cinque",
-    "foggia",
-    "furti",
-    "gioiel",
-    "second",
-    "svalig"
-   ]
-  ],
-  [
-   "2026-12-28T19:45:09+01:00",
-   [
-    "costru",
-    "cuba",
-    "droni",
-    "minacc",
-    "missil",
-    "permet",
-    "poteva",
-    "segret",
-    "siluri",
-    "trump"
-   ]
-  ],
   [
    "2026-12-28T21:56:28+01:00",
    [
@@ -499,41 +394,54 @@
     "russo",
     "ucrain"
    ]
+  ],
+  [
+   "2026-12-28T23:58:34+01:00",
+   [
+    "all",
+    "attacc",
+    "condan",
+    "cuba",
+    "leader",
+    "milita",
+    "mondo",
+    "reagis",
+    "sciope",
+    "statun"
+   ]
+  ],
+  [
+   "2026-12-28T23:58:42+01:00",
+   [
+    "cuba",
+    "finora",
+    "milita",
+    "quello",
+    "sapere",
+    "sappia",
+    "sciope",
+    "stati",
+    "statun",
+    "sugli"
+   ]
+  ],
+  [
+   "2026-12-28T23:58:49+01:00",
+   [
+    "attacc",
+    "chiede",
+    "contro",
+    "cuba",
+    "democr",
+    "esorta",
+    "impeac",
+    "khanna",
+    "spingo",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T22:18:04+01:00",
-   [
-    "60enne",
-    "casa",
-    "donna",
-    "femmin",
-    "indaga",
-    "indagi",
-    "morta",
-    "sospet",
-    "torino",
-    "trovat"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-27T23:44:33+01:00",
-   [
-    "attacc",
-    "bianca",
-    "casa",
-    "chip",
-    "cina",
-    "export",
-    "inevit",
-    "rappor",
-    "strett",
-    "taiwan"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-28T00:34:16+01:00",
    [
@@ -1061,6 +969,22 @@
     "ucrain"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-28T23:58:42+01:00",
+   [
+    "attacc",
+    "chiede",
+    "contro",
+    "cuba",
+    "democr",
+    "esorta",
+    "impeac",
+    "khanna",
+    "spingo",
+    "trump"
+   ],
+   "politica"
   ]
  ]
 }

@@ -8123,5 +8123,51 @@
   "correzioni": [],
   "punteggio": 69.4,
   "testate": 7
+ },
+ {
+  "id": "tg-1798498730-205",
+  "message_id": 205,
+  "tipo": "normale",
+  "quando": "2026-12-28T23:58:50+01:00",
+  "titolo": "Il deputato Ro Khanna chiede l’impeachment di Trump al primo giorno di Congresso",
+  "riassunto": "Il rappresentante Ro Khanna ha dichiarato, in un post su X, che i democratici dovrebbero avviare la procedura di impeachment contro Donald Trump subito dopo la cerimonia di insediamento del 3 gennaio. L’intervento è stato fatto mentre il partito si prepara a riprendere il controllo della Camera.",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_8ac5e996-aed2-4e02-b372-2bb019d5dab3.html"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/impeach-trump-first-ro-khanna-urges-democrats-to-make-presidents-removal-top-priority-on-january-3-101798482085080.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_8ac5e996-aed2-4e02-b372-2bb019d5dab3.html",
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
+   "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
+   "https://www.hindustantimes.com/world-news/us-news/impeach-trump-first-ro-khanna-urges-democrats-to-make-presidents-removal-top-priority-on-january-3-101798482085080.html"
+  ],
+  "firma": [
+   "attacc",
+   "chiede",
+   "contro",
+   "cuba",
+   "democr",
+   "esorta",
+   "impeac",
+   "khanna",
+   "spingo",
+   "trump"
+  ],
+  "html": "🏛️ POLITICA 🇺🇸\n\n<b>Il deputato Ro Khanna chiede l’impeachment di Trump al primo giorno di Congresso</b>\n\nIl rappresentante Ro Khanna ha dichiarato, in un post su X, che i democratici dovrebbero avviare la procedura di impeachment contro Donald Trump subito dopo la cerimonia di insediamento del 3 gennaio. L’intervento è stato fatto mentre il partito si prepara a riprendere il controllo della Camera.\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_8ac5e996-aed2-4e02-b372-2bb019d5dab3.html\">ANSA</a> · <a href=\"https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/\">The Hill</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/impeach-trump-first-ro-khanna-urges-democrats-to-make-presidents-removal-top-priority-on-january-3-101798482085080.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 50.0,
+  "testate": 3
  }
 ]

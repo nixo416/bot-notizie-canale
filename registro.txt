@@ -1,4 +1,3 @@
-24/12 22:44 | giro | fonti 146/147 | in pausa | 17 s
 24/12 22:54 | giro | fonti 145/147 | candidate 37 (4 estere) | ok Donald Trump dice che deciderà nelle "settimane pr | PUBBLICATA «Il presidente Trump valuterà un eventuale intervento militare contro C» | gpt-oss-120b=19 gpt-oss-20b=29 qwen3.8-27b=13 | 26 s
 24/12 23:04 | giro | fonti 146/147 | in pausa | 17 s
 24/12 23:14 | giro | fonti 145/147 | in pausa | 16 s
@@ -598,3 +597,4 @@
 28/12 06:16 | giro | fonti 145/147 | candidate 21 (3 estere) | scartata La manovra approda al Senato, voto finale entro ma [italiano: Nella frase 1 c'è un refuso: 'Palazzo Madona' invece di 'Palazzo Madam] | ok Il blocco caraibico offre di mediare come tensioni | PUBBLICATA «Il blocco caribico CARICOM offre mediazione tra USA e Cuba» | gpt-oss-120b=10 gpt-oss-20b=12 qwen3.8-27b=11 | 162 s
 28/12 06:24 | giro | fonti 143/147 | in pausa | 23 s
 28/12 06:34 | giro | fonti 145/147 | in pausa | 17 s
+28/12 06:44 | giro | fonti 145/147 | in pausa | 15 s

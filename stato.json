@@ -250,25 +250,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-28"
+  "giorno": "2026-12-28",
+  "openai/gpt-oss-20b": 5,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 3,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 2,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-27T21:34:12+01:00",
-   [
-    "attacc",
-    "avvert",
-    "azione",
-    "contro",
-    "cuba",
-    "legisl",
-    "milita",
-    "possib",
-    "statun",
-    "trump"
-   ]
-  ],
   [
    "2026-12-27T23:47:38+01:00",
    [
@@ -283,89 +274,54 @@
     "strett",
     "taiwan"
    ]
+  ],
+  [
+   "2026-12-28T01:54:22+01:00",
+   [
+    "alessa",
+    "casa",
+    "falcia",
+    "monte",
+    "morto",
+    "mps",
+    "presid",
+    "roma",
+    "tolto",
+    "vita"
+   ]
+  ],
+  [
+   "2026-12-28T01:54:30+01:00",
+   [
+    "affron",
+    "antici",
+    "arrest",
+    "bangla",
+    "hasina",
+    "morte",
+    "ousted",
+    "piani",
+    "ritorn",
+    "sheikh"
+   ]
+  ],
+  [
+   "2026-12-28T01:54:52+01:00",
+   [
+    "altro",
+    "arriva",
+    "fido",
+    "guerra",
+    "nuovi",
+    "pace",
+    "putin",
+    "raid",
+    "trump",
+    "ucrain"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T00:34:21+01:00",
-   [
-    "23",
-    "alice",
-    "avvele",
-    "cucina",
-    "dicemb",
-    "figlia",
-    "maggio",
-    "morte",
-    "ricina",
-    "tg1"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-27T00:34:27+01:00",
-   [
-    "appell",
-    "aviv",
-    "benyam",
-    "contro",
-    "eisenk",
-    "govern",
-    "manife",
-    "netany",
-    "nuova",
-    "tel"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-27T00:34:37+01:00",
-   [
-    "bambin",
-    "coltel",
-    "donna",
-    "famigl",
-    "famili",
-    "florid",
-    "grave",
-    "strage",
-    "tre",
-    "uccisi"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-27T00:34:44+01:00",
-   [
-    "30",
-    "30enne",
-    "altri",
-    "anni",
-    "cercan",
-    "incide",
-    "laguna",
-    "muore",
-    "nautic",
-    "venezi"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-27T00:34:50+01:00",
-   [
-    "14",
-    "almeno",
-    "brasil",
-    "casa",
-    "fuoco",
-    "giorno",
-    "incend",
-    "natale",
-    "riposo",
-    "uccide"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-27T02:44:16+01:00",
    [
@@ -682,6 +638,54 @@
     "terrem"
    ],
    "altro"
+  ],
+  [
+   "2026-12-28T01:54:22+01:00",
+   [
+    "alessa",
+    "casa",
+    "falcia",
+    "monte",
+    "morto",
+    "mps",
+    "presid",
+    "roma",
+    "tolto",
+    "vita"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-28T01:54:28+01:00",
+   [
+    "affron",
+    "antici",
+    "arrest",
+    "bangla",
+    "hasina",
+    "morte",
+    "ousted",
+    "piani",
+    "ritorn",
+    "sheikh"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-28T01:54:42+01:00",
+   [
+    "altro",
+    "arriva",
+    "fido",
+    "guerra",
+    "nuovi",
+    "pace",
+    "putin",
+    "raid",
+    "trump",
+    "ucrain"
+   ],
+   "geopolitica"
   ]
  ]
 }

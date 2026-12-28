@@ -7597,5 +7597,56 @@
   "correzioni": [],
   "punteggio": 59.3,
   "testate": 4
+ },
+ {
+  "id": "tg-1798419293-194",
+  "message_id": 194,
+  "tipo": "normale",
+  "quando": "2026-12-28T01:54:53+01:00",
+  "titolo": "Il presidente russo Putin si fida di Trump e auspica la pace durante nuovi raid in Ucraina",
+  "riassunto": "Il presidente Vladimir Putin ha affermato di avere fiducia in Donald Trump e di volere una pace rapida in Ucraina. Nello stesso periodo le forze russe hanno effettuato nuovi attacchi con droni contro l'Ucraina, secondo il comando dell'aeronautica militare di Kiev. Putin ha inoltre espresso la speranza che la pace arrivi presto.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/2026/video/guerra-in-ucraina-putin-per-la-pace-mi-fido-di-trump-_120585812-02k.shtml"
+   ],
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/mondo/putin_trump_russia_ucraina_guerra-9973651.html"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-putin-trump-zelensky-ultime-news_5nheDpQMMIYYQhlH3Z0owC"
+   ]
+  ],
+  "links": [
+   "https://www.tgcom24.mediaset.it/2026/video/guerra-in-ucraina-putin-per-la-pace-mi-fido-di-trump-_120585812-02k.shtml",
+   "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-putin-mi-fido-di-trump-per-la-pace-1149977",
+   "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-putin-trump-zelensky-ultime-news_5nheDpQMMIYYQhlH3Z0owC",
+   "https://www.ilmessaggero.it/mondo/putin_trump_russia_ucraina_guerra-9973651.html",
+   "https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "altro",
+   "arriva",
+   "fido",
+   "guerra",
+   "nuovi",
+   "pace",
+   "putin",
+   "raid",
+   "trump",
+   "ucrain"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇺🇦\n\n<b>Il presidente russo Putin si fida di Trump e auspica la pace durante nuovi raid in Ucraina</b>\n\nIl presidente Vladimir Putin ha affermato di avere fiducia in Donald Trump e di volere una pace rapida in Ucraina. Nello stesso periodo le forze russe hanno effettuato nuovi attacchi con droni contro l'Ucraina, secondo il comando dell'aeronautica militare di Kiev. Putin ha inoltre espresso la speranza che la pace arrivi presto.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/27/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.tgcom24.mediaset.it/2026/video/guerra-in-ucraina-putin-per-la-pace-mi-fido-di-trump-_120585812-02k.shtml\">TGCom24</a> · <a href=\"https://www.ilmessaggero.it/mondo/putin_trump_russia_ucraina_guerra-9973651.html\">Il Messaggero</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-putin-trump-zelensky-ultime-news_5nheDpQMMIYYQhlH3Z0owC\">Adnkronos</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 48.9,
+  "testate": 4
  }
 ]

@@ -359,45 +359,15 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 37,
+  "openai/gpt-oss-20b": 41,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 28,
+  "openai/gpt-oss-120b": 31,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 32,
+  "qwen/qwen3.8-27b": 35,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-28T15:04:27+01:00",
-   [
-    "agli",
-    "all",
-    "attacc",
-    "cuba",
-    "leader",
-    "milita",
-    "mondo",
-    "reagis",
-    "sciope",
-    "statun"
-   ]
-  ],
-  [
-   "2026-12-28T15:04:33+01:00",
-   [
-    "aver",
-    "chiama",
-    "cina",
-    "claim",
-    "donald",
-    "errone",
-    "isola",
-    "parte",
-    "taiwan",
-    "trump"
-   ]
-  ],
   [
    "2026-12-28T17:15:53+01:00",
    [
@@ -457,41 +427,54 @@
     "telefo",
     "violaz"
    ]
+  ],
+  [
+   "2026-12-28T19:34:21+01:00",
+   [
+    "andare",
+    "cuba",
+    "dice",
+    "fino",
+    "fondo",
+    "leader",
+    "puo",
+    "stati",
+    "trump",
+    "uniti"
+   ]
+  ],
+  [
+   "2026-12-28T19:34:28+01:00",
+   [
+    "americ",
+    "capo",
+    "chiede",
+    "condan",
+    "cuba",
+    "escala",
+    "esorta",
+    "nazion",
+    "sciope",
+    "statun"
+   ]
+  ],
+  [
+   "2026-12-28T19:34:40+01:00",
+   [
+    "americ",
+    "cuba",
+    "finora",
+    "milita",
+    "quello",
+    "sapere",
+    "sappia",
+    "sciope",
+    "statun",
+    "sugli"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T19:28:51+01:00",
-   [
-    "10",
-    "12",
-    "attacc",
-    "crash",
-    "drone",
-    "incurs",
-    "riferi",
-    "russi",
-    "uccido",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-27T19:28:58+01:00",
-   [
-    "balist",
-    "colpis",
-    "colpit",
-    "fabbri",
-    "missil",
-    "nazion",
-    "russia",
-    "ucrain",
-    "volta",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-27T21:34:10+01:00",
    [
@@ -921,6 +904,54 @@
     "usa",
     "viola",
     "violaz"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T19:34:16+01:00",
+   [
+    "andare",
+    "cuba",
+    "dice",
+    "fino",
+    "fondo",
+    "leader",
+    "puo",
+    "stati",
+    "trump",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T19:34:22+01:00",
+   [
+    "americ",
+    "capo",
+    "chiede",
+    "condan",
+    "cuba",
+    "escala",
+    "esorta",
+    "nazion",
+    "sciope",
+    "statun"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T19:34:36+01:00",
+   [
+    "americ",
+    "cuba",
+    "finora",
+    "milita",
+    "quello",
+    "sapere",
+    "sappia",
+    "sciope",
+    "statun",
+    "sugli"
    ],
    "geopolitica"
   ]

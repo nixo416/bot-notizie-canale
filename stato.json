@@ -330,12 +330,24 @@
     "jihadi",
     "mozamb",
     "strage"
+   ],
+   [
+    "arrest",
+    "casa",
+    "donna",
+    "fermat",
+    "fermo",
+    "marito",
+    "milano",
+    "morta",
+    "omicid",
+    "trovat"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 23,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
@@ -833,6 +845,22 @@
     "jihadi",
     "mozamb",
     "strage"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-28T14:34:26+01:00",
+   [
+    "arrest",
+    "casa",
+    "donna",
+    "fermat",
+    "fermo",
+    "marito",
+    "milano",
+    "morta",
+    "omicid",
+    "trovat"
    ],
    "cronaca_locale"
   ]

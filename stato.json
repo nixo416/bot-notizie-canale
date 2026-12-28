@@ -318,12 +318,24 @@
     "precis",
     "trump",
     "usa"
+   ],
+   [
+    "34",
+    "almeno",
+    "attacc",
+    "chiesa",
+    "cristi",
+    "dai",
+    "decapi",
+    "jihadi",
+    "mozamb",
+    "strage"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 22,
+  "openai/gpt-oss-20b": 23,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
@@ -379,38 +391,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T10:00:35+01:00",
-   [
-    "allarm",
-    "alpi",
-    "bolzan",
-    "morto",
-    "muore",
-    "scialp",
-    "travol",
-    "ultimo",
-    "val",
-    "valang"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-27T13:54:11+01:00",
-   [
-    "23enne",
-    "accolt",
-    "condiz",
-    "cremon",
-    "giovan",
-    "gravis",
-    "lite",
-    "martig",
-    "piazza",
-    "stefan"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-27T15:24:34+01:00",
    [
@@ -839,6 +819,22 @@
     "usa"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-28T14:14:29+01:00",
+   [
+    "34",
+    "almeno",
+    "attacc",
+    "chiesa",
+    "cristi",
+    "dai",
+    "decapi",
+    "jihadi",
+    "mozamb",
+    "strage"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

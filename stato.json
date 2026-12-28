@@ -282,12 +282,24 @@
     "precis",
     "strutt",
     "trump"
+   ],
+   [
+    "11",
+    "almeno",
+    "crolla",
+    "disper",
+    "edific",
+    "german",
+    "leverk",
+    "palazz",
+    "paura",
+    "piani"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 18,
+  "openai/gpt-oss-20b": 19,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
@@ -771,6 +783,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-28T08:54:23+01:00",
+   [
+    "11",
+    "almeno",
+    "crolla",
+    "disper",
+    "edific",
+    "german",
+    "leverk",
+    "palazz",
+    "paura",
+    "piani"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

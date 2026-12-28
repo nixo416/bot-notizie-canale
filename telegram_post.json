@@ -8016,5 +8016,51 @@
   "correzioni": [],
   "punteggio": 59.3,
   "testate": 5
+ },
+ {
+  "id": "tg-1798483510-203",
+  "message_id": 203,
+  "tipo": "normale",
+  "quando": "2026-12-28T19:45:10+01:00",
+  "titolo": "Il presidente Trump denuncia a Cuba la costruzione segreta di droni, missili e siluri",
+  "riassunto": "Donald Trump ha affermato, in un'intervista, che l'isola cubana stava sviluppando in segreto un programma di armi comprendente droni aerei, missili e siluri. Ha definito questi sistemi una nuova minaccia letale per gli Stati Uniti, sostenendo che non poteva essere tollerata. Il presidente ha inoltre insinuato la possibilità di un'azione militare contro Cuba.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/vista-tv/video/2026-12-28/trump-cuba-costruiva-in-segreto-droni-missili-e-siluri-minaccia-che-non-potevamo-permettere-40704207/"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/2026/video/cuba-sale-la-pressione-di-trump-stanno-costruendo-droni-e-missili-non-sono-contento-_120595174-02k.shtml"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/in-vista/trump-cuba-costruiva-in-segreto-droni-missili-e-siluri-minaccia-che-non-potevamo-permettere-mt50691z"
+   ]
+  ],
+  "links": [
+   "https://www.tgcom24.mediaset.it/2026/video/cuba-sale-la-pressione-di-trump-stanno-costruendo-droni-e-missili-non-sono-contento-_120595174-02k.shtml",
+   "https://www.agi.it/vista-tv/video/2026-12-28/trump-cuba-costruiva-in-segreto-droni-missili-e-siluri-minaccia-che-non-potevamo-permettere-40701400/",
+   "https://www.quotidiano.net/video/in-vista/trump-cuba-costruiva-in-segreto-droni-missili-e-siluri-minaccia-che-non-potevamo-permettere-mt50691z",
+   "https://www.agi.it/vista-tv/video/2026-12-28/trump-cuba-costruiva-in-segreto-droni-missili-e-siluri-minaccia-che-non-potevamo-permettere-40704207/"
+  ],
+  "firma": [
+   "costru",
+   "cuba",
+   "droni",
+   "minacc",
+   "missil",
+   "permet",
+   "poteva",
+   "segret",
+   "siluri",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>Il presidente Trump denuncia a Cuba la costruzione segreta di droni, missili e siluri</b>\n\nDonald Trump ha affermato, in un'intervista, che l'isola cubana stava sviluppando in segreto un programma di armi comprendente droni aerei, missili e siluri. Ha definito questi sistemi una nuova minaccia letale per gli Stati Uniti, sostenendo che non poteva essere tollerata. Il presidente ha inoltre insinuato la possibilità di un'azione militare contro Cuba.\n\n📰 <a href=\"https://www.agi.it/vista-tv/video/2026-12-28/trump-cuba-costruiva-in-segreto-droni-missili-e-siluri-minaccia-che-non-potevamo-permettere-40704207/\">AGI</a> · <a href=\"https://www.tgcom24.mediaset.it/2026/video/cuba-sale-la-pressione-di-trump-stanno-costruendo-droni-e-missili-non-sono-contento-_120595174-02k.shtml\">TGCom24</a> · <a href=\"https://www.quotidiano.net/video/in-vista/trump-cuba-costruiva-in-segreto-droni-missili-e-siluri-minaccia-che-non-potevamo-permettere-mt50691z\">QN Quotidiano.net</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 46.0,
+  "testate": 3
  }
 ]

@@ -359,11 +359,11 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 41,
+  "openai/gpt-oss-20b": 48,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 31,
+  "openai/gpt-oss-120b": 35,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 35,
+  "qwen/qwen3.8-27b": 39,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -471,6 +471,66 @@
     "sciope",
     "statun",
     "sugli"
+   ]
+  ],
+  [
+   "2026-12-28T19:44:28+01:00",
+   [
+    "arsena",
+    "cubani",
+    "distru",
+    "droni",
+    "essere",
+    "hanno",
+    "minacc",
+    "missil",
+    "stati",
+    "uniti"
+   ]
+  ],
+  [
+   "2026-12-28T19:44:40+01:00",
+   [
+    "12",
+    "2026",
+    "28",
+    "33",
+    "costum",
+    "econom",
+    "medici",
+    "societ",
+    "sport",
+    "tg2"
+   ]
+  ],
+  [
+   "2026-12-28T19:44:52+01:00",
+   [
+    "13",
+    "60",
+    "arrest",
+    "banda",
+    "cinque",
+    "foggia",
+    "furti",
+    "gioiel",
+    "second",
+    "svalig"
+   ]
+  ],
+  [
+   "2026-12-28T19:45:09+01:00",
+   [
+    "costru",
+    "cuba",
+    "droni",
+    "minacc",
+    "missil",
+    "permet",
+    "poteva",
+    "segret",
+    "siluri",
+    "trump"
    ]
   ]
  ],
@@ -952,6 +1012,70 @@
     "sciope",
     "statun",
     "sugli"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T19:44:25+01:00",
+   [
+    "arsena",
+    "cubani",
+    "distru",
+    "droni",
+    "essere",
+    "hanno",
+    "minacc",
+    "missil",
+    "stati",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T19:44:39+01:00",
+   [
+    "12",
+    "2026",
+    "28",
+    "33",
+    "costum",
+    "econom",
+    "medici",
+    "societ",
+    "sport",
+    "tg2"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T19:44:52+01:00",
+   [
+    "13",
+    "60",
+    "arrest",
+    "banda",
+    "cinque",
+    "foggia",
+    "furti",
+    "gioiel",
+    "second",
+    "svalig"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-28T19:44:59+01:00",
+   [
+    "costru",
+    "cuba",
+    "droni",
+    "minacc",
+    "missil",
+    "permet",
+    "poteva",
+    "segret",
+    "siluri",
+    "trump"
    ],
    "geopolitica"
   ]

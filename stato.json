@@ -263,60 +263,15 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 12,
+  "openai/gpt-oss-20b": 14,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-28T04:04:20+01:00",
-   [
-    "58",
-    "alla",
-    "casa",
-    "conseg",
-    "donna",
-    "femmin",
-    "marito",
-    "polizi",
-    "torino",
-    "uccisa"
-   ]
-  ],
-  [
-   "2026-12-28T04:06:37+01:00",
-   [
-    "candid",
-    "dichia",
-    "elezio",
-    "movime",
-    "presid",
-    "radomi",
-    "saicic",
-    "serbia",
-    "studen",
-    "vittor"
-   ]
-  ],
-  [
-   "2026-12-28T04:06:48+01:00",
-   [
-    "10",
-    "13",
-    "almeno",
-    "altra",
-    "attacc",
-    "morte",
-    "morti",
-    "russi",
-    "uccido",
-    "ucrain"
-   ]
-  ],
   [
    "2026-12-28T06:15:29+01:00",
    [
@@ -346,25 +301,24 @@
     "tensio",
     "uniti"
    ]
+  ],
+  [
+   "2026-12-28T08:24:27+01:00",
+   [
+    "161",
+    "addebi",
+    "chip",
+    "illega",
+    "megasp",
+    "nvidia",
+    "presun",
+    "server",
+    "singap",
+    "trasfe"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T06:57:12+01:00",
-   [
-    "123",
-    "attacc",
-    "comand",
-    "dice",
-    "eserci",
-    "gruppo",
-    "hezbol",
-    "israel",
-    "uccide",
-    "ucciso"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-27T09:04:20+01:00",
    [
@@ -743,6 +697,22 @@
     "stati",
     "tensio",
     "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T08:24:18+01:00",
+   [
+    "161",
+    "addebi",
+    "chip",
+    "illega",
+    "megasp",
+    "nvidia",
+    "presun",
+    "server",
+    "singap",
+    "trasfe"
    ],
    "geopolitica"
   ]

@@ -7761,5 +7761,70 @@
   "correzioni": [],
   "punteggio": 63.1,
   "testate": 6
+ },
+ {
+  "id": "tg-1798442668-197",
+  "message_id": 197,
+  "tipo": "normale",
+  "quando": "2026-12-28T08:24:28+01:00",
+  "titolo": "La polizia di Singapore accusa cinque persone e sette aziende per chip Nvidia",
+  "riassunto": "Lunedì 28 dicembre la polizia di Singapore ha presentato accuse contro cinque individui e sette imprese, inclusa Megaspeed International, per aver trasferito illegalmente 576 server contenenti chip Nvidia. Le autorità hanno collegato i fatti a una presunta violazione dei controlli statunitensi sull’esportazione di tecnologie AI verso la Cina.",
+  "fonti": [
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28#ref=rss"
+   ],
+   [
+    "NPR News",
+    "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+   ],
+   [
+    "NBC News World",
+    "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
+   ]
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+   "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-alleged-transfer-of-161-8-million-nvidia-servers-101798432314583.html",
+   "https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml",
+   "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+   "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+   "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+   "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28#ref=rss",
+   "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
+   "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+   "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+   "https://www.aa.com.tr/en/asia-pacific/singapore-charges-megaspeed-over-alleged-illegal-transfer-of-nvidia-servers/4172922"
+  ],
+  "firma": [
+   "161",
+   "addebi",
+   "chip",
+   "illega",
+   "megasp",
+   "nvidia",
+   "presun",
+   "server",
+   "singap",
+   "trasfe"
+  ],
+  "html": "🌍 GEOPOLITICA\n\n<b>La polizia di Singapore accusa cinque persone e sette aziende per chip Nvidia</b>\n\nLunedì 28 dicembre la polizia di Singapore ha presentato accuse contro cinque individui e sette imprese, inclusa Megaspeed International, per aver trasferito illegalmente 576 server contenenti chip Nvidia. Le autorità hanno collegato i fatti a una presunta violazione dei controlli statunitensi sull’esportazione di tecnologie AI verso la Cina.\n\n📰 <a href=\"https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441\">Channel NewsAsia</a> · <a href=\"https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28#ref=rss\">Der Spiegel</a> · <a href=\"https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips\">NPR News</a> · <a href=\"https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693\">NBC News</a> · <a href=\"https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/\">CBS News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 69.4,
+  "testate": 6
  }
 ]

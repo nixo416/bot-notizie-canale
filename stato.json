@@ -347,58 +347,43 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 17,
+  "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 18,
+  "qwen/qwen3.8-27b": 20,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-28T06:15:29+01:00",
+   "2026-12-28T15:04:27+01:00",
    [
-    "2027",
-    "approd",
-    "atteso",
-    "fiduci",
-    "finale",
-    "manovr",
-    "marted",
-    "senato",
-    "testo",
-    "voto"
-   ]
-  ],
-  [
-   "2026-12-28T06:16:44+01:00",
-   [
-    "blocco",
-    "caraib",
-    "cresce",
+    "agli",
+    "all",
+    "attacc",
     "cuba",
-    "escala",
-    "mediar",
-    "offre",
-    "stati",
-    "tensio",
-    "uniti"
+    "leader",
+    "milita",
+    "mondo",
+    "reagis",
+    "sciope",
+    "statun"
    ]
   ],
   [
-   "2026-12-28T08:24:27+01:00",
+   "2026-12-28T15:04:33+01:00",
    [
-    "161",
-    "addebi",
-    "chip",
-    "illega",
-    "megasp",
-    "nvidia",
-    "presun",
-    "server",
-    "singap",
-    "trasfe"
+    "aver",
+    "chiama",
+    "cina",
+    "claim",
+    "donald",
+    "errone",
+    "isola",
+    "parte",
+    "taiwan",
+    "trump"
    ]
   ]
  ],
@@ -863,6 +848,38 @@
     "trovat"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-28T15:04:25+01:00",
+   [
+    "agli",
+    "all",
+    "attacc",
+    "cuba",
+    "leader",
+    "milita",
+    "mondo",
+    "reagis",
+    "sciope",
+    "statun"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T15:04:32+01:00",
+   [
+    "aver",
+    "chiama",
+    "cina",
+    "claim",
+    "donald",
+    "errone",
+    "isola",
+    "parte",
+    "taiwan",
+    "trump"
+   ],
+   "geopolitica"
   ]
  ]
 }

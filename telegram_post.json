@@ -7905,5 +7905,60 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 14
+ },
+ {
+  "id": "tg-1798466679-201",
+  "message_id": 201,
+  "tipo": "normale",
+  "quando": "2026-12-28T15:04:39+01:00",
+  "titolo": "Il presidente Trump definisce Taiwan parte della Cina in un post sui social",
+  "riassunto": "Donald Trump ha definito Taiwan \"China (Taiwan)\" in un post sui social, suscitando la risposta immediata di Taiwan che respinge l'affermazione. La dichiarazione è avvenuta mentre il presidente criticava un nuovo disegno di legge sui chip avanzati destinati alla Cina.",
+  "fonti": [
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss"
+   ],
+   [
+    "NBC News World",
+    "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+   ],
+   [
+    "New York Times World",
+    "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post",
+   "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+   "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+   "https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss",
+   "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+  ],
+  "firma": [
+   "aver",
+   "chiama",
+   "cina",
+   "claim",
+   "donald",
+   "errone",
+   "isola",
+   "parte",
+   "taiwan",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇹🇼\n\n<b>Il presidente Trump definisce Taiwan parte della Cina in un post sui social</b>\n\nDonald Trump ha definito Taiwan \"China (Taiwan)\" in un post sui social, suscitando la risposta immediata di Taiwan che respinge l'affermazione. La dichiarazione è avvenuta mentre il presidente criticava un nuovo disegno di legge sui chip avanzati destinati alla Cina.\n\n📰 <a href=\"https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss\">Der Spiegel</a> · <a href=\"https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707\">NBC News</a> · <a href=\"https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html\">New York Times</a> · <a href=\"https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 60.7,
+  "testate": 5
  }
 ]

@@ -294,16 +294,28 @@
     "palazz",
     "paura",
     "piani"
+   ],
+   [
+    "all",
+    "attacc",
+    "avana",
+    "cantie",
+    "cuba",
+    "distru",
+    "droni",
+    "milita",
+    "trump",
+    "usa"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 19,
+  "openai/gpt-oss-20b": 20,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 14,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 15,
+  "qwen/qwen3.8-27b": 16,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -355,22 +367,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T09:04:20+01:00",
-   [
-    "alle",
-    "dell",
-    "elezio",
-    "esplos",
-    "fabbri",
-    "mortal",
-    "ombra",
-    "presid",
-    "serbia",
-    "vota"
-   ],
-   "politica"
-  ],
   [
    "2026-12-27T10:00:35+01:00",
    [
@@ -799,6 +795,22 @@
     "piani"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-28T09:14:24+01:00",
+   [
+    "all",
+    "attacc",
+    "avana",
+    "cantie",
+    "cuba",
+    "distru",
+    "droni",
+    "milita",
+    "trump",
+    "usa"
+   ],
+   "geopolitica"
   ]
  ]
 }

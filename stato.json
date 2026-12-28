@@ -342,16 +342,28 @@
     "morta",
     "omicid",
     "trovat"
+   ],
+   [
+    "americ",
+    "attacc",
+    "cuba",
+    "diritt",
+    "guterr",
+    "intern",
+    "onu",
+    "usa",
+    "viola",
+    "violaz"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 35,
+  "openai/gpt-oss-20b": 37,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 27,
+  "openai/gpt-oss-120b": 28,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 31,
+  "qwen/qwen3.8-27b": 32,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -448,22 +460,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T17:27:40+01:00",
-   [
-    "campo",
-    "centro",
-    "fare",
-    "govern",
-    "minist",
-    "pregli",
-    "pronto",
-    "salute",
-    "schlei",
-    "serve"
-   ],
-   "politica"
-  ],
   [
    "2026-12-27T19:28:51+01:00",
    [
@@ -908,6 +904,22 @@
     "stubb",
     "tecnic",
     "telefo",
+    "violaz"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T18:24:31+01:00",
+   [
+    "americ",
+    "attacc",
+    "cuba",
+    "diritt",
+    "guterr",
+    "intern",
+    "onu",
+    "usa",
+    "viola",
     "violaz"
    ],
    "geopolitica"

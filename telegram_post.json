@@ -7826,5 +7826,84 @@
   "correzioni": [],
   "punteggio": 69.4,
   "testate": 6
+ },
+ {
+  "id": "tg-1798443872-198",
+  "message_id": 198,
+  "tipo": "breaking",
+  "quando": "2026-12-28T08:44:32+01:00",
+  "titolo": "Il presidente Trump annuncia attacco di precisione contro struttura militare e cantiere navale a L'Avana",
+  "riassunto": "Il presidente statunitense Donald Trump ha affermato, tramite il suo profilo Truth Social, che le forze armate USA hanno lanciato un colpo di precisione contro Cuba. L’attacco avrebbe colpito una struttura militare e il cantiere navale situati nel porto di L'Avana, distruggendo il programma cubano di droni e missili offensivi. Trump ha avvertito che, in caso di risposta da parte dell’isola, gli USA risponderanno con un’azione ancora più potente.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/estero/news/2026-12-28/cuba-trump-attacco-droni-missili-40685004/"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
+   ],
+   [
+    "Dawn",
+    "https://www.dawn.com/news/2054345/trump-says-us-military-launched-precision-strike-against-cuba"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261228/trump-says-us-military-launched-precision-strike-against-cuba?utm_source=rss"
+   ],
+   [
+    "The Guardian US",
+    "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+   ],
+   [
+    "France Info",
+    "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+   "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+   "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+   "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
+   "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
+   "https://www.straitstimes.com/world/united-states/strike-on-cuba-completely-successful-trump",
+   "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+   "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+   "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
+   "https://www.channelnewsasia.com/world/trump-us-military-strike-cuba-6739266",
+   "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-donald-trump-annonce-que-les-etats-unis-ont-mene-une-frappe-de-precision-dans-le-port-de-la-havane_6826037_3210.html",
+   "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
+   "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+   "https://www.ilsole24ore.com/art/trump-lanciato-attacco-precisione-contro-cuba-AJI08dyC",
+   "https://www.straitstimes.com/world/us-hit-military-targets-in-cuba-says-trump",
+   "https://it.euronews.com/2026/12/28/cuba-attacco-degli-stati-uniti-colpita-una-base-militare",
+   "https://kyivindependent.com/trump-says-us-has-attacked-cuba-threatens-further-strikes/",
+   "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+   "https://www.agi.it/estero/news/2026-12-28/cuba-trump-attacco-droni-missili-40685004/",
+   "https://www.tgcom24.mediaset.it/mondo/foto/gli-stati-uniti-lanciano-un-attacco-contro-cuba_120599823-202602k.shtml",
+   "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+   "https://www.dawn.com/news/2054345/trump-says-us-military-launched-precision-strike-against-cuba",
+   "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+   "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.koreatimes.co.kr/world/20261228/trump-says-us-military-launched-precision-strike-against-cuba?utm_source=rss"
+  ],
+  "firma": [
+   "contro",
+   "cuba",
+   "dice",
+   "hanno",
+   "lancia",
+   "precis",
+   "sciope",
+   "stati",
+   "trump",
+   "uniti"
+  ],
+  "html": "🔥 ULTIM'ORA · 🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>Il presidente Trump annuncia attacco di precisione contro struttura militare e cantiere navale a L'Avana</b>\n\nIl presidente statunitense Donald Trump ha affermato, tramite il suo profilo Truth Social, che le forze armate USA hanno lanciato un colpo di precisione contro Cuba. L’attacco avrebbe colpito una struttura militare e il cantiere navale situati nel porto di L'Avana, distruggendo il programma cubano di droni e missili offensivi. Trump ha avvertito che, in caso di risposta da parte dell’isola, gli USA risponderanno con un’azione ancora più potente.\n\n📰 <a href=\"https://www.agi.it/estero/news/2026-12-28/cuba-trump-attacco-droni-missili-40685004/\">AGI</a> · <a href=\"https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump\">South China Morning Post</a> · <a href=\"https://www.dawn.com/news/2054345/trump-says-us-military-launched-precision-strike-against-cuba\">Dawn</a> · <a href=\"https://www.koreatimes.co.kr/world/20261228/trump-says-us-military-launched-precision-strike-against-cuba?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates\">The Guardian US</a> · <a href=\"https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]\">France Info</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 14
  }
 ]

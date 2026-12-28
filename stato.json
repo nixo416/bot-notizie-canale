@@ -258,16 +258,40 @@
     "roma",
     "tolto",
     "vita"
+   ],
+   [
+    "contro",
+    "cuba",
+    "dice",
+    "hanno",
+    "lancia",
+    "precis",
+    "sciope",
+    "stati",
+    "trump",
+    "uniti"
+   ],
+   [
+    "annunc",
+    "attacc",
+    "avana",
+    "cuba",
+    "distru",
+    "lancia",
+    "milita",
+    "precis",
+    "strutt",
+    "trump"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -713,6 +737,38 @@
     "server",
     "singap",
     "trasfe"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T08:44:24+01:00",
+   [
+    "contro",
+    "cuba",
+    "dice",
+    "hanno",
+    "lancia",
+    "precis",
+    "sciope",
+    "stati",
+    "trump",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T08:44:38+01:00",
+   [
+    "annunc",
+    "attacc",
+    "avana",
+    "cuba",
+    "distru",
+    "lancia",
+    "milita",
+    "precis",
+    "strutt",
+    "trump"
    ],
    "geopolitica"
   ]

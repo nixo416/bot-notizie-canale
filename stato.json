@@ -347,11 +347,11 @@
  },
  "quota": {
   "giorno": "2026-12-28",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 33,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 19,
+  "openai/gpt-oss-120b": 25,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 20,
+  "qwen/qwen3.8-27b": 30,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -385,102 +385,54 @@
     "taiwan",
     "trump"
    ]
+  ],
+  [
+   "2026-12-28T17:15:53+01:00",
+   [
+    "americ",
+    "avana",
+    "celebr",
+    "cuba",
+    "cubani",
+    "diaspo",
+    "miami",
+    "sciope",
+    "statun",
+    "trump"
+   ]
+  ],
+  [
+   "2026-12-28T17:16:15+01:00",
+   [
+    "64",
+    "75",
+    "attacc",
+    "cuba",
+    "euro",
+    "gas",
+    "gira",
+    "petrol",
+    "rialzo",
+    "usa"
+   ]
+  ],
+  [
+   "2026-12-28T17:16:59+01:00",
+   [
+    "americ",
+    "bombar",
+    "caso",
+    "colpit",
+    "contro",
+    "cuba",
+    "dagli",
+    "dello",
+    "immagi",
+    "usa"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-27T15:24:34+01:00",
-   [
-    "blacko",
-    "fido",
-    "morti",
-    "nuovi",
-    "pace",
-    "putin",
-    "raid",
-    "russi",
-    "spero",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-27T15:24:40+01:00",
-   [
-    "2026",
-    "candid",
-    "dimiss",
-    "elegge",
-    "elezio",
-    "nuovo",
-    "orari",
-    "presid",
-    "serbia",
-    "vucic"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-27T15:24:56+01:00",
-   [
-    "19enne",
-    "21enne",
-    "accolt",
-    "alla",
-    "fermat",
-    "palest",
-    "roma",
-    "stazio",
-    "studen",
-    "termin"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-27T15:25:03+01:00",
-   [
-    "2026",
-    "27",
-    "almana",
-    "buone",
-    "dicemb",
-    "edicol",
-    "storia"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-27T15:26:17+01:00",
-   [
-    "29",
-    "760",
-    "anni",
-    "fronte",
-    "guerra",
-    "morto",
-    "ostaco",
-    "solian",
-    "ucrain",
-    "viktor"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-27T15:26:24+01:00",
-   [
-    "12",
-    "2026",
-    "32",
-    "afflue",
-    "alle",
-    "candid",
-    "crollo",
-    "elezio",
-    "presid",
-    "serbia"
-   ],
-   "politica"
-  ],
   [
    "2026-12-27T17:27:40+01:00",
    [
@@ -878,6 +830,54 @@
     "parte",
     "taiwan",
     "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-28T17:14:43+01:00",
+   [
+    "americ",
+    "avana",
+    "celebr",
+    "cuba",
+    "cubani",
+    "diaspo",
+    "miami",
+    "sciope",
+    "statun",
+    "trump"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-28T17:16:00+01:00",
+   [
+    "64",
+    "75",
+    "attacc",
+    "cuba",
+    "euro",
+    "gas",
+    "gira",
+    "petrol",
+    "rialzo",
+    "usa"
+   ],
+   "economia"
+  ],
+  [
+   "2026-12-28T17:16:22+01:00",
+   [
+    "americ",
+    "bombar",
+    "caso",
+    "colpit",
+    "contro",
+    "cuba",
+    "dagli",
+    "dello",
+    "immagi",
+    "usa"
    ],
    "geopolitica"
   ]

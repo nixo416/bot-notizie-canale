@@ -305,11 +305,25 @@
     "reagir",
     "trump"
    ]
+  ],
+  "2026-12-29-breaking": [
+   [
+    "bella",
+    "corso",
+    "ferito",
+    "grave",
+    "monaca",
+    "morto",
+    "roma",
+    "sparat",
+    "spari",
+    "tor"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 16,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
@@ -395,86 +409,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-28T08:44:24+01:00",
-   [
-    "contro",
-    "cuba",
-    "dice",
-    "hanno",
-    "lancia",
-    "precis",
-    "sciope",
-    "stati",
-    "trump",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T08:44:38+01:00",
-   [
-    "annunc",
-    "attacc",
-    "avana",
-    "cuba",
-    "distru",
-    "lancia",
-    "milita",
-    "precis",
-    "strutt",
-    "trump"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T08:54:23+01:00",
-   [
-    "11",
-    "almeno",
-    "crolla",
-    "disper",
-    "edific",
-    "german",
-    "leverk",
-    "palazz",
-    "paura",
-    "piani"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-28T09:14:24+01:00",
-   [
-    "all",
-    "attacc",
-    "avana",
-    "cantie",
-    "cuba",
-    "distru",
-    "droni",
-    "milita",
-    "trump",
-    "usa"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T09:54:19+01:00",
-   [
-    "attacc",
-    "avana",
-    "contro",
-    "cuba",
-    "droni",
-    "elimin",
-    "missil",
-    "precis",
-    "trump",
-    "usa"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-28T14:14:29+01:00",
    [
@@ -904,6 +838,22 @@
     "ucrain"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-29T10:14:19+01:00",
+   [
+    "bella",
+    "corso",
+    "ferito",
+    "grave",
+    "monaca",
+    "morto",
+    "roma",
+    "sparat",
+    "spari",
+    "tor"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

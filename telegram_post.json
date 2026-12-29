@@ -8259,5 +8259,70 @@
   "correzioni": [],
   "punteggio": 38.7,
   "testate": 3
+ },
+ {
+  "id": "tg-1798522460-208",
+  "message_id": 208,
+  "tipo": "normale",
+  "quando": "2026-12-29T06:34:20+01:00",
+  "titolo": "Il ministero della Salute di Gaza annuncia 75.000 morti nella guerra",
+  "riassunto": "Lunedì 28 dicembre il ministero della Salute di Gaza ha dichiarato che 75.000 palestinesi sono morti dal 7 ottobre 2023, data dell’attacco di Hamas che ha scatenato il conflitto con Israele. Il dato è stato confermato da più fonti internazionali e ritenuto attendibile dalle Nazioni Unite.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/node/3379628"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/mena/2026/12/29/gazans-fear-new-bloodshed-as-israel-increases-pressure-on-hamas/"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/29/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261229/gaza-war-death-toll-reaches-75000-health-ministry?utm_source=rss"
+   ],
+   [
+    "France 24 FR",
+    "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks/"
+   ]
+  ],
+  "links": [
+   "https://www.rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks/",
+   "https://www.france24.com/fr/info-en-continu/20261228-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+   "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+   "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+   "https://www.hindustantimes.com/world-news/gaza-war-death-toll-reaches-75-000-health-ministry-101798509516703.html",
+   "https://g1.globo.com/mundo/noticia/2026/12/29/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml",
+   "https://www.scmp.com/node/3379628",
+   "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+   "https://www.thenationalnews.com/news/mena/2026/12/29/gazans-fear-new-bloodshed-as-israel-increases-pressure-on-hamas/",
+   "https://www.koreatimes.co.kr/world/20261229/gaza-war-death-toll-reaches-75000-health-ministry?utm_source=rss"
+  ],
+  "firma": [
+   "000",
+   "75",
+   "dice",
+   "gaza",
+   "guerra",
+   "minist",
+   "morte",
+   "pedagg",
+   "raggiu",
+   "salute"
+  ],
+  "html": "🌍 GEOPOLITICA 🇵🇸🇮🇱\n\n<b>Il ministero della Salute di Gaza annuncia 75.000 morti nella guerra</b>\n\nLunedì 28 dicembre il ministero della Salute di Gaza ha dichiarato che 75.000 palestinesi sono morti dal 7 ottobre 2023, data dell’attacco di Hamas che ha scatenato il conflitto con Israele. Il dato è stato confermato da più fonti internazionali e ritenuto attendibile dalle Nazioni Unite.\n\n📰 <a href=\"https://www.scmp.com/node/3379628\">South China Morning Post</a> · <a href=\"https://www.thenationalnews.com/news/mena/2026/12/29/gazans-fear-new-bloodshed-as-israel-increases-pressure-on-hamas/\">The National</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/29/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.koreatimes.co.kr/world/20261229/gaza-war-death-toll-reaches-75000-health-ministry?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9\">France 24 FR</a> · <a href=\"https://www.rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks/\">RTÉ News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 81.7,
+  "testate": 5
  }
 ]

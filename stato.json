@@ -309,11 +309,11 @@
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 6,
+  "qwen/qwen3.8-27b": 7,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -389,6 +389,21 @@
     "specia",
     "sport",
     "tg1"
+   ]
+  ],
+  [
+   "2026-12-29T06:34:15+01:00",
+   [
+    "000",
+    "75",
+    "dice",
+    "gaza",
+    "guerra",
+    "minist",
+    "morte",
+    "pedagg",
+    "raggiu",
+    "salute"
    ]
   ]
  ],
@@ -884,6 +899,22 @@
     "specia",
     "sport",
     "tg1"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-29T06:34:13+01:00",
+   [
+    "000",
+    "75",
+    "dice",
+    "gaza",
+    "guerra",
+    "minist",
+    "morte",
+    "pedagg",
+    "raggiu",
+    "salute"
    ],
    "geopolitica"
   ]

@@ -8696,5 +8696,50 @@
   "correzioni": [],
   "punteggio": 52.2,
   "testate": 3
+ },
+ {
+  "id": "tg-1798580072-216",
+  "message_id": 216,
+  "tipo": "normale",
+  "quando": "2026-12-29T22:34:32+01:00",
+  "titolo": "Il governo sudcoreano chiude le adozioni internazionali nel 2026",
+  "riassunto": "La Corea del Sud non effettuerà alcuna adozione all’estero nel 2026, la prima volta in sette decenni. Il governo ha assunto il controllo del sistema di adozione, e da allora non sono state autorizzate adozioni non familiari. In passato il programma aveva inviato migliaia di bambini all’estero, ma era stato segnato da frodi e abusi.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/esteri/seoul-mette-fine-alla-diaspora-dei-200mila-bambini-fantasma-in-sud-corea-zero-adozioni-internazionale-nel-2026-vnd3ocfp"
+   ],
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms"
+   ],
+   [
+    "ABC News International",
+    "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043"
+   ]
+  ],
+  "links": [
+   "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms",
+   "https://www.quotidiano.net/esteri/seoul-mette-fine-alla-diaspora-dei-200mila-bambini-fantasma-in-sud-corea-zero-adozioni-internazionale-nel-2026-vnd3ocfp"
+  ],
+  "firma": [
+   "200mil",
+   "2026",
+   "adozio",
+   "alla",
+   "bambin",
+   "contro",
+   "corea",
+   "strani",
+   "sud",
+   "zero"
+  ],
+  "html": "🏛️ POLITICA 🇰🇷\n\n<b>Il governo sudcoreano chiude le adozioni internazionali nel 2026</b>\n\nLa Corea del Sud non effettuerà alcuna adozione all’estero nel 2026, la prima volta in sette decenni. Il governo ha assunto il controllo del sistema di adozione, e da allora non sono state autorizzate adozioni non familiari. In passato il programma aveva inviato migliaia di bambini all’estero, ma era stato segnato da frodi e abusi.\n\n📰 <a href=\"https://www.quotidiano.net/esteri/seoul-mette-fine-alla-diaspora-dei-200mila-bambini-fantasma-in-sud-corea-zero-adozioni-internazionale-nel-2026-vnd3ocfp\">QN Quotidiano.net</a> · <a href=\"https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-records-zero-foreign-adoptions-in-2026-as-government-takes-control-of-system/articleshow/137145017.cms\">Times of India</a> · <a href=\"https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043\">ABC News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 47.4,
+  "testate": 3
  }
 ]

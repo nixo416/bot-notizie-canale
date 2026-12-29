@@ -347,30 +347,15 @@
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 29,
+  "openai/gpt-oss-20b": 31,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 22,
+  "openai/gpt-oss-120b": 24,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 18,
+  "qwen/qwen3.8-27b": 19,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-29T17:54:36+01:00",
-   [
-    "accett",
-    "conser",
-    "feijoo",
-    "felipe",
-    "formar",
-    "govern",
-    "incari",
-    "leader",
-    "nuovo",
-    "spagna"
-   ]
-  ],
   [
    "2026-12-29T20:24:31+01:00",
    [
@@ -400,41 +385,39 @@
     "solida",
     "sull"
    ]
+  ],
+  [
+   "2026-12-29T22:34:18+01:00",
+   [
+    "bologn",
+    "carbon",
+    "casa",
+    "corpo",
+    "giovan",
+    "ipotes",
+    "morta",
+    "omicid",
+    "ragazz",
+    "trovat"
+   ]
+  ],
+  [
+   "2026-12-29T22:34:31+01:00",
+   [
+    "200mil",
+    "2026",
+    "adozio",
+    "alla",
+    "bambin",
+    "contro",
+    "corea",
+    "strani",
+    "sud",
+    "zero"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-28T20:34:18+01:00",
-   [
-    "attacc",
-    "chiama",
-    "cina",
-    "colpit",
-    "contro",
-    "cresce",
-    "cuba",
-    "devast",
-    "reagir",
-    "trump"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T21:54:24+01:00",
-   [
-    "attrav",
-    "chiama",
-    "confer",
-    "finlan",
-    "incide",
-    "incurs",
-    "missil",
-    "putin",
-    "russo",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-28T23:58:42+01:00",
    [
@@ -704,6 +687,22 @@
     "sull"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-29T22:34:19+01:00",
+   [
+    "200mil",
+    "2026",
+    "adozio",
+    "alla",
+    "bambin",
+    "contro",
+    "corea",
+    "strani",
+    "sud",
+    "zero"
+   ],
+   "politica"
   ]
  ]
 }

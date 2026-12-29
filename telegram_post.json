@@ -8169,5 +8169,50 @@
   "correzioni": [],
   "punteggio": 50.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1798506879-206",
+  "message_id": 206,
+  "tipo": "normale",
+  "quando": "2026-12-29T02:14:39+01:00",
+  "titolo": "Il presidente dei senatori del PD presenta 18 emendamenti contro la manovra di Meloni",
+  "riassunto": "Il presidente dei senatori del Partito Democratico, Francesco Boccia, ha illustrato 18 emendamenti unitari nella Sala Caduti. Gli emendamenti mirano a contrastare la manovra finanziaria del governo Meloni, definita dalle opposizioni \"la manovra della resa\". Tra le proposte vi è la rimozione del condono fiscale. Le opposizioni hanno dichiarato di non accordare alcuna fiducia alla manovra.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/vista-tv/video/2026-12-28/boccia-pd-alla-manovra-della-resa-di-meloni-opponiamo-18-emendamenti-unitari-via-il-condono-40698006/"
+   ],
+   [
+    "Il Manifesto",
+    "https://ilmanifesto.it/le-opposizioni-unite-per-18-emendamenti-nessuna-fiducia-sulla-manovra"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/in-vista/boccia-pd-alla-manovra-della-resa-di-meloni-opponiamo-18-emendamenti-unitari-via-il-condono-wat0dq88"
+   ]
+  ],
+  "links": [
+   "https://www.agi.it/vista-tv/video/2026-12-28/boccia-pd-alla-manovra-della-resa-di-meloni-opponiamo-18-emendamenti-unitari-via-il-condono-40698006/",
+   "https://www.quotidiano.net/video/in-vista/boccia-pd-alla-manovra-della-resa-di-meloni-opponiamo-18-emendamenti-unitari-via-il-condono-wat0dq88",
+   "https://ilmanifesto.it/le-opposizioni-unite-per-18-emendamenti-nessuna-fiducia-sulla-manovra"
+  ],
+  "firma": [
+   "18",
+   "alla",
+   "boccia",
+   "condon",
+   "emenda",
+   "manovr",
+   "meloni",
+   "opponi",
+   "resa",
+   "unitar"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>Il presidente dei senatori del PD presenta 18 emendamenti contro la manovra di Meloni</b>\n\nIl presidente dei senatori del Partito Democratico, Francesco Boccia, ha illustrato 18 emendamenti unitari nella Sala Caduti. Gli emendamenti mirano a contrastare la manovra finanziaria del governo Meloni, definita dalle opposizioni \"la manovra della resa\". Tra le proposte vi è la rimozione del condono fiscale. Le opposizioni hanno dichiarato di non accordare alcuna fiducia alla manovra.\n\n📰 <a href=\"https://www.agi.it/vista-tv/video/2026-12-28/boccia-pd-alla-manovra-della-resa-di-meloni-opponiamo-18-emendamenti-unitari-via-il-condono-40698006/\">AGI</a> · <a href=\"https://ilmanifesto.it/le-opposizioni-unite-per-18-emendamenti-nessuna-fiducia-sulla-manovra\">Il Manifesto</a> · <a href=\"https://www.quotidiano.net/video/in-vista/boccia-pd-alla-manovra-della-resa-di-meloni-opponiamo-18-emendamenti-unitari-via-il-condono-wat0dq88\">QN Quotidiano.net</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.3,
+  "testate": 3
  }
 ]

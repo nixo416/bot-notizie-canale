@@ -308,25 +308,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-29"
+  "giorno": "2026-12-29",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-28T21:56:28+01:00",
-   [
-    "attrav",
-    "chiama",
-    "confer",
-    "finlan",
-    "incide",
-    "incurs",
-    "missil",
-    "putin",
-    "russo",
-    "ucrain"
-   ]
-  ],
   [
    "2026-12-28T23:58:34+01:00",
    [
@@ -371,73 +362,24 @@
     "spingo",
     "trump"
    ]
+  ],
+  [
+   "2026-12-29T02:14:33+01:00",
+   [
+    "18",
+    "alla",
+    "boccia",
+    "condon",
+    "emenda",
+    "manovr",
+    "meloni",
+    "opponi",
+    "resa",
+    "unitar"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-28T00:34:16+01:00",
-   [
-    "acque",
-    "creta",
-    "dell",
-    "forte",
-    "grecia",
-    "isola",
-    "largo",
-    "magnit",
-    "scossa",
-    "terrem"
-   ],
-   "altro"
-  ],
-  [
-   "2026-12-28T01:54:22+01:00",
-   [
-    "alessa",
-    "casa",
-    "falcia",
-    "monte",
-    "morto",
-    "mps",
-    "presid",
-    "roma",
-    "tolto",
-    "vita"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-28T01:54:28+01:00",
-   [
-    "affron",
-    "antici",
-    "arrest",
-    "bangla",
-    "hasina",
-    "morte",
-    "ousted",
-    "piani",
-    "ritorn",
-    "sheikh"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-28T01:54:42+01:00",
-   [
-    "altro",
-    "arriva",
-    "fido",
-    "guerra",
-    "nuovi",
-    "pace",
-    "putin",
-    "raid",
-    "trump",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-28T04:04:20+01:00",
    [
@@ -915,6 +857,22 @@
     "khanna",
     "spingo",
     "trump"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-29T02:14:32+01:00",
+   [
+    "18",
+    "alla",
+    "boccia",
+    "condon",
+    "emenda",
+    "manovr",
+    "meloni",
+    "opponi",
+    "resa",
+    "unitar"
    ],
    "politica"
   ]

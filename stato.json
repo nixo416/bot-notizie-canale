@@ -225,45 +225,15 @@
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 31,
+  "openai/gpt-oss-20b": 33,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 24,
+  "openai/gpt-oss-120b": 25,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 19,
+  "qwen/qwen3.8-27b": 20,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-29T20:24:31+01:00",
-   [
-    "atacar",
-    "attacc",
-    "cuba",
-    "decide",
-    "destin",
-    "doctri",
-    "dottri",
-    "mckinl",
-    "monroe",
-    "trump"
-   ]
-  ],
-  [
-   "2026-12-29T20:24:41+01:00",
-   [
-    "aerei",
-    "americ",
-    "attacc",
-    "avana",
-    "cuba",
-    "esprim",
-    "putin",
-    "sciope",
-    "solida",
-    "sull"
-   ]
-  ],
   [
    "2026-12-29T22:34:18+01:00",
    [
@@ -293,25 +263,24 @@
     "sud",
     "zero"
    ]
+  ],
+  [
+   "2026-12-30T00:44:34+01:00",
+   [
+    "altro",
+    "attacc",
+    "avvert",
+    "massic",
+    "missil",
+    "pianif",
+    "prepar",
+    "russia",
+    "tregua",
+    "zelens"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-28T23:58:42+01:00",
-   [
-    "attacc",
-    "chiede",
-    "contro",
-    "cuba",
-    "democr",
-    "esorta",
-    "impeac",
-    "khanna",
-    "spingo",
-    "trump"
-   ],
-   "politica"
-  ],
   [
    "2026-12-29T02:14:32+01:00",
    [
@@ -581,6 +550,22 @@
     "zero"
    ],
    "politica"
+  ],
+  [
+   "2026-12-30T00:44:29+01:00",
+   [
+    "altro",
+    "attacc",
+    "avvert",
+    "massic",
+    "missil",
+    "pianif",
+    "prepar",
+    "russia",
+    "tregua",
+    "zelens"
+   ],
+   "geopolitica"
   ]
  ]
 }

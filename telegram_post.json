@@ -8741,5 +8741,51 @@
   "correzioni": [],
   "punteggio": 47.4,
   "testate": 3
+ },
+ {
+  "id": "tg-1798587877-217",
+  "message_id": 217,
+  "tipo": "normale",
+  "quando": "2026-12-30T00:44:37+01:00",
+  "titolo": "Zelensky avverte di un attacco missilistico russo prima della tregua di Capodanno",
+  "riassunto": "Il presidente ucraino Zelensky ha dichiarato che la Russia ha preparato circa 70 missili per un attacco massiccio prima della tregua di Capodanno. La tregua, mediata dagli Stati Uniti, dovrebbe coprire le festività di Natale, Capodanno e Natale ortodosso.",
+  "fonti": [
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-allarme-zelensky_5aeSZ6Rgfk5l5uVC5SYD18"
+   ],
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/29/zelensky-la-russia-prepara-un-massiccio-attacco-missilistico-prima-della-tregua"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+   "https://it.euronews.com/2026/12/29/zelensky-la-russia-prepara-un-massiccio-attacco-missilistico-prima-della-tregua",
+   "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-allarme-zelensky_5aeSZ6Rgfk5l5uVC5SYD18",
+   "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+  ],
+  "firma": [
+   "altro",
+   "attacc",
+   "avvert",
+   "massic",
+   "missil",
+   "pianif",
+   "prepar",
+   "russia",
+   "tregua",
+   "zelens"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇷🇺\n\n<b>Zelensky avverte di un attacco missilistico russo prima della tregua di Capodanno</b>\n\nIl presidente ucraino Zelensky ha dichiarato che la Russia ha preparato circa 70 missili per un attacco massiccio prima della tregua di Capodanno. La tregua, mediata dagli Stati Uniti, dovrebbe coprire le festività di Natale, Capodanno e Natale ortodosso.\n\n📰 <a href=\"https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-allarme-zelensky_5aeSZ6Rgfk5l5uVC5SYD18\">Adnkronos</a> · <a href=\"https://it.euronews.com/2026/12/29/zelensky-la-russia-prepara-un-massiccio-attacco-missilistico-prima-della-tregua\">Euronews</a> · <a href=\"https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 56.3,
+  "testate": 3
  }
 ]

@@ -323,88 +323,28 @@
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 16,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-29T06:26:03+01:00",
+   "2026-12-29T13:05:51+01:00",
    [
     "attacc",
-    "avvert",
     "cuba",
-    "donald",
-    "finiti",
-    "hanno",
-    "leader",
-    "stati",
-    "trump",
-    "uniti"
-   ]
-  ],
-  [
-   "2026-12-29T06:26:22+01:00",
-   [
-    "attacc",
-    "consig",
-    "cuba",
-    "emerge",
-    "nazion",
-    "riunio",
-    "sciope",
-    "sicure",
-    "statun",
-    "unite"
-   ]
-  ],
-  [
-   "2026-12-29T06:26:31+01:00",
-   [
-    "12",
-    "2026",
-    "28",
-    "cbs",
-    "econom",
-    "evenin",
-    "post",
-    "specia",
-    "sport",
-    "tg1"
-   ]
-  ],
-  [
-   "2026-12-29T06:34:15+01:00",
-   [
-    "000",
-    "75",
     "dice",
-    "gaza",
-    "guerra",
-    "minist",
-    "morte",
-    "pedagg",
-    "raggiu",
-    "salute"
-   ]
-  ],
-  [
-   "2026-12-29T08:45:34+01:00",
-   [
-    "700",
-    "alla",
-    "annunc",
-    "dicemb",
-    "fine",
-    "prigio",
-    "russia",
-    "scambi",
-    "settim",
-    "ucrain"
+    "miliba",
+    "puo",
+    "regno",
+    "sciope",
+    "sosten",
+    "statun",
+    "unito"
    ]
   ]
  ],
@@ -854,6 +794,22 @@
     "tor"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-29T13:04:41+01:00",
+   [
+    "attacc",
+    "cuba",
+    "dice",
+    "miliba",
+    "puo",
+    "regno",
+    "sciope",
+    "sosten",
+    "statun",
+    "unito"
+   ],
+   "geopolitica"
   ]
  ]
 }

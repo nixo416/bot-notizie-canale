@@ -8525,5 +8525,59 @@
   "correzioni": [],
   "punteggio": 59.1,
   "testate": 10
+ },
+ {
+  "id": "tg-1798555465-213",
+  "message_id": 213,
+  "tipo": "breaking",
+  "quando": "2026-12-29T15:44:25+01:00",
+  "titolo": "I senatori Garavaglia e Versace si dimettono dal Senato",
+  "riassunto": "Il Senato ha approvato le dimissioni dei senatori Massimo Garavaglia, esponente della Lega, e Giusy Versace, ex atleta paralimpica. In aula sono stati annunciati i loro successori: Monica Colombo e Marzia Casolati, che prenderanno i posti a Palazzo Madama.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/potere/giusy-versace-si-dimette-da-senatrice-e-si-commuove-mi-tremano-le-gambe-che-non-ho-65c185ef"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/politica/senato-garavaglia-dimissioni-salvini_6iTDBXCty5gSEDrlphkUIG"
+   ],
+   [
+    "ANSA Politica",
+    "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/politica/senato-dimissioni-garavaglia-versace_120650393-202602k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.tgcom24.mediaset.it/politica/senato-dimissioni-garavaglia-versace_120650393-202602k.shtml",
+   "https://www.adnkronos.com/politica/senato-garavaglia-dimissioni-salvini_6iTDBXCty5gSEDrlphkUIG",
+   "https://www.quotidiano.net/potere/giusy-versace-si-dimette-da-senatrice-e-si-commuove-mi-tremano-le-gambe-che-non-ho-65c185ef",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html",
+   "https://tg24.sky.it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato"
+  ],
+  "firma": [
+   "approv",
+   "aula",
+   "cambia",
+   "casola",
+   "dimett",
+   "garava",
+   "giusy",
+   "massim",
+   "senato",
+   "versac"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA\n\n<b>I senatori Garavaglia e Versace si dimettono dal Senato</b>\n\nIl Senato ha approvato le dimissioni dei senatori Massimo Garavaglia, esponente della Lega, e Giusy Versace, ex atleta paralimpica. In aula sono stati annunciati i loro successori: Monica Colombo e Marzia Casolati, che prenderanno i posti a Palazzo Madama.\n\n📰 <a href=\"https://tg24.sky.it/politica/2026/12/29/massimo-garavaglia-giusy-versace-dimissioni-senato\">Sky TG24</a> · <a href=\"https://www.quotidiano.net/potere/giusy-versace-si-dimette-da-senatrice-e-si-commuove-mi-tremano-le-gambe-che-non-ho-65c185ef\">QN Quotidiano.net</a> · <a href=\"https://www.adnkronos.com/politica/senato-garavaglia-dimissioni-salvini_6iTDBXCty5gSEDrlphkUIG\">Adnkronos</a> · <a href=\"https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html\">ANSA</a> · <a href=\"https://www.tgcom24.mediaset.it/politica/senato-dimissioni-garavaglia-versace_120650393-202602k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 5
  }
 ]

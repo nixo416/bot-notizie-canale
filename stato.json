@@ -318,16 +318,28 @@
     "sparat",
     "spari",
     "tor"
+   ],
+   [
+    "approv",
+    "aula",
+    "cambia",
+    "casola",
+    "dimett",
+    "garava",
+    "giusy",
+    "massim",
+    "senato",
+    "versac"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 22,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 17,
+  "openai/gpt-oss-120b": 18,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 15,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -790,6 +802,22 @@
     "manovr",
     "senato",
     "via"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-29T15:44:17+01:00",
+   [
+    "approv",
+    "aula",
+    "cambia",
+    "casola",
+    "dimett",
+    "garava",
+    "giusy",
+    "massim",
+    "senato",
+    "versac"
    ],
    "politica"
   ]

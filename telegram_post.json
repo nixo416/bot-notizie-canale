@@ -8214,5 +8214,50 @@
   "correzioni": [],
   "punteggio": 44.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1798514677-207",
+  "message_id": 207,
+  "tipo": "normale",
+  "quando": "2026-12-29T04:24:37+01:00",
+  "titolo": "Saddam Haftar presta giuramento a Bengasi come nuovo comandante dell'Est libico",
+  "riassunto": "Saddam Haftar è stato nominato nuovo comandante generale dell'esercito dell'Est della Libia e ha prestato giuramento a Bengasi. La cerimonia si è svolta davanti alla Camera dei Rappresentanti dell'Est libico.",
+  "fonti": [
+   [
+    "Italpress",
+    "https://www.italpress.com/libia-saddam-haftar-al-comando-e-il-ruolo-dellitalia/"
+   ],
+   [
+    "Der Spiegel",
+    "https://www.spiegel.de/ausland/libyen-khalifa-haftar-laesst-sohn-saddam-als-neuen-oberbefehlshaber-im-osten-des-landes-vereidigen-a-93cf89fa-2ba5-471f-b66c-9800eeb1cc29#ref=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.italpress.com/libia-saddam-haftar-al-comando-e-il-ruolo-dellitalia/",
+   "https://www.spiegel.de/ausland/libyen-khalifa-haftar-laesst-sohn-saddam-als-neuen-oberbefehlshaber-im-osten-des-landes-vereidigen-a-93cf89fa-2ba5-471f-b66c-9800eeb1cc29#ref=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
+  ],
+  "firma": [
+   "capo",
+   "comand",
+   "dell",
+   "figlio",
+   "giura",
+   "haftar",
+   "libia",
+   "nuovo",
+   "orient",
+   "saddam"
+  ],
+  "html": "🌍 GEOPOLITICA 🇱🇾\n\n<b>Saddam Haftar presta giuramento a Bengasi come nuovo comandante dell'Est libico</b>\n\nSaddam Haftar è stato nominato nuovo comandante generale dell'esercito dell'Est della Libia e ha prestato giuramento a Bengasi. La cerimonia si è svolta davanti alla Camera dei Rappresentanti dell'Est libico.\n\n📰 <a href=\"https://www.italpress.com/libia-saddam-haftar-al-comando-e-il-ruolo-dellitalia/\">Italpress</a> · <a href=\"https://www.spiegel.de/ausland/libyen-khalifa-haftar-laesst-sohn-saddam-als-neuen-oberbefehlshaber-im-osten-des-landes-vereidigen-a-93cf89fa-2ba5-471f-b66c-9800eeb1cc29#ref=rss\">Der Spiegel</a> · <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 38.7,
+  "testate": 3
  }
 ]

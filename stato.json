@@ -309,43 +309,15 @@
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-29T04:24:29+01:00",
-   [
-    "2026",
-    "29",
-    "analis",
-    "cartoo",
-    "dicemb",
-    "edicol",
-    "mercat",
-    "petrol"
-   ]
-  ],
-  [
-   "2026-12-29T04:24:35+01:00",
-   [
-    "capo",
-    "comand",
-    "dell",
-    "figlio",
-    "giura",
-    "haftar",
-    "libia",
-    "nuovo",
-    "orient",
-    "saddam"
-   ]
-  ],
   [
    "2026-12-29T06:26:03+01:00",
    [
@@ -405,25 +377,24 @@
     "raggiu",
     "salute"
    ]
+  ],
+  [
+   "2026-12-29T08:45:34+01:00",
+   [
+    "700",
+    "alla",
+    "annunc",
+    "dicemb",
+    "fine",
+    "prigio",
+    "russia",
+    "scambi",
+    "settim",
+    "ucrain"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-28T08:24:18+01:00",
-   [
-    "161",
-    "addebi",
-    "chip",
-    "illega",
-    "megasp",
-    "nvidia",
-    "presun",
-    "server",
-    "singap",
-    "trasfe"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-28T08:44:24+01:00",
    [
@@ -915,6 +886,22 @@
     "pedagg",
     "raggiu",
     "salute"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-29T08:44:24+01:00",
+   [
+    "700",
+    "alla",
+    "annunc",
+    "dicemb",
+    "fine",
+    "prigio",
+    "russia",
+    "scambi",
+    "settim",
+    "ucrain"
    ],
    "geopolitica"
   ]

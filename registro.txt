@@ -1,4 +1,3 @@
-26/12 14:05 | giro | fonti 145/147 | ultim'ora ok | PUBBLICATA ultim'ora «Il Papa Leone XIV denuncia l'ipocrisia di chi chiede pace ma vuole gue» | in pausa | gpt-oss-120b=13 gpt-oss-20b=24 qwen3.8-27b=15 | 80 s
 26/12 14:06 | giro | fonti 145/147 | in pausa | 14 s
 26/12 14:14 | giro | fonti 145/147 | in pausa | 17 s
 26/12 14:24 | giro | fonti 145/147 | in pausa | 18 s
@@ -598,3 +597,4 @@
 29/12 22:44 | giro | fonti 145/147 | in pausa | 17 s
 29/12 22:46 | giro | fonti 145/147 | in pausa | 15 s
 29/12 22:54 | giro | fonti 145/147 | in pausa | 14 s
+29/12 23:04 | giro | fonti 145/147 | in pausa | 16 s

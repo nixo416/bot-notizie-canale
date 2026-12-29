@@ -335,30 +335,15 @@
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 22,
+  "openai/gpt-oss-20b": 24,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 18,
+  "openai/gpt-oss-120b": 19,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 15,
+  "qwen/qwen3.8-27b": 16,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-29T13:05:51+01:00",
-   [
-    "attacc",
-    "cuba",
-    "dice",
-    "miliba",
-    "puo",
-    "regno",
-    "sciope",
-    "sosten",
-    "statun",
-    "unito"
-   ]
-  ],
   [
    "2026-12-29T15:14:27+01:00",
    [
@@ -388,73 +373,24 @@
     "senato",
     "via"
    ]
+  ],
+  [
+   "2026-12-29T17:54:36+01:00",
+   [
+    "accett",
+    "conser",
+    "feijoo",
+    "felipe",
+    "formar",
+    "govern",
+    "incari",
+    "leader",
+    "nuovo",
+    "spagna"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-28T17:14:43+01:00",
-   [
-    "americ",
-    "avana",
-    "celebr",
-    "cuba",
-    "cubani",
-    "diaspo",
-    "miami",
-    "sciope",
-    "statun",
-    "trump"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-28T17:16:00+01:00",
-   [
-    "64",
-    "75",
-    "attacc",
-    "cuba",
-    "euro",
-    "gas",
-    "gira",
-    "petrol",
-    "rialzo",
-    "usa"
-   ],
-   "economia"
-  ],
-  [
-   "2026-12-28T17:16:22+01:00",
-   [
-    "americ",
-    "bombar",
-    "caso",
-    "colpit",
-    "contro",
-    "cuba",
-    "dagli",
-    "dello",
-    "immagi",
-    "usa"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T17:24:36+01:00",
-   [
-    "finlan",
-    "malfun",
-    "missil",
-    "putin",
-    "ricono",
-    "sente",
-    "stubb",
-    "tecnic",
-    "telefo",
-    "violaz"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-28T18:24:31+01:00",
    [
@@ -818,6 +754,22 @@
     "massim",
     "senato",
     "versac"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-29T17:54:34+01:00",
+   [
+    "accett",
+    "conser",
+    "feijoo",
+    "felipe",
+    "formar",
+    "govern",
+    "incari",
+    "leader",
+    "nuovo",
+    "spagna"
    ],
    "politica"
   ]

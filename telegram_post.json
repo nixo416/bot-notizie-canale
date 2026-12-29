@@ -8649,5 +8649,52 @@
   "correzioni": [],
   "punteggio": 65.5,
   "testate": 11
+ },
+ {
+  "id": "tg-1798572285-215",
+  "message_id": 215,
+  "tipo": "normale",
+  "quando": "2026-12-29T20:24:45+01:00",
+  "titolo": "Putin esprime solidarietà a Cuba dopo l'attacco statunitense",
+  "riassunto": "Il presidente russo Vladimir Putin ha condannato l'operazione militare statunitense contro Cuba, definendola illegale, e ha ribadito il suo sostegno al governo di Miguel Díaz-Canel. In una telefonata con il presidente cubano, Putin ha espresso la sua \"ferma solidarietà\" al popolo cubano. Le dichiarazioni sono state rilasciate martedì 29 dicembre.",
+  "fonti": [
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/palestine-expresses-concern-over-attacks-cuba-reaffirms-solidarity"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/putin-phones-cuban-president-to-express-solidarity-over-illegal-us-strike"
+   ]
+  ],
+  "links": [
+   "https://www.aa.com.tr/en/world/putin-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/4174894",
+   "https://www.straitstimes.com/world/europe/putin-phones-cuban-president-to-express-solidarity-over-illegal-us-strike",
+   "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa",
+   "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+   "https://www.middleeasteye.net/live-blog/live-blog-update/palestine-expresses-concern-over-attacks-cuba-reaffirms-solidarity"
+  ],
+  "firma": [
+   "aerei",
+   "americ",
+   "attacc",
+   "avana",
+   "cuba",
+   "esprim",
+   "putin",
+   "sciope",
+   "solida",
+   "sull"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇨🇺\n\n<b>Putin esprime solidarietà a Cuba dopo l'attacco statunitense</b>\n\nIl presidente russo Vladimir Putin ha condannato l'operazione militare statunitense contro Cuba, definendola illegale, e ha ribadito il suo sostegno al governo di Miguel Díaz-Canel. In una telefonata con il presidente cubano, Putin ha espresso la sua \"ferma solidarietà\" al popolo cubano. Le dichiarazioni sono state rilasciate martedì 29 dicembre.\n\n📰 <a href=\"https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa\">Euronews</a> · <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/palestine-expresses-concern-over-attacks-cuba-reaffirms-solidarity\">Middle East Eye</a> · <a href=\"https://www.straitstimes.com/world/europe/putin-phones-cuban-president-to-express-solidarity-over-illegal-us-strike\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 52.2,
+  "testate": 3
  }
 ]

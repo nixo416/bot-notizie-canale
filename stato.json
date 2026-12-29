@@ -330,50 +330,32 @@
     "massim",
     "senato",
     "versac"
+   ],
+   [
+    "bologn",
+    "carbon",
+    "casa",
+    "corpo",
+    "ipotes",
+    "morta",
+    "omicid",
+    "ragazz",
+    "trovat",
+    "volto"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-29",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 29,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 19,
+  "openai/gpt-oss-120b": 22,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 16,
+  "qwen/qwen3.8-27b": 18,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-29T15:14:27+01:00",
-   [
-    "americ",
-    "attacc",
-    "consig",
-    "cuba",
-    "emerge",
-    "nazion",
-    "riunio",
-    "sciope",
-    "sicure",
-    "unite"
-   ]
-  ],
-  [
-   "2026-12-29T15:14:41+01:00",
-   [
-    "107",
-    "alla",
-    "approv",
-    "bilanc",
-    "defini",
-    "legge",
-    "libera",
-    "manovr",
-    "senato",
-    "via"
-   ]
-  ],
   [
    "2026-12-29T17:54:36+01:00",
    [
@@ -388,137 +370,39 @@
     "nuovo",
     "spagna"
    ]
+  ],
+  [
+   "2026-12-29T20:24:31+01:00",
+   [
+    "atacar",
+    "attacc",
+    "cuba",
+    "decide",
+    "destin",
+    "doctri",
+    "dottri",
+    "mckinl",
+    "monroe",
+    "trump"
+   ]
+  ],
+  [
+   "2026-12-29T20:24:41+01:00",
+   [
+    "aerei",
+    "americ",
+    "attacc",
+    "avana",
+    "cuba",
+    "esprim",
+    "putin",
+    "sciope",
+    "solida",
+    "sull"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-28T18:24:31+01:00",
-   [
-    "americ",
-    "attacc",
-    "cuba",
-    "diritt",
-    "guterr",
-    "intern",
-    "onu",
-    "usa",
-    "viola",
-    "violaz"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T19:34:16+01:00",
-   [
-    "andare",
-    "cuba",
-    "dice",
-    "fino",
-    "fondo",
-    "leader",
-    "puo",
-    "stati",
-    "trump",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T19:34:22+01:00",
-   [
-    "americ",
-    "capo",
-    "chiede",
-    "condan",
-    "cuba",
-    "escala",
-    "esorta",
-    "nazion",
-    "sciope",
-    "statun"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T19:34:36+01:00",
-   [
-    "americ",
-    "cuba",
-    "finora",
-    "milita",
-    "quello",
-    "sapere",
-    "sappia",
-    "sciope",
-    "statun",
-    "sugli"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T19:44:25+01:00",
-   [
-    "arsena",
-    "cubani",
-    "distru",
-    "droni",
-    "essere",
-    "hanno",
-    "minacc",
-    "missil",
-    "stati",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T19:44:39+01:00",
-   [
-    "12",
-    "2026",
-    "28",
-    "33",
-    "costum",
-    "econom",
-    "medici",
-    "societ",
-    "sport",
-    "tg2"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-28T19:44:52+01:00",
-   [
-    "13",
-    "60",
-    "arrest",
-    "banda",
-    "cinque",
-    "foggia",
-    "furti",
-    "gioiel",
-    "second",
-    "svalig"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-28T19:44:59+01:00",
-   [
-    "costru",
-    "cuba",
-    "droni",
-    "minacc",
-    "missil",
-    "permet",
-    "poteva",
-    "segret",
-    "siluri",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-28T20:34:18+01:00",
    [
@@ -772,6 +656,54 @@
     "spagna"
    ],
    "politica"
+  ],
+  [
+   "2026-12-29T20:24:15+01:00",
+   [
+    "bologn",
+    "carbon",
+    "casa",
+    "corpo",
+    "ipotes",
+    "morta",
+    "omicid",
+    "ragazz",
+    "trovat",
+    "volto"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-29T20:24:21+01:00",
+   [
+    "atacar",
+    "attacc",
+    "cuba",
+    "decide",
+    "destin",
+    "doctri",
+    "dottri",
+    "mckinl",
+    "monroe",
+    "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-29T20:24:38+01:00",
+   [
+    "aerei",
+    "americ",
+    "attacc",
+    "avana",
+    "cuba",
+    "esprim",
+    "putin",
+    "sciope",
+    "solida",
+    "sull"
+   ],
+   "geopolitica"
   ]
  ]
 }

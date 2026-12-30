@@ -263,30 +263,15 @@
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 17,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 11,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 11,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-30T17:54:33+01:00",
-   [
-    "2027",
-    "anno",
-    "auguri",
-    "buon",
-    "pace",
-    "prodi",
-    "profes",
-    "putin",
-    "spero",
-    "torni"
-   ]
-  ],
   [
    "2026-12-30T20:04:24+01:00",
    [
@@ -300,6 +285,21 @@
     "presid",
     "replic",
     "trump"
+   ]
+  ],
+  [
+   "2026-12-30T22:14:23+01:00",
+   [
+    "500",
+    "adoles",
+    "dipend",
+    "fino",
+    "milion",
+    "pagare",
+    "piatta",
+    "revisi",
+    "snap",
+    "snapch"
    ]
   ]
  ],
@@ -479,6 +479,22 @@
     "ucciso"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-30T22:14:18+01:00",
+   [
+    "500",
+    "adoles",
+    "dipend",
+    "fino",
+    "milion",
+    "pagare",
+    "piatta",
+    "revisi",
+    "snap",
+    "snapch"
+   ],
+   "politica"
   ]
  ]
 }

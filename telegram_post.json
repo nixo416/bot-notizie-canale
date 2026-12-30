@@ -8787,5 +8787,51 @@
   "correzioni": [],
   "punteggio": 56.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1798595721-218",
+  "message_id": 218,
+  "tipo": "normale",
+  "quando": "2026-12-30T02:55:21+01:00",
+  "titolo": "Il governo USA riapre lo spazio aereo cubano alle compagnie aeree americane",
+  "riassunto": "Gli Stati Uniti hanno deciso di riaprire la maggior parte dello spazio aereo di Cuba alle proprie compagnie aeree. In precedenza la zona era stata chiusa per i presunti rischi legati ad attività militari in corso.",
+  "fonti": [
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/crisi-usa-cuba-29-dicembre_120640349-202602k.shtml"
+   ],
+   [
+    "France Info",
+    "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_2d62784f-c6cb-47ce-8d37-800d5d0e13d5.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_2d62784f-c6cb-47ce-8d37-800d5d0e13d5.html",
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_67f86a10-fb6d-47b1-83dd-ddbd06a6c1c6.html",
+   "https://www.tgcom24.mediaset.it/mondo/crisi-usa-cuba-29-dicembre_120640349-202602k.shtml",
+   "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]"
+  ],
+  "firma": [
+   "aeree",
+   "aereo",
+   "alla",
+   "alle",
+   "americ",
+   "compag",
+   "cuba",
+   "riapro",
+   "spazio",
+   "usa"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>Il governo USA riapre lo spazio aereo cubano alle compagnie aeree americane</b>\n\nGli Stati Uniti hanno deciso di riaprire la maggior parte dello spazio aereo di Cuba alle proprie compagnie aeree. In precedenza la zona era stata chiusa per i presunti rischi legati ad attività militari in corso.\n\n📰 <a href=\"https://www.tgcom24.mediaset.it/mondo/crisi-usa-cuba-29-dicembre_120640349-202602k.shtml\">TGCom24</a> · <a href=\"https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]\">France Info</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_2d62784f-c6cb-47ce-8d37-800d5d0e13d5.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 34.1,
+  "testate": 3
  }
 ]

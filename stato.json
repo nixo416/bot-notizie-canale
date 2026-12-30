@@ -224,40 +224,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-30"
+  "giorno": "2026-12-30",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 2,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-29T22:34:18+01:00",
-   [
-    "bologn",
-    "carbon",
-    "casa",
-    "corpo",
-    "giovan",
-    "ipotes",
-    "morta",
-    "omicid",
-    "ragazz",
-    "trovat"
-   ]
-  ],
-  [
-   "2026-12-29T22:34:31+01:00",
-   [
-    "200mil",
-    "2026",
-    "adozio",
-    "alla",
-    "bambin",
-    "contro",
-    "corea",
-    "strani",
-    "sud",
-    "zero"
-   ]
-  ],
   [
    "2026-12-30T00:44:34+01:00",
    [
@@ -272,25 +248,24 @@
     "tregua",
     "zelens"
    ]
+  ],
+  [
+   "2026-12-30T02:55:20+01:00",
+   [
+    "aeree",
+    "aereo",
+    "alla",
+    "alle",
+    "americ",
+    "compag",
+    "cuba",
+    "riapro",
+    "spazio",
+    "usa"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T02:14:32+01:00",
-   [
-    "18",
-    "alla",
-    "boccia",
-    "condon",
-    "emenda",
-    "manovr",
-    "meloni",
-    "opponi",
-    "resa",
-    "unitar"
-   ],
-   "politica"
-  ],
   [
    "2026-12-29T04:24:20+01:00",
    [
@@ -558,6 +533,22 @@
     "russia",
     "tregua",
     "zelens"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-30T02:54:17+01:00",
+   [
+    "aeree",
+    "aereo",
+    "alla",
+    "alle",
+    "americ",
+    "compag",
+    "cuba",
+    "riapro",
+    "spazio",
+    "usa"
    ],
    "geopolitica"
   ]

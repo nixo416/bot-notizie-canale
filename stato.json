@@ -246,12 +246,24 @@
     "poloni",
     "rintra",
     "umbria"
+   ],
+   [
+    "32",
+    "32enne",
+    "anni",
+    "berlin",
+    "coltel",
+    "condom",
+    "italia",
+    "minacc",
+    "polizi",
+    "ucciso"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 14,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
@@ -292,54 +304,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T20:24:15+01:00",
-   [
-    "bologn",
-    "carbon",
-    "casa",
-    "corpo",
-    "ipotes",
-    "morta",
-    "omicid",
-    "ragazz",
-    "trovat",
-    "volto"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-29T20:24:21+01:00",
-   [
-    "atacar",
-    "attacc",
-    "cuba",
-    "decide",
-    "destin",
-    "doctri",
-    "dottri",
-    "mckinl",
-    "monroe",
-    "trump"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-29T20:24:38+01:00",
-   [
-    "aerei",
-    "americ",
-    "attacc",
-    "avana",
-    "cuba",
-    "esprim",
-    "putin",
-    "sciope",
-    "solida",
-    "sull"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-29T22:34:19+01:00",
    [
@@ -499,6 +463,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-30T20:44:21+01:00",
+   [
+    "32",
+    "32enne",
+    "anni",
+    "berlin",
+    "coltel",
+    "condom",
+    "italia",
+    "minacc",
+    "polizi",
+    "ucciso"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

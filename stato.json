@@ -225,30 +225,15 @@
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 17,
+  "openai/gpt-oss-20b": 19,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 11,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 11,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-30T20:04:24+01:00",
-   [
-    "avete",
-    "canale",
-    "compra",
-    "correg",
-    "dollar",
-    "panama",
-    "paname",
-    "presid",
-    "replic",
-    "trump"
-   ]
-  ],
   [
    "2026-12-30T22:14:23+01:00",
    [
@@ -263,25 +248,24 @@
     "snap",
     "snapch"
    ]
+  ],
+  [
+   "2026-12-31T00:24:24+01:00",
+   [
+    "18",
+    "40",
+    "attacc",
+    "bilanc",
+    "feriti",
+    "govern",
+    "kursk",
+    "morti",
+    "region",
+    "ucrain"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T22:34:19+01:00",
-   [
-    "200mil",
-    "2026",
-    "adozio",
-    "alla",
-    "bambin",
-    "contro",
-    "corea",
-    "strani",
-    "sud",
-    "zero"
-   ],
-   "politica"
-  ],
   [
    "2026-12-30T00:44:29+01:00",
    [
@@ -457,6 +441,22 @@
     "snapch"
    ],
    "politica"
+  ],
+  [
+   "2026-12-31T00:24:21+01:00",
+   [
+    "18",
+    "40",
+    "attacc",
+    "bilanc",
+    "feriti",
+    "govern",
+    "kursk",
+    "morti",
+    "region",
+    "ucrain"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -9154,5 +9154,52 @@
   "correzioni": [],
   "punteggio": 79.6,
   "testate": 9
+ },
+ {
+  "id": "tg-1798673068-228",
+  "message_id": 228,
+  "tipo": "normale",
+  "quando": "2026-12-31T00:24:28+01:00",
+  "titolo": "Il governatore di Kursk denuncia l’attacco con droni ucraini che uccide 18",
+  "riassunto": "Mercoledì 30 dicembre un attacco con droni ucraini ha colpito la regione russa di Kursk, distruggendo un supermercato, una stazione degli autobus e sedi di polizia. Il governatore Alexander Khinshtein ha comunicato che 18 persone sono morte e 40 sono rimaste ferite. Le autorità hanno avviato i soccorsi per liberare eventuali persone intrappolate sotto le macerie.",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says"
+   ],
+   [
+    "Kyiv Independent",
+    "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/governatore-salgono-a-10-morti-nel-raid-ucraino-sulla-regione-russa-kursk_57513dbf-8ef2-4eba-ab9d-5f8ebadfb077.html",
+   "https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_e7b8e870-9691-46bb-b14e-9fa5467f5744.html",
+   "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+  ],
+  "firma": [
+   "18",
+   "40",
+   "attacc",
+   "bilanc",
+   "feriti",
+   "govern",
+   "kursk",
+   "morti",
+   "region",
+   "ucrain"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇺🇦\n\n<b>Il governatore di Kursk denuncia l’attacco con droni ucraini che uccide 18</b>\n\nMercoledì 30 dicembre un attacco con droni ucraini ha colpito la regione russa di Kursk, distruggendo un supermercato, una stazione degli autobus e sedi di polizia. Il governatore Alexander Khinshtein ha comunicato che 18 persone sono morte e 40 sono rimaste ferite. Le autorità hanno avviato i soccorsi per liberare eventuali persone intrappolate sotto le macerie.\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html\">ANSA</a> · <a href=\"https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says\">The Straits Times</a> · <a href=\"https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/\">Kyiv Independent</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.3,
+  "testate": 3
  }
 ]

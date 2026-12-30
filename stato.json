@@ -239,30 +239,15 @@
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 7,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 6,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-30T04:57:26+01:00",
-   [
-    "buoni",
-    "buono",
-    "colloq",
-    "cuba",
-    "dice",
-    "estrem",
-    "rubio",
-    "stati",
-    "trump",
-    "uniti"
-   ]
-  ],
   [
    "2026-12-30T07:04:39+01:00",
    [
@@ -277,25 +262,39 @@
     "nuovo",
     "sopra"
    ]
+  ],
+  [
+   "2026-12-30T09:14:24+01:00",
+   [
+    "anno",
+    "attacc",
+    "cessat",
+    "fuoco",
+    "kiev",
+    "missil",
+    "nuovo",
+    "ore",
+    "russia",
+    "tregua"
+   ]
+  ],
+  [
+   "2026-12-30T09:14:45+01:00",
+   [
+    "223",
+    "attacc",
+    "blocca",
+    "kryvyi",
+    "minato",
+    "rih",
+    "russi",
+    "sottos",
+    "tregua",
+    "ucrain"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T08:44:24+01:00",
-   [
-    "700",
-    "alla",
-    "annunc",
-    "dicemb",
-    "fine",
-    "prigio",
-    "russia",
-    "scambi",
-    "settim",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-29T10:14:19+01:00",
    [
@@ -517,6 +516,22 @@
     "sottos",
     "tregua",
     "ucrain"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-30T09:14:21+01:00",
+   [
+    "anno",
+    "attacc",
+    "cessat",
+    "fuoco",
+    "kiev",
+    "missil",
+    "nuovo",
+    "ore",
+    "russia",
+    "tregua"
    ],
    "geopolitica"
   ]

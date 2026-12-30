@@ -8939,5 +8939,61 @@
   "correzioni": [],
   "punteggio": 48.0,
   "testate": 3
+ },
+ {
+  "id": "tg-1798618487-221",
+  "message_id": 221,
+  "tipo": "normale",
+  "quando": "2026-12-30T09:14:47+01:00",
+  "titolo": "Le forze russe colpiscono Kryvyi Rih: blackout e 223 minatori intrappolati",
+  "riassunto": "Un attacco russo ha colpito le infrastrutture energetiche di Kryvyi Rih, città natale del presidente Zelensky, lasciandola senza elettricità. L’interruzione ha intrappolato 223 minatori nel sottosuolo.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/30/ucraina-minatori-bloccati"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/esteri/guerra-ucraina-tregua-capodanno-n4eqh8es"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/blackout-in-ucraina-223-minatori-bloccati-nel-sottosuolo-a-kryvyi-rih-corsa-contro-il-tempo-ab7425a1-d6aa-4356-b1bd-28d60f85a7e3.html"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre-2026_48RDqDJaHCVIDmb0Tq1sv5"
+   ]
+  ],
+  "links": [
+   "https://www.rainews.it/articoli/2026/12/blackout-in-ucraina-223-minatori-bloccati-nel-sottosuolo-a-kryvyi-rih-corsa-contro-il-tempo-ab7425a1-d6aa-4356-b1bd-28d60f85a7e3.html",
+   "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html",
+   "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre-2026_48RDqDJaHCVIDmb0Tq1sv5",
+   "https://www.quotidiano.net/esteri/guerra-ucraina-tregua-capodanno-n4eqh8es",
+   "https://tg24.sky.it/mondo/2026/12/30/ucraina-minatori-bloccati",
+   "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/"
+  ],
+  "firma": [
+   "223",
+   "attacc",
+   "blocca",
+   "kryvyi",
+   "minato",
+   "rih",
+   "russi",
+   "sottos",
+   "tregua",
+   "ucrain"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇷🇺\n\n<b>Le forze russe colpiscono Kryvyi Rih: blackout e 223 minatori intrappolati</b>\n\nUn attacco russo ha colpito le infrastrutture energetiche di Kryvyi Rih, città natale del presidente Zelensky, lasciandola senza elettricità. L’interruzione ha intrappolato 223 minatori nel sottosuolo.\n\n📰 <a href=\"https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/\">AGI</a> · <a href=\"https://tg24.sky.it/mondo/2026/12/30/ucraina-minatori-bloccati\">Sky TG24</a> · <a href=\"https://www.quotidiano.net/esteri/guerra-ucraina-tregua-capodanno-n4eqh8es\">QN Quotidiano.net</a> · <a href=\"https://www.rainews.it/articoli/2026/12/blackout-in-ucraina-223-minatori-bloccati-nel-sottosuolo-a-kryvyi-rih-corsa-contro-il-tempo-ab7425a1-d6aa-4356-b1bd-28d60f85a7e3.html\">Rai News</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre-2026_48RDqDJaHCVIDmb0Tq1sv5\">Adnkronos</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 57.0,
+  "testate": 5
  }
 ]

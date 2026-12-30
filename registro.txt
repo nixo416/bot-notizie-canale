@@ -1,4 +1,3 @@
-26/12 19:44 | giro | fonti 142/147 | in pausa | 15 s
 26/12 19:54 | giro | fonti 144/147 | in pausa | 17 s
 26/12 19:59 | giro | fonti 144/147 | in pausa | 16 s
 26/12 20:04 | giro | fonti 144/147 | in pausa | 16 s
@@ -598,3 +597,4 @@
 30/12 04:44 | giro | fonti 146/147 | in pausa | 15 s
 30/12 04:54 | giro | fonti 146/147 | in pausa | 15 s
 30/12 04:57 | giro | fonti 146/147 | candidate 29 (3 estere) | ok IN DIRECT, Cuba: Donald Trump descrive le discussi | PUBBLICATA «Il presidente Trump dichiara che il segretario Rubio intrattiene discu» | gpt-oss-120b=2 gpt-oss-20b=4 qwen3.8-27b=4 | 81 s
+30/12 05:04 | giro | fonti 146/147 | in pausa | 16 s

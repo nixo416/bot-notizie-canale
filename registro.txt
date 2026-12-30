@@ -1,4 +1,3 @@
-27/12 14:24 | giro | fonti 144/147 | in pausa | 14 s
 27/12 14:34 | giro | fonti 145/147 | in pausa | 15 s
 27/12 14:44 | giro | fonti 145/147 | in pausa | 16 s
 27/12 14:54 | giro | fonti 145/147 | in pausa | 17 s
@@ -598,3 +597,4 @@
 31/12 00:24 | giro | fonti 146/147 | candidate 44 (7 estere) | ok Governatore, salgono a 10 morti nel raid ucraino s | PUBBLICATA «Il governatore di Kursk denuncia l’attacco con droni ucraini che uccid» | gpt-oss-120b=12 gpt-oss-20b=19 qwen3.8-27b=12 | 27 s
 31/12 00:34 | giro | fonti 146/147 | in pausa | 15 s
 31/12 00:40 | giro | fonti 146/147 | in pausa | 15 s
+31/12 00:44 | giro | fonti 146/147 | in pausa | 16 s

@@ -221,13 +221,27 @@
     "trovat",
     "volto"
    ]
+  ],
+  "2026-12-30-breaking": [
+   [
+    "223",
+    "attacc",
+    "blocca",
+    "kryvyi",
+    "minato",
+    "rih",
+    "russi",
+    "sottos",
+    "tregua",
+    "ucrain"
+   ]
   ]
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 6,
+  "openai/gpt-oss-20b": 7,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 4,
+  "openai/gpt-oss-120b": 6,
   "limite:openai/gpt-oss-120b": 100,
   "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
@@ -487,6 +501,22 @@
     "gemini",
     "nuovo",
     "sopra"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-30T08:14:38+01:00",
+   [
+    "223",
+    "attacc",
+    "blocca",
+    "kryvyi",
+    "minato",
+    "rih",
+    "russi",
+    "sottos",
+    "tregua",
+    "ucrain"
    ],
    "geopolitica"
   ]

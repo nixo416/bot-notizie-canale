@@ -8833,5 +8833,66 @@
   "correzioni": [],
   "punteggio": 34.1,
   "testate": 3
+ },
+ {
+  "id": "tg-1798603048-219",
+  "message_id": 219,
+  "tipo": "normale",
+  "quando": "2026-12-30T04:57:28+01:00",
+  "titolo": "Il presidente Trump dichiara che il segretario Rubio intrattiene discussioni estremamente buone con Cuba",
+  "riassunto": "Durante un incontro in Florida con leader dell'America latina, il presidente Donald Trump ha dichiarato che il segretario di Stato Marco Rubio sta avendo colloqui continui con il governo cubano, definendoli \"estremamente buoni\". Ha aggiunto che Rubio ha illustrato le condizioni degli Stati Uniti alle autorità di L'Avana e che i contatti avvengono quotidianamente, a volte più volte al giorno.",
+  "fonti": [
+   [
+    "France 24 FR",
+    "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html"
+   ],
+   [
+    "RTÉ News",
+    "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world/"
+   ],
+   [
+    "CBS News World",
+    "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
+   "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+   "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+   "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world/",
+   "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+   "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+  ],
+  "firma": [
+   "buoni",
+   "buono",
+   "colloq",
+   "cuba",
+   "dice",
+   "estrem",
+   "rubio",
+   "stati",
+   "trump",
+   "uniti"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>Il presidente Trump dichiara che il segretario Rubio intrattiene discussioni estremamente buone con Cuba</b>\n\nDurante un incontro in Florida con leader dell'America latina, il presidente Donald Trump ha dichiarato che il segretario di Stato Marco Rubio sta avendo colloqui continui con il governo cubano, definendoli \"estremamente buoni\". Ha aggiunto che Rubio ha illustrato le condizioni degli Stati Uniti alle autorità di L'Avana e che i contatti avvengono quotidianamente, a volte più volte al giorno.\n\n📰 <a href=\"https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes\">France 24 FR</a> · <a href=\"https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/\">The Hill</a> · <a href=\"https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html\">Le Monde</a> · <a href=\"https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world/\">RTÉ News</a> · <a href=\"https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/\">CBS News</a> · <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 59.4,
+  "testate": 7
  }
 ]

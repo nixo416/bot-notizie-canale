@@ -225,30 +225,15 @@
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 4,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 2,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-30T00:44:34+01:00",
-   [
-    "altro",
-    "attacc",
-    "avvert",
-    "massic",
-    "missil",
-    "pianif",
-    "prepar",
-    "russia",
-    "tregua",
-    "zelens"
-   ]
-  ],
   [
    "2026-12-30T02:55:20+01:00",
    [
@@ -263,39 +248,24 @@
     "spazio",
     "usa"
    ]
+  ],
+  [
+   "2026-12-30T04:57:26+01:00",
+   [
+    "buoni",
+    "buono",
+    "colloq",
+    "cuba",
+    "dice",
+    "estrem",
+    "rubio",
+    "stati",
+    "trump",
+    "uniti"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T04:24:20+01:00",
-   [
-    "2026",
-    "29",
-    "analis",
-    "cartoo",
-    "dicemb",
-    "edicol",
-    "mercat",
-    "petrol"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-29T04:24:29+01:00",
-   [
-    "capo",
-    "comand",
-    "dell",
-    "figlio",
-    "giura",
-    "haftar",
-    "libia",
-    "nuovo",
-    "orient",
-    "saddam"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-29T06:26:00+01:00",
    [
@@ -549,6 +519,22 @@
     "riapro",
     "spazio",
     "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-30T04:56:22+01:00",
+   [
+    "buoni",
+    "buono",
+    "colloq",
+    "cuba",
+    "dice",
+    "estrem",
+    "rubio",
+    "stati",
+    "trump",
+    "uniti"
    ],
    "geopolitica"
   ]

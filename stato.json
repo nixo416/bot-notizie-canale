@@ -225,30 +225,15 @@
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 6,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-30T02:55:20+01:00",
-   [
-    "aeree",
-    "aereo",
-    "alla",
-    "alle",
-    "americ",
-    "compag",
-    "cuba",
-    "riapro",
-    "spazio",
-    "usa"
-   ]
-  ],
   [
    "2026-12-30T04:57:26+01:00",
    [
@@ -263,73 +248,24 @@
     "trump",
     "uniti"
    ]
+  ],
+  [
+   "2026-12-30T07:04:39+01:00",
+   [
+    "2026",
+    "30",
+    "anno",
+    "apod",
+    "carton",
+    "dicemb",
+    "edicol",
+    "gemini",
+    "nuovo",
+    "sopra"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T06:26:00+01:00",
-   [
-    "attacc",
-    "avvert",
-    "cuba",
-    "donald",
-    "finiti",
-    "hanno",
-    "leader",
-    "stati",
-    "trump",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-29T06:26:13+01:00",
-   [
-    "attacc",
-    "consig",
-    "cuba",
-    "emerge",
-    "nazion",
-    "riunio",
-    "sciope",
-    "sicure",
-    "statun",
-    "unite"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-29T06:26:29+01:00",
-   [
-    "12",
-    "2026",
-    "28",
-    "cbs",
-    "econom",
-    "evenin",
-    "post",
-    "specia",
-    "sport",
-    "tg1"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-29T06:34:13+01:00",
-   [
-    "000",
-    "75",
-    "dice",
-    "gaza",
-    "guerra",
-    "minist",
-    "morte",
-    "pedagg",
-    "raggiu",
-    "salute"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-29T08:44:24+01:00",
    [
@@ -535,6 +471,22 @@
     "stati",
     "trump",
     "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2026-12-30T07:04:30+01:00",
+   [
+    "2026",
+    "30",
+    "anno",
+    "apod",
+    "carton",
+    "dicemb",
+    "edicol",
+    "gemini",
+    "nuovo",
+    "sopra"
    ],
    "geopolitica"
   ]

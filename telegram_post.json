@@ -8894,5 +8894,50 @@
   "correzioni": [],
   "punteggio": 59.4,
   "testate": 7
+ },
+ {
+  "id": "tg-1798610681-220",
+  "message_id": 220,
+  "tipo": "normale",
+  "quando": "2026-12-30T07:04:41+01:00",
+  "titolo": "L'Unione Europea ha inviato più fondi a Mosca per energia che a Kiev",
+  "riassunto": "Il 30 dicembre 2026, secondo La Verità, l'Unione Europea ha trasferito a Mosca somme per gas e petrolio superiori a quelle destinate a Kiev. I dati sono stati pubblicati in edicola lo stesso giorno.",
+  "fonti": [
+   [
+    "La Verità",
+    "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-30"
+   ],
+   [
+    "NASA News",
+    "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/opinion/cartoon/2026/12/30/cartoon-for-december-30-2026/"
+   ]
+  ],
+  "links": [
+   "https://www.thenationalnews.com/opinion/cartoon/2026/12/30/cartoon-for-december-30-2026/",
+   "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-30",
+   "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+  ],
+  "firma": [
+   "2026",
+   "30",
+   "anno",
+   "apod",
+   "carton",
+   "dicemb",
+   "edicol",
+   "gemini",
+   "nuovo",
+   "sopra"
+  ],
+  "html": "🌍 GEOPOLITICA\n\n<b>L'Unione Europea ha inviato più fondi a Mosca per energia che a Kiev</b>\n\nIl 30 dicembre 2026, secondo La Verità, l'Unione Europea ha trasferito a Mosca somme per gas e petrolio superiori a quelle destinate a Kiev. I dati sono stati pubblicati in edicola lo stesso giorno.\n\n📰 <a href=\"https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-30\">La Verità</a> · <a href=\"https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/\">NASA News</a> · <a href=\"https://www.thenationalnews.com/opinion/cartoon/2026/12/30/cartoon-for-december-30-2026/\">The National</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 48.0,
+  "testate": 3
  }
 ]

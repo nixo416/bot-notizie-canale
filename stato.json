@@ -251,11 +251,11 @@
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 12,
+  "openai/gpt-oss-20b": 14,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -274,25 +274,24 @@
     "spero",
     "torni"
    ]
+  ],
+  [
+   "2026-12-30T20:04:24+01:00",
+   [
+    "avete",
+    "canale",
+    "compra",
+    "correg",
+    "dollar",
+    "panama",
+    "paname",
+    "presid",
+    "replic",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T17:54:34+01:00",
-   [
-    "accett",
-    "conser",
-    "feijoo",
-    "felipe",
-    "formar",
-    "govern",
-    "incari",
-    "leader",
-    "nuovo",
-    "spagna"
-   ],
-   "politica"
-  ],
   [
    "2026-12-29T20:24:15+01:00",
    [
@@ -484,6 +483,22 @@
     "torni"
    ],
    "politica"
+  ],
+  [
+   "2026-12-30T20:04:22+01:00",
+   [
+    "avete",
+    "canale",
+    "compra",
+    "correg",
+    "dollar",
+    "panama",
+    "paname",
+    "presid",
+    "replic",
+    "trump"
+   ],
+   "geopolitica"
   ]
  ]
 }

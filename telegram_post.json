@@ -9041,5 +9041,53 @@
   "correzioni": [],
   "punteggio": 50.9,
   "testate": 3
+ },
+ {
+  "id": "tg-1798657470-226",
+  "message_id": 226,
+  "tipo": "normale",
+  "quando": "2026-12-30T20:04:30+01:00",
+  "titolo": "Trump sostiene che Panama ha comprato il canale per 1 dollaro, il presidente lo smentisce",
+  "riassunto": "Durante un incontro a Palm Beach tra leader dell'America Latina, Donald Trump ha detto che il Paese di José Raúl Mulino ha concluso il più grande affare immobiliare della storia, comprando il Canale di Panama per un dollaro. Il presidente panamense ha risposto subito, precisando che il canale è sempre stato di Panama. L'affermazione di Trump è stata quindi corretta sul posto. L'episodio è avvenuto martedì 29 dicembre a Mar‑a‑Lago, Florida.",
+  "fonti": [
+   [
+    "AGI",
+    "https://www.agi.it/vista-tv/video/2026-12-30/trump-al-presidente-di-panama-avete-comprato-il-canale-per-un-dollaro-la-replica-e-panamense-40735602/"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/esteri/canale-di-panama-trump-a-presidente-mulino-lo-avete-pagato-un-dollaro-ma-lui-lo-corregge-ewtej116"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/"
+   ]
+  ],
+  "links": [
+   "https://www.quotidiano.net/video/esteri/canale-di-panama-trump-a-presidente-mulino-lo-avete-pagato-un-dollaro-ma-lui-lo-corregge-ewtej116",
+   "https://www.agi.it/vista-tv/video/2026-12-30/trump-al-presidente-di-panama-avete-comprato-il-canale-per-un-dollaro-la-replica-e-panamense-40735602/",
+   "https://www.quotidiano.net/video/in-vista/trump-al-presidente-di-panama-avete-comprato-canale-per-un-dollaro-la-replica-e-panamense-ckm5q89k",
+   "https://www.quotidiano.net/video/in-vista/trump-al-presidente-di-panama-avete-comprato-il-canale-per-un-dollaro-la-replica-e-panamense-anvhevya",
+   "https://www.quotidiano.net/video/reel/trump-al-presidente-di-panama-avete-comprato-canale-per-un-dollaro-la-replica-e-panamense-d7m3aunv",
+   "https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/"
+  ],
+  "firma": [
+   "avete",
+   "canale",
+   "compra",
+   "correg",
+   "dollar",
+   "panama",
+   "paname",
+   "presid",
+   "replic",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇵🇦\n\n<b>Trump sostiene che Panama ha comprato il canale per 1 dollaro, il presidente lo smentisce</b>\n\nDurante un incontro a Palm Beach tra leader dell'America Latina, Donald Trump ha detto che il Paese di José Raúl Mulino ha concluso il più grande affare immobiliare della storia, comprando il Canale di Panama per un dollaro. Il presidente panamense ha risposto subito, precisando che il canale è sempre stato di Panama. L'affermazione di Trump è stata quindi corretta sul posto. L'episodio è avvenuto martedì 29 dicembre a Mar‑a‑Lago, Florida.\n\n📰 <a href=\"https://www.agi.it/vista-tv/video/2026-12-30/trump-al-presidente-di-panama-avete-comprato-il-canale-per-un-dollaro-la-replica-e-panamense-40735602/\">AGI</a> · <a href=\"https://www.quotidiano.net/video/esteri/canale-di-panama-trump-a-presidente-mulino-lo-avete-pagato-un-dollaro-ma-lui-lo-corregge-ewtej116\">QN Quotidiano.net</a> · <a href=\"https://thehill.com/policy/international/6308143-mulino-corrects-trump-panama-canal/\">The Hill</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 50.8,
+  "testate": 3
  }
 ]

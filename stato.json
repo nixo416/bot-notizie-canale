@@ -234,131 +234,49 @@
     "sottos",
     "tregua",
     "ucrain"
+   ],
+   [
+    "anzian",
+    "badant",
+    "casa",
+    "donne",
+    "figlio",
+    "morte",
+    "perugi",
+    "poloni",
+    "rintra",
+    "umbria"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-30",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 12,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 9,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-30T07:04:39+01:00",
+   "2026-12-30T17:54:33+01:00",
    [
-    "2026",
-    "30",
+    "2027",
     "anno",
-    "apod",
-    "carton",
-    "dicemb",
-    "edicol",
-    "gemini",
-    "nuovo",
-    "sopra"
-   ]
-  ],
-  [
-   "2026-12-30T09:14:24+01:00",
-   [
-    "anno",
-    "attacc",
-    "cessat",
-    "fuoco",
-    "kiev",
-    "missil",
-    "nuovo",
-    "ore",
-    "russia",
-    "tregua"
-   ]
-  ],
-  [
-   "2026-12-30T09:14:45+01:00",
-   [
-    "223",
-    "attacc",
-    "blocca",
-    "kryvyi",
-    "minato",
-    "rih",
-    "russi",
-    "sottos",
-    "tregua",
-    "ucrain"
+    "auguri",
+    "buon",
+    "pace",
+    "prodi",
+    "profes",
+    "putin",
+    "spero",
+    "torni"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-29T10:14:19+01:00",
-   [
-    "bella",
-    "corso",
-    "ferito",
-    "grave",
-    "monaca",
-    "morto",
-    "roma",
-    "sparat",
-    "spari",
-    "tor"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-29T13:04:41+01:00",
-   [
-    "attacc",
-    "cuba",
-    "dice",
-    "miliba",
-    "puo",
-    "regno",
-    "sciope",
-    "sosten",
-    "statun",
-    "unito"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-29T15:14:27+01:00",
-   [
-    "107",
-    "alla",
-    "approv",
-    "bilanc",
-    "defini",
-    "legge",
-    "libera",
-    "manovr",
-    "senato",
-    "via"
-   ],
-   "politica"
-  ],
-  [
-   "2026-12-29T15:44:17+01:00",
-   [
-    "approv",
-    "aula",
-    "cambia",
-    "casola",
-    "dimett",
-    "garava",
-    "giusy",
-    "massim",
-    "senato",
-    "versac"
-   ],
-   "politica"
-  ],
   [
    "2026-12-29T17:54:34+01:00",
    [
@@ -534,6 +452,38 @@
     "tregua"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-30T17:54:22+01:00",
+   [
+    "anzian",
+    "badant",
+    "casa",
+    "donne",
+    "figlio",
+    "morte",
+    "perugi",
+    "poloni",
+    "rintra",
+    "umbria"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-30T17:54:29+01:00",
+   [
+    "2027",
+    "anno",
+    "auguri",
+    "buon",
+    "pace",
+    "prodi",
+    "profes",
+    "putin",
+    "spero",
+    "torni"
+   ],
+   "politica"
   ]
  ]
 }

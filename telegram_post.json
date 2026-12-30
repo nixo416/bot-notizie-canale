@@ -8995,5 +8995,51 @@
   "correzioni": [],
   "punteggio": 57.0,
   "testate": 5
+ },
+ {
+  "id": "tg-1798649676-225",
+  "message_id": 225,
+  "tipo": "normale",
+  "quando": "2026-12-30T17:54:36+01:00",
+  "titolo": "Il presidente russo Putin invia gli auguri di Capodanno a Romano Prodi",
+  "riassunto": "Il presidente russo Vladimir Putin ha rivolto gli auguri di buon anno 2027 a Romano Prodi, unico italiano nella lista dei leader salutati dal Cremlino, accanto a Donald Trump, Xi Jinping e al Papa Leone XIV. Prodi ha risposto sperando che nel 2027 torni la pace.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/politica/putin-prodi-d494f5b6"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/politica/2026/12/30/news/putin_auguri_buon_anno_prodi_2027_pace-425835596/"
+   ]
+  ],
+  "links": [
+   "https://www.repubblica.it/politica/2026/12/30/news/putin_auguri_buon_anno_prodi_2027_pace-425835596/",
+   "https://www.repubblica.it/politica/2026/12/30/news/putin_auguri_buon_anno_prodi_2027_pace-425835596/?rss",
+   "https://tg24.sky.it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi",
+   "https://www.quotidiano.net/politica/putin-prodi-d494f5b6"
+  ],
+  "firma": [
+   "2027",
+   "anno",
+   "auguri",
+   "buon",
+   "pace",
+   "prodi",
+   "profes",
+   "putin",
+   "spero",
+   "torni"
+  ],
+  "html": "🏛️ POLITICA 🇷🇺🇮🇹\n\n<b>Il presidente russo Putin invia gli auguri di Capodanno a Romano Prodi</b>\n\nIl presidente russo Vladimir Putin ha rivolto gli auguri di buon anno 2027 a Romano Prodi, unico italiano nella lista dei leader salutati dal Cremlino, accanto a Donald Trump, Xi Jinping e al Papa Leone XIV. Prodi ha risposto sperando che nel 2027 torni la pace.\n\n📰 <a href=\"https://www.quotidiano.net/politica/putin-prodi-d494f5b6\">QN Quotidiano.net</a> · <a href=\"https://tg24.sky.it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi\">Sky TG24</a> · <a href=\"https://www.repubblica.it/politica/2026/12/30/news/putin_auguri_buon_anno_prodi_2027_pace-425835596/\">la Repubblica</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 50.9,
+  "testate": 3
  }
 ]

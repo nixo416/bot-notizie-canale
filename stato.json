@@ -225,30 +225,15 @@
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 4,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 4,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-31T00:24:24+01:00",
-   [
-    "18",
-    "40",
-    "attacc",
-    "bilanc",
-    "feriti",
-    "govern",
-    "kursk",
-    "morti",
-    "region",
-    "ucrain"
-   ]
-  ],
   [
    "2026-12-31T02:35:34+01:00",
    [
@@ -263,25 +248,24 @@
     "tasso",
     "tutti"
    ]
+  ],
+  [
+   "2026-12-31T04:44:28+01:00",
+   [
+    "10",
+    "anni",
+    "carcer",
+    "caso",
+    "condan",
+    "corruz",
+    "martin",
+    "odebre",
+    "panama",
+    "presid"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-30T02:54:17+01:00",
-   [
-    "aeree",
-    "aereo",
-    "alla",
-    "alle",
-    "americ",
-    "compag",
-    "cuba",
-    "riapro",
-    "spazio",
-    "usa"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-30T04:56:22+01:00",
    [
@@ -457,6 +441,22 @@
     "tutti"
    ],
    "economia"
+  ],
+  [
+   "2026-12-31T04:44:19+01:00",
+   [
+    "10",
+    "anni",
+    "carcer",
+    "caso",
+    "condan",
+    "corruz",
+    "martin",
+    "odebre",
+    "panama",
+    "presid"
+   ],
+   "politica"
   ]
  ]
 }

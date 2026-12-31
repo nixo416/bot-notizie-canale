@@ -9257,5 +9257,51 @@
   "correzioni": [],
   "punteggio": 54.6,
   "testate": 5
+ },
+ {
+  "id": "tg-1798688669-230",
+  "message_id": 230,
+  "tipo": "normale",
+  "quando": "2026-12-31T04:44:29+01:00",
+  "titolo": "L'ex presidente panamense Ricardo Martinelli condannato a 10 anni, ma evita la detenzione",
+  "riassunto": "Un tribunale di Panama ha emesso una sentenza di primo grado contro l'ex presidente Ricardo Martinelli, riconoscendolo colpevole di riciclaggio di fondi derivanti da tangenti pagate da Odebrecht. La condanna prevede dieci anni di carcere, ma la magistratura ha indicato che Martinelli non sarà incarcerato immediatamente. Insieme a lui sono stati condannati altri dieci imputati, tra cui quattro ex ministri. La decisione è stata comunicata mercoledì dalle autorità giudiziarie panamensi.",
+  "fonti": [
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html"
+   ],
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/panama-sentences-ex-president-martinelli-to-10-years-in-prison-for-odebrecht-case"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/panama-sentences-ex-president-martinelli-to-10-years-in-prison-for-odebrecht-case",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html",
+   "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison"
+  ],
+  "firma": [
+   "10",
+   "anni",
+   "carcer",
+   "caso",
+   "condan",
+   "corruz",
+   "martin",
+   "odebre",
+   "panama",
+   "presid"
+  ],
+  "html": "🏛️ POLITICA 🇵🇦\n\n<b>L'ex presidente panamense Ricardo Martinelli condannato a 10 anni, ma evita la detenzione</b>\n\nUn tribunale di Panama ha emesso una sentenza di primo grado contro l'ex presidente Ricardo Martinelli, riconoscendolo colpevole di riciclaggio di fondi derivanti da tangenti pagate da Odebrecht. La condanna prevede dieci anni di carcere, ma la magistratura ha indicato che Martinelli non sarà incarcerato immediatamente. Insieme a lui sono stati condannati altri dieci imputati, tra cui quattro ex ministri. La decisione è stata comunicata mercoledì dalle autorità giudiziarie panamensi.\n\n📰 <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html\">ANSA</a> · <a href=\"https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison\">South China Morning Post</a> · <a href=\"https://www.straitstimes.com/world/panama-sentences-ex-president-martinelli-to-10-years-in-prison-for-odebrecht-case\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 55.5,
+  "testate": 3
  }
 ]

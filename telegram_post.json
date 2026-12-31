@@ -9468,5 +9468,51 @@
   "correzioni": [],
   "punteggio": 57.6,
   "testate": 4
+ },
+ {
+  "id": "tg-1798721691-235",
+  "message_id": 235,
+  "tipo": "normale",
+  "quando": "2026-12-31T13:54:51+01:00",
+  "titolo": "Il ministro degli Esteri iraniano avverte gli USA: l'Iran è pronto alla guerra",
+  "riassunto": "Il ministro degli Esteri iraniano Abbas Araghchi ha affermato, in un discorso su Telegram, che l'Iran è più preparato che mai a un conflitto armato. Le dichiarazioni sono state fatte dopo che il presidente degli Stati Uniti, Donald Trump, ha minacciato nuovi attacchi contro Teheran, sostenendo che la guerra è ormai conclusa. Araghchi ha invitato gli USA a non minacciare l'Iran, avvertendo di conseguenze serie.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/esteri/iran-araghchi-siamo-pronti-alla-guerra-os3gtbjt"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_be4b515f-50c3-4290-8e80-d376c9ca367b.html"
+   ]
+  ],
+  "links": [
+   "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_78db977e-a828-4baf-9e96-c48964aae0ad.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_be4b515f-50c3-4290-8e80-d376c9ca367b.html",
+   "https://www.quotidiano.net/video/esteri/iran-araghchi-siamo-pronti-alla-guerra-os3gtbjt"
+  ],
+  "firma": [
+   "afferm",
+   "alla",
+   "araghc",
+   "attacc",
+   "avrebb",
+   "guerra",
+   "iran",
+   "mai",
+   "piu",
+   "pronto"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇷🇺🇸\n\n<b>Il ministro degli Esteri iraniano avverte gli USA: l'Iran è pronto alla guerra</b>\n\nIl ministro degli Esteri iraniano Abbas Araghchi ha affermato, in un discorso su Telegram, che l'Iran è più preparato che mai a un conflitto armato. Le dichiarazioni sono state fatte dopo che il presidente degli Stati Uniti, Donald Trump, ha minacciato nuovi attacchi contro Teheran, sostenendo che la guerra è ormai conclusa. Araghchi ha invitato gli USA a non minacciare l'Iran, avvertendo di conseguenze serie.\n\n📰 <a href=\"https://www.quotidiano.net/video/esteri/iran-araghchi-siamo-pronti-alla-guerra-os3gtbjt\">QN Quotidiano.net</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_be4b515f-50c3-4290-8e80-d376c9ca367b.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 46.4,
+  "testate": 3
  }
 ]

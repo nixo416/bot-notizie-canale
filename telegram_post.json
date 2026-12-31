@@ -9604,5 +9604,52 @@
   "correzioni": [],
   "punteggio": 50.9,
   "testate": 3
+ },
+ {
+  "id": "tg-1798752263-239",
+  "message_id": 239,
+  "tipo": "normale",
+  "quando": "2026-12-31T22:24:23+01:00",
+  "titolo": "Il presidente USA annuncia l'evacuazione degli americani a Cuba",
+  "riassunto": "Il presidente degli Stati Uniti ha affermato che l'amministrazione sta organizzando l'evacuazione dei cittadini americani rimasti bloccati a Cuba. Nella capitale cubana, L'Avana, sono stati avvistati soldati e veicoli militari. Il presidente cubano Díaz‑Canel ha invitato al dialogo, ma ha ribadito la sua opposizione all'impero statunitense.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/mondo/cuba-trump-evacuazione-americani_120737397-202602k.shtml"
+   ],
+   [
+    "ANSA Mondo",
+    "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba_8f6afbb9-a129-4b37-9ad7-2fb02cb83b87.html",
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba_188a0f90-8bd2-4dd2-8ee0-c0c95f10ed79.html",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+   "https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta",
+   "https://www.tgcom24.mediaset.it/mondo/cuba-trump-evacuazione-americani_120737397-202602k.shtml"
+  ],
+  "firma": [
+   "all",
+   "americ",
+   "annunc",
+   "avana",
+   "cuba",
+   "cubani",
+   "evacua",
+   "lavori",
+   "soldat",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>Il presidente USA annuncia l'evacuazione degli americani a Cuba</b>\n\nIl presidente degli Stati Uniti ha affermato che l'amministrazione sta organizzando l'evacuazione dei cittadini americani rimasti bloccati a Cuba. Nella capitale cubana, L'Avana, sono stati avvistati soldati e veicoli militari. Il presidente cubano Díaz‑Canel ha invitato al dialogo, ma ha ribadito la sua opposizione all'impero statunitense.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta\">Sky TG24</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/cuba-trump-evacuazione-americani_120737397-202602k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 46.8,
+  "testate": 3
  }
 ]

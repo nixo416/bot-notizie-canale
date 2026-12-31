@@ -1,4 +1,3 @@
-28/12 11:24 | giro | PC acceso: pubblica lui
 28/12 11:33 | giro | PC acceso: pubblica lui
 28/12 11:43 | giro | PC acceso: pubblica lui
 28/12 11:50 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 31/12 21:55 | giro | fonti 136/147 | in pausa | 19 s
 31/12 22:04 | giro | fonti 137/147 | in pausa | 13 s
 31/12 22:14 | giro | fonti 137/147 | in pausa | 16 s
+31/12 22:24 | giro | fonti 137/147 | candidate 44 (6 estere) | scartata Crans-Montana, veglia a un anno dal rogo. Si dimet [argomento: cronaca_locale] | ok Trump, 'lavoriamo all'evacuazione degli americani  | PUBBLICATA «Il presidente USA annuncia l'evacuazione degli americani a Cuba» | gpt-oss-120b=13 gpt-oss-20b=25 qwen3.8-27b=13 | 23 s

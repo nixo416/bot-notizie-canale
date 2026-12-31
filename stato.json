@@ -275,45 +275,15 @@
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 23,
+  "openai/gpt-oss-20b": 25,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 13,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 12,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-31T18:04:23+01:00",
-   [
-    "80",
-    "anni",
-    "barese",
-    "bari",
-    "casa",
-    "confes",
-    "donna",
-    "marito",
-    "martel",
-    "uccisa"
-   ]
-  ],
-  [
-   "2026-12-31T18:04:28+01:00",
-   [
-    "anno",
-    "auguri",
-    "cina",
-    "cita",
-    "difesa",
-    "jinpin",
-    "lega",
-    "messag",
-    "riunif",
-    "taiwan"
-   ]
-  ],
   [
    "2026-12-31T20:14:28+01:00",
    [
@@ -328,41 +298,39 @@
     "pace",
     "staser"
    ]
+  ],
+  [
+   "2026-12-31T22:24:15+01:00",
+   [
+    "anno",
+    "capo",
+    "crans",
+    "dimett",
+    "dolore",
+    "fuoco",
+    "montan",
+    "pompie",
+    "strage",
+    "vigili"
+   ]
+  ],
+  [
+   "2026-12-31T22:24:17+01:00",
+   [
+    "all",
+    "americ",
+    "annunc",
+    "avana",
+    "cuba",
+    "cubani",
+    "evacua",
+    "lavori",
+    "soldat",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-30T20:44:21+01:00",
-   [
-    "32",
-    "32enne",
-    "anni",
-    "berlin",
-    "coltel",
-    "condom",
-    "italia",
-    "minacc",
-    "polizi",
-    "ucciso"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-30T22:14:18+01:00",
-   [
-    "500",
-    "adoles",
-    "dipend",
-    "fino",
-    "milion",
-    "pagare",
-    "piatta",
-    "revisi",
-    "snap",
-    "snapch"
-   ],
-   "politica"
-  ],
   [
    "2026-12-31T00:24:21+01:00",
    [
@@ -618,6 +586,22 @@
     "staser"
    ],
    "politica"
+  ],
+  [
+   "2026-12-31T22:24:15+01:00",
+   [
+    "all",
+    "americ",
+    "annunc",
+    "avana",
+    "cuba",
+    "cubani",
+    "evacua",
+    "lavori",
+    "soldat",
+    "trump"
+   ],
+   "geopolitica"
   ]
  ]
 }

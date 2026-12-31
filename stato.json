@@ -239,30 +239,15 @@
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 8,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 6,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-31T04:44:28+01:00",
-   [
-    "10",
-    "anni",
-    "carcer",
-    "caso",
-    "condan",
-    "corruz",
-    "martin",
-    "odebre",
-    "panama",
-    "presid"
-   ]
-  ],
   [
    "2026-12-31T06:55:21+01:00",
    [
@@ -277,41 +262,24 @@
     "rivela",
     "zorro"
    ]
+  ],
+  [
+   "2026-12-31T09:44:25+01:00",
+   [
+    "anno",
+    "entra",
+    "entrat",
+    "guerra",
+    "kiev",
+    "mosca",
+    "nuovo",
+    "tregua",
+    "ucrain",
+    "vigore"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-30T08:14:38+01:00",
-   [
-    "223",
-    "attacc",
-    "blocca",
-    "kryvyi",
-    "minato",
-    "rih",
-    "russi",
-    "sottos",
-    "tregua",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2026-12-30T09:14:21+01:00",
-   [
-    "anno",
-    "attacc",
-    "cessat",
-    "fuoco",
-    "kiev",
-    "missil",
-    "nuovo",
-    "ore",
-    "russia",
-    "tregua"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-30T17:54:22+01:00",
    [
@@ -471,6 +439,22 @@
     "turist"
    ],
    "grande_fatto"
+  ],
+  [
+   "2026-12-31T09:44:16+01:00",
+   [
+    "anno",
+    "entra",
+    "entrat",
+    "guerra",
+    "kiev",
+    "mosca",
+    "nuovo",
+    "tregua",
+    "ucrain",
+    "vigore"
+   ],
+   "geopolitica"
   ]
  ]
 }

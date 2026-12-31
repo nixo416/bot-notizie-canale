@@ -9415,5 +9415,58 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 7
+ },
+ {
+  "id": "tg-1798706666-233",
+  "message_id": 233,
+  "tipo": "normale",
+  "quando": "2026-12-31T09:44:26+01:00",
+  "titolo": "Russia e Ucraina avviano la tregua di Capodanno",
+  "riassunto": "Mercoledì 30 dicembre è entrata in vigore la tregua di Capodanno tra Russia e Ucraina, che sospende le ostilità fino al 1° gennaio. Secondo i militari, la pausa si applica a tutti i tipi di armi sul territorio ucraino e nelle acque del Mar Nero. La tregua è stata annunciata dal Cremlino e confermata dalle autorità ucraine.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "France Info Monde",
+    "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-%5Bmonde%5D"
+   ],
+   [
+    "Euronews italiano",
+    "https://it.euronews.com/2026/12/31/entra-in-vigore-la-tregua-di-capodanno-tra-russia-e-ucraina"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/kyiv-moscow-swap-pows-russia-pounds-ukraine-ahead-new-year-truce-6743751"
+   ]
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/world/ukraine-russia-pow-swap-new-year-truce-6743751",
+   "https://www.channelnewsasia.com/world/kyiv-moscow-swap-pows-russia-pounds-ukraine-ahead-new-year-truce-6743751",
+   "https://www.trtworld.com/article/38a161d5dbf0",
+   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-%5Bmonde%5D",
+   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]",
+   "https://it.euronews.com/2026/12/31/entra-in-vigore-la-tregua-di-capodanno-tra-russia-e-ucraina",
+   "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "anno",
+   "entra",
+   "entrat",
+   "guerra",
+   "kiev",
+   "mosca",
+   "nuovo",
+   "tregua",
+   "ucrain",
+   "vigore"
+  ],
+  "html": "🌍 GEOPOLITICA 🇷🇺🇺🇦\n\n<b>Russia e Ucraina avviano la tregua di Capodanno</b>\n\nMercoledì 30 dicembre è entrata in vigore la tregua di Capodanno tra Russia e Ucraina, che sospende le ostilità fino al 1° gennaio. Secondo i militari, la pausa si applica a tutti i tipi di armi sul territorio ucraino e nelle acque del Mar Nero. La tregua è stata annunciata dal Cremlino e confermata dalle autorità ucraine.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-%5Bmonde%5D\">France Info Monde</a> · <a href=\"https://it.euronews.com/2026/12/31/entra-in-vigore-la-tregua-di-capodanno-tra-russia-e-ucraina\">Euronews</a> · <a href=\"https://www.channelnewsasia.com/world/kyiv-moscow-swap-pows-russia-pounds-ukraine-ahead-new-year-truce-6743751\">Channel NewsAsia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 57.6,
+  "testate": 4
  }
 ]

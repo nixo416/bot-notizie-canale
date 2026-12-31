@@ -9559,5 +9559,50 @@
   "correzioni": [],
   "punteggio": 51.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1798744469-238",
+  "message_id": 238,
+  "tipo": "normale",
+  "quando": "2026-12-31T20:14:29+01:00",
+  "titolo": "Il Presidente della Repubblica terrà il messaggio di fine anno dal Quirinale",
+  "riassunto": "Il 31 dicembre, alle 20.30, il Presidente della Repubblica presenterà in diretta il suo dodicesimo messaggio di fine anno dalla Galleria dei Busti del Quirinale. Il discorso, di circa quindici minuti, si concentrerà su giovani, pace, fiducia, diritti e Costituzione. L’intervento sarà trasmesso su reti unificate.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/politica/2026/12/31/mattarella-discorso-fine-anno-video"
+   ],
+   [
+    "Rai News Politica",
+    "https://www.rainews.it/articoli/2026/12/mattarella-il-discorso-di-fine-anno-in-diretta-60c6e8c1-c275-4df1-9ba0-efb4f29eddb4.html"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/politica/mattarella-messaggio-fine-anno_7FtyHHoB8ISNv6nmBViQh7"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/politica/mattarella-messaggio-fine-anno_7FtyHHoB8ISNv6nmBViQh7",
+   "https://www.rainews.it/articoli/2026/12/mattarella-il-discorso-di-fine-anno-in-diretta-60c6e8c1-c275-4df1-9ba0-efb4f29eddb4.html",
+   "https://tg24.sky.it/politica/2026/12/31/mattarella-discorso-fine-anno-video"
+  ],
+  "firma": [
+   "20",
+   "anno",
+   "discor",
+   "fiduci",
+   "fine",
+   "giovan",
+   "mattar",
+   "messag",
+   "pace",
+   "staser"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>Il Presidente della Repubblica terrà il messaggio di fine anno dal Quirinale</b>\n\nIl 31 dicembre, alle 20.30, il Presidente della Repubblica presenterà in diretta il suo dodicesimo messaggio di fine anno dalla Galleria dei Busti del Quirinale. Il discorso, di circa quindici minuti, si concentrerà su giovani, pace, fiducia, diritti e Costituzione. L’intervento sarà trasmesso su reti unificate.\n\n📰 <a href=\"https://tg24.sky.it/politica/2026/12/31/mattarella-discorso-fine-anno-video\">Sky TG24</a> · <a href=\"https://www.rainews.it/articoli/2026/12/mattarella-il-discorso-di-fine-anno-in-diretta-60c6e8c1-c275-4df1-9ba0-efb4f29eddb4.html\">Rai News</a> · <a href=\"https://www.adnkronos.com/politica/mattarella-messaggio-fine-anno_7FtyHHoB8ISNv6nmBViQh7\">Adnkronos</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 50.9,
+  "testate": 3
  }
 ]

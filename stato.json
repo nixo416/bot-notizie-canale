@@ -275,11 +275,11 @@
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 21,
+  "openai/gpt-oss-20b": 23,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 10,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 10,
+  "qwen/qwen3.8-27b": 12,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -313,25 +313,24 @@
     "riunif",
     "taiwan"
    ]
+  ],
+  [
+   "2026-12-31T20:14:28+01:00",
+   [
+    "20",
+    "anno",
+    "discor",
+    "fiduci",
+    "fine",
+    "giovan",
+    "mattar",
+    "messag",
+    "pace",
+    "staser"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-30T20:04:22+01:00",
-   [
-    "avete",
-    "canale",
-    "compra",
-    "correg",
-    "dollar",
-    "panama",
-    "paname",
-    "presid",
-    "replic",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-30T20:44:21+01:00",
    [
@@ -603,6 +602,22 @@
     "vigili"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-31T20:14:20+01:00",
+   [
+    "20",
+    "anno",
+    "discor",
+    "fiduci",
+    "fine",
+    "giovan",
+    "mattar",
+    "messag",
+    "pace",
+    "staser"
+   ],
+   "politica"
   ]
  ]
 }

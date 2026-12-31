@@ -1,4 +1,3 @@
-28/12 01:54 | giro | fonti 145/147 | candidate 41 (4 estere) | scartata Morto Alessandro Falciai, ex presidente del Monte  [argomento: cronaca_locale] | ok Ex premier Hasina per tornare in Bangladesh | ok Guerra in Ucraina, Putin: "Per la pace mi fido di  | PUBBLICATA «Il presidente russo Putin si fida di Trump e auspica la pace durante n» | gpt-oss-120b=3 gpt-oss-20b=5 qwen3.8-27b=2 | 51 s
 28/12 02:04 | giro | fonti 144/147 | in pausa | 13 s
 28/12 02:14 | giro | fonti 145/147 | in pausa | 18 s
 28/12 02:24 | giro | fonti 145/147 | in pausa | 17 s
@@ -598,3 +597,4 @@
 31/12 12:54 | giro | fonti 137/147 | in pausa | 16 s
 31/12 13:04 | giro | fonti 137/147 | in pausa | 14 s
 31/12 13:06 | giro | fonti 137/147 | in pausa | 16 s
+31/12 13:14 | giro | fonti 136/147 | in pausa | 15 s

@@ -9201,5 +9201,61 @@
   "correzioni": [],
   "punteggio": 55.3,
   "testate": 3
+ },
+ {
+  "id": "tg-1798680936-229",
+  "message_id": 229,
+  "tipo": "normale",
+  "quando": "2026-12-31T02:35:36+01:00",
+  "titolo": "Il FOMC della Fed approva un rialzo dei tassi e prevede altri aumenti",
+  "riassunto": "Mercoledì 30 dicembre le minute della riunione del Federal Open Market Committee tenutasi l'8‑9 dicembre hanno mostrato che tutti i membri hanno sostenuto l'aumento dei tassi di interesse. Quasi tutti i funzionari hanno giudicato necessari ulteriori rialzi per contenere l'inflazione, dato che l'inflazione rimane elevata e la politica monetaria non è ancora sufficientemente restrittiva. Le previsioni indicano un'economia in crescita.",
+  "fonti": [
+   [
+    "The Guardian Business",
+    "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+   ],
+   [
+    "Bloomberg Markets",
+    "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns?utm_source=rss"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/"
+   ]
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
+   "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+   "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/",
+   "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
+   "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns?utm_source=rss"
+  ],
+  "firma": [
+   "aument",
+   "dicemb",
+   "fed",
+   "federa",
+   "funzio",
+   "minuti",
+   "mostra",
+   "piu",
+   "tasso",
+   "tutti"
+  ],
+  "html": "💶 ECONOMIA E FINANZA\n\n<b>Il FOMC della Fed approva un rialzo dei tassi e prevede altri aumenti</b>\n\nMercoledì 30 dicembre le minute della riunione del Federal Open Market Committee tenutasi l'8‑9 dicembre hanno mostrato che tutti i membri hanno sostenuto l'aumento dei tassi di interesse. Quasi tutti i funzionari hanno giudicato necessari ulteriori rialzi per contenere l'inflazione, dato che l'inflazione rimane elevata e la politica monetaria non è ancora sufficientemente restrittiva. Le previsioni indicano un'economia in crescita.\n\n📰 <a href=\"https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation\">The Guardian Business</a> · <a href=\"https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video\">Bloomberg Markets</a> · <a href=\"https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/\">The National</a> · <a href=\"https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns?utm_source=rss\">The Korea Times</a> · <a href=\"https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/\">The Hill</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "economia",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 54.6,
+  "testate": 5
  }
 ]

@@ -224,25 +224,16 @@
   ]
  },
  "quota": {
-  "giorno": "2026-12-31"
+  "giorno": "2026-12-31",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 2,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 2,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-30T22:14:23+01:00",
-   [
-    "500",
-    "adoles",
-    "dipend",
-    "fino",
-    "milion",
-    "pagare",
-    "piatta",
-    "revisi",
-    "snap",
-    "snapch"
-   ]
-  ],
   [
    "2026-12-31T00:24:24+01:00",
    [
@@ -257,25 +248,24 @@
     "region",
     "ucrain"
    ]
+  ],
+  [
+   "2026-12-31T02:35:34+01:00",
+   [
+    "aument",
+    "dicemb",
+    "fed",
+    "federa",
+    "funzio",
+    "minuti",
+    "mostra",
+    "piu",
+    "tasso",
+    "tutti"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-30T00:44:29+01:00",
-   [
-    "altro",
-    "attacc",
-    "avvert",
-    "massic",
-    "missil",
-    "pianif",
-    "prepar",
-    "russia",
-    "tregua",
-    "zelens"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-30T02:54:17+01:00",
    [
@@ -451,6 +441,22 @@
     "ucrain"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-31T02:34:24+01:00",
+   [
+    "aument",
+    "dicemb",
+    "fed",
+    "federa",
+    "funzio",
+    "minuti",
+    "mostra",
+    "piu",
+    "tasso",
+    "tutti"
+   ],
+   "economia"
   ]
  ]
 }

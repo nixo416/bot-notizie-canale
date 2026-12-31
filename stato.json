@@ -141,30 +141,15 @@
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 29,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 15,
+  "openai/gpt-oss-120b": 17,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 18,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-31T20:14:28+01:00",
-   [
-    "20",
-    "anno",
-    "discor",
-    "fiduci",
-    "fine",
-    "giovan",
-    "mattar",
-    "messag",
-    "pace",
-    "staser"
-   ]
-  ],
   [
    "2026-12-31T22:24:15+01:00",
    [
@@ -194,25 +179,24 @@
     "soldat",
     "trump"
    ]
+  ],
+  [
+   "2027-01-01T00:37:18+01:00",
+   [
+    "35",
+    "alza",
+    "auto",
+    "canada",
+    "canade",
+    "commer",
+    "compon",
+    "dazi",
+    "tariff",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T00:24:21+01:00",
-   [
-    "18",
-    "40",
-    "attacc",
-    "bilanc",
-    "feriti",
-    "govern",
-    "kursk",
-    "morti",
-    "region",
-    "ucrain"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-31T02:34:24+01:00",
    [
@@ -484,6 +468,22 @@
     "testo"
    ],
    "politica"
+  ],
+  [
+   "2027-01-01T00:34:13+01:00",
+   [
+    "35",
+    "alza",
+    "auto",
+    "canada",
+    "canade",
+    "commer",
+    "compon",
+    "dazi",
+    "tariff",
+    "trump"
+   ],
+   "geopolitica"
   ]
  ]
 }

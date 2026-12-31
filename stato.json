@@ -246,12 +246,24 @@
     "sole",
     "string",
     "vittim"
+   ],
+   [
+    "80",
+    "anni",
+    "barese",
+    "casa",
+    "colpit",
+    "confes",
+    "donna",
+    "marito",
+    "martel",
+    "uccisa"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 17,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
@@ -606,6 +618,22 @@
     "sole",
     "string",
     "vittim"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2026-12-31T17:13:21+01:00",
+   [
+    "80",
+    "anni",
+    "barese",
+    "casa",
+    "colpit",
+    "confes",
+    "donna",
+    "marito",
+    "martel",
+    "uccisa"
    ],
    "cronaca_locale"
   ]

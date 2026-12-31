@@ -263,124 +263,47 @@
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 18,
+  "openai/gpt-oss-20b": 20,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 10,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2026-12-31T13:54:17+01:00",
+   "2026-12-31T18:04:23+01:00",
    [
-    "2027",
-    "accesi",
-    "anno",
-    "capoda",
-    "celebr",
-    "festeg",
-    "gia",
-    "mondo",
-    "nuovo",
-    "tutto"
+    "80",
+    "anni",
+    "barese",
+    "bari",
+    "casa",
+    "confes",
+    "donna",
+    "marito",
+    "martel",
+    "uccisa"
    ]
   ],
   [
-   "2026-12-31T13:54:24+01:00",
-   [
-    "2026",
-    "2027",
-    "37",
-    "almeno",
-    "atterr",
-    "capoda",
-    "decoll",
-    "due",
-    "voli",
-    "volte"
-   ]
-  ],
-  [
-   "2026-12-31T13:54:31+01:00",
-   [
-    "colpis",
-    "dell",
-    "giava",
-    "indone",
-    "isola",
-    "java",
-    "largo",
-    "magnit",
-    "terrem",
-    "verifi"
-   ]
-  ],
-  [
-   "2026-12-31T13:54:37+01:00",
+   "2026-12-31T18:04:28+01:00",
    [
     "anno",
-    "attesa",
-    "bianch",
-    "copriv",
-    "crans",
-    "memori",
-    "montan",
-    "protes",
-    "rimoss",
-    "teli"
-   ]
-  ],
-  [
-   "2026-12-31T13:54:46+01:00",
-   [
-    "afferm",
-    "alla",
-    "araghc",
-    "attacc",
-    "avrebb",
-    "guerra",
-    "iran",
-    "mai",
-    "piu",
-    "pronto"
+    "auguri",
+    "cina",
+    "cita",
+    "difesa",
+    "jinpin",
+    "lega",
+    "messag",
+    "riunif",
+    "taiwan"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-30T17:54:22+01:00",
-   [
-    "anzian",
-    "badant",
-    "casa",
-    "donne",
-    "figlio",
-    "morte",
-    "perugi",
-    "poloni",
-    "rintra",
-    "umbria"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-30T17:54:29+01:00",
-   [
-    "2027",
-    "anno",
-    "auguri",
-    "buon",
-    "pace",
-    "prodi",
-    "profes",
-    "putin",
-    "spero",
-    "torni"
-   ],
-   "politica"
-  ],
   [
    "2026-12-30T20:04:22+01:00",
    [
@@ -636,6 +559,22 @@
     "uccisa"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2026-12-31T18:04:24+01:00",
+   [
+    "anno",
+    "auguri",
+    "cina",
+    "cita",
+    "difesa",
+    "jinpin",
+    "lega",
+    "messag",
+    "riunif",
+    "taiwan"
+   ],
+   "geopolitica"
   ]
  ]
 }

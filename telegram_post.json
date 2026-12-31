@@ -9514,5 +9514,50 @@
   "correzioni": [],
   "punteggio": 46.4,
   "testate": 3
+ },
+ {
+  "id": "tg-1798736671-237",
+  "message_id": 237,
+  "tipo": "normale",
+  "quando": "2026-12-31T18:04:31+01:00",
+  "titolo": "Il presidente cinese Xi Jinping invita i taiwanesi alla riunificazione nella sua lettera di auguri",
+  "riassunto": "Il presidente Xi Jinping ha trasmesso, nella sua comunicazione di Capodanno, un discorso in cui sottolinea i legami di sangue tra la popolazione cinese e i taiwanesi. Ha auspicato che un numero crescente di compatrioti di Taiwan partecipi allo sviluppo pacifico attraverso lo Stretto e alla causa della riunificazione nazionale. Il messaggio è stato diffuso dalla televisione statale CCTV il 31 dicembre.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/esteri/cina-messaggio-di-xi-jinping-a-taiwan-augurio-di-sviluppo-pacifico-rapporti-e-riunificazione-dety8do7"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2026/12/lappello-di-xi-jinping-a-taiwan-riunifichiamoci-e-il-congresso-vieta-auto-elettriche-per-15-anni-f2c16e68-c07a-466d-90ee-733d241d6bf9.html"
+   ]
+  ],
+  "links": [
+   "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml",
+   "https://www.quotidiano.net/video/esteri/cina-messaggio-di-xi-jinping-a-taiwan-augurio-di-sviluppo-pacifico-rapporti-e-riunificazione-dety8do7",
+   "https://www.rainews.it/articoli/2026/12/lappello-di-xi-jinping-a-taiwan-riunifichiamoci-e-il-congresso-vieta-auto-elettriche-per-15-anni-f2c16e68-c07a-466d-90ee-733d241d6bf9.html"
+  ],
+  "firma": [
+   "anno",
+   "auguri",
+   "cina",
+   "cita",
+   "difesa",
+   "jinpin",
+   "lega",
+   "messag",
+   "riunif",
+   "taiwan"
+  ],
+  "html": "🌍 GEOPOLITICA 🇨🇳🇹🇼\n\n<b>Il presidente cinese Xi Jinping invita i taiwanesi alla riunificazione nella sua lettera di auguri</b>\n\nIl presidente Xi Jinping ha trasmesso, nella sua comunicazione di Capodanno, un discorso in cui sottolinea i legami di sangue tra la popolazione cinese e i taiwanesi. Ha auspicato che un numero crescente di compatrioti di Taiwan partecipi allo sviluppo pacifico attraverso lo Stretto e alla causa della riunificazione nazionale. Il messaggio è stato diffuso dalla televisione statale CCTV il 31 dicembre.\n\n📰 <a href=\"https://www.quotidiano.net/video/esteri/cina-messaggio-di-xi-jinping-a-taiwan-augurio-di-sviluppo-pacifico-rapporti-e-riunificazione-dety8do7\">QN Quotidiano.net</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.rainews.it/articoli/2026/12/lappello-di-xi-jinping-a-taiwan-riunifichiamoci-e-il-congresso-vieta-auto-elettriche-per-15-anni-f2c16e68-c07a-466d-90ee-733d241d6bf9.html\">Rai News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 51.3,
+  "testate": 3
  }
 ]

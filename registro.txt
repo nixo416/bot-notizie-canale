@@ -1,4 +1,3 @@
-27/12 15:26 | giro | fonti 145/147 | candidate 29 (3 estere) | scartata Morto al fronte l'ostacolista ucraino Viktor Solia [argomento: cronaca_locale] | ok La Serbia torna alle urne per le elezioni presiden | PUBBLICATA «Gli elettori serbi votano alle 12 con affluenza del 12,32%» | gpt-oss-120b=16 gpt-oss-20b=19 qwen3.8-27b=10 | 34 s
 27/12 15:34 | giro | fonti 145/147 | in pausa | 18 s
 27/12 15:44 | giro | fonti 145/147 | in pausa | 16 s
 27/12 15:54 | giro | fonti 145/147 | in pausa | 16 s
@@ -598,3 +597,4 @@
 31/12 01:24 | giro | fonti 146/147 | in pausa | 18 s
 31/12 01:34 | giro | fonti 137/147 | in pausa | 23 s
 31/12 01:44 | giro | fonti 137/147 | in pausa | 15 s
+31/12 01:54 | giro | fonti 137/147 | in pausa | 15 s

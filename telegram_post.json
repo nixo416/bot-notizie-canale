@@ -9303,5 +9303,55 @@
   "correzioni": [],
   "punteggio": 55.5,
   "testate": 3
+ },
+ {
+  "id": "tg-1798696522-231",
+  "message_id": 231,
+  "tipo": "normale",
+  "quando": "2026-12-31T06:55:22+01:00",
+  "titolo": "La commissione del New Mexico accerta abusi su nove donne al ranch di Epstein",
+  "riassunto": "Una commissione speciale del New Mexico ha pubblicato un rapporto che conferma gli abusi di Jeffrey Epstein su nove donne, tra cui cinque minorenni, al ranch Zorro. Il documento evidenzia come le autorità locali e federali abbiano ignorato segnalazioni e non abbiano risposto a un detective nel 2011. Il rapporto critica le indagini statali e invita a chiudere una lacuna nella registrazione dei trasgressori.",
+  "fonti": [
+   [
+    "Rai News Esteri",
+    "https://www.rainews.it/articoli/2026/12/caso-epstein-rapporto-rivela-abusi-su-almeno-9-vittime-nel-ranch-in-new-mexico-e3a69670-85a4-4237-b898-f19507ce5f18.html"
+   ],
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/us/epstein-abused-at-least-9-women-including-minors-at-new-mexico-ranch-law-enforcement-ignored-warnings-report/articleshow/137186149.cms"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+   "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+   "https://timesofindia.indiatimes.com/world/us/epstein-abused-at-least-9-women-including-minors-at-new-mexico-ranch-law-enforcement-ignored-warnings-report/articleshow/137186149.cms",
+   "https://www.rainews.it/articoli/2026/12/caso-epstein-rapporto-rivela-abusi-su-almeno-9-vittime-nel-ranch-in-new-mexico-e3a69670-85a4-4237-b898-f19507ce5f18.html"
+  ],
+  "firma": [
+   "abusat",
+   "abusi",
+   "epstei",
+   "messic",
+   "mexico",
+   "nuovo",
+   "ranch",
+   "rappor",
+   "rivela",
+   "zorro"
+  ],
+  "html": "🏛️ POLITICA\n\n<b>La commissione del New Mexico accerta abusi su nove donne al ranch di Epstein</b>\n\nUna commissione speciale del New Mexico ha pubblicato un rapporto che conferma gli abusi di Jeffrey Epstein su nove donne, tra cui cinque minorenni, al ranch Zorro. Il documento evidenzia come le autorità locali e federali abbiano ignorato segnalazioni e non abbiano risposto a un detective nel 2011. Il rapporto critica le indagini statali e invita a chiudere una lacuna nella registrazione dei trasgressori.\n\n📰 <a href=\"https://www.rainews.it/articoli/2026/12/caso-epstein-rapporto-rivela-abusi-su-almeno-9-vittime-nel-ranch-in-new-mexico-e3a69670-85a4-4237-b898-f19507ce5f18.html\">Rai News</a> · <a href=\"https://timesofindia.indiatimes.com/world/us/epstein-abused-at-least-9-women-including-minors-at-new-mexico-ranch-law-enforcement-ignored-warnings-report/articleshow/137186149.cms\">Times of India</a> · <a href=\"https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/\">The Hill</a> · <a href=\"https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 52.7,
+  "testate": 4
  }
 ]

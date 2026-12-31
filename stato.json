@@ -225,30 +225,15 @@
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 6,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 4,
+  "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 6,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-31T02:35:34+01:00",
-   [
-    "aument",
-    "dicemb",
-    "fed",
-    "federa",
-    "funzio",
-    "minuti",
-    "mostra",
-    "piu",
-    "tasso",
-    "tutti"
-   ]
-  ],
   [
    "2026-12-31T04:44:28+01:00",
    [
@@ -263,25 +248,24 @@
     "panama",
     "presid"
    ]
+  ],
+  [
+   "2026-12-31T06:55:21+01:00",
+   [
+    "abusat",
+    "abusi",
+    "epstei",
+    "messic",
+    "mexico",
+    "nuovo",
+    "ranch",
+    "rappor",
+    "rivela",
+    "zorro"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-30T04:56:22+01:00",
-   [
-    "buoni",
-    "buono",
-    "colloq",
-    "cuba",
-    "dice",
-    "estrem",
-    "rubio",
-    "stati",
-    "trump",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-30T07:04:30+01:00",
    [
@@ -455,6 +439,22 @@
     "odebre",
     "panama",
     "presid"
+   ],
+   "politica"
+  ],
+  [
+   "2026-12-31T06:54:17+01:00",
+   [
+    "abusat",
+    "abusi",
+    "epstei",
+    "messic",
+    "mexico",
+    "nuovo",
+    "ranch",
+    "rappor",
+    "rivela",
+    "zorro"
    ],
    "politica"
   ]

@@ -1,4 +1,3 @@
-27/12 19:29 | giro | fonti 143/147 | candidate 42 (4 estere) | scartata Gli scioperi russi uccidono 10 in Ucraina come Pol [dati discordanti e non chiari: Il post indica 10 morti, mentre le fonti più rece] | ok L'Ucraina colpisce l'obiettivo in Russia utilizzan | PUBBLICATA «Il presidente ucraino Zelensky annuncia il primo attacco con missili d» | gpt-oss-120b=19 gpt-oss-20b=24 qwen3.8-27b=13 | 31 s
 27/12 19:34 | giro | fonti 144/147 | in pausa | 17 s
 27/12 19:44 | giro | fonti 144/147 | in pausa | 17 s
 27/12 19:54 | giro | fonti 144/147 | in pausa | 14 s
@@ -598,3 +597,4 @@
 31/12 05:54 | giro | fonti 137/147 | in pausa | 13 s
 31/12 06:04 | giro | fonti 137/147 | in pausa | 14 s
 31/12 06:14 | giro | fonti 137/147 | in pausa | 14 s
+31/12 06:24 | giro | fonti 137/147 | in pausa | 15 s

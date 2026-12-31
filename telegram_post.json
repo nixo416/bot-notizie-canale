@@ -9353,5 +9353,67 @@
   "correzioni": [],
   "punteggio": 52.7,
   "testate": 4
+ },
+ {
+  "id": "tg-1798698862-232",
+  "message_id": 232,
+  "tipo": "breaking",
+  "quando": "2026-12-31T07:34:22+01:00",
+  "titolo": "Il ministro dell'Interno turco comunica 23 morti e 25 feriti in incidente d'autobus a Erzurum",
+  "riassunto": "Il ministro dell'Interno turco, Mustafa Ciftci, ha annunciato che un autobus diretto verso la Georgia si è ribaltato in un dirupo di circa 50 metri nella provincia orientale di Erzurum. L'incidente, avvenuto a causa del ghiaccio sulla carreggiata, ha causato la morte di 23 persone e il ferimento di altre 25.",
+  "fonti": [
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/2026/video/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-d-autobus_120714354-02k.shtml"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/europe/23-dead-more-than-two-dozen-injured-in-turkey-bus-accident"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2026/12/31/turchia-morti-incidente-autobus"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/incidente-autobus-turchia-oggi_7jDxSahNAAyDhe5Zf1ImOH"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/bus-crash-kills-23-injures-25-in-eastern-turkey-101798696309522.html"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_c4164c2b-cd76-4da5-af35-f07e1fd8e161.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_c4164c2b-cd76-4da5-af35-f07e1fd8e161.html",
+   "https://www.straitstimes.com/world/europe/23-dead-more-than-two-dozen-injured-in-turkey-bus-accident",
+   "https://www.hindustantimes.com/world-news/bus-crash-kills-23-injures-25-in-eastern-turkey-101798696309522.html",
+   "https://www.quotidiano.net/esteri/turchia-autobus-ribaltato-ausaiw9s",
+   "https://www.tgcom24.mediaset.it/2026/video/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-d-autobus_120714354-02k.shtml",
+   "https://www.tgcom24.mediaset.it/mondo/turchia-incidente-autobus_120714113-202602k.shtml",
+   "https://www.adnkronos.com/internazionale/esteri/incidente-autobus-turchia-oggi_7jDxSahNAAyDhe5Zf1ImOH",
+   "https://tg24.sky.it/mondo/2026/12/31/turchia-morti-incidente-autobus"
+  ],
+  "firma": [
+   "23",
+   "25",
+   "almeno",
+   "autobu",
+   "feriti",
+   "incide",
+   "morti",
+   "ribalt",
+   "turchi",
+   "turist"
+  ],
+  "html": "🔥 ULTIM'ORA · ⚠️ CRONACA 🇹🇷\n\n<b>Il ministro dell'Interno turco comunica 23 morti e 25 feriti in incidente d'autobus a Erzurum</b>\n\nIl ministro dell'Interno turco, Mustafa Ciftci, ha annunciato che un autobus diretto verso la Georgia si è ribaltato in un dirupo di circa 50 metri nella provincia orientale di Erzurum. L'incidente, avvenuto a causa del ghiaccio sulla carreggiata, ha causato la morte di 23 persone e il ferimento di altre 25.\n\n📰 <a href=\"https://www.tgcom24.mediaset.it/2026/video/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-d-autobus_120714354-02k.shtml\">TGCom24</a> · <a href=\"https://www.straitstimes.com/world/europe/23-dead-more-than-two-dozen-injured-in-turkey-bus-accident\">The Straits Times</a> · <a href=\"https://tg24.sky.it/mondo/2026/12/31/turchia-morti-incidente-autobus\">Sky TG24</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/incidente-autobus-turchia-oggi_7jDxSahNAAyDhe5Zf1ImOH\">Adnkronos</a> · <a href=\"https://www.hindustantimes.com/world-news/bus-crash-kills-23-injures-25-in-eastern-turkey-101798696309522.html\">Hindustan Times</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_c4164c2b-cd76-4da5-af35-f07e1fd8e161.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 7
  }
 ]

@@ -258,12 +258,24 @@
     "marito",
     "martel",
     "uccisa"
+   ],
+   [
+    "anno",
+    "capo",
+    "crans",
+    "dimett",
+    "dolore",
+    "fuoco",
+    "montan",
+    "strage",
+    "troppo",
+    "vigili"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 21,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 10,
   "limite:openai/gpt-oss-120b": 100,
@@ -575,6 +587,22 @@
     "taiwan"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-31T20:02:03+01:00",
+   [
+    "anno",
+    "capo",
+    "crans",
+    "dimett",
+    "dolore",
+    "fuoco",
+    "montan",
+    "strage",
+    "troppo",
+    "vigili"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

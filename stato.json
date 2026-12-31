@@ -270,16 +270,28 @@
     "strage",
     "troppo",
     "vigili"
+   ],
+   [
+    "2026",
+    "anno",
+    "cannon",
+    "discor",
+    "fine",
+    "integr",
+    "mattar",
+    "presid",
+    "sergio",
+    "testo"
    ]
   ]
  },
  "quota": {
   "giorno": "2026-12-31",
-  "openai/gpt-oss-20b": 25,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 13,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 14,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -602,6 +614,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2026-12-31T23:44:12+01:00",
+   [
+    "2026",
+    "anno",
+    "cannon",
+    "discor",
+    "fine",
+    "integr",
+    "mattar",
+    "presid",
+    "sergio",
+    "testo"
+   ],
+   "politica"
   ]
  ]
 }

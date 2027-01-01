@@ -10012,5 +10012,59 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 6
+ },
+ {
+  "id": "tg-1798800298-246",
+  "message_id": 246,
+  "tipo": "normale",
+  "quando": "2027-01-01T11:44:58+01:00",
+  "titolo": "Il governo cinese promette contromisure al divieto USA sulle auto cinesi",
+  "riassunto": "Il presidente Donald Trump ha firmato una legge che vieta la vendita di veicoli cinesi negli Stati Uniti fino al 2042. Pechino ha definito la misura \"estremamente vile\" e ha dichiarato che adotterà contromisure risolute per difendere la sovranità, la sicurezza e gli interessi di sviluppo del Paese. Il portavoce del Ministero del Commercio ha ribadito l'opposizione al provvedimento, definendolo ingiustificato.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/economia/auto-cinesi-vietate-negli-stati-uniti-ira-di-pechino-che-annuncia-ritorsioni-hlbfj75b"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20270101/china-vows-countermeasures-over-us-law-banning-chinese-cars?utm_source=rss"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651"
+   ]
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
+   "https://www.france24.com/en/live-news/20270101-beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
+   "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+   "https://www.france24.com/fr/info-en-continu/20270101-p%C3%A9kin-pr%C3%A9voit-une-riposte-apr%C3%A8s-l-interdiction-de-la-vente-de-voitures-chinoises-aux-%C3%A9tats-unis",
+   "https://www.france24.com/fr/%C3%A9co-tech/20270101-la-chine-menace-de-repr%C3%A9sailles-apr%C3%A8s-l-interdiction-de-la-vente-de-ses-voitures-aux-%C3%A9tats-unis",
+   "https://www.trtworld.com/article/cad098015628",
+   "https://www.quotidiano.net/economia/auto-cinesi-vietate-negli-stati-uniti-ira-di-pechino-che-annuncia-ritorsioni-hlbfj75b",
+   "https://www.koreatimes.co.kr/world/20270101/china-vows-countermeasures-over-us-law-banning-chinese-cars?utm_source=rss"
+  ],
+  "firma": [
+   "auto",
+   "cina",
+   "cinesi",
+   "contro",
+   "diviet",
+   "giura",
+   "pechin",
+   "stati",
+   "uniti",
+   "vendit"
+  ],
+  "html": "🌍 GEOPOLITICA 🇨🇳🇺🇸\n\n<b>Il governo cinese promette contromisure al divieto USA sulle auto cinesi</b>\n\nIl presidente Donald Trump ha firmato una legge che vieta la vendita di veicoli cinesi negli Stati Uniti fino al 2042. Pechino ha definito la misura \"estremamente vile\" e ha dichiarato che adotterà contromisure risolute per difendere la sovranità, la sicurezza e gli interessi di sviluppo del Paese. Il portavoce del Ministero del Commercio ha ribadito l'opposizione al provvedimento, definendolo ingiustificato.\n\n📰 <a href=\"https://www.quotidiano.net/economia/auto-cinesi-vietate-negli-stati-uniti-ira-di-pechino-che-annuncia-ritorsioni-hlbfj75b\">QN Quotidiano.net</a> · <a href=\"https://www.koreatimes.co.kr/world/20270101/china-vows-countermeasures-over-us-law-banning-chinese-cars?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales\">France 24</a> · <a href=\"https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651\">Channel NewsAsia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 60.1,
+  "testate": 3
  }
 ]

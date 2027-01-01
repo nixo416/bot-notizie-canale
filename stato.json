@@ -203,43 +203,58 @@
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 18,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 9,
+  "openai/gpt-oss-120b": 12,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 8,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2027-01-01T04:47:11+01:00",
+   "2027-01-01T11:44:20+01:00",
    [
-    "18",
-    "23",
-    "45",
-    "baloch",
-    "dice",
-    "milita",
-    "pakist",
-    "scontr",
-    "soldat",
-    "uccisi"
+    "10",
+    "12",
+    "attacc",
+    "bambin",
+    "cui",
+    "dicono",
+    "due",
+    "gaza",
+    "israel",
+    "uccido"
    ]
   ],
   [
-   "2027-01-01T06:55:44+01:00",
+   "2027-01-01T11:44:44+01:00",
    [
     "attacc",
+    "castro",
+    "cuba",
     "dice",
-    "guerra",
-    "immine",
-    "iran",
-    "irania",
-    "misbeh",
-    "niente",
-    "sull",
-    "trump"
+    "ostaco",
+    "puo",
+    "raul",
+    "stati",
+    "tutti",
+    "uniti"
+   ]
+  ],
+  [
+   "2027-01-01T11:44:53+01:00",
+   [
+    "auto",
+    "cina",
+    "cinesi",
+    "contro",
+    "diviet",
+    "giura",
+    "pechin",
+    "stati",
+    "uniti",
+    "vendit"
    ]
   ]
  ],
@@ -579,6 +594,54 @@
     "uomo"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2027-01-01T11:44:18+01:00",
+   [
+    "10",
+    "12",
+    "attacc",
+    "bambin",
+    "cui",
+    "dicono",
+    "due",
+    "gaza",
+    "israel",
+    "uccido"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-01T11:44:25+01:00",
+   [
+    "attacc",
+    "castro",
+    "cuba",
+    "dice",
+    "ostaco",
+    "puo",
+    "raul",
+    "stati",
+    "tutti",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-01T11:44:51+01:00",
+   [
+    "auto",
+    "cina",
+    "cinesi",
+    "contro",
+    "diviet",
+    "giura",
+    "pechin",
+    "stati",
+    "uniti",
+    "vendit"
+   ],
+   "geopolitica"
   ]
  ]
 }

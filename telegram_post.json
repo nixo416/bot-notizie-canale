@@ -10185,5 +10185,63 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 9
+ },
+ {
+  "id": "tg-1798811130-249",
+  "message_id": 249,
+  "tipo": "normale",
+  "quando": "2027-01-01T14:45:30+01:00",
+  "titolo": "Il presidente Trump chiede indagini sotto la legge anti-comunista del 1954",
+  "riassunto": "Il presidente Donald Trump ha diffuso un memorandum, datato giovedì 31 dicembre, rivolto ai vertici della giustizia, della diplomazia e dell'intelligence, per avviare indagini e provvedimenti ai sensi della Communist Control Act del 1954. La misura mira a identificare sostenitori del governo cubano o affiliati al Partito Comunista. Gli esperti di libertà di espressione hanno definito la decisione una potenziale violazione del Primo Emendamento. La legge, promulgata durante la Guerra Fredda, è raramente stata utilizzata.",
+  "fonti": [
+   [
+    "South China Morning Post",
+    "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+   ],
+   [
+    "The Korea Times",
+    "https://www.koreatimes.co.kr/world/20270101/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law?utm_source=rss"
+   ],
+   [
+    "DW",
+    "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf"
+   ],
+   [
+    "Channel NewsAsia",
+    "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+   "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371",
+   "https://www.trtworld.com/article/8d32eaa6602a",
+   "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+   "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+   "https://www.koreatimes.co.kr/world/20270101/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law?utm_source=rss"
+  ],
+  "firma": [
+   "antico",
+   "comuni",
+   "cuba",
+   "dell",
+   "esorta",
+   "fredda",
+   "guerra",
+   "legge",
+   "sonde",
+   "trump"
+  ],
+  "html": "🏛️ POLITICA 🇺🇸\n\n<b>Il presidente Trump chiede indagini sotto la legge anti-comunista del 1954</b>\n\nIl presidente Donald Trump ha diffuso un memorandum, datato giovedì 31 dicembre, rivolto ai vertici della giustizia, della diplomazia e dell'intelligence, per avviare indagini e provvedimenti ai sensi della Communist Control Act del 1954. La misura mira a identificare sostenitori del governo cubano o affiliati al Partito Comunista. Gli esperti di libertà di espressione hanno definito la decisione una potenziale violazione del Primo Emendamento. La legge, promulgata durante la Guerra Fredda, è raramente stata utilizzata.\n\n📰 <a href=\"https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law\">South China Morning Post</a> · <a href=\"https://www.koreatimes.co.kr/world/20270101/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law?utm_source=rss\">The Korea Times</a> · <a href=\"https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf\">DW</a> · <a href=\"https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371\">Channel NewsAsia</a> · <a href=\"https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 67.4,
+  "testate": 5
  }
 ]

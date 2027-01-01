@@ -227,30 +227,15 @@
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 31,
+  "openai/gpt-oss-20b": 38,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 21,
+  "openai/gpt-oss-120b": 23,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 27,
+  "qwen/qwen3.8-27b": 29,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2027-01-01T16:54:26+01:00",
-   [
-    "14",
-    "18",
-    "almeno",
-    "attacc",
-    "dicono",
-    "gaza",
-    "israel",
-    "palest",
-    "person",
-    "uccido"
-   ]
-  ],
   [
    "2027-01-01T19:04:37+01:00",
    [
@@ -310,41 +295,84 @@
     "ucrain",
     "violaz"
    ]
+  ],
+  [
+   "2027-01-01T21:07:14+01:00",
+   [
+    "24",
+    "allena",
+    "anni",
+    "arthur",
+    "attacc",
+    "brasil",
+    "mamelo",
+    "muore",
+    "sales",
+    "sundow"
+   ]
+  ],
+  [
+   "2027-01-01T21:07:21+01:00",
+   [
+    "294",
+    "57",
+    "botti",
+    "capoda",
+    "colpit",
+    "feriti",
+    "italia",
+    "minori",
+    "morto",
+    "pompei"
+   ]
+  ],
+  [
+   "2027-01-01T21:07:28+01:00",
+   [
+    "49enne",
+    "ancona",
+    "balcon",
+    "cade",
+    "capoda",
+    "casa",
+    "festeg",
+    "morto",
+    "precip",
+    "seniga"
+   ]
+  ],
+  [
+   "2027-01-01T21:07:37+01:00",
+   [
+    "72",
+    "cercan",
+    "giorni",
+    "himala",
+    "inosse",
+    "kashmi",
+    "soccor",
+    "soprav",
+    "valang",
+    "villag"
+   ]
+  ],
+  [
+   "2027-01-01T21:07:49+01:00",
+   [
+    "2012",
+    "25",
+    "alla",
+    "anni",
+    "compie",
+    "crisi",
+    "euro",
+    "libero",
+    "moneta",
+    "unica"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T20:02:03+01:00",
-   [
-    "anno",
-    "capo",
-    "crans",
-    "dimett",
-    "dolore",
-    "fuoco",
-    "montan",
-    "strage",
-    "troppo",
-    "vigili"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2026-12-31T20:14:20+01:00",
-   [
-    "20",
-    "anno",
-    "discor",
-    "fiduci",
-    "fine",
-    "giovan",
-    "mattar",
-    "messag",
-    "pace",
-    "staser"
-   ],
-   "politica"
-  ],
   [
    "2026-12-31T22:24:15+01:00",
    [
@@ -696,6 +724,86 @@
     "violaz"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-01T21:07:14+01:00",
+   [
+    "24",
+    "allena",
+    "anni",
+    "arthur",
+    "attacc",
+    "brasil",
+    "mamelo",
+    "muore",
+    "sales",
+    "sundow"
+   ],
+   "sport"
+  ],
+  [
+   "2027-01-01T21:07:21+01:00",
+   [
+    "294",
+    "57",
+    "botti",
+    "capoda",
+    "colpit",
+    "feriti",
+    "italia",
+    "minori",
+    "morto",
+    "pompei"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2027-01-01T21:07:28+01:00",
+   [
+    "49enne",
+    "ancona",
+    "balcon",
+    "cade",
+    "capoda",
+    "casa",
+    "festeg",
+    "morto",
+    "precip",
+    "seniga"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2027-01-01T21:07:34+01:00",
+   [
+    "72",
+    "cercan",
+    "giorni",
+    "himala",
+    "inosse",
+    "kashmi",
+    "soccor",
+    "soprav",
+    "valang",
+    "villag"
+   ],
+   "grande_fatto"
+  ],
+  [
+   "2027-01-01T21:07:48+01:00",
+   [
+    "2012",
+    "25",
+    "alla",
+    "anni",
+    "compie",
+    "crisi",
+    "euro",
+    "libero",
+    "moneta",
+    "unica"
+   ],
+   "economia"
   ]
  ]
 }

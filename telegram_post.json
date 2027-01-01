@@ -10348,5 +10348,51 @@
   "correzioni": [],
   "punteggio": 40.5,
   "testate": 3
+ },
+ {
+  "id": "tg-1798834075-252",
+  "message_id": 252,
+  "tipo": "normale",
+  "quando": "2027-01-01T21:07:55+01:00",
+  "titolo": "L'euro celebra 25 anni di circolazione in 21 paesi dell'UE",
+  "riassunto": "Il 1° gennaio 2002 l'euro è stato introdotto fisicamente in dodici stati membri; venticinque anni dopo è in uso in ventuno paesi dell'Unione europea. La moneta unica è nata il 1° gennaio 1999 come valuta scritturale. Giovani cresciuti senza lire sottolineano stabilità, potere d'acquisto e nuove opportunità. Il presidente della Repubblica, Mattarella, ha invitato a trasformare la paura in forza.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/economia/leuro-compie-25-anni-oggi-circola-in-21-paesi-ue-vaovzrb2"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/economia/euro-moneta-unica-anniversario-25-anni_120746187-202702k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.tgcom24.mediaset.it/economia/euro-moneta-unica-anniversario-25-anni_120746187-202702k.shtml",
+   "https://www.tgcom24.mediaset.it/tgcomlab/focus/euro-moneta-unica-anniversario-25-anni_120746187-202702k.shtml",
+   "https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html",
+   "https://www.quotidiano.net/video/economia/leuro-compie-25-anni-oggi-circola-in-21-paesi-ue-vaovzrb2"
+  ],
+  "firma": [
+   "2012",
+   "25",
+   "alla",
+   "anni",
+   "compie",
+   "crisi",
+   "euro",
+   "libero",
+   "moneta",
+   "unica"
+  ],
+  "html": "💶 ECONOMIA E FINANZA\n\n<b>L'euro celebra 25 anni di circolazione in 21 paesi dell'UE</b>\n\nIl 1° gennaio 2002 l'euro è stato introdotto fisicamente in dodici stati membri; venticinque anni dopo è in uso in ventuno paesi dell'Unione europea. La moneta unica è nata il 1° gennaio 1999 come valuta scritturale. Giovani cresciuti senza lire sottolineano stabilità, potere d'acquisto e nuove opportunità. Il presidente della Repubblica, Mattarella, ha invitato a trasformare la paura in forza.\n\n📰 <a href=\"https://www.quotidiano.net/video/economia/leuro-compie-25-anni-oggi-circola-in-21-paesi-ue-vaovzrb2\">QN Quotidiano.net</a> · <a href=\"https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html\">Rai News</a> · <a href=\"https://www.tgcom24.mediaset.it/economia/euro-moneta-unica-anniversario-25-anni_120746187-202702k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "economia",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 38.8,
+  "testate": 3
  }
 ]

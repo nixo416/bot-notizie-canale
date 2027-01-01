@@ -1,4 +1,3 @@
-29/12 10:54 | giro | PC acceso: pubblica lui
 29/12 11:04 | giro | PC acceso: pubblica lui
 29/12 11:13 | giro | PC acceso: pubblica lui
 29/12 11:23 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 01/01 20:44 | giro | fonti 145/147 | in pausa | 20 s
 01/01 20:54 | giro | fonti 145/147 | in pausa | 21 s
 01/01 21:04 | giro | fonti 145/147 | in pausa | 19 s
+01/01 21:07 | giro | fonti 145/147 | candidate 41 (1 estere) | scartata Giocatore brasiliano Arthur Sales, da Mamelodi Sun [argomento: sport] | scartata Capodanno 2027, il bilancio dei botti: 294 feriti, [argomento: cronaca_locale] | scartata Ancona, precipita dal balcone dopo i festeggiament [argomento: cronaca_locale] | ok Squadre di soccorso cercano i sopravvissuti dopo c | ok Euro, la moneta unica compie 25 anni: dal libero s | PUBBLICATA «L'euro celebra 25 anni di circolazione in 21 paesi dell'UE» | gpt-oss-120b=23 gpt-oss-20b=38 qwen3.8-27b=29 | 62 s

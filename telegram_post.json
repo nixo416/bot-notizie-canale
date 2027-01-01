@@ -10243,5 +10243,65 @@
   "correzioni": [],
   "punteggio": 67.4,
   "testate": 5
+ },
+ {
+  "id": "tg-1798818868-250",
+  "message_id": 250,
+  "tipo": "normale",
+  "quando": "2027-01-01T16:54:28+01:00",
+  "titolo": "L'esercito israeliano uccide almeno 18 palestinesi a Gaza",
+  "riassunto": "Il 1 gennaio 2027 le forze armate israeliane hanno colpito il quartiere Al Tuffah di Gaza City, provocando la morte di almeno sette membri di una famiglia, due dei quali bambini. Nello stesso giorno sono state registrate altre vittime a Khan Younis e nel campo profughi di Nuseirat. Le autorità sanitarie locali hanno comunicato un bilancio complessivo di almeno 18 morti.",
+  "fonti": [
+   [
+    "The Guardian Middle East",
+    "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+   ],
+   [
+    "The National",
+    "https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn"
+   ],
+   [
+    "New York Times World",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+   ],
+   [
+    "BBC Middle East",
+    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say"
+   ]
+  ],
+  "links": [
+   "https://www.straitstimes.com/world/middle-east/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say",
+   "https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/",
+   "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn",
+   "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+  ],
+  "firma": [
+   "14",
+   "18",
+   "almeno",
+   "attacc",
+   "dicono",
+   "gaza",
+   "israel",
+   "palest",
+   "person",
+   "uccido"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇱🇵🇸\n\n<b>L'esercito israeliano uccide almeno 18 palestinesi a Gaza</b>\n\nIl 1 gennaio 2027 le forze armate israeliane hanno colpito il quartiere Al Tuffah di Gaza City, provocando la morte di almeno sette membri di una famiglia, due dei quali bambini. Nello stesso giorno sono state registrate altre vittime a Khan Younis e nel campo profughi di Nuseirat. Le autorità sanitarie locali hanno comunicato un bilancio complessivo di almeno 18 morti.\n\n📰 <a href=\"https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank\">The Guardian Middle East</a> · <a href=\"https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/\">The National</a> · <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn\">Middle East Eye</a> · <a href=\"https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html\">New York Times</a> · <a href=\"https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss\">BBC Middle East</a> · <a href=\"https://www.straitstimes.com/world/middle-east/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 68.8,
+  "testate": 6
  }
 ]

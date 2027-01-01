@@ -227,45 +227,15 @@
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 24,
+  "openai/gpt-oss-20b": 26,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 16,
+  "openai/gpt-oss-120b": 18,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 21,
+  "qwen/qwen3.8-27b": 23,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2027-01-01T11:44:44+01:00",
-   [
-    "attacc",
-    "castro",
-    "cuba",
-    "dice",
-    "ostaco",
-    "puo",
-    "raul",
-    "stati",
-    "tutti",
-    "uniti"
-   ]
-  ],
-  [
-   "2027-01-01T11:44:53+01:00",
-   [
-    "auto",
-    "cina",
-    "cinesi",
-    "contro",
-    "diviet",
-    "giura",
-    "pechin",
-    "stati",
-    "uniti",
-    "vendit"
-   ]
-  ],
   [
    "2027-01-01T14:45:28+01:00",
    [
@@ -280,25 +250,24 @@
     "sonde",
     "trump"
    ]
+  ],
+  [
+   "2027-01-01T16:54:26+01:00",
+   [
+    "14",
+    "18",
+    "almeno",
+    "attacc",
+    "dicono",
+    "gaza",
+    "israel",
+    "palest",
+    "person",
+    "uccido"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T15:04:32+01:00",
-   [
-    "alle",
-    "crans",
-    "famigl",
-    "italia",
-    "meloni",
-    "montan",
-    "siete",
-    "sole",
-    "string",
-    "vittim"
-   ],
-   "cronaca_locale"
-  ],
   [
    "2026-12-31T17:13:21+01:00",
    [
@@ -634,6 +603,22 @@
     "trump"
    ],
    "politica"
+  ],
+  [
+   "2027-01-01T16:54:18+01:00",
+   [
+    "14",
+    "18",
+    "almeno",
+    "attacc",
+    "dicono",
+    "gaza",
+    "israel",
+    "palest",
+    "person",
+    "uccido"
+   ],
+   "geopolitica"
   ]
  ]
 }

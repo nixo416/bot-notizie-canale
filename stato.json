@@ -1,43 +1,5 @@
 {
  "provati": {
-  "2026-12-29-breaking": [
-   [
-    "bella",
-    "corso",
-    "ferito",
-    "grave",
-    "monaca",
-    "morto",
-    "roma",
-    "sparat",
-    "spari",
-    "tor"
-   ],
-   [
-    "approv",
-    "aula",
-    "cambia",
-    "casola",
-    "dimett",
-    "garava",
-    "giusy",
-    "massim",
-    "senato",
-    "versac"
-   ],
-   [
-    "bologn",
-    "carbon",
-    "casa",
-    "corpo",
-    "ipotes",
-    "morta",
-    "omicid",
-    "ragazz",
-    "trovat",
-    "volto"
-   ]
-  ],
   "2026-12-30-breaking": [
    [
     "223",
@@ -223,11 +185,25 @@
     "padre",
     "salvin"
    ]
+  ],
+  "2027-01-02-breaking": [
+   [
+    "112",
+    "48enne",
+    "aver",
+    "caglia",
+    "chiama",
+    "confes",
+    "femmin",
+    "moglie",
+    "ucciso",
+    "uomo"
+   ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 40,
+  "openai/gpt-oss-20b": 41,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 24,
   "limite:openai/gpt-oss-120b": 100,
@@ -328,22 +304,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T23:44:12+01:00",
-   [
-    "2026",
-    "anno",
-    "cannon",
-    "discor",
-    "fine",
-    "integr",
-    "mattar",
-    "presid",
-    "sergio",
-    "testo"
-   ],
-   "politica"
-  ],
   [
    "2027-01-01T00:34:13+01:00",
    [
@@ -759,6 +719,22 @@
     "usa"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-02T00:04:13+01:00",
+   [
+    "112",
+    "48enne",
+    "aver",
+    "caglia",
+    "chiama",
+    "confes",
+    "femmin",
+    "moglie",
+    "ucciso",
+    "uomo"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

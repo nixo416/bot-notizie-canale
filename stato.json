@@ -140,40 +140,16 @@
   ]
  },
  "quota": {
-  "giorno": "2027-01-01"
+  "giorno": "2027-01-01",
+  "openai/gpt-oss-20b": 2,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 1,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 1,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2026-12-31T22:24:15+01:00",
-   [
-    "anno",
-    "capo",
-    "crans",
-    "dimett",
-    "dolore",
-    "fuoco",
-    "montan",
-    "pompie",
-    "strage",
-    "vigili"
-   ]
-  ],
-  [
-   "2026-12-31T22:24:17+01:00",
-   [
-    "all",
-    "americ",
-    "annunc",
-    "avana",
-    "cuba",
-    "cubani",
-    "evacua",
-    "lavori",
-    "soldat",
-    "trump"
-   ]
-  ],
   [
    "2027-01-01T00:37:18+01:00",
    [
@@ -188,25 +164,24 @@
     "tariff",
     "trump"
    ]
+  ],
+  [
+   "2027-01-01T02:44:15+01:00",
+   [
+    "colpir",
+    "cubani",
+    "dice",
+    "droni",
+    "inform",
+    "intell",
+    "lago",
+    "mar",
+    "potreb",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T02:34:24+01:00",
-   [
-    "aument",
-    "dicemb",
-    "fed",
-    "federa",
-    "funzio",
-    "minuti",
-    "mostra",
-    "piu",
-    "tasso",
-    "tutti"
-   ],
-   "economia"
-  ],
   [
    "2026-12-31T04:44:19+01:00",
    [
@@ -475,6 +450,22 @@
     "compon",
     "dazi",
     "tariff",
+    "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-01T02:44:13+01:00",
+   [
+    "colpir",
+    "cubani",
+    "dice",
+    "droni",
+    "inform",
+    "intell",
+    "lago",
+    "mar",
+    "potreb",
     "trump"
    ],
    "geopolitica"

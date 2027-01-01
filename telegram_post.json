@@ -9719,5 +9719,67 @@
   "correzioni": [],
   "punteggio": 88.8,
   "testate": 10
+ },
+ {
+  "id": "tg-1798767860-241",
+  "message_id": 241,
+  "tipo": "normale",
+  "quando": "2027-01-01T02:44:20+01:00",
+  "titolo": "Il presidente Trump dice di essere stato avvisato da Israele su droni cubani contro Mar‑a‑Lago",
+  "riassunto": "Giovedì 31 dicembre il presidente Donald Trump ha riferito a NBC News di aver ricevuto un briefing dell'intelligence israeliana. Secondo quanto riferito, i droni cubani avrebbero la capacità di raggiungere la sua residenza di Mar‑a‑Lago, nel sud della Florida. Trump ha minimizzato il pericolo, affermando che non è pericoloso finché ne è a conoscenza.",
+  "fonti": [
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/"
+   ],
+   [
+    "NBC News World",
+    "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc"
+   ],
+   [
+    "Sky News World",
+    "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-920010"
+   ]
+  ],
+  "links": [
+   "https://www.jpost.com/international/article-920010",
+   "https://www.trtworld.com/article/af2d9697b325",
+   "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
+   "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
+   "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
+   "https://www.straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc",
+   "https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml",
+   "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984"
+  ],
+  "firma": [
+   "colpir",
+   "cubani",
+   "dice",
+   "droni",
+   "inform",
+   "intell",
+   "lago",
+   "mar",
+   "potreb",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇨🇺\n\n<b>Il presidente Trump dice di essere stato avvisato da Israele su droni cubani contro Mar‑a‑Lago</b>\n\nGiovedì 31 dicembre il presidente Donald Trump ha riferito a NBC News di aver ricevuto un briefing dell'intelligence israeliana. Secondo quanto riferito, i droni cubani avrebbero la capacità di raggiungere la sua residenza di Mar‑a‑Lago, nel sud della Florida. Trump ha minimizzato il pericolo, affermando che non è pericoloso finché ne è a conoscenza.\n\n📰 <a href=\"https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/\">The Hill</a> · <a href=\"https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920\">NBC News</a> · <a href=\"https://www.straitstimes.com/world/middle-east/trump-says-he-was-briefed-on-israeli-intelligence-that-cuban-drones-could-target-florida-estate-nbc\">The Straits Times</a> · <a href=\"https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984\">Sky News</a> · <a href=\"https://www.jpost.com/international/article-920010\">Jerusalem Post</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 66.0,
+  "testate": 6
  }
 ]

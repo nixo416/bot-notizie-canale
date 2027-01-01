@@ -1,4 +1,3 @@
-29/12 09:04 | giro | fonti 145/147 | in pausa | 17 s
 29/12 09:14 | giro | fonti 145/147 | in pausa | 18 s
 29/12 09:24 | giro | fonti 145/147 | in pausa | 16 s
 29/12 09:34 | giro | fonti 145/147 | in pausa | 17 s
@@ -598,3 +597,4 @@
 01/01 19:04 | giro | fonti 145/147 | candidate 46 (2 estere) | scartata Valanga in Kashmir, recuperati 31 corpi e 26 dispe [centrale: Il post riporta un bilancio di 31 morti e 26 dispersi, che corrisponde] | scartata Valanga in Kashmir, sale a 72 il numero delle vitt [argomento: cronaca_locale] | scartata Rave a Bologna dopo il tentato sgombero. Lepore: “ [argomento: cronaca_locale] | ok Ucraina, Kiev denuncia violazioni della tregua: uc | PUBBLICATA «Lo Stato Maggiore ucraino denuncia 5.726 violazioni russe della tregua» | gpt-oss-120b=21 gpt-oss-20b=31 qwen3.8-27b=27 | 62 s
 01/01 19:10 | giro | fonti 145/147 | in pausa | 19 s
 01/01 19:14 | giro | fonti 145/147 | in pausa | 18 s
+01/01 19:24 | giro | fonti 145/147 | in pausa | 20 s

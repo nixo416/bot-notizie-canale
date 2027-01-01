@@ -1,4 +1,3 @@
-29/12 15:04 | giro | fonti 145/147 | in pausa | 17 s
 29/12 15:14 | giro | fonti 145/147 | candidate 46 (1 estere) | scartata Il Consiglio di sicurezza delle Nazioni Unite avrà [numeri: La frase 4 afferma che l'incontro avrà luogo alle 'ore locali di New Yor] | ok La manovra è legge: dal Senato via libera con 107  | PUBBLICATA «Il Senato approva definitivamente la legge di Bilancio 2027 con 107 sì» | gpt-oss-120b=17 gpt-oss-20b=20 qwen3.8-27b=14 | 45 s
 29/12 15:24 | giro | fonti 145/147 | in pausa | 18 s
 29/12 15:30 | giro | fonti 145/147 | in pausa | 16 s
@@ -598,3 +597,4 @@
 02/01 00:34 | giro | fonti 145/147 | in pausa | 19 s
 02/01 00:44 | giro | fonti 145/147 | in pausa | 21 s
 02/01 00:49 | giro | fonti 145/147 | in pausa | 20 s
+02/01 00:54 | giro | fonti 145/147 | in pausa | 20 s

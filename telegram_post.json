@@ -9842,5 +9842,61 @@
   "correzioni": [],
   "punteggio": 75.3,
   "testate": 5
+ },
+ {
+  "id": "tg-1798782945-243",
+  "message_id": 243,
+  "tipo": "normale",
+  "quando": "2027-01-01T06:55:45+01:00",
+  "titolo": "Il presidente Trump esclude attacchi imminenti contro l'Iran, ma accusa Teheran di misbehaving",
+  "riassunto": "Il presidente Donald Trump ha dichiarato, durante un’intervista a NewsNation e in presenza di giornalisti al gala di Capodanno a Mar‑a‑Lago, che non è in programma alcun attacco militare imminente contro l’Iran. Ha però ripetuto che l’Iran sta “comportandosi male”.",
+  "fonti": [
+   [
+    "The Hill",
+    "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/international/article-920024"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving"
+   ],
+   [
+    "Financial Times",
+    "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+   ]
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+   "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+   "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+   "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "https://www.jpost.com/international/article-920024",
+   "https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving"
+  ],
+  "firma": [
+   "attacc",
+   "dice",
+   "guerra",
+   "immine",
+   "iran",
+   "irania",
+   "misbeh",
+   "niente",
+   "sull",
+   "trump"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇮🇷\n\n<b>Il presidente Trump esclude attacchi imminenti contro l'Iran, ma accusa Teheran di misbehaving</b>\n\nIl presidente Donald Trump ha dichiarato, durante un’intervista a NewsNation e in presenza di giornalisti al gala di Capodanno a Mar‑a‑Lago, che non è in programma alcun attacco militare imminente contro l’Iran. Ha però ripetuto che l’Iran sta “comportandosi male”.\n\n📰 <a href=\"https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/\">The Hill</a> · <a href=\"https://www.jpost.com/international/article-920024\">Jerusalem Post</a> · <a href=\"https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss\">Al Jazeera</a> · <a href=\"https://www.straitstimes.com/world/united-states/trump-says-no-attacks-imminent-but-iran-is-misbehaving\">The Straits Times</a> · <a href=\"https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800\">Financial Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 66.7,
+  "testate": 5
  }
 ]

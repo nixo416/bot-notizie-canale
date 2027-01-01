@@ -141,30 +141,15 @@
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 4,
+  "openai/gpt-oss-20b": 6,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 2,
+  "openai/gpt-oss-120b": 3,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 2,
+  "qwen/qwen3.8-27b": 4,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2027-01-01T02:44:15+01:00",
-   [
-    "colpir",
-    "cubani",
-    "dice",
-    "droni",
-    "inform",
-    "intell",
-    "lago",
-    "mar",
-    "potreb",
-    "trump"
-   ]
-  ],
   [
    "2027-01-01T04:47:11+01:00",
    [
@@ -179,25 +164,24 @@
     "soldat",
     "uccisi"
    ]
+  ],
+  [
+   "2027-01-01T06:55:44+01:00",
+   [
+    "attacc",
+    "dice",
+    "guerra",
+    "immine",
+    "iran",
+    "irania",
+    "misbeh",
+    "niente",
+    "sull",
+    "trump"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T06:54:17+01:00",
-   [
-    "abusat",
-    "abusi",
-    "epstei",
-    "messic",
-    "mexico",
-    "nuovo",
-    "ranch",
-    "rappor",
-    "rivela",
-    "zorro"
-   ],
-   "politica"
-  ],
   [
    "2026-12-31T07:34:14+01:00",
    [
@@ -467,6 +451,22 @@
     "scontr",
     "soldat",
     "uccisi"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-01T06:54:41+01:00",
+   [
+    "attacc",
+    "dice",
+    "guerra",
+    "immine",
+    "iran",
+    "irania",
+    "misbeh",
+    "niente",
+    "sull",
+    "trump"
    ],
    "geopolitica"
   ]

@@ -198,16 +198,28 @@
     "strani",
     "tre",
     "uomo"
+   ],
+   [
+    "25",
+    "almeno",
+    "bambin",
+    "capoda",
+    "donne",
+    "largo",
+    "migran",
+    "morti",
+    "strage",
+    "tunisi"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 18,
+  "openai/gpt-oss-20b": 20,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 12,
+  "openai/gpt-oss-120b": 14,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 17,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -642,6 +654,22 @@
     "vendit"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-01T12:04:16+01:00",
+   [
+    "25",
+    "almeno",
+    "bambin",
+    "capoda",
+    "donne",
+    "largo",
+    "migran",
+    "morti",
+    "strage",
+    "tunisi"
+   ],
+   "grande_fatto"
   ]
  ]
 }

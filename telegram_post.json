@@ -10066,5 +10066,61 @@
   "correzioni": [],
   "punteggio": 60.1,
   "testate": 3
+ },
+ {
+  "id": "tg-1798801652-247",
+  "message_id": 247,
+  "tipo": "breaking",
+  "quando": "2027-01-01T12:07:32+01:00",
+  "titolo": "Sea Watch denuncia naufragio al largo della Tunisia con 25 morti",
+  "riassunto": "Sea Watch International ha riferito che un gommone ha urtato una piattaforma dismessa al largo della Tunisia, provocando la morte di 25 migranti, per lo più donne e bambini. Il bilancio delle vittime potrebbe essere ancora più alto, secondo i sopravvissuti. L'incidente è avvenuto tra la Tunisia e la Libia.",
+  "fonti": [
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/cronaca/migranti-altro-naufragio-vittime_ghZ0g4gDR3ANdT6DaM17V"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_97d47032-b007-4a34-98b3-78a0d08d91be.html"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/articoli/2027/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti-780f35bf-fca4-4c50-9c00-c84a5c5354ce.html"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/strage-migranti-tunisia-morti_120750299-202702k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/",
+   "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/?rss",
+   "https://www.ansa.it/sito/notizie/topnews/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_97d47032-b007-4a34-98b3-78a0d08d91be.html",
+   "https://www.ansa.it/sito/notizie/mondo/africa/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_2d90bdab-6199-498e-aefa-a99cb9e5077e.html",
+   "https://www.tgcom24.mediaset.it/mondo/strage-migranti-tunisia-morti_120750299-202702k.shtml",
+   "https://www.adnkronos.com/cronaca/migranti-altro-naufragio-vittime_ghZ0g4gDR3ANdT6DaM17V",
+   "https://www.rainews.it/articoli/2027/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti-780f35bf-fca4-4c50-9c00-c84a5c5354ce.html"
+  ],
+  "firma": [
+   "25",
+   "almeno",
+   "bambin",
+   "capoda",
+   "donne",
+   "largo",
+   "migran",
+   "morti",
+   "strage",
+   "tunisi"
+  ],
+  "html": "🔥 ULTIM'ORA · ⚠️ CRONACA 🇹🇳\n\n<b>Sea Watch denuncia naufragio al largo della Tunisia con 25 morti</b>\n\nSea Watch International ha riferito che un gommone ha urtato una piattaforma dismessa al largo della Tunisia, provocando la morte di 25 migranti, per lo più donne e bambini. Il bilancio delle vittime potrebbe essere ancora più alto, secondo i sopravvissuti. L'incidente è avvenuto tra la Tunisia e la Libia.\n\n📰 <a href=\"https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/\">la Repubblica</a> · <a href=\"https://www.adnkronos.com/cronaca/migranti-altro-naufragio-vittime_ghZ0g4gDR3ANdT6DaM17V\">Adnkronos</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_97d47032-b007-4a34-98b3-78a0d08d91be.html\">ANSA</a> · <a href=\"https://www.rainews.it/articoli/2027/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti-780f35bf-fca4-4c50-9c00-c84a5c5354ce.html\">Rai News</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/strage-migranti-tunisia-morti_120750299-202702k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 4
  }
 ]

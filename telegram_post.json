@@ -10122,5 +10122,68 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 4
+ },
+ {
+  "id": "tg-1798803318-248",
+  "message_id": 248,
+  "tipo": "breaking",
+  "quando": "2027-01-01T12:35:18+01:00",
+  "titolo": "Ettore Salvini muore a 81 anni a Milano",
+  "riassunto": "Ettore Salvini, padre del vicepremier e segretario della Lega Matteo Salvini, è deceduto a Milano il 31 dicembre all'età di 81 anni. L'ex dirigente d'azienda era rimasto ai margini della vita pubblica nonostante il ruolo politico del figlio. Il leader della Lega ha espresso il suo cordoglio sui social con un messaggio di auguri per i papà. Anche la presidente del Consiglio Giorgia Meloni ha inviato parole di vicinanza.",
+  "fonti": [
+   [
+    "Open",
+    "https://www.open.online/2027/01/01/matteo-salvini-lutto-morto-padre-ettore-81-anni/"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/morto-a-81-ettore-salvini-padre-del-leader-della-lega/"
+   ],
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/cronaca/morte-papa-matteo-salvini-ettore-sekjgxxj"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/politica/2027/01/01/news/ettore_salvini_morto_padre_matteo_lega_milano-425839296/"
+   ],
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/persone/ettore_salvini_morto_padre_matteo_salvini_ultime_notizie-9980745.html"
+   ],
+   [
+    "Rai News Politica",
+    "https://www.rainews.it/articoli/2027/01/lutto-per-matteo-salvini-morto-il-padre-ettore-aveva-81-anni-7aca4ccd-3152-4066-85e2-5e20fe501507.html"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/politica/morto-ettore-salvini-padre-vicepremier_6PKHyOe9lROBWysrmOfsq4",
+   "https://www.open.online/2027/01/01/matteo-salvini-lutto-morto-padre-ettore-81-anni/",
+   "https://www.repubblica.it/politica/2027/01/01/news/ettore_salvini_morto_padre_matteo_lega_milano-425839296/",
+   "https://www.italpress.com/morto-a-81-ettore-salvini-padre-del-leader-della-lega/",
+   "https://www.tgcom24.mediaset.it/politica/ettore-salvini-morto_120750089-202702k.shtml",
+   "https://www.rainews.it/articoli/2027/01/lutto-per-matteo-salvini-morto-il-padre-ettore-aveva-81-anni-7aca4ccd-3152-4066-85e2-5e20fe501507.html",
+   "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html",
+   "https://www.quotidiano.net/cronaca/morte-papa-matteo-salvini-ettore-sekjgxxj",
+   "https://www.repubblica.it/politica/2027/01/01/news/ettore_salvini_morto_padre_matteo_lega_milano-425839296/?rss",
+   "https://www.ilmessaggero.it/persone/ettore_salvini_morto_padre_matteo_salvini_ultime_notizie-9980745.html"
+  ],
+  "firma": [
+   "81",
+   "anni",
+   "aveva",
+   "bambin",
+   "ettore",
+   "leader",
+   "matteo",
+   "morto",
+   "padre",
+   "salvin"
+  ],
+  "html": "🔥 ULTIM'ORA · 🏛️ POLITICA\n\n<b>Ettore Salvini muore a 81 anni a Milano</b>\n\nEttore Salvini, padre del vicepremier e segretario della Lega Matteo Salvini, è deceduto a Milano il 31 dicembre all'età di 81 anni. L'ex dirigente d'azienda era rimasto ai margini della vita pubblica nonostante il ruolo politico del figlio. Il leader della Lega ha espresso il suo cordoglio sui social con un messaggio di auguri per i papà. Anche la presidente del Consiglio Giorgia Meloni ha inviato parole di vicinanza.\n\n📰 <a href=\"https://www.open.online/2027/01/01/matteo-salvini-lutto-morto-padre-ettore-81-anni/\">Open</a> · <a href=\"https://www.italpress.com/morto-a-81-ettore-salvini-padre-del-leader-della-lega/\">Italpress</a> · <a href=\"https://www.quotidiano.net/cronaca/morte-papa-matteo-salvini-ettore-sekjgxxj\">QN Quotidiano.net</a> · <a href=\"https://www.repubblica.it/politica/2027/01/01/news/ettore_salvini_morto_padre_matteo_lega_milano-425839296/\">la Repubblica</a> · <a href=\"https://www.ilmessaggero.it/persone/ettore_salvini_morto_padre_matteo_salvini_ultime_notizie-9980745.html\">Il Messaggero</a> · <a href=\"https://www.rainews.it/articoli/2027/01/lutto-per-matteo-salvini-morto-il-padre-ettore-aveva-81-anni-7aca4ccd-3152-4066-85e2-5e20fe501507.html\">Rai News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 9
  }
 ]

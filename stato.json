@@ -210,16 +210,28 @@
     "morti",
     "strage",
     "tunisi"
+   ],
+   [
+    "81",
+    "anni",
+    "aveva",
+    "bambin",
+    "ettore",
+    "leader",
+    "matteo",
+    "morto",
+    "padre",
+    "salvin"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 22,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 14,
+  "openai/gpt-oss-120b": 15,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 17,
+  "qwen/qwen3.8-27b": 19,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -670,6 +682,22 @@
     "tunisi"
    ],
    "grande_fatto"
+  ],
+  [
+   "2027-01-01T12:34:14+01:00",
+   [
+    "81",
+    "anni",
+    "aveva",
+    "bambin",
+    "ettore",
+    "leader",
+    "matteo",
+    "morto",
+    "padre",
+    "salvin"
+   ],
+   "politica"
   ]
  ]
 }

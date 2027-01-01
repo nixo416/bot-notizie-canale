@@ -1,4 +1,3 @@
-28/12 14:54 | giro | fonti 145/147 | in pausa | 17 s
 28/12 15:04 | giro | fonti 145/147 | candidate 48 (8 estere) | ok Il mondo reagisce agli scioperi militari statunite | ok Trump chiama Taiwan parte della Cina nel post dei  | PUBBLICATA «Il presidente Trump definisce Taiwan parte della Cina in un post sui s» | gpt-oss-120b=19 gpt-oss-20b=27 qwen3.8-27b=20 | 35 s
 28/12 15:14 | giro | fonti 144/147 | in pausa | 22 s
 28/12 15:24 | giro | fonti 145/147 | in pausa | 22 s
@@ -598,3 +597,4 @@
 01/01 01:09 | giro | fonti 133/147 | in pausa | 18 s
 01/01 01:14 | giro | fonti 134/147 | in pausa | 18 s
 01/01 01:24 | giro | fonti 136/147 | in pausa | 18 s
+01/01 01:34 | giro | fonti 145/147 | in pausa | 31 s

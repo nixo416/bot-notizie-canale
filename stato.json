@@ -150,16 +150,28 @@
     "montan",
     "strage",
     "veglia"
+   ],
+   [
+    "attacc",
+    "compor",
+    "contro",
+    "guerra",
+    "immine",
+    "iran",
+    "male",
+    "nessun",
+    "stanno",
+    "trump"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 8,
+  "openai/gpt-oss-20b": 9,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 5,
+  "openai/gpt-oss-120b": 6,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 5,
+  "qwen/qwen3.8-27b": 6,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -483,6 +495,22 @@
     "veglia"
    ],
    "grande_fatto"
+  ],
+  [
+   "2027-01-01T08:14:17+01:00",
+   [
+    "attacc",
+    "compor",
+    "contro",
+    "guerra",
+    "immine",
+    "iran",
+    "male",
+    "nessun",
+    "stanno",
+    "trump"
+   ],
+   "geopolitica"
   ]
  ]
 }

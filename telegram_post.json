@@ -10394,5 +10394,61 @@
   "correzioni": [],
   "punteggio": 38.8,
   "testate": 3
+ },
+ {
+  "id": "tg-1798841663-253",
+  "message_id": 253,
+  "tipo": "normale",
+  "quando": "2027-01-01T23:14:23+01:00",
+  "titolo": "Trump valuta nuovi attacchi aerei contro l'Iran, Israele in massima allerta",
+  "riassunto": "Secondo fonti citate da diversi media, il presidente americano Donald Trump sta considerando di ordinare ulteriori raid aerei sull'Iran. Israele ha dichiarato di essere in stato di massima allerta per un possibile attacco statunitense. Il Regno Unito ha ritirato il personale dell'ambasciata da Teheran, mantenendo l'operatività da remoto. Le notizie provengono da fonti statunitensi, israeliane e britanniche.",
+  "fonti": [
+   [
+    "AGI Estero",
+    "https://www.agi.it/estero/news/2027-01-01/usa-iran-donald-trump-40776893/"
+   ],
+   [
+    "Open",
+    "https://www.open.online/2027/01/01/trump-ipotesi-attacco-iran-israele/"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/iran-londra-ritira-diplomatici-teheran-allarme_1KAepqKdNAP3by3p8dEkIw"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_8a4d88a8-058b-4eca-a236-e4cb3b9675d5.html"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/internazionale/esteri/iran-londra-ritira-diplomatici-teheran-allarme_1KAepqKdNAP3by3p8dEkIw",
+   "https://www.open.online/2027/01/01/trump-ipotesi-attacco-iran-israele/",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
+   "https://www.agi.it/estero/news/2027-01-01/usa-iran-donald-trump-40776893/",
+   "https://www.ansa.it/sito/notizie/topnews/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_8a4d88a8-058b-4eca-a236-e4cb3b9675d5.html",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_88d92ed7-110a-4209-ae28-55b1fd4d895f.html"
+  ],
+  "firma": [
+   "12",
+   "allert",
+   "attacc",
+   "iran",
+   "israel",
+   "massim",
+   "possib",
+   "ritira",
+   "trump",
+   "usa"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇮🇱\n\n<b>Trump valuta nuovi attacchi aerei contro l'Iran, Israele in massima allerta</b>\n\nSecondo fonti citate da diversi media, il presidente americano Donald Trump sta considerando di ordinare ulteriori raid aerei sull'Iran. Israele ha dichiarato di essere in stato di massima allerta per un possibile attacco statunitense. Il Regno Unito ha ritirato il personale dell'ambasciata da Teheran, mantenendo l'operatività da remoto. Le notizie provengono da fonti statunitensi, israeliane e britanniche.\n\n📰 <a href=\"https://www.agi.it/estero/news/2027-01-01/usa-iran-donald-trump-40776893/\">AGI</a> · <a href=\"https://www.open.online/2027/01/01/trump-ipotesi-attacco-iran-israele/\">Open</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/iran-londra-ritira-diplomatici-teheran-allarme_1KAepqKdNAP3by3p8dEkIw\">Adnkronos</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_8a4d88a8-058b-4eca-a236-e4cb3b9675d5.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 57.0,
+  "testate": 5
  }
 ]

@@ -227,75 +227,15 @@
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 38,
+  "openai/gpt-oss-20b": 40,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 23,
+  "openai/gpt-oss-120b": 24,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 29,
+  "qwen/qwen3.8-27b": 30,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2027-01-01T19:04:37+01:00",
-   [
-    "26",
-    "31",
-    "43",
-    "almeno",
-    "bambol",
-    "corpi",
-    "disper",
-    "indian",
-    "kashmi",
-    "valang"
-   ]
-  ],
-  [
-   "2027-01-01T19:04:37+01:00",
-   [
-    "10",
-    "72",
-    "almeno",
-    "bilanc",
-    "cerca",
-    "disper",
-    "indian",
-    "kashmi",
-    "valang",
-    "vittim"
-   ]
-  ],
-  [
-   "2027-01-01T19:04:44+01:00",
-   [
-    "attacc",
-    "bologn",
-    "citta",
-    "lepore",
-    "proteg",
-    "rave",
-    "scontr",
-    "sgombe",
-    "svegli",
-    "vimina"
-   ]
-  ],
-  [
-   "2027-01-01T19:04:54+01:00",
-   [
-    "15",
-    "accuse",
-    "civili",
-    "denunc",
-    "kiev",
-    "rispet",
-    "russia",
-    "tregua",
-    "ucrain",
-    "violaz"
-   ]
-  ],
   [
    "2027-01-01T21:07:14+01:00",
    [
@@ -370,25 +310,24 @@
     "moneta",
     "unica"
    ]
+  ],
+  [
+   "2027-01-01T23:14:17+01:00",
+   [
+    "12",
+    "allert",
+    "attacc",
+    "iran",
+    "israel",
+    "massim",
+    "possib",
+    "ritira",
+    "trump",
+    "usa"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T22:24:15+01:00",
-   [
-    "all",
-    "americ",
-    "annunc",
-    "avana",
-    "cuba",
-    "cubani",
-    "evacua",
-    "lavori",
-    "soldat",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-31T23:44:12+01:00",
    [
@@ -804,6 +743,22 @@
     "unica"
    ],
    "economia"
+  ],
+  [
+   "2027-01-01T23:14:15+01:00",
+   [
+    "12",
+    "allert",
+    "attacc",
+    "iran",
+    "israel",
+    "massim",
+    "possib",
+    "ritira",
+    "trump",
+    "usa"
+   ],
+   "geopolitica"
   ]
  ]
 }

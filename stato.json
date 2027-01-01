@@ -141,30 +141,15 @@
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 2,
+  "openai/gpt-oss-20b": 4,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 1,
+  "openai/gpt-oss-120b": 2,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 1,
+  "qwen/qwen3.8-27b": 2,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2027-01-01T00:37:18+01:00",
-   [
-    "35",
-    "alza",
-    "auto",
-    "canada",
-    "canade",
-    "commer",
-    "compon",
-    "dazi",
-    "tariff",
-    "trump"
-   ]
-  ],
   [
    "2027-01-01T02:44:15+01:00",
    [
@@ -179,25 +164,24 @@
     "potreb",
     "trump"
    ]
+  ],
+  [
+   "2027-01-01T04:47:11+01:00",
+   [
+    "18",
+    "23",
+    "45",
+    "baloch",
+    "dice",
+    "milita",
+    "pakist",
+    "scontr",
+    "soldat",
+    "uccisi"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T04:44:19+01:00",
-   [
-    "10",
-    "anni",
-    "carcer",
-    "caso",
-    "condan",
-    "corruz",
-    "martin",
-    "odebre",
-    "panama",
-    "presid"
-   ],
-   "politica"
-  ],
   [
    "2026-12-31T06:54:17+01:00",
    [
@@ -467,6 +451,22 @@
     "mar",
     "potreb",
     "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-01T04:47:07+01:00",
+   [
+    "18",
+    "23",
+    "45",
+    "baloch",
+    "dice",
+    "milita",
+    "pakist",
+    "scontr",
+    "soldat",
+    "uccisi"
    ],
    "geopolitica"
   ]

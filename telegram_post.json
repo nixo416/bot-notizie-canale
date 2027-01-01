@@ -9781,5 +9781,66 @@
   "correzioni": [],
   "punteggio": 66.0,
   "testate": 6
+ },
+ {
+  "id": "tg-1798775235-242",
+  "message_id": 242,
+  "tipo": "normale",
+  "quando": "2027-01-01T04:47:15+01:00",
+  "titolo": "Le forze armate pakistane subiscono 23 morti e uccidono 45 militanti in due province",
+  "riassunto": "Giovedì 31 dicembre, le forze armate del Pakistan hanno riferito la morte di 23 soldati in operazioni nei distretti di Noshki, nel Balochistan, e in Khyber Pakhtunkhwa. Nello stesso giorno, 45 militanti sono stati neutralizzati: 23 a Noshki e 22 in operazioni basate su intelligence a Khyber Pakhtunkhwa. Gli scontri sono avvenuti vicino al confine afghano e in altre zone della provincia settentrionale.",
+  "fonti": [
+   [
+    "SCMP Asia",
+    "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2026/12/31/paquistao-diz-que-45-militantes-e-23-soldados-foram-mortos-em-dois-confrontos.ghtml"
+   ],
+   [
+    "Dawn",
+    "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr"
+   ],
+   [
+    "Times of India",
+    "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/pakistani-soldiers-militants-killed-in-clashes-at-balochistan-khyber-pakhtunkhwa-militar-checkpost-attack-ispr-shehbaz-sharif-101798764896814.html"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+   ]
+  ],
+  "links": [
+   "https://www.dawn.com/news/2054964/23-soldiers-martyred-45-terrorists-killed-in-balochistan-and-kp-operations-ispr",
+   "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms",
+   "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+   "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "https://g1.globo.com/mundo/noticia/2026/12/31/paquistao-diz-que-45-militantes-e-23-soldados-foram-mortos-em-dois-confrontos.ghtml",
+   "https://www.hindustantimes.com/world-news/pakistani-soldiers-militants-killed-in-clashes-at-balochistan-khyber-pakhtunkhwa-militar-checkpost-attack-ispr-shehbaz-sharif-101798764896814.html",
+   "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province"
+  ],
+  "firma": [
+   "18",
+   "23",
+   "45",
+   "baloch",
+   "dice",
+   "milita",
+   "pakist",
+   "scontr",
+   "soldat",
+   "uccisi"
+  ],
+  "html": "🌍 GEOPOLITICA 🇵🇰\n\n<b>Le forze armate pakistane subiscono 23 morti e uccidono 45 militanti in due province</b>\n\nGiovedì 31 dicembre, le forze armate del Pakistan hanno riferito la morte di 23 soldati in operazioni nei distretti di Noshki, nel Balochistan, e in Khyber Pakhtunkhwa. Nello stesso giorno, 45 militanti sono stati neutralizzati: 23 a Noshki e 22 in operazioni basate su intelligence a Khyber Pakhtunkhwa. Gli scontri sono avvenuti vicino al confine afghano e in altre zone della provincia settentrionale.\n\n📰 <a href=\"https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province\">SCMP Asia</a> · <a href=\"https://g1.globo.com/mundo/noticia/2026/12/31/paquistao-diz-que-45-militantes-e-23-soldados-foram-mortos-em-dois-confrontos.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr\">Dawn</a> · <a href=\"https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms\">Times of India</a> · <a href=\"https://www.hindustantimes.com/world-news/pakistani-soldiers-militants-killed-in-clashes-at-balochistan-khyber-pakhtunkhwa-militar-checkpost-attack-ispr-shehbaz-sharif-101798764896814.html\">Hindustan Times</a> · <a href=\"https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss\">Al Jazeera</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 75.3,
+  "testate": 5
  }
 ]

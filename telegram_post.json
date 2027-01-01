@@ -10303,5 +10303,50 @@
   "correzioni": [],
   "punteggio": 68.8,
   "testate": 6
+ },
+ {
+  "id": "tg-1798826698-251",
+  "message_id": 251,
+  "tipo": "normale",
+  "quando": "2027-01-01T19:04:58+01:00",
+  "titolo": "Lo Stato Maggiore ucraino denuncia 5.726 violazioni russe della tregua, sei morti",
+  "riassunto": "L'Ucraina ha segnalato che, dall'inizio della seconda fase del cessate il fuoco di Capodanno, le forze armate russe hanno compiuto 5.726 violazioni. Gli scontri hanno provocato la morte di sei civili e il ferimento di quindici altri. La denuncia è stata resa dallo Stato Maggiore delle Forze armate ucraine. Mosca ha respinto le accuse, affermando di rispettare rigorosamente la tregua.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta"
+   ],
+   [
+    "Italpress",
+    "https://www.italpress.com/lucraina-denuncia-violazioni-russe-della-tregua-6-civili-morti/"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-1-gennaio_3U4FUjpKFYjd6dCg64SaXC"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-1-gennaio_3U4FUjpKFYjd6dCg64SaXC",
+   "https://www.italpress.com/lucraina-denuncia-violazioni-russe-della-tregua-6-civili-morti/",
+   "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta"
+  ],
+  "firma": [
+   "15",
+   "accuse",
+   "civili",
+   "denunc",
+   "kiev",
+   "rispet",
+   "russia",
+   "tregua",
+   "ucrain",
+   "violaz"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇦🇷🇺\n\n<b>Lo Stato Maggiore ucraino denuncia 5.726 violazioni russe della tregua, sei morti</b>\n\nL'Ucraina ha segnalato che, dall'inizio della seconda fase del cessate il fuoco di Capodanno, le forze armate russe hanno compiuto 5.726 violazioni. Gli scontri hanno provocato la morte di sei civili e il ferimento di quindici altri. La denuncia è stata resa dallo Stato Maggiore delle Forze armate ucraine. Mosca ha respinto le accuse, affermando di rispettare rigorosamente la tregua.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta\">Sky TG24</a> · <a href=\"https://www.italpress.com/lucraina-denuncia-violazioni-russe-della-tregua-6-civili-morti/\">Italpress</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-1-gennaio_3U4FUjpKFYjd6dCg64SaXC\">Adnkronos</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 40.5,
+  "testate": 3
  }
 ]

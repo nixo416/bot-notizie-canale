@@ -1,4 +1,3 @@
-28/12 23:54 | giro | fonti 145/147 | in pausa | 15 s
 28/12 23:58 | giro | fonti 145/147 | candidate 57 (9 estere) | ok Come i leader del mondo reagiscono all'azione mili | ok USA colpisce Cuba: quello che sappiamo finora | ok Dem spingono per l'impeachment contro Trump dopo l | PUBBLICATA «Il deputato Ro Khanna chiede l’impeachment di Trump al primo giorno di» | gpt-oss-120b=40 gpt-oss-20b=55 qwen3.8-27b=46 | 35 s
 29/12 00:04 | giro | fonti 145/147 | in pausa | 18 s
 29/12 00:14 | giro | fonti 145/147 | in pausa | 17 s
@@ -598,3 +597,4 @@
 01/01 10:28 | giro | fonti 145/147 | in pausa | 19 s
 01/01 10:34 | giro | fonti 144/147 | in pausa | 19 s
 01/01 10:44 | giro | fonti 145/147 | in pausa | 20 s
+01/01 10:54 | giro | fonti 145/147 | in pausa | 20 s

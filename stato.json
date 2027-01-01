@@ -186,12 +186,24 @@
     "supere",
     "trump",
     "tutti"
+   ],
+   [
+    "barric",
+    "catani",
+    "contro",
+    "etnico",
+    "ferisc",
+    "ristor",
+    "spara",
+    "strani",
+    "tre",
+    "uomo"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 12,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
@@ -232,22 +244,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T09:44:16+01:00",
-   [
-    "anno",
-    "entra",
-    "entrat",
-    "guerra",
-    "kiev",
-    "mosca",
-    "nuovo",
-    "tregua",
-    "ucrain",
-    "vigore"
-   ],
-   "geopolitica"
-  ],
   [
    "2026-12-31T13:54:17+01:00",
    [
@@ -567,6 +563,22 @@
     "tutti"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-01T11:34:19+01:00",
+   [
+    "barric",
+    "catani",
+    "contro",
+    "etnico",
+    "ferisc",
+    "ristor",
+    "spara",
+    "strani",
+    "tre",
+    "uomo"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

@@ -1,4 +1,3 @@
-28/12 19:45 | giro | fonti 145/147 | candidate 53 (5 estere) | ok I droni e i missili cubani possono colpire gli Sta | ok Tg2 Costume & Società del 28/12/2026 | scartata Foggia, gioiellerie svaligiate in 60 secondi: 13 i [argomento: cronaca_locale] | ok Cuba, sale la pressione di Trump: "Stanno costruen | PUBBLICATA «Il presidente Trump denuncia a Cuba la costruzione segreta di droni, m» | gpt-oss-120b=35 gpt-oss-20b=48 qwen3.8-27b=39 | 70 s
 28/12 19:54 | giro | fonti 145/147 | in pausa | 18 s
 28/12 20:04 | giro | fonti 145/147 | in pausa | 22 s
 28/12 20:11 | giro | fonti 145/147 | in pausa | 19 s
@@ -598,3 +597,4 @@
 01/01 06:04 | giro | fonti 145/147 | in pausa | 20 s
 01/01 06:14 | giro | fonti 145/147 | in pausa | 19 s
 01/01 06:24 | giro | fonti 145/147 | in pausa | 20 s
+01/01 06:34 | giro | fonti 145/147 | in pausa | 20 s

@@ -162,16 +162,28 @@
     "nessun",
     "stanno",
     "trump"
+   ],
+   [
+    "15",
+    "feriti",
+    "kiev",
+    "morti",
+    "parte",
+    "russi",
+    "russia",
+    "tregua",
+    "ucrain",
+    "violaz"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 9,
+  "openai/gpt-oss-20b": 10,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 6,
+  "openai/gpt-oss-120b": 8,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 6,
+  "qwen/qwen3.8-27b": 7,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -509,6 +521,22 @@
     "nessun",
     "stanno",
     "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-01T08:43:58+01:00",
+   [
+    "15",
+    "feriti",
+    "kiev",
+    "morti",
+    "parte",
+    "russi",
+    "russia",
+    "tregua",
+    "ucrain",
+    "violaz"
    ],
    "geopolitica"
   ]

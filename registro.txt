@@ -1,4 +1,3 @@
-29/12 12:58 | giro | PC acceso: pubblica lui
 29/12 13:05 | giro | fonti 144/147 | candidate 34 (2 estere) | ok L'attacco USA contro Cuba - Miliband | PUBBLICATA «Il segretario agli Esteri britannico esclude il sostegno agli attacchi» | gpt-oss-120b=13 gpt-oss-20b=18 qwen3.8-27b=12 | 95 s
 29/12 13:14 | giro | fonti 144/147 | in pausa | 16 s
 29/12 13:24 | giro | fonti 145/147 | in pausa | 19 s
@@ -598,3 +597,4 @@
 01/01 22:44 | giro | fonti 144/147 | in pausa | 19 s
 01/01 22:50 | giro | fonti 145/147 | in pausa | 18 s
 01/01 22:54 | giro | fonti 145/147 | in pausa | 19 s
+01/01 23:04 | giro | fonti 145/147 | in pausa | 19 s

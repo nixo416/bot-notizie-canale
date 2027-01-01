@@ -174,16 +174,28 @@
     "tregua",
     "ucrain",
     "violaz"
+   ],
+   [
+    "castro",
+    "cuba",
+    "ogni",
+    "ostaco",
+    "raul",
+    "rompe",
+    "silenz",
+    "supere",
+    "trump",
+    "tutti"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 10,
+  "openai/gpt-oss-20b": 12,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 8,
+  "openai/gpt-oss-120b": 9,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 7,
+  "qwen/qwen3.8-27b": 8,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -537,6 +549,22 @@
     "tregua",
     "ucrain",
     "violaz"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-01T09:34:17+01:00",
+   [
+    "castro",
+    "cuba",
+    "ogni",
+    "ostaco",
+    "raul",
+    "rompe",
+    "silenz",
+    "supere",
+    "trump",
+    "tutti"
    ],
    "geopolitica"
   ]

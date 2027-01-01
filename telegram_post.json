@@ -9952,5 +9952,65 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 5
+ },
+ {
+  "id": "tg-1798792465-245",
+  "message_id": 245,
+  "tipo": "breaking",
+  "quando": "2027-01-01T09:34:25+01:00",
+  "titolo": "Raul Castro, ex presidente cubano, lancia messaggio di Capodanno dopo attacco USA",
+  "riassunto": "Il 95enne Raul Castro, ex presidente di Cuba, ha inviato alla televisione di Stato un messaggio di Capodanno in cui afferma che l’isola supererà tutti gli ostacoli. Il comunicato è stato rilasciato subito dopo l’attacco militare statunitense contro installazioni a L'Avana. Il discorso non contiene riferimenti diretti all’attacco. È la prima presa di posizione pubblica di Castro dopo l’operazione.",
+  "fonti": [
+   [
+    "Open",
+    "https://www.open.online/2027/01/01/cuba-raul-castro-messaggio-trump-attacco-usa/"
+   ],
+   [
+    "Rai News",
+    "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/cuba-usa-messaggio-raul-castro_5D2d1OECWfvBkZUbn9hZHy"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/mondo/raul-castro-cuba-superera-ogni-ostacolo_120742978-202702k.shtml"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_32047ca0-30d0-44e0-a3e8-49802400edbd.html"
+   ],
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/topnews/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_32047ca0-30d0-44e0-a3e8-49802400edbd.html",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_676de1b7-9539-44a8-a1ef-f31365d84918.html",
+   "https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/",
+   "https://www.tgcom24.mediaset.it/mondo/raul-castro-cuba-superera-ogni-ostacolo_120742978-202702k.shtml",
+   "https://www.adnkronos.com/internazionale/esteri/cuba-usa-messaggio-raul-castro_5D2d1OECWfvBkZUbn9hZHy",
+   "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
+   "https://www.open.online/2027/01/01/cuba-raul-castro-messaggio-trump-attacco-usa/"
+  ],
+  "firma": [
+   "castro",
+   "cuba",
+   "ogni",
+   "ostaco",
+   "raul",
+   "rompe",
+   "silenz",
+   "supere",
+   "trump",
+   "tutti"
+  ],
+  "html": "🔥 ULTIM'ORA · 🌍 GEOPOLITICA 🇨🇺🇺🇸\n\n<b>Raul Castro, ex presidente cubano, lancia messaggio di Capodanno dopo attacco USA</b>\n\nIl 95enne Raul Castro, ex presidente di Cuba, ha inviato alla televisione di Stato un messaggio di Capodanno in cui afferma che l’isola supererà tutti gli ostacoli. Il comunicato è stato rilasciato subito dopo l’attacco militare statunitense contro installazioni a L'Avana. Il discorso non contiene riferimenti diretti all’attacco. È la prima presa di posizione pubblica di Castro dopo l’operazione.\n\n📰 <a href=\"https://www.open.online/2027/01/01/cuba-raul-castro-messaggio-trump-attacco-usa/\">Open</a> · <a href=\"https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html\">Rai News</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/cuba-usa-messaggio-raul-castro_5D2d1OECWfvBkZUbn9hZHy\">Adnkronos</a> · <a href=\"https://www.tgcom24.mediaset.it/mondo/raul-castro-cuba-superera-ogni-ostacolo_120742978-202702k.shtml\">TGCom24</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_32047ca0-30d0-44e0-a3e8-49802400edbd.html\">ANSA</a> · <a href=\"https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/\">la Repubblica</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 6
  }
 ]

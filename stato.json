@@ -137,15 +137,29 @@
     "sergio",
     "testo"
    ]
+  ],
+  "2027-01-01-breaking": [
+   [
+    "27",
+    "all",
+    "anno",
+    "campan",
+    "conste",
+    "crans",
+    "esatto",
+    "montan",
+    "strage",
+    "veglia"
+   ]
   ]
  },
  "quota": {
   "giorno": "2027-01-01",
-  "openai/gpt-oss-20b": 6,
+  "openai/gpt-oss-20b": 8,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 3,
+  "openai/gpt-oss-120b": 5,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4,
+  "qwen/qwen3.8-27b": 5,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -182,22 +196,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2026-12-31T07:34:14+01:00",
-   [
-    "23",
-    "25",
-    "almeno",
-    "autobu",
-    "feriti",
-    "incide",
-    "morti",
-    "ribalt",
-    "turchi",
-    "turist"
-   ],
-   "grande_fatto"
-  ],
   [
    "2026-12-31T09:44:16+01:00",
    [
@@ -469,6 +467,22 @@
     "trump"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-01T08:04:13+01:00",
+   [
+    "27",
+    "all",
+    "anno",
+    "campan",
+    "conste",
+    "crans",
+    "esatto",
+    "montan",
+    "strage",
+    "veglia"
+   ],
+   "grande_fatto"
   ]
  ]
 }

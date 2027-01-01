@@ -9898,5 +9898,59 @@
   "correzioni": [],
   "punteggio": 66.7,
   "testate": 5
+ },
+ {
+  "id": "tg-1798787062-244",
+  "message_id": 244,
+  "tipo": "breaking",
+  "quando": "2027-01-01T08:04:22+01:00",
+  "titolo": "Veglia a Crans-Montana ricorda un anno dopo la strage al Constellation",
+  "riassunto": "Una veglia si è svolta a Crans-Montana sotto una forte nevicata, con le campane a lutto alle 1.27. L'evento ha ricordato le 41 vittime adolescenti e i 115 feriti nella strage del Constellation avvenuta un anno prima.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2027/01/01/crans-montana-veglia-constellation"
+   ],
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/mondo/crans_montana_cosa_e_successo_oggi_ultime_notizie-9980640.html"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/cronaca/crans-montana-strage-un-anno-fa_7IQl1m4nv6JPsb68t6T5JJ"
+   ],
+   [
+    "ANSA Cronaca",
+    "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-veglia-al-constellation-a-un-anno-esatto-dalla-strage_deff658f-e7f6-4f1a-9e63-556438928e87.html"
+   ],
+   [
+    "TGCom24",
+    "https://www.tgcom24.mediaset.it/2027/video/crans-montana-un-anno-dopo-la-strage-la-veglia-al-constellation_120739249-02k.shtml"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-veglia-al-constellation-a-un-anno-esatto-dalla-strage_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+   "https://tg24.sky.it/mondo/2027/01/01/crans-montana-veglia-constellation",
+   "https://www.tgcom24.mediaset.it/2027/video/crans-montana-un-anno-dopo-la-strage-la-veglia-al-constellation_120739249-02k.shtml",
+   "https://www.adnkronos.com/cronaca/crans-montana-strage-un-anno-fa_7IQl1m4nv6JPsb68t6T5JJ",
+   "https://www.ilmessaggero.it/mondo/crans_montana_cosa_e_successo_oggi_ultime_notizie-9980640.html"
+  ],
+  "firma": [
+   "27",
+   "all",
+   "anno",
+   "campan",
+   "conste",
+   "crans",
+   "esatto",
+   "montan",
+   "strage",
+   "veglia"
+  ],
+  "html": "🔥 ULTIM'ORA · ⚠️ CRONACA\n\n<b>Veglia a Crans-Montana ricorda un anno dopo la strage al Constellation</b>\n\nUna veglia si è svolta a Crans-Montana sotto una forte nevicata, con le campane a lutto alle 1.27. L'evento ha ricordato le 41 vittime adolescenti e i 115 feriti nella strage del Constellation avvenuta un anno prima.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2027/01/01/crans-montana-veglia-constellation\">Sky TG24</a> · <a href=\"https://www.ilmessaggero.it/mondo/crans_montana_cosa_e_successo_oggi_ultime_notizie-9980640.html\">Il Messaggero</a> · <a href=\"https://www.adnkronos.com/cronaca/crans-montana-strage-un-anno-fa_7IQl1m4nv6JPsb68t6T5JJ\">Adnkronos</a> · <a href=\"https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-veglia-al-constellation-a-un-anno-esatto-dalla-strage_deff658f-e7f6-4f1a-9e63-556438928e87.html\">ANSA</a> · <a href=\"https://www.tgcom24.mediaset.it/2027/video/crans-montana-un-anno-dopo-la-strage-la-veglia-al-constellation_120739249-02k.shtml\">TGCom24</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "grande_fatto",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 5
  }
 ]

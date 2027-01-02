@@ -1,4 +1,3 @@
-29/12 15:44 | giro | fonti 145/147 | ultim'ora ok | PUBBLICATA ultim'ora «I senatori Garavaglia e Versace si dimettono dal Senato» | in pausa | gpt-oss-120b=18 gpt-oss-20b=22 qwen3.8-27b=15 | 26 s
 29/12 15:54 | giro | fonti 145/147 | in pausa | 17 s
 29/12 16:04 | giro | fonti 144/147 | in pausa | 19 s
 29/12 16:14 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 02/01 01:14 | giro | fonti 145/147 | in pausa | 20 s
 02/01 01:24 | giro | fonti 144/147 | candidate 39 (2 estere) | ok Trump, Eisenkot di Israele ha parlato l'Iran come  | ok Esplosioni riportate nel Teheran e Mashhad dell’Ir | scartata Cagliari, chiama il 112 e confessa: "Ho ucciso mia [argomento: cronaca_locale] | scartata Mojtaba Khamenei ha preso di mira a Mashhad come S [chi: Il post chiama Mojtaba Khamenei "figlio del leader supremo iraniano", ma le] | gpt-oss-120b=17 gpt-oss-20b=5 | 318 s
 02/01 01:27 | giro | fonti 145/147 | candidate 39 (3 estere) | scartata Potenti battitori tempestivi California [argomento: cronaca_locale] | ok Gaza: Apparentemente almeno 15 uccisi negli attacc | scartata L'Ucraina accusa la Russia di uccidere 6 persone d [il fatto non e' di oggi: scrivi nel riassunto quando e' successo (venerdì 1 genn] | ok Nel Regno Unito, entra in vigore una legge che vie | PUBBLICATA «Il governo britannico vieta per sempre le sigarette ai nati dal 2009» | gpt-oss-120b=22 gpt-oss-20b=11 qwen3.8-27b=9 | 186 s
+02/01 01:34 | giro | fonti 144/147 | in pausa | 18 s

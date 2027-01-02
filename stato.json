@@ -215,11 +215,11 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 20,
+  "openai/gpt-oss-20b": 27,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 31,
+  "openai/gpt-oss-120b": 34,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 18,
+  "qwen/qwen3.8-27b": 21,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -297,6 +297,81 @@
     "gerusa",
     "iran",
     "tel"
+   ]
+  ],
+  [
+   "2027-01-02T07:14:21+01:00",
+   [
+    "35",
+    "affond",
+    "alti",
+    "anno",
+    "auto",
+    "blocca",
+    "canada",
+    "cinesi",
+    "dazi",
+    "nuovo"
+   ]
+  ],
+  [
+   "2027-01-02T07:14:25+01:00",
+   [
+    "112",
+    "aver",
+    "caglia",
+    "chiama",
+    "confes",
+    "femmin",
+    "moglie",
+    "poi",
+    "ucciso",
+    "uomo"
+   ]
+  ],
+  [
+   "2027-01-02T07:14:31+01:00",
+   [
+    "angele",
+    "battit",
+    "bowl",
+    "califo",
+    "gioco",
+    "inonda",
+    "postic",
+    "rose",
+    "tornad",
+    "volta"
+   ]
+  ],
+  [
+   "2027-01-02T07:14:41+01:00",
+   [
+    "14",
+    "20",
+    "almeno",
+    "attacc",
+    "capoda",
+    "gaza",
+    "israel",
+    "morti",
+    "nei",
+    "raid"
+   ]
+  ],
+  [
+   "2027-01-02T07:14:53+01:00",
+   [
+    "10",
+    "72",
+    "almeno",
+    "ammini",
+    "bilanc",
+    "combat",
+    "indian",
+    "kashmi",
+    "uccido",
+    "valang"
    ]
   ]
  ],
@@ -860,6 +935,70 @@
     "tel"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-02T07:14:18+01:00",
+   [
+    "35",
+    "affond",
+    "alti",
+    "anno",
+    "auto",
+    "blocca",
+    "canada",
+    "cinesi",
+    "dazi",
+    "nuovo"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T07:14:31+01:00",
+   [
+    "angele",
+    "battit",
+    "bowl",
+    "califo",
+    "gioco",
+    "inonda",
+    "postic",
+    "rose",
+    "tornad",
+    "volta"
+   ],
+   "sport"
+  ],
+  [
+   "2027-01-02T07:14:38+01:00",
+   [
+    "14",
+    "20",
+    "almeno",
+    "attacc",
+    "capoda",
+    "gaza",
+    "israel",
+    "morti",
+    "nei",
+    "raid"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T07:14:51+01:00",
+   [
+    "10",
+    "72",
+    "almeno",
+    "ammini",
+    "bilanc",
+    "combat",
+    "indian",
+    "kashmi",
+    "uccido",
+    "valang"
+   ],
+   "grande_fatto"
   ]
  ]
 }

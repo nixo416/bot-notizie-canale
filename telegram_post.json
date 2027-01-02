@@ -10513,5 +10513,69 @@
   "correzioni": [],
   "punteggio": 70.7,
   "testate": 7
+ },
+ {
+  "id": "tg-1798854340-255",
+  "message_id": 255,
+  "tipo": "breaking",
+  "quando": "2027-01-02T02:45:40+01:00",
+  "titolo": "Stati Uniti e Israele attaccano Mashhad; l'Iran risponde con missili su Tel Aviv",
+  "riassunto": "L'Iran ha risposto lanciando missili verso Israele, generando esplosioni e sirene a Tel Aviv. Le autorità israeliane hanno dichiarato lo stato d'emergenza in tutto il Paese.",
+  "fonti": [
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta"
+   ],
+   [
+    "La Verità",
+    "https://www.laverita.info/mondo/attacco-iran-trump-raid-israele"
+   ],
+   [
+    "Open",
+    "https://www.open.online/2027/01/02/iran-attacco-usa-israele-khamenei-mashhad/"
+   ],
+   [
+    "Il Messaggero",
+    "https://www.ilmessaggero.it/mondo/mojtaba_khamenei_israele_attacco_iran_cosa_c_e_dietro_raid_mashhad-9981362.html"
+   ],
+   [
+    "la Repubblica Esteri",
+    "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss"
+   ],
+   [
+    "Rai News Esteri",
+    "https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-nel-mirino-i-vertici-di-teheran-e-il-nucleare-17bf1618-1991-4c29-a828-b8d57025a4fe.html"
+   ]
+  ],
+  "links": [
+   "https://www.laverita.info/mondo/attacco-iran-trump-raid-israele",
+   "https://www.ilmessaggero.it/mondo/mojtaba_khamenei_israele_attacco_iran_cosa_c_e_dietro_raid_mashhad-9981362.html",
+   "https://www.open.online/2027/01/02/iran-attacco-usa-israele-khamenei-mashhad/",
+   "https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-raid-su-teheran-e-mashhad-nel-mirino-khamenei--5611e42e-ba62-4531-b297-e00bd8007d1e.html",
+   "https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-nel-mirino-i-vertici-di-teheran-e-il-nucleare-17bf1618-1991-4c29-a828-b8d57025a4fe.html",
+   "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
+   "https://www.ilmessaggero.it/mondo/attacco_usa_iran_operazione_vera_allenaza_bombardieri_b1_volo_segreto_cieli_chuisi_quanto_dura_cosa_e_successo-9981368.html",
+   "https://www.ilmessaggero.it/mondo/attacco_usa_iran_operazione_vera_alleanza_bombardieri_b1_volo_segreto_cieli_chiusi_quanto_dura_cosa_e_successo-9981368.html",
+   "https://www.tgcom24.mediaset.it/2027/video/i-jet-israeliani-in-decollo-per-gli-attacchi-all-iran_120770775-02k.shtml",
+   "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta",
+   "https://tg24.sky.it/mondo/2027/01/02/attacco-iran-teheran"
+  ],
+  "firma": [
+   "all",
+   "allean",
+   "attacc",
+   "iran",
+   "israel",
+   "khamen",
+   "mashha",
+   "operaz",
+   "tehera",
+   "usa"
+  ],
+  "html": "🔥 ULTIM'ORA · 🌍 GEOPOLITICA 🇺🇸🇮🇱\n\n<b>Stati Uniti e Israele attaccano Mashhad; l'Iran risponde con missili su Tel Aviv</b>\n\nL'Iran ha risposto lanciando missili verso Israele, generando esplosioni e sirene a Tel Aviv. Le autorità israeliane hanno dichiarato lo stato d'emergenza in tutto il Paese.\n\n📰 <a href=\"https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta\">Sky TG24</a> · <a href=\"https://www.laverita.info/mondo/attacco-iran-trump-raid-israele\">La Verità</a> · <a href=\"https://www.open.online/2027/01/02/iran-attacco-usa-israele-khamenei-mashhad/\">Open</a> · <a href=\"https://www.ilmessaggero.it/mondo/mojtaba_khamenei_israele_attacco_iran_cosa_c_e_dietro_raid_mashhad-9981362.html\">Il Messaggero</a> · <a href=\"https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss\">la Repubblica</a> · <a href=\"https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-nel-mirino-i-vertici-di-teheran-e-il-nucleare-17bf1618-1991-4c29-a828-b8d57025a4fe.html\">Rai News</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No\n\n⚠️ Notizia appena uscita: in aggiornamento, c'è una piccola possibilità che sia imprecisa o falsa.",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "testate": 7
  }
 ]

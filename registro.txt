@@ -1,4 +1,3 @@
-29/12 16:54 | giro | PC acceso: pubblica lui
 29/12 17:03 | giro | PC acceso: pubblica lui
 29/12 17:03 | giro | PC acceso: pubblica lui
 29/12 17:14 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 02/01 02:21 | giro | fonti 145/147 | in pausa | 19 s
 02/01 02:24 | giro | fonti 145/147 | in pausa | 19 s
 02/01 02:34 | giro | fonti 145/147 | in pausa | 19 s
+02/01 02:45 | giro | fonti 136/147 | ultim'ora ok | PUBBLICATA ultim'ora «Stati Uniti e Israele attaccano Mashhad; l'Iran risponde con missili s» | in pausa | gpt-oss-120b=24 gpt-oss-20b=13 qwen3.8-27b=13 | 105 s

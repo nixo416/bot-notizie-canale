@@ -198,16 +198,28 @@
     "moglie",
     "ucciso",
     "uomo"
+   ],
+   [
+    "all",
+    "allean",
+    "attacc",
+    "iran",
+    "israel",
+    "khamen",
+    "mashha",
+    "operaz",
+    "tehera",
+    "usa"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 11,
+  "openai/gpt-oss-20b": 13,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 22,
+  "openai/gpt-oss-120b": 24,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 9,
+  "qwen/qwen3.8-27b": 13,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -349,22 +361,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T02:44:13+01:00",
-   [
-    "colpir",
-    "cubani",
-    "dice",
-    "droni",
-    "inform",
-    "intell",
-    "lago",
-    "mar",
-    "potreb",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2027-01-01T04:47:07+01:00",
    [
@@ -876,6 +872,22 @@
     "unito"
    ],
    "politica"
+  ],
+  [
+   "2027-01-02T02:44:15+01:00",
+   [
+    "all",
+    "allean",
+    "attacc",
+    "iran",
+    "israel",
+    "khamen",
+    "mashha",
+    "operaz",
+    "tehera",
+    "usa"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -1,4 +1,3 @@
-29/12 21:43 | giro | PC acceso: pubblica lui
 29/12 21:54 | giro | fonti 145/147 | in pausa | 21 s
 29/12 22:04 | giro | fonti 145/147 | in pausa | 18 s
 29/12 22:11 | giro | fonti 145/147 | in pausa | 14 s
@@ -598,3 +597,4 @@
 02/01 07:14 | giro | fonti 145/147 | candidate 18 (3 estere) | ok Nuovo affondo di Trump, blocca le auto cinesi e po | scartata Cagliari, chiama il 112 e confessa: "Ho ucciso mia [argomento: cronaca_locale] | scartata Rose Bowl posticipato per la prima volta come inon [argomento: sport] | ok Gaza, almeno 20 morti nei raid israeliani a Capoda | ok Valanghe nel Kashmir indiano, il bilancio è di 72  | gpt-oss-120b=34 gpt-oss-20b=27 qwen3.8-27b=21 | 62 s
 02/01 07:16 | giro | fonti 143/147 | candidate 20 (3 estere) | ok L'Iran sostiene di aver già iniziato a "smashing"  | PUBBLICATA «Il comando militare iraniano avvia risposta droni contro attacchi isra» | gpt-oss-120b=36 gpt-oss-20b=29 qwen3.8-27b=24 | 44 s
 02/01 07:24 | giro | fonti 145/147 | in pausa | 20 s
+02/01 07:34 | giro | fonti 145/147 | in pausa | 20 s

@@ -234,16 +234,28 @@
     "procur",
     "uccisa",
     "willia"
+   ],
+   [
+    "alla",
+    "avanti",
+    "contin",
+    "dice",
+    "fino",
+    "guerra",
+    "iran",
+    "totale",
+    "trump",
+    "vittor"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 40,
+  "openai/gpt-oss-20b": 42,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 42,
+  "openai/gpt-oss-120b": 43,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 30,
+  "qwen/qwen3.8-27b": 31,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -837,6 +849,22 @@
     "tehera",
     "trump",
     "voglio"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T18:54:15+01:00",
+   [
+    "alla",
+    "avanti",
+    "contin",
+    "dice",
+    "fino",
+    "guerra",
+    "iran",
+    "totale",
+    "trump",
+    "vittor"
    ],
    "geopolitica"
   ]

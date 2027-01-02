@@ -10686,5 +10686,50 @@
   "correzioni": [],
   "punteggio": 44.6,
   "testate": 3
+ },
+ {
+  "id": "tg-1798879467-258",
+  "message_id": 258,
+  "tipo": "normale",
+  "quando": "2027-01-02T09:44:27+01:00",
+  "titolo": "Tajani convoca riunione alla Farnesina con gli ambasciatori mediorientali",
+  "riassunto": "Il ministro degli Esteri Antonio Tajani ha sentito la premier Meloni e, dopo gli attacchi a Teheran, ha indetto un vertice in videoconferenza con gli ambasciatori della regione mediorientale. È stata attivata l'Unità di Crisi per vigilare sulla sicurezza degli italiani in Medio Oriente.",
+  "fonti": [
+   [
+    "Open",
+    "https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF"
+   ],
+   [
+    "ANSA Politica",
+    "https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html"
+   ]
+  ],
+  "links": [
+   "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF",
+   "https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/",
+   "https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html"
+  ],
+  "firma": [
+   "alla",
+   "ambasc",
+   "attacc",
+   "convoc",
+   "farnes",
+   "iran",
+   "meloni",
+   "riunio",
+   "sente",
+   "tajani"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇹🇮🇷\n\n<b>Tajani convoca riunione alla Farnesina con gli ambasciatori mediorientali</b>\n\nIl ministro degli Esteri Antonio Tajani ha sentito la premier Meloni e, dopo gli attacchi a Teheran, ha indetto un vertice in videoconferenza con gli ambasciatori della regione mediorientale. È stata attivata l'Unità di Crisi per vigilare sulla sicurezza degli italiani in Medio Oriente.\n\n📰 <a href=\"https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/\">Open</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF\">Adnkronos</a> · <a href=\"https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 40.5,
+  "testate": 3
  }
 ]

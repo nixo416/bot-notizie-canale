@@ -215,11 +215,11 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 31,
+  "openai/gpt-oss-20b": 33,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 37,
+  "openai/gpt-oss-120b": 38,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 25,
+  "qwen/qwen3.8-27b": 26,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -403,25 +403,24 @@
     "primo",
     "townsh"
    ]
+  ],
+  [
+   "2027-01-02T09:44:21+01:00",
+   [
+    "alla",
+    "ambasc",
+    "attacc",
+    "convoc",
+    "farnes",
+    "iran",
+    "meloni",
+    "riunio",
+    "sente",
+    "tajani"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T09:34:17+01:00",
-   [
-    "castro",
-    "cuba",
-    "ogni",
-    "ostaco",
-    "raul",
-    "rompe",
-    "silenz",
-    "supere",
-    "trump",
-    "tutti"
-   ],
-   "geopolitica"
-  ],
   [
    "2027-01-01T11:34:19+01:00",
    [
@@ -1029,6 +1028,22 @@
     "townsh"
    ],
    "spettacolo_gossip"
+  ],
+  [
+   "2027-01-02T09:44:19+01:00",
+   [
+    "alla",
+    "ambasc",
+    "attacc",
+    "convoc",
+    "farnes",
+    "iran",
+    "meloni",
+    "riunio",
+    "sente",
+    "tajani"
+   ],
+   "geopolitica"
   ]
  ]
 }

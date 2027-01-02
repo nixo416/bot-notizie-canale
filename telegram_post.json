@@ -10640,5 +10640,51 @@
   "correzioni": [],
   "punteggio": 73.4,
   "testate": 7
+ },
+ {
+  "id": "tg-1798870594-257",
+  "message_id": 257,
+  "tipo": "normale",
+  "quando": "2027-01-02T07:16:34+01:00",
+  "titolo": "Il comando militare iraniano avvia risposta droni contro attacchi israeliani e statunitensi",
+  "riassunto": "Il comando militare congiunto dell'Iran ha dichiarato di aver iniziato una risposta \"schiacciante e decisiva\" contro gli attacchi aerei di Israele e degli Stati Uniti. La risposta prevede il lancio di droni contro basi militari.",
+  "fonti": [
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/2027/video/in-un-filmato-dell-esercito-israeliano-il-momento-dell-attacco-iniziale-in-iran_120771887-02k.shtml"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml"
+   ],
+   [
+    "The Straits Times",
+    "https://www.straitstimes.com/world/middle-east/irans-effort-to-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources-say"
+   ]
+  ],
+  "links": [
+   "https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml",
+   "https://www.straitstimes.com/world/middle-east/irans-effort-to-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources-say",
+   "https://www.straitstimes.com/world/united-states/irans-effort-to-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources-say",
+   "https://www.tgcom24.mediaset.it/2027/video/in-un-filmato-dell-esercito-israeliano-il-momento-dell-attacco-iniziale-in-iran_120771887-02k.shtml"
+  ],
+  "firma": [
+   "armare",
+   "attacc",
+   "dell",
+   "dicono",
+   "febbra",
+   "fentan",
+   "fonti",
+   "inizia",
+   "iran",
+   "israel"
+  ],
+  "html": "🌍 GEOPOLITICA 🇮🇷🇺🇸\n\n<b>Il comando militare iraniano avvia risposta droni contro attacchi israeliani e statunitensi</b>\n\nIl comando militare congiunto dell'Iran ha dichiarato di aver iniziato una risposta \"schiacciante e decisiva\" contro gli attacchi aerei di Israele e degli Stati Uniti. La risposta prevede il lancio di droni contro basi militari.\n\n📰 <a href=\"https://www.tgcom24.mediaset.it/2027/video/in-un-filmato-dell-esercito-israeliano-il-momento-dell-attacco-iniziale-in-iran_120771887-02k.shtml\">TGCom24</a> · <a href=\"https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://www.straitstimes.com/world/middle-east/irans-effort-to-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources-say\">The Straits Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 44.6,
+  "testate": 3
  }
 ]

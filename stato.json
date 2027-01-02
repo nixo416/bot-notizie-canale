@@ -215,11 +215,11 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 27,
+  "openai/gpt-oss-20b": 29,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 34,
+  "openai/gpt-oss-120b": 36,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 21,
+  "qwen/qwen3.8-27b": 24,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -372,6 +372,21 @@
     "kashmi",
     "uccido",
     "valang"
+   ]
+  ],
+  [
+   "2027-01-02T07:16:32+01:00",
+   [
+    "armare",
+    "attacc",
+    "dell",
+    "dicono",
+    "febbra",
+    "fentan",
+    "fonti",
+    "inizia",
+    "iran",
+    "israel"
    ]
   ]
  ],
@@ -999,6 +1014,22 @@
     "valang"
    ],
    "grande_fatto"
+  ],
+  [
+   "2027-01-02T07:16:09+01:00",
+   [
+    "armare",
+    "attacc",
+    "dell",
+    "dicono",
+    "febbra",
+    "fentan",
+    "fonti",
+    "inizia",
+    "iran",
+    "israel"
+   ],
+   "geopolitica"
   ]
  ]
 }

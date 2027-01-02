@@ -222,12 +222,24 @@
     "sganci",
     "tutte",
     "usa"
+   ],
+   [
+    "aline",
+    "bologn",
+    "carbon",
+    "femmin",
+    "giovan",
+    "indaga",
+    "lethic",
+    "procur",
+    "uccisa",
+    "willia"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 35,
+  "openai/gpt-oss-20b": 36,
   "limite:openai/gpt-oss-20b": 100,
   "openai/gpt-oss-120b": 40,
   "limite:openai/gpt-oss-120b": 100,
@@ -433,118 +445,6 @@
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T11:34:19+01:00",
-   [
-    "barric",
-    "catani",
-    "contro",
-    "etnico",
-    "ferisc",
-    "ristor",
-    "spara",
-    "strani",
-    "tre",
-    "uomo"
-   ],
-   "cronaca_locale"
-  ],
-  [
-   "2027-01-01T11:44:18+01:00",
-   [
-    "10",
-    "12",
-    "attacc",
-    "bambin",
-    "cui",
-    "dicono",
-    "due",
-    "gaza",
-    "israel",
-    "uccido"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2027-01-01T11:44:25+01:00",
-   [
-    "attacc",
-    "castro",
-    "cuba",
-    "dice",
-    "ostaco",
-    "puo",
-    "raul",
-    "stati",
-    "tutti",
-    "uniti"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2027-01-01T11:44:51+01:00",
-   [
-    "auto",
-    "cina",
-    "cinesi",
-    "contro",
-    "diviet",
-    "giura",
-    "pechin",
-    "stati",
-    "uniti",
-    "vendit"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2027-01-01T12:04:16+01:00",
-   [
-    "25",
-    "almeno",
-    "bambin",
-    "capoda",
-    "donne",
-    "largo",
-    "migran",
-    "morti",
-    "strage",
-    "tunisi"
-   ],
-   "grande_fatto"
-  ],
-  [
-   "2027-01-01T12:34:14+01:00",
-   [
-    "81",
-    "anni",
-    "aveva",
-    "bambin",
-    "ettore",
-    "leader",
-    "matteo",
-    "morto",
-    "padre",
-    "salvin"
-   ],
-   "politica"
-  ],
-  [
-   "2027-01-01T14:44:25+01:00",
-   [
-    "antico",
-    "comuni",
-    "cuba",
-    "dell",
-    "esorta",
-    "fredda",
-    "guerra",
-    "legge",
-    "sonde",
-    "trump"
-   ],
-   "politica"
-  ],
   [
    "2027-01-01T16:54:18+01:00",
    [
@@ -1072,6 +972,22 @@
     "usa"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-02T15:44:38+01:00",
+   [
+    "aline",
+    "bologn",
+    "carbon",
+    "femmin",
+    "giovan",
+    "indaga",
+    "lethic",
+    "procur",
+    "uccisa",
+    "willia"
+   ],
+   "cronaca_locale"
   ]
  ]
 }

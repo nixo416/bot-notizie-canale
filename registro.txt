@@ -1,4 +1,3 @@
-30/12 00:34 | giro | fonti 146/147 | in pausa | 16 s
 30/12 00:44 | giro | fonti 145/147 | candidate 49 (3 estere) | ok Russia pianificazione attacco massiccio prima dell | PUBBLICATA «Zelensky avverte di un attacco missilistico russo prima della tregua d» | gpt-oss-120b=25 gpt-oss-20b=33 qwen3.8-27b=20 | 24 s
 30/12 00:53 | giro | fonti 146/147 | in pausa | 17 s
 30/12 00:54 | giro | fonti 146/147 | in pausa | 13 s
@@ -598,3 +597,4 @@
 02/01 10:14 | giro | fonti 145/147 | ultim'ora ok | in pausa | gpt-oss-120b=40 gpt-oss-20b=35 qwen3.8-27b=27 | 31 s
 02/01 10:21 | giro | PC acceso: pubblica lui
 02/01 10:23 | giro | PC acceso: pubblica lui
+02/01 10:34 | giro | PC acceso: pubblica lui

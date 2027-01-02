@@ -10577,5 +10577,68 @@
   "stato": "pubblicato",
   "correzioni": [],
   "testate": 7
+ },
+ {
+  "id": "tg-1798862065-256",
+  "message_id": 256,
+  "tipo": "normale",
+  "quando": "2027-01-02T04:54:25+01:00",
+  "titolo": "Gli Stati Uniti lanciano la “madre di tutte le bombe” contro l'Iran",
+  "riassunto": "Venerdì 1 gennaio le forze armate statunitensi hanno usato per la prima volta la GBU-43/B, la più grande bomba non nucleare, contro un’isola dell’Iran dove era presente la Guardia Rivoluzionaria Islamica. L’attacco è stato confermato dal comando centrale (Centcom) e dal Corpo dell’Esercito degli USA. L’azione è avvenuta nel contesto delle tensioni tra USA e Iran.",
+  "fonti": [
+   [
+    "la Repubblica",
+    "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/"
+   ],
+   [
+    "G1 Mundo (Globo)",
+    "https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml"
+   ],
+   [
+    "The Hill",
+    "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/"
+   ],
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/middle-east/article-920077"
+   ],
+   [
+    "Adnkronos",
+    "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-madre-di-tutte-le-bombe_5wuS2yS5se7ziSs8v9ucac"
+   ],
+   [
+    "Hindustan Times",
+    "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html"
+   ]
+  ],
+  "links": [
+   "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "https://www.jpost.com/middle-east/article-920077",
+   "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
+   "https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml",
+   "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
+   "https://www.trtworld.com/article/f2edb6b89789",
+   "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-madre-di-tutte-le-bombe_5wuS2yS5se7ziSs8v9ucac",
+   "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
+   "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/?rss"
+  ],
+  "firma": [
+   "attacc",
+   "bombe",
+   "contro",
+   "iran",
+   "madre",
+   "stati",
+   "sull",
+   "tutte",
+   "uniti",
+   "usa"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸🇮🇷\n\n<b>Gli Stati Uniti lanciano la “madre di tutte le bombe” contro l'Iran</b>\n\nVenerdì 1 gennaio le forze armate statunitensi hanno usato per la prima volta la GBU-43/B, la più grande bomba non nucleare, contro un’isola dell’Iran dove era presente la Guardia Rivoluzionaria Islamica. L’attacco è stato confermato dal comando centrale (Centcom) e dal Corpo dell’Esercito degli USA. L’azione è avvenuta nel contesto delle tensioni tra USA e Iran.\n\n📰 <a href=\"https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/\">la Repubblica</a> · <a href=\"https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml\">G1 Mundo (Globo)</a> · <a href=\"https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/\">The Hill</a> · <a href=\"https://www.jpost.com/middle-east/article-920077\">Jerusalem Post</a> · <a href=\"https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-madre-di-tutte-le-bombe_5wuS2yS5se7ziSs8v9ucac\">Adnkronos</a> · <a href=\"https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html\">Hindustan Times</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 73.4,
+  "testate": 7
  }
 ]

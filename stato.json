@@ -215,168 +215,32 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 13,
+  "openai/gpt-oss-20b": 15,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 24,
+  "openai/gpt-oss-120b": 25,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 13,
+  "qwen/qwen3.8-27b": 14,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2027-01-01T23:14:17+01:00",
+   "2027-01-02T04:54:22+01:00",
    [
-    "12",
-    "allert",
     "attacc",
-    "iran",
-    "israel",
-    "massim",
-    "possib",
-    "ritira",
-    "trump",
-    "usa"
-   ]
-  ],
-  [
-   "2027-01-02T01:22:31+01:00",
-   [
+    "bombe",
     "contro",
     "iran",
-    "israel",
-    "lancia",
-    "nuovi",
-    "sciope",
+    "madre",
     "stati",
     "sull",
-    "trump",
-    "uniti"
-   ]
-  ],
-  [
-   "2027-01-02T01:23:26+01:00",
-   [
-    "altre",
-    "blasts",
-    "citta",
-    "esplos",
-    "iran",
-    "irania",
-    "mashha",
-    "nuovi",
-    "riport",
-    "tehera"
-   ]
-  ],
-  [
-   "2027-01-02T01:23:26+01:00",
-   [
-    "112",
-    "aver",
-    "caglia",
-    "chiama",
-    "confes",
-    "femmin",
-    "moglie",
-    "poi",
-    "ucciso",
-    "uomo"
-   ]
-  ],
-  [
-   "2027-01-02T01:24:08+01:00",
-   [
-    "dell",
-    "iran",
-    "israel",
-    "khamen",
-    "leader",
-    "mashha",
-    "mojtab",
-    "obiett",
-    "sciope",
-    "suprem"
-   ]
-  ],
-  [
-   "2027-01-02T01:24:55+01:00",
-   [
-    "anno",
-    "batte",
-    "battit",
-    "blizza",
-    "califo",
-    "colpis",
-    "montag",
-    "nuovo",
-    "potent",
-    "tempes"
-   ]
-  ],
-  [
-   "2027-01-02T01:27:15+01:00",
-   [
-    "14",
-    "15",
-    "20",
-    "almeno",
-    "appare",
-    "attacc",
-    "circa",
-    "gaza",
-    "israel",
-    "morti"
-   ]
-  ],
-  [
-   "2027-01-02T01:27:30+01:00",
-   [
-    "accusa",
-    "anno",
-    "cessat",
-    "fragil",
-    "fuoco",
-    "nuovo",
-    "russia",
-    "tregua",
-    "ucrain",
-    "violaz"
-   ]
-  ],
-  [
-   "2027-01-02T01:27:37+01:00",
-   [
-    "2009",
-    "entra",
-    "fumo",
-    "genera",
-    "legge",
-    "nati",
-    "regno",
-    "senza",
-    "sigare",
-    "unito"
+    "tutte",
+    "uniti",
+    "usa"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T04:47:07+01:00",
-   [
-    "18",
-    "23",
-    "45",
-    "baloch",
-    "dice",
-    "milita",
-    "pakist",
-    "scontr",
-    "soldat",
-    "uccisi"
-   ],
-   "geopolitica"
-  ],
   [
    "2027-01-01T06:54:41+01:00",
    [
@@ -885,6 +749,22 @@
     "mashha",
     "operaz",
     "tehera",
+    "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T04:54:18+01:00",
+   [
+    "attacc",
+    "bombe",
+    "contro",
+    "iran",
+    "madre",
+    "stati",
+    "sull",
+    "tutte",
+    "uniti",
     "usa"
    ],
    "geopolitica"

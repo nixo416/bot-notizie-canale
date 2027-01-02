@@ -210,16 +210,28 @@
     "operaz",
     "tehera",
     "usa"
+   ],
+   [
+    "americ",
+    "bombe",
+    "cos",
+    "dagli",
+    "iran",
+    "madre",
+    "moab",
+    "sganci",
+    "tutte",
+    "usa"
    ]
   ]
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 33,
+  "openai/gpt-oss-20b": 35,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 38,
+  "openai/gpt-oss-120b": 40,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 26,
+  "qwen/qwen3.8-27b": 27,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -1042,6 +1054,22 @@
     "riunio",
     "sente",
     "tajani"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T10:14:15+01:00",
+   [
+    "americ",
+    "bombe",
+    "cos",
+    "dagli",
+    "iran",
+    "madre",
+    "moab",
+    "sganci",
+    "tutte",
+    "usa"
    ],
    "geopolitica"
   ]

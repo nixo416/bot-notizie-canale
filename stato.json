@@ -215,30 +215,15 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 29,
+  "openai/gpt-oss-20b": 31,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 36,
+  "openai/gpt-oss-120b": 37,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 24,
+  "qwen/qwen3.8-27b": 25,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2027-01-02T04:54:22+01:00",
-   [
-    "attacc",
-    "bombe",
-    "contro",
-    "iran",
-    "madre",
-    "stati",
-    "sull",
-    "tutte",
-    "uniti",
-    "usa"
-   ]
-  ],
   [
    "2027-01-02T07:04:25+01:00",
    [
@@ -388,57 +373,39 @@
     "iran",
     "israel"
    ]
+  ],
+  [
+   "2027-01-02T09:24:22+01:00",
+   [
+    "attacc",
+    "finora",
+    "iran",
+    "israel",
+    "quello",
+    "sappia",
+    "sciope",
+    "stati",
+    "sugli",
+    "ultimi"
+   ]
+  ],
+  [
+   "2027-01-02T09:24:26+01:00",
+   [
+    "2019",
+    "2027",
+    "album",
+    "anni",
+    "chitar",
+    "dice",
+    "nuovo",
+    "pete",
+    "primo",
+    "townsh"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T08:04:13+01:00",
-   [
-    "27",
-    "all",
-    "anno",
-    "campan",
-    "conste",
-    "crans",
-    "esatto",
-    "montan",
-    "strage",
-    "veglia"
-   ],
-   "grande_fatto"
-  ],
-  [
-   "2027-01-01T08:14:17+01:00",
-   [
-    "attacc",
-    "compor",
-    "contro",
-    "guerra",
-    "immine",
-    "iran",
-    "male",
-    "nessun",
-    "stanno",
-    "trump"
-   ],
-   "geopolitica"
-  ],
-  [
-   "2027-01-01T08:43:58+01:00",
-   [
-    "15",
-    "feriti",
-    "kiev",
-    "morti",
-    "parte",
-    "russi",
-    "russia",
-    "tregua",
-    "ucrain",
-    "violaz"
-   ],
-   "geopolitica"
-  ],
   [
    "2027-01-01T09:34:17+01:00",
    [
@@ -1030,6 +997,38 @@
     "israel"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-02T09:24:19+01:00",
+   [
+    "attacc",
+    "finora",
+    "iran",
+    "israel",
+    "quello",
+    "sappia",
+    "sciope",
+    "stati",
+    "sugli",
+    "ultimi"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T09:24:26+01:00",
+   [
+    "2019",
+    "2027",
+    "album",
+    "anni",
+    "chitar",
+    "dice",
+    "nuovo",
+    "pete",
+    "primo",
+    "townsh"
+   ],
+   "spettacolo_gossip"
   ]
  ]
 }

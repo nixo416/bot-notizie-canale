@@ -203,11 +203,12 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 5,
+  "openai/gpt-oss-20b": 11,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 17,
+  "openai/gpt-oss-120b": 22,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 4
+  "qwen/qwen3.8-27b": 9,
+  "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
@@ -284,6 +285,66 @@
     "obiett",
     "sciope",
     "suprem"
+   ]
+  ],
+  [
+   "2027-01-02T01:24:55+01:00",
+   [
+    "anno",
+    "batte",
+    "battit",
+    "blizza",
+    "califo",
+    "colpis",
+    "montag",
+    "nuovo",
+    "potent",
+    "tempes"
+   ]
+  ],
+  [
+   "2027-01-02T01:27:15+01:00",
+   [
+    "14",
+    "15",
+    "20",
+    "almeno",
+    "appare",
+    "attacc",
+    "circa",
+    "gaza",
+    "israel",
+    "morti"
+   ]
+  ],
+  [
+   "2027-01-02T01:27:30+01:00",
+   [
+    "accusa",
+    "anno",
+    "cessat",
+    "fragil",
+    "fuoco",
+    "nuovo",
+    "russia",
+    "tregua",
+    "ucrain",
+    "violaz"
+   ]
+  ],
+  [
+   "2027-01-02T01:27:37+01:00",
+   [
+    "2009",
+    "entra",
+    "fumo",
+    "genera",
+    "legge",
+    "nati",
+    "regno",
+    "senza",
+    "sigare",
+    "unito"
    ]
   ]
  ],
@@ -751,6 +812,70 @@
     "suprem"
    ],
    "geopolitica"
+  ],
+  [
+   "2027-01-02T01:24:55+01:00",
+   [
+    "anno",
+    "batte",
+    "battit",
+    "blizza",
+    "califo",
+    "colpis",
+    "montag",
+    "nuovo",
+    "potent",
+    "tempes"
+   ],
+   "cronaca_locale"
+  ],
+  [
+   "2027-01-02T01:25:02+01:00",
+   [
+    "14",
+    "15",
+    "20",
+    "almeno",
+    "appare",
+    "attacc",
+    "circa",
+    "gaza",
+    "israel",
+    "morti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T01:27:22+01:00",
+   [
+    "accusa",
+    "anno",
+    "cessat",
+    "fragil",
+    "fuoco",
+    "nuovo",
+    "russia",
+    "tregua",
+    "ucrain",
+    "violaz"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T01:27:30+01:00",
+   [
+    "2009",
+    "entra",
+    "fumo",
+    "genera",
+    "legge",
+    "nati",
+    "regno",
+    "senza",
+    "sigare",
+    "unito"
+   ],
+   "politica"
   ]
  ]
 }

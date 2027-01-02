@@ -10450,5 +10450,68 @@
   "correzioni": [],
   "punteggio": 57.0,
   "testate": 5
+ },
+ {
+  "id": "tg-1798849659-254",
+  "message_id": 254,
+  "tipo": "normale",
+  "quando": "2027-01-02T01:27:39+01:00",
+  "titolo": "Il governo britannico vieta per sempre le sigarette ai nati dal 2009",
+  "riassunto": "Venerdì 1 gennaio 2027 è entrata in vigore nel Regno Unito la legge Tobacco and Vapes Act, che proibisce la vendita di sigarette a chi è nato dal 1 gennaio 2009, anche dopo aver compiuto la maggiore età. La norma, approvata dal Parlamento lo scorso aprile, rende il Regno Unito il primo Paese europeo a introdurre un divieto generazionale.",
+  "fonti": [
+   [
+    "AGI Estero",
+    "https://www.agi.it/estero/news/2027-01-01/sigarette-vendita-2009-vietata-regno-unito-40770132/"
+   ],
+   [
+    "France 24",
+    "https://www.france24.com/en/uk-enforces-smoke-free-generation-law"
+   ],
+   [
+    "la Repubblica Esteri",
+    "https://www.repubblica.it/esteri/2027/01/01/news/regno_unito_divieto_fumo_nati_2009_sigarette-425839913/?rss"
+   ],
+   [
+    "Le Monde International",
+    "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/video/2027/01/01/regno-unito-stop-alle-sigarette-per-i-nati-dal-2009-1150728"
+   ],
+   [
+    "ABC Australia World",
+    "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084"
+   ]
+  ],
+  "links": [
+   "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+   "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+   "https://www.agi.it/estero/news/2027-01-01/sigarette-vendita-2009-vietata-regno-unito-40770132/",
+   "https://tg24.sky.it/mondo/video/2027/01/01/regno-unito-stop-alle-sigarette-per-i-nati-dal-2009-1150728",
+   "https://www.repubblica.it/esteri/2027/01/01/news/regno_unito_divieto_fumo_nati_2009_sigarette-425839913/?rss",
+   "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+   "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+   "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html",
+   "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084"
+  ],
+  "firma": [
+   "2009",
+   "entra",
+   "fumo",
+   "genera",
+   "legge",
+   "nati",
+   "regno",
+   "senza",
+   "sigare",
+   "unito"
+  ],
+  "html": "🏛️ POLITICA 🇬🇧\n\n<b>Il governo britannico vieta per sempre le sigarette ai nati dal 2009</b>\n\nVenerdì 1 gennaio 2027 è entrata in vigore nel Regno Unito la legge Tobacco and Vapes Act, che proibisce la vendita di sigarette a chi è nato dal 1 gennaio 2009, anche dopo aver compiuto la maggiore età. La norma, approvata dal Parlamento lo scorso aprile, rende il Regno Unito il primo Paese europeo a introdurre un divieto generazionale.\n\n📰 <a href=\"https://www.agi.it/estero/news/2027-01-01/sigarette-vendita-2009-vietata-regno-unito-40770132/\">AGI</a> · <a href=\"https://www.france24.com/en/uk-enforces-smoke-free-generation-law\">France 24</a> · <a href=\"https://www.repubblica.it/esteri/2027/01/01/news/regno_unito_divieto_fumo_nati_2009_sigarette-425839913/?rss\">la Repubblica</a> · <a href=\"https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html\">Le Monde</a> · <a href=\"https://tg24.sky.it/mondo/video/2027/01/01/regno-unito-stop-alle-sigarette-per-i-nati-dal-2009-1150728\">Sky TG24</a> · <a href=\"https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084\">ABC Australia</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "politica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 70.7,
+  "testate": 7
  }
 ]

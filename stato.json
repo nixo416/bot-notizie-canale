@@ -215,11 +215,11 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 15,
+  "openai/gpt-oss-20b": 20,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 25,
+  "openai/gpt-oss-120b": 31,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 14,
+  "qwen/qwen3.8-27b": 18,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
@@ -238,25 +238,69 @@
     "uniti",
     "usa"
    ]
+  ],
+  [
+   "2027-01-02T07:04:25+01:00",
+   [
+    "attacc",
+    "dell",
+    "iran",
+    "israel",
+    "leader",
+    "mira",
+    "sciope",
+    "stati",
+    "suprem",
+    "uniti"
+   ]
+  ],
+  [
+   "2027-01-02T07:04:36+01:00",
+   [
+    "accusa",
+    "anno",
+    "cessat",
+    "fragil",
+    "fuoco",
+    "nuovo",
+    "russia",
+    "tregua",
+    "ucrain",
+    "violaz"
+   ]
+  ],
+  [
+   "2027-01-02T07:04:36+01:00",
+   [
+    "000",
+    "550",
+    "eric",
+    "franci",
+    "interr",
+    "pioggi",
+    "potere",
+    "storm",
+    "taglia",
+    "viaggi"
+   ]
+  ],
+  [
+   "2027-01-02T07:05:05+01:00",
+   [
+    "all",
+    "altre",
+    "attacc",
+    "aviv",
+    "citta",
+    "dice",
+    "esplos",
+    "gerusa",
+    "iran",
+    "tel"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T06:54:41+01:00",
-   [
-    "attacc",
-    "dice",
-    "guerra",
-    "immine",
-    "iran",
-    "irania",
-    "misbeh",
-    "niente",
-    "sull",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2027-01-01T08:04:13+01:00",
    [
@@ -766,6 +810,54 @@
     "tutte",
     "uniti",
     "usa"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T07:04:15+01:00",
+   [
+    "attacc",
+    "dell",
+    "iran",
+    "israel",
+    "leader",
+    "mira",
+    "sciope",
+    "stati",
+    "suprem",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T07:04:36+01:00",
+   [
+    "000",
+    "550",
+    "eric",
+    "franci",
+    "interr",
+    "pioggi",
+    "potere",
+    "storm",
+    "taglia",
+    "viaggi"
+   ],
+   "altro"
+  ],
+  [
+   "2027-01-02T07:04:42+01:00",
+   [
+    "all",
+    "altre",
+    "attacc",
+    "aviv",
+    "citta",
+    "dice",
+    "esplos",
+    "gerusa",
+    "iran",
+    "tel"
    ],
    "geopolitica"
   ]

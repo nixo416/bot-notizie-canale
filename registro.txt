@@ -1,4 +1,3 @@
-29/12 21:14 | giro | PC acceso: pubblica lui
 29/12 21:24 | giro | PC acceso: pubblica lui
 29/12 21:25 | giro | PC acceso: pubblica lui
 29/12 21:34 | giro | PC acceso: pubblica lui
@@ -598,3 +597,4 @@
 02/01 06:36 | giro | fonti 144/147 | in pausa | 20 s
 02/01 06:44 | giro | fonti 145/147 | in pausa | 19 s
 02/01 06:54 | giro | fonti 145/147 | in pausa | 21 s
+02/01 07:05 | giro | fonti 145/147 | candidate 19 (5 estere) | ok Stati Uniti e Israele colpiscono l'Iran, mirando a | scartata Fragile anno nuovo tregua tra Ucraina e Russia sem [il fatto non e' di oggi: scrivi nel riassunto quando e' successo (venerdì 1 genn] | scartata Storm Éric sbatte la Francia, snarling viaggi di v [argomento: altro] | ok Esplosioni sentite a Tel Aviv, dice il rapporto | gpt-oss-120b=31 gpt-oss-20b=20 qwen3.8-27b=18 | 72 s

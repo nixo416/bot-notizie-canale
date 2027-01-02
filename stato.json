@@ -202,85 +202,15 @@
   ]
  },
  "quota": {
-  "giorno": "2027-01-02"
+  "giorno": "2027-01-02",
+  "openai/gpt-oss-20b": 5,
+  "limite:openai/gpt-oss-20b": 100,
+  "openai/gpt-oss-120b": 17,
+  "limite:openai/gpt-oss-120b": 100,
+  "qwen/qwen3.8-27b": 4
  },
  "avvisi": {},
  "scartate": [
-  [
-   "2027-01-01T21:07:14+01:00",
-   [
-    "24",
-    "allena",
-    "anni",
-    "arthur",
-    "attacc",
-    "brasil",
-    "mamelo",
-    "muore",
-    "sales",
-    "sundow"
-   ]
-  ],
-  [
-   "2027-01-01T21:07:21+01:00",
-   [
-    "294",
-    "57",
-    "botti",
-    "capoda",
-    "colpit",
-    "feriti",
-    "italia",
-    "minori",
-    "morto",
-    "pompei"
-   ]
-  ],
-  [
-   "2027-01-01T21:07:28+01:00",
-   [
-    "49enne",
-    "ancona",
-    "balcon",
-    "cade",
-    "capoda",
-    "casa",
-    "festeg",
-    "morto",
-    "precip",
-    "seniga"
-   ]
-  ],
-  [
-   "2027-01-01T21:07:37+01:00",
-   [
-    "72",
-    "cercan",
-    "giorni",
-    "himala",
-    "inosse",
-    "kashmi",
-    "soccor",
-    "soprav",
-    "valang",
-    "villag"
-   ]
-  ],
-  [
-   "2027-01-01T21:07:49+01:00",
-   [
-    "2012",
-    "25",
-    "alla",
-    "anni",
-    "compie",
-    "crisi",
-    "euro",
-    "libero",
-    "moneta",
-    "unica"
-   ]
-  ],
   [
    "2027-01-01T23:14:17+01:00",
    [
@@ -295,25 +225,69 @@
     "trump",
     "usa"
    ]
+  ],
+  [
+   "2027-01-02T01:22:31+01:00",
+   [
+    "contro",
+    "iran",
+    "israel",
+    "lancia",
+    "nuovi",
+    "sciope",
+    "stati",
+    "sull",
+    "trump",
+    "uniti"
+   ]
+  ],
+  [
+   "2027-01-02T01:23:26+01:00",
+   [
+    "altre",
+    "blasts",
+    "citta",
+    "esplos",
+    "iran",
+    "irania",
+    "mashha",
+    "nuovi",
+    "riport",
+    "tehera"
+   ]
+  ],
+  [
+   "2027-01-02T01:23:26+01:00",
+   [
+    "112",
+    "aver",
+    "caglia",
+    "chiama",
+    "confes",
+    "femmin",
+    "moglie",
+    "poi",
+    "ucciso",
+    "uomo"
+   ]
+  ],
+  [
+   "2027-01-02T01:24:08+01:00",
+   [
+    "dell",
+    "iran",
+    "israel",
+    "khamen",
+    "leader",
+    "mashha",
+    "mojtab",
+    "obiett",
+    "sciope",
+    "suprem"
+   ]
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T00:34:13+01:00",
-   [
-    "35",
-    "alza",
-    "auto",
-    "canada",
-    "canade",
-    "commer",
-    "compon",
-    "dazi",
-    "tariff",
-    "trump"
-   ],
-   "geopolitica"
-  ],
   [
    "2027-01-01T02:44:13+01:00",
    [
@@ -729,6 +703,54 @@
     "uomo"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2027-01-02T01:19:12+01:00",
+   [
+    "contro",
+    "iran",
+    "israel",
+    "lancia",
+    "nuovi",
+    "sciope",
+    "stati",
+    "sull",
+    "trump",
+    "uniti"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T01:22:38+01:00",
+   [
+    "altre",
+    "blasts",
+    "citta",
+    "esplos",
+    "iran",
+    "irania",
+    "mashha",
+    "nuovi",
+    "riport",
+    "tehera"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T01:23:33+01:00",
+   [
+    "dell",
+    "iran",
+    "israel",
+    "khamen",
+    "leader",
+    "mashha",
+    "mojtab",
+    "obiett",
+    "sciope",
+    "suprem"
+   ],
+   "geopolitica"
   ]
  ]
 }

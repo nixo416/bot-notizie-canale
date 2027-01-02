@@ -10731,5 +10731,56 @@
   "correzioni": [],
   "punteggio": 40.5,
   "testate": 3
+ },
+ {
+  "id": "tg-1798910740-262",
+  "message_id": 262,
+  "tipo": "normale",
+  "quando": "2027-01-02T18:25:40+01:00",
+  "titolo": "Trump dichiara che i Democratici sono l'arma migliore dell'Iran",
+  "riassunto": "Donald Trump, durante una conferenza stampa a Mar‑a‑Lago, ha attaccato il Partito Democratico sostenendo che rappresenta l'arma più efficace dell'Iran. Ha collegato questa affermazione all'imminente insediamento di un Congresso a maggioranza democratica, che secondo lui intende limitare i poteri di guerra del presidente.",
+  "fonti": [
+   [
+    "QN Quotidiano.net",
+    "https://www.quotidiano.net/video/esteri/iran-trump-i-democratici-sono-larma-migliore-di-teheran-tigy8odu"
+   ],
+   [
+    "TGCom24 Mondo",
+    "https://www.tgcom24.mediaset.it/2027/video/trump-i-democratici-sono-la-migliore-arma-che-l-iran-ha-disposizione-_120785147-02k.shtml"
+   ],
+   [
+    "Sky TG24",
+    "https://tg24.sky.it/mondo/video/2027/01/02/trump-iran-omrai-non-ha-niente-1150921"
+   ],
+   [
+    "ANSA Top news",
+    "https://www.ansa.it/sito/notizie/topnews/2027/01/02/trump-attacca-iran-ha-i-democratici-ho-visto-che-vogliono-il-mio-impeachment_f5ce1996-934b-42bb-87fa-6962066b39da.html"
+   ]
+  ],
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-attacca-iran-ha-i-democratici-ho-visto-che-vogliono-il-mio-impeachment_1cf71556-fbd4-4d39-85e2-5cc53c091bad.html",
+   "https://www.ansa.it/sito/notizie/topnews/2027/01/02/trump-attacca-iran-ha-i-democratici-ho-visto-che-vogliono-il-mio-impeachment_f5ce1996-934b-42bb-87fa-6962066b39da.html",
+   "https://www.tgcom24.mediaset.it/2027/video/trump-i-democratici-sono-la-migliore-arma-che-l-iran-ha-disposizione-_120785147-02k.shtml",
+   "https://www.quotidiano.net/video/esteri/iran-trump-i-democratici-sono-larma-migliore-di-teheran-tigy8odu",
+   "https://tg24.sky.it/mondo/video/2027/01/02/trump-iran-omrai-non-ha-niente-1150921"
+  ],
+  "firma": [
+   "arma",
+   "attacc",
+   "democr",
+   "impeac",
+   "iran",
+   "miglio",
+   "mio",
+   "tehera",
+   "trump",
+   "voglio"
+  ],
+  "html": "🌍 GEOPOLITICA 🇺🇸\n\n<b>Trump dichiara che i Democratici sono l'arma migliore dell'Iran</b>\n\nDonald Trump, durante una conferenza stampa a Mar‑a‑Lago, ha attaccato il Partito Democratico sostenendo che rappresenta l'arma più efficace dell'Iran. Ha collegato questa affermazione all'imminente insediamento di un Congresso a maggioranza democratica, che secondo lui intende limitare i poteri di guerra del presidente.\n\n📰 <a href=\"https://www.quotidiano.net/video/esteri/iran-trump-i-democratici-sono-larma-migliore-di-teheran-tigy8odu\">QN Quotidiano.net</a> · <a href=\"https://www.tgcom24.mediaset.it/2027/video/trump-i-democratici-sono-la-migliore-arma-che-l-iran-ha-disposizione-_120785147-02k.shtml\">TGCom24</a> · <a href=\"https://tg24.sky.it/mondo/video/2027/01/02/trump-iran-omrai-non-ha-niente-1150921\">Sky TG24</a> · <a href=\"https://www.ansa.it/sito/notizie/topnews/2027/01/02/trump-attacca-iran-ha-i-democratici-ho-visto-che-vogliono-il-mio-impeachment_f5ce1996-934b-42bb-87fa-6962066b39da.html\">ANSA</a>\n\nHai trovato interessante questa notizia?\n👍 Sì · 👎 No",
+  "categoria": "geopolitica",
+  "stato": "pubblicato",
+  "correzioni": [],
+  "punteggio": 49.0,
+  "testate": 3
  }
 ]

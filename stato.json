@@ -239,228 +239,47 @@
  },
  "quota": {
   "giorno": "2027-01-02",
-  "openai/gpt-oss-20b": 36,
+  "openai/gpt-oss-20b": 40,
   "limite:openai/gpt-oss-20b": 100,
-  "openai/gpt-oss-120b": 40,
+  "openai/gpt-oss-120b": 42,
   "limite:openai/gpt-oss-120b": 100,
-  "qwen/qwen3.8-27b": 27,
+  "qwen/qwen3.8-27b": 30,
   "limite:qwen/qwen3.8-27b": 100
  },
  "avvisi": {},
  "scartate": [
   [
-   "2027-01-02T07:04:25+01:00",
+   "2027-01-02T18:25:25+01:00",
    [
     "attacc",
-    "dell",
+    "cancro",
+    "confer",
+    "devast",
+    "estirp",
     "iran",
-    "israel",
-    "leader",
-    "mira",
-    "sciope",
-    "stati",
-    "suprem",
-    "uniti"
+    "massiv",
+    "ora",
+    "ordina",
+    "trump"
    ]
   ],
   [
-   "2027-01-02T07:04:36+01:00",
+   "2027-01-02T18:25:34+01:00",
    [
-    "accusa",
-    "anno",
-    "cessat",
-    "fragil",
-    "fuoco",
-    "nuovo",
-    "russia",
-    "tregua",
-    "ucrain",
-    "violaz"
-   ]
-  ],
-  [
-   "2027-01-02T07:04:36+01:00",
-   [
-    "000",
-    "550",
-    "eric",
-    "franci",
-    "interr",
-    "pioggi",
-    "potere",
-    "storm",
-    "taglia",
-    "viaggi"
-   ]
-  ],
-  [
-   "2027-01-02T07:05:05+01:00",
-   [
-    "all",
-    "altre",
+    "arma",
     "attacc",
-    "aviv",
-    "citta",
-    "dice",
-    "esplos",
-    "gerusa",
+    "democr",
+    "impeac",
     "iran",
-    "tel"
-   ]
-  ],
-  [
-   "2027-01-02T07:14:21+01:00",
-   [
-    "35",
-    "affond",
-    "alti",
-    "anno",
-    "auto",
-    "blocca",
-    "canada",
-    "cinesi",
-    "dazi",
-    "nuovo"
-   ]
-  ],
-  [
-   "2027-01-02T07:14:25+01:00",
-   [
-    "112",
-    "aver",
-    "caglia",
-    "chiama",
-    "confes",
-    "femmin",
-    "moglie",
-    "poi",
-    "ucciso",
-    "uomo"
-   ]
-  ],
-  [
-   "2027-01-02T07:14:31+01:00",
-   [
-    "angele",
-    "battit",
-    "bowl",
-    "califo",
-    "gioco",
-    "inonda",
-    "postic",
-    "rose",
-    "tornad",
-    "volta"
-   ]
-  ],
-  [
-   "2027-01-02T07:14:41+01:00",
-   [
-    "14",
-    "20",
-    "almeno",
-    "attacc",
-    "capoda",
-    "gaza",
-    "israel",
-    "morti",
-    "nei",
-    "raid"
-   ]
-  ],
-  [
-   "2027-01-02T07:14:53+01:00",
-   [
-    "10",
-    "72",
-    "almeno",
-    "ammini",
-    "bilanc",
-    "combat",
-    "indian",
-    "kashmi",
-    "uccido",
-    "valang"
-   ]
-  ],
-  [
-   "2027-01-02T07:16:32+01:00",
-   [
-    "armare",
-    "attacc",
-    "dell",
-    "dicono",
-    "febbra",
-    "fentan",
-    "fonti",
-    "inizia",
-    "iran",
-    "israel"
-   ]
-  ],
-  [
-   "2027-01-02T09:24:22+01:00",
-   [
-    "attacc",
-    "finora",
-    "iran",
-    "israel",
-    "quello",
-    "sappia",
-    "sciope",
-    "stati",
-    "sugli",
-    "ultimi"
-   ]
-  ],
-  [
-   "2027-01-02T09:24:26+01:00",
-   [
-    "2019",
-    "2027",
-    "album",
-    "anni",
-    "chitar",
-    "dice",
-    "nuovo",
-    "pete",
-    "primo",
-    "townsh"
-   ]
-  ],
-  [
-   "2027-01-02T09:44:21+01:00",
-   [
-    "alla",
-    "ambasc",
-    "attacc",
-    "convoc",
-    "farnes",
-    "iran",
-    "meloni",
-    "riunio",
-    "sente",
-    "tajani"
+    "miglio",
+    "mio",
+    "tehera",
+    "trump",
+    "voglio"
    ]
   ]
  ],
  "argomenti": [
-  [
-   "2027-01-01T16:54:18+01:00",
-   [
-    "14",
-    "18",
-    "almeno",
-    "attacc",
-    "dicono",
-    "gaza",
-    "israel",
-    "palest",
-    "person",
-    "uccido"
-   ],
-   "geopolitica"
-  ],
   [
    "2027-01-01T19:04:18+01:00",
    [
@@ -988,6 +807,38 @@
     "willia"
    ],
    "cronaca_locale"
+  ],
+  [
+   "2027-01-02T18:24:22+01:00",
+   [
+    "attacc",
+    "cancro",
+    "confer",
+    "devast",
+    "estirp",
+    "iran",
+    "massiv",
+    "ora",
+    "ordina",
+    "trump"
+   ],
+   "geopolitica"
+  ],
+  [
+   "2027-01-02T18:25:32+01:00",
+   [
+    "arma",
+    "attacc",
+    "democr",
+    "impeac",
+    "iran",
+    "miglio",
+    "mio",
+    "tehera",
+    "trump",
+    "voglio"
+   ],
+   "geopolitica"
   ]
  ]
 }

@@ -1,4 +1,3 @@
-30/12 09:14 | giro | fonti 142/147 | candidate 22 (4 estere) | scartata Le vittime, i blackout segnalati come la Russia pu [dati discordanti e non chiari: Il post riporta 'ferendo tre persone a Kiev e ucc] | ok Blackout in Ucraina, 223 minatori bloccati nel sot | PUBBLICATA «Le forze russe colpiscono Kryvyi Rih: blackout e 223 minatori intrappo» | gpt-oss-120b=8 gpt-oss-20b=9 qwen3.8-27b=8 | 41 s
 30/12 09:24 | giro | fonti 146/147 | in pausa | 17 s
 30/12 09:32 | giro | fonti 137/147 | in pausa | 18 s
 30/12 09:34 | giro | fonti 146/147 | in pausa | 17 s
@@ -598,3 +597,4 @@
 02/01 18:00 | giro | PC acceso: pubblica lui
 02/01 18:04 | giro | fonti 143/147 | in pausa | 35 s
 02/01 18:14 | giro | fonti 144/147 | in pausa | 23 s
+02/01 18:25 | giro | fonti 143/147 | candidate 33 (1 estere) | ok Perché Trump ha attaccato l'Iran ora? | ok Trump attacca, 'Iran ha i democratici, ho visto ch | PUBBLICATA «Trump dichiara che i Democratici sono l'arma migliore dell'Iran» | gpt-oss-120b=42 gpt-oss-20b=40 qwen3.8-27b=30 | 101 s
